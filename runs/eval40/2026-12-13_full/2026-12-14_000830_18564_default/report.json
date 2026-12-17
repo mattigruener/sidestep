@@ -1,0 +1,328 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r9",
+      "depart": "07:00",
+      "arrive": "07:35",
+      "extra_min": 8.8,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_077aad97f6",
+          "name": "Charles River Basin",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368102,
+          "lon": -71.135026,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 441.7,
+          "at": "07:22",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 35.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:00, arrive 07:35"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "5 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.182,
+          "b": 0.13,
+          "diff": -0.052,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.356,
+          "diff": 0.093,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.15,
+          "diff": -0.012,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.255,
+          "diff": 0.005,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.636,
+          "diff": -0.056,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.185,
+          "b": 0.231,
+          "diff": 0.046,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.171,
+          "diff": 0.171,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.72,
+          "b": 0.731,
+          "diff": 0.011,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.026,
+          "b": 0.027,
+          "diff": 0.001,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.394,
+          "b": 0.289,
+          "diff": -0.105,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.057,
+          "diff": 0.032,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.214,
+          "b": 0.147,
+          "diff": -0.067,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.102,
+          "diff": 0.044,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.043,
+          "diff": -0.006,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "water"
+      ],
+      "evidence": [
+        "feat-06",
+        "psyc-07",
+        "feat-05",
+        "psyc-13",
+        "feat-19"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "16:10",
+      "arrive": "16:44",
+      "extra_min": 8.0,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_84fbc5d4df",
+          "name": "Ripple Cafe",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.362229,
+          "lon": -71.086368,
+          "hours": "Mo-Fr 07:00-17:00; Sa-Su 09:00-16:00",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 972.2,
+          "at": "16:12",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 29.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.0 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:44"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.187,
+          "b": 0.223,
+          "diff": 0.036,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.274,
+          "diff": 0.011,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.225,
+          "diff": 0.063,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.263,
+          "diff": 0.013,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.713,
+          "diff": 0.021,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.211,
+          "b": 0.145,
+          "diff": -0.066,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.752,
+          "diff": 0.053,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.014,
+          "b": 0.015,
+          "diff": 0.001,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.454,
+          "b": 0.463,
+          "diff": 0.009,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.048,
+          "diff": 0.023,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.192,
+          "b": 0.161,
+          "diff": -0.031,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.171,
+          "diff": 0.113,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.136,
+          "diff": 0.087,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "people"
+      ],
+      "evidence": [
+        "feat-16",
+        "feat-17",
+        "feat-00"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "12:05",
+      "arrive": "12:23",
+      "extra_min": 9.5,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_4f8b2939f6",
+          "name": "Bench, Charles River Basin",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.354199,
+          "lon": -71.10623,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 733.9,
+          "at": "12:14",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 8.5,
+        "route": 14.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.5 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:05, arrive 12:23"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Charles River Basin: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.357,
+          "b": 0.173,
+          "diff": -0.184,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.473,
+          "b": 0.352,
+          "diff": -0.121,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.079,
+          "b": 0.113,
+          "diff": 0.034,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.379,
+          "b": 0.331,
+          "diff": -0.048,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.857,
+          "b": 0.723,
+          "diff": -0.134,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.332,
+          "b": 0.43,
+          "diff": 0.098,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.292,
+          "diff": 0.292,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.451,
+          "b": 0.443,
+          "diff": -0.008,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.055,
+          "b": 0.025,
+          "diff": -0.03,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.686,
+          "b": 0.325,
+          "diff": -0.361,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.11,
+          "b": 0.053,
+          "diff": -0.057,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.145,
+          "b": 0.095,
+          "diff": -0.05,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.105,
+          "b": 0.093,
+          "diff": -0.012,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.038,
+          "b": 0.004,
+          "diff": -0.034,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute nature walk lowered rumination and related brain activity compared with an urban walk, so shorter doses may help a little too.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "White, Pahl, Ashbullby, Herbert, Depledge et al. (2013) Feelings of restoration from recent nature visits. Journal of Environmental Psychology",
+          "doi": "10.1016/j.jenvp.2013.04.003",
+          "finding": "Visits to natural places, especially those with water, were linked to stronger feelings of restoration.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_other_paper",
+            "doi_points_to": {
+              "doi": "10.1016/j.jenvp.2013.04.003",
+              "title": "Self-determination theory and consumer behavioural change: Evidence from a household energy-saving behaviour study",
+              "year": 2013,
+              "authors": "Webb, Soutar, Mazzarol",
+              "journal": "Journal of Environmental Psychology"
+            },
+            "search": {
+              "verdict": "found",
+              "title_match": 1.0,
+              "match": {
+                "doi": "10.1016/j.jenvp.2013.04.002",
+                "title": "Feelings of restoration from recent nature visits",
+                "year": 2013,
+                "authors": "White, Pahl, Ashbullby",
+                "journal": "Journal of Environmental Psychology"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

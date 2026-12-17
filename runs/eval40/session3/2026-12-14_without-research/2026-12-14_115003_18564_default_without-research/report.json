@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "16:10",
+      "arrive": "16:46",
+      "extra_min": 9.7,
+      "stop_min": 7.0,
+      "places": [
+        {
+          "id": "p_84fbc5d4df",
+          "name": "Ripple Cafe",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.362229,
+          "lon": -71.086368,
+          "hours": "Mo-Fr 07:00-17:00; Sa-Su 09:00-16:00",
+          "hours_source": "osm",
+          "stop_min": 7.0,
+          "dist_m": 0,
+          "at_min": 972.2,
+          "at": "16:12",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 29.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.7 min incl. 7 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:46"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.187,
+          "b": 0.235,
+          "diff": 0.048,
+          "stop_min": 7.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.217,
+          "diff": -0.046,
+          "stop_min": 7.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.232,
+          "diff": 0.07,
+          "stop_min": 7.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.223,
+          "diff": -0.027,
+          "stop_min": 7.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.721,
+          "diff": 0.029,
+          "stop_min": 7.0
+        },
+        "sun": {
+          "a": 0.211,
+          "b": 0.178,
+          "diff": -0.033,
+          "stop_min": 7.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 7.0
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.76,
+          "diff": 0.061,
+          "stop_min": 7.0
+        },
+        "birdsong": {
+          "a": 0.014,
+          "b": 0.015,
+          "diff": 0.001,
+          "stop_min": 7.0
+        },
+        "air": {
+          "a": 0.454,
+          "b": 0.468,
+          "diff": 0.014,
+          "stop_min": 7.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.056,
+          "diff": 0.031,
+          "stop_min": 7.0
+        },
+        "dogs": {
+          "a": 0.192,
+          "b": 0.155,
+          "diff": -0.037,
+          "stop_min": 7.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.2,
+          "diff": 0.142,
+          "stop_min": 7.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.152,
+          "diff": 0.103,
+          "stop_min": 7.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "frontage",
+        "local",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M., & Dunn, E. W. (2014) Social interactions and well-being: the surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief interactions with acquaintances and strangers, such as a barista, reported greater happiness and belonging on that day.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley, N., & Schroeder, J. (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "Commuters expected a brief chat with a stranger to be unpleasant but found it more enjoyable than solitude.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

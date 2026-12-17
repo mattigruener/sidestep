@@ -1,0 +1,399 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "06:50",
+      "arrive": "07:17",
+      "extra_min": 6.1,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Fresh Pond shore path near Kingsley Park",
+            "pt": [
+              42.3868,
+              -71.144
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Fresh Pond shore path near Kingsley Park",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3868,
+          "lon": -71.144,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 423.5,
+          "at": "07:04",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 20.7,
+        "route": 24.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.1 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:50, arrive 07:17"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Fresh Pond shore path near Kingsley Park: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.055,
+          "b": 0.224,
+          "diff": 0.169,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.507,
+          "b": 0.619,
+          "diff": 0.112,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.165,
+          "b": 0.133,
+          "diff": -0.032,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.493,
+          "b": 0.608,
+          "diff": 0.115,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.782,
+          "diff": 0.059,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.342,
+          "b": 0.248,
+          "diff": -0.094,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.173,
+          "b": 0.354,
+          "diff": 0.181,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.475,
+          "b": 0.395,
+          "diff": -0.08,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.074,
+          "b": 0.236,
+          "diff": 0.162,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.263,
+          "b": 0.462,
+          "diff": 0.199,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.017,
+          "b": 0.013,
+          "diff": -0.004,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.353,
+          "b": 0.356,
+          "diff": 0.003,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.089,
+          "b": 0.07,
+          "diff": -0.019,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Keltner & Haidt (2003) Approaching awe, a moral, spiritual, and aesthetic emotion. Cognition and Emotion 17(2)",
+          "doi": "10.1080/02699930302297",
+          "finding": "Awe is triggered by vast, open things that challenge how we usually see the world, and open natural scenes are a common trigger.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1080/02699930302297",
+            "title": "Approaching awe, a moral, spiritual, and aesthetic emotion",
+            "year": 2003,
+            "authors": "Keltner, Haidt",
+            "journal": "Cognition and Emotion"
+          }
+        },
+        {
+          "citation": "Sturm et al. (2022) Big smile, small self: Awe walks promote prosocial positive emotions in older adults. Emotion 22(5)",
+          "doi": "10.1037/emo0000876",
+          "finding": "Weekly short walks done with an attitude of looking for awe raised awe and positive emotion over time compared with ordinary walks.",
+          "sweep": {
+            "paper": "10.1037/emo0000876",
+            "title": "Big smile, small self: Awe walks promote prosocial positive emotions in older adults.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/emo0000876",
+            "title": "Big smile, small self: Awe walks promote prosocial positive emotions in older adults.",
+            "year": 2022,
+            "authors": "Sturm, Datta, Roy",
+            "journal": "Emotion"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "16:30",
+      "arrive": "17:00",
+      "extra_min": 9.3,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Danehy Park hill",
+            "pt": [
+              42.3885,
+              -71.1385
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Danehy Park hill",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3885,
+          "lon": -71.1385,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 1007.4,
+          "at": "16:47",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 20.7,
+        "route": 28.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.3 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:30, arrive 17:00"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Danehy Park hill: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.058,
+          "b": 0.341,
+          "diff": 0.283,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.507,
+          "b": 0.62,
+          "diff": 0.113,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.165,
+          "b": 0.115,
+          "diff": -0.05,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.493,
+          "b": 0.649,
+          "diff": 0.156,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.824,
+          "diff": 0.101,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.235,
+          "b": 0.225,
+          "diff": -0.01,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.173,
+          "b": 0.114,
+          "diff": -0.059,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.515,
+          "b": 0.443,
+          "diff": -0.072,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.038,
+          "b": 0.114,
+          "diff": 0.076,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.328,
+          "b": 0.57,
+          "diff": 0.242,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.017,
+          "b": 0.012,
+          "diff": -0.005,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.32,
+          "b": 0.414,
+          "diff": 0.094,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.053,
+          "diff": 0.053,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.089,
+          "b": 0.063,
+          "diff": -0.026,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Anderson, Monroy & Keltner (2018) Awe in nature heals: Evidence from military veterans, at-risk youth, and college students. Emotion 18(8)",
+          "doi": "10.1037/emo0000442",
+          "finding": "Awe experienced in nature was linked with better well-being and lower stress.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/emo0000442",
+            "title": "Awe in nature heals: Evidence from military veterans, at-risk youth, and college students.",
+            "year": 2018,
+            "authors": "Anderson, Monroy, Keltner",
+            "journal": "Emotion"
+          }
+        },
+        {
+          "citation": "Rudd, Vohs & Aaker (2012) Awe expands people's perception of time, alters decision making, and enhances well-being. Psychological Science 23(10)",
+          "doi": "10.1177/0956797612438731",
+          "finding": "Awe made time feel more plentiful, which suits someone whose days have started to blur.",
+          "sweep": {
+            "paper": "10.1177/0956797612438731",
+            "title": "Awe Expands People’s Perception of Time, Alters Decision Making, and Enhances Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797612438731",
+            "title": "Awe Expands People’s Perception of Time, Alters Decision Making, and Enhances Well-Being",
+            "year": 2012,
+            "authors": "Rudd, Vohs, Aaker",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,1592 @@
+{
+ "10.1038/s41467-025-56870-2": {
+  "key": "10.1038/s41467-025-56870-2",
+  "title": "Nature exposure induces analgesic effects by acting on nociception-related neural processing",
+  "doi": "10.1038/s41467-025-56870-2",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O01"
+  ],
+  "updatedAt": "2026-12-04T16:44:23.708Z"
+ },
+ "10.3390/healthcare9070918": {
+  "key": "10.3390/healthcare9070918",
+  "title": "Can Residential Greenspace Exposure Improve Pain Experience? A Comparison between Physical Visit and Image Viewing",
+  "doi": "10.3390/healthcare9070918",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O01"
+  ],
+  "updatedAt": "2026-12-04T16:47:04.166Z"
+ },
+ "10.1016/s0140-6736(17)32643-0": {
+  "key": "10.1016/s0140-6736(17)32643-0",
+  "title": "Respiratory and cardiovascular responses to walking down a traffic-polluted road compared with walking in a traffic-free area in participants aged 60 years and older with chronic lung or heart disease and age-matched healthy controls: a randomised, crossover study",
+  "doi": "10.1016/s0140-6736(17)32643-0",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O27",
+   "O31",
+   "O01",
+   "O02",
+   "O23"
+  ],
+  "updatedAt": "2026-12-04T16:47:20.267Z"
+ },
+ "10.1186/1476-069x-12-14": {
+  "key": "10.1186/1476-069x-12-14",
+  "title": "Cyclist route choice, traffic-related air pollution, and lung function: a scripted exposure study",
+  "doi": "10.1186/1476-069x-12-14",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O27"
+  ],
+  "updatedAt": "2026-12-04T16:48:07.723Z"
+ },
+ "10.1016/j.ypmed.2016.02.002": {
+  "key": "10.1016/j.ypmed.2016.02.002",
+  "title": "Can air pollution negate the health benefits of cycling and walking?",
+  "doi": "10.1016/j.ypmed.2016.02.002",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O27",
+   "O31"
+  ],
+  "updatedAt": "2026-12-04T16:48:23.755Z"
+ },
+ "10.1001/jamanetworkopen.2019.8209": {
+  "key": "10.1001/jamanetworkopen.2019.8209",
+  "title": "Association of Urban Green Space With Mental Health and General Health Among Adults in Australia",
+  "doi": "10.1001/jamanetworkopen.2019.8209",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O16",
+   "O27"
+  ],
+  "updatedAt": "2026-12-04T16:49:56.855Z"
+ },
+ "10.1073/pnas.1503402112": {
+  "key": "10.1073/pnas.1503402112",
+  "title": "Green spaces and cognitive development in primary schoolchildren",
+  "doi": "10.1073/pnas.1503402112",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O27",
+   "O28"
+  ],
+  "updatedAt": "2026-12-04T16:52:17.362Z"
+ },
+ "10.1016/j.ypmed.2014.08.023": {
+  "key": "10.1016/j.ypmed.2014.08.023",
+  "title": "Does active commuting improve psychological wellbeing? Longitudinal evidence from eighteen waves of the British Household Panel Survey",
+  "doi": "10.1016/j.ypmed.2014.08.023",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O07",
+   "O16",
+   "O23",
+   "O27",
+   "O31"
+  ],
+  "updatedAt": "2026-12-04T16:53:08.015Z"
+ },
+ "10.3390/ijerph17176175": {
+  "key": "10.3390/ijerph17176175",
+  "title": "Traffic Noise and Mental Health: A Systematic Review and Meta-Analysis",
+  "doi": "10.3390/ijerph17176175",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O27",
+   "O28",
+   "O31",
+   "O04",
+   "O16",
+   "O17",
+   "O36",
+   "O37"
+  ],
+  "updatedAt": "2026-12-04T16:53:57.310Z"
+ },
+ "assessment cooling effect factors impacts influencing methods planning strategies study trees urban": {
+  "key": "assessment cooling effect factors impacts influencing methods planning strategies study trees urban",
+  "title": "Springer Theor Appl Climatol review, https://link.springer.com/article/10.1007/s00704-025-05904-2; Sidewalk landscape structure and thermal conditions for pedestrians, https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5800247/ (authors/titles unverified)",
+  "doi": null,
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O27",
+   "O28",
+   "O31"
+  ],
+  "updatedAt": "2026-12-04T16:54:31.830Z"
+ },
+ "10.1186/s12966-017-0471-5": {
+  "key": "10.1186/s12966-017-0471-5",
+  "title": "The neighbourhood physical environment and active travel in older adults: a systematic review and meta-analysis",
+  "doi": "10.1186/s12966-017-0471-5",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O01",
+   "O03",
+   "O05"
+  ],
+  "updatedAt": "2026-12-04T16:56:55.191Z"
+ },
+ "10.1177/0898264314555328": {
+  "key": "10.1177/0898264314555328",
+  "title": "Associations Between Environmental Characteristics and Life-Space Mobility in Community-Dwelling Older People",
+  "doi": "10.1177/0898264314555328",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O03"
+  ],
+  "updatedAt": "2026-12-04T16:58:38.741Z"
+ },
+ "10.1007/s12062-016-9168-9": {
+  "key": "10.1007/s12062-016-9168-9",
+  "title": "Review of Public Transport Needs of Older People in European Context",
+  "doi": "10.1007/s12062-016-9168-9",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O03"
+  ],
+  "updatedAt": "2026-12-04T17:00:13.047Z"
+ },
+ "10.1002/14651858.cd003925.pub3": {
+  "key": "10.1002/14651858.cd003925.pub3",
+  "title": "Orientation and mobility training for adults with low vision",
+  "doi": "10.1002/14651858.cd003925.pub3",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O03"
+  ],
+  "updatedAt": "2026-12-04T17:00:24.683Z"
+ },
+ "10.1016/j.sleh.2017.03.005": {
+  "key": "10.1016/j.sleh.2017.03.005",
+  "title": "The impact of daytime light exposures on sleep and mood in office workers",
+  "doi": "10.1016/j.sleh.2017.03.005",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O04"
+  ],
+  "updatedAt": "2026-12-04T17:01:17.350Z"
+ },
+ "10.1021/es102947t": {
+  "key": "10.1021/es102947t",
+  "title": "Does Participating in Physical Activity in Outdoor Natural Environments Have a Greater Effect on Physical and Mental Wellbeing than Physical Activity Indoors? A Systematic Review",
+  "doi": "10.1021/es102947t",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O02",
+   "O04"
+  ],
+  "updatedAt": "2026-12-04T17:02:10.135Z"
+ },
+ "10.1016/j.jad.2021.08.056": {
+  "key": "10.1016/j.jad.2021.08.056",
+  "title": "Time spent in outdoor light is associated with mood, sleep, and circadian rhythm-related outcomes: A cross-sectional and longitudinal study in over 400,000 UK Biobank participants",
+  "doi": "10.1016/j.jad.2021.08.056",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O02",
+   "O04",
+   "O08",
+   "O16"
+  ],
+  "updatedAt": "2026-12-04T17:02:27.948Z"
+ },
+ "10.3390/ijerph15030519": {
+  "key": "10.3390/ijerph15030519",
+  "title": "WHO Environmental Noise Guidelines for the European Region: A Systematic Review on Environmental Noise and Effects on Sleep",
+  "doi": "10.3390/ijerph15030519",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O04"
+  ],
+  "updatedAt": "2026-12-04T17:03:36.346Z"
+ },
+ "10.1073/pnas.1418490112": {
+  "key": "10.1073/pnas.1418490112",
+  "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+  "doi": "10.1073/pnas.1418490112",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O04"
+  ],
+  "updatedAt": "2026-12-04T17:03:44.103Z"
+ },
+ "10.1016/j.cub.2013.06.039": {
+  "key": "10.1016/j.cub.2013.06.039",
+  "title": "Entrainment of the Human Circadian Clock to the Natural Light-Dark Cycle",
+  "doi": "10.1016/j.cub.2013.06.039",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O04"
+  ],
+  "updatedAt": "2026-12-04T17:03:56.642Z"
+ },
+ "10.5664/jcsm.3780": {
+  "key": "10.5664/jcsm.3780",
+  "title": "Impact of Windows and Daylight Exposure on Overall Health and Sleep Quality of Office Workers: A Case-Control Pilot Study",
+  "doi": "10.5664/jcsm.3780",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O04"
+  ],
+  "updatedAt": "2026-12-04T17:04:48.767Z"
+ },
+ "10.1136/bmjopen-2013-003094": {
+  "key": "10.1136/bmjopen-2013-003094",
+  "title": "Does access to neighbourhood green space promote a healthy duration of sleep? Novel findings from a cross-sectional study of 259 319 Australians",
+  "doi": "10.1136/bmjopen-2013-003094",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O04"
+  ],
+  "updatedAt": "2026-12-04T17:06:00.339Z"
+ },
+ "10.1016/j.ypmed.2013.04.008": {
+  "key": "10.1016/j.ypmed.2013.04.008",
+  "title": "Associations between active commuting and physical and mental wellbeing",
+  "doi": "10.1016/j.ypmed.2013.04.008",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O02",
+   "O04"
+  ],
+  "updatedAt": "2026-12-04T17:07:17.042Z"
+ },
+ "cognitive cravings effect energy food frequent function interruptions levels mood perceived prolonged self sitting": {
+  "key": "cognitive cravings effect energy food frequent function interruptions levels mood perceived prolonged self sitting",
+  "title": "Likely Bergouignan et al. (2016), Int J Behav Nutr Phys Act, https://ijbnpa.biomedcentral.com/track/pdf/10.1186/s12966-016-0437-z (author/title attribution UNVERIFIED; page not opened)",
+  "doi": null,
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O02",
+   "O05"
+  ],
+  "updatedAt": "2026-12-04T17:07:53.815Z"
+ },
+ "10.1371/journal.pone.0311487": {
+  "key": "10.1371/journal.pone.0311487",
+  "title": "Natural soundscapes enhance mood recovery amid anthropogenic noise pollution",
+  "doi": "10.1371/journal.pone.0311487",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O28",
+   "O34",
+   "O35"
+  ],
+  "updatedAt": "2026-12-04T17:08:19.931Z"
+ },
+ "10.1038/s41598-022-20207-6": {
+  "key": "10.1038/s41598-022-20207-6",
+  "title": "Smartphone-based ecological momentary assessment reveals mental health benefits of birdlife",
+  "doi": "10.1038/s41598-022-20207-6",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O07",
+   "O16",
+   "O36"
+  ],
+  "updatedAt": "2026-12-04T17:08:52.231Z"
+ },
+ "10.1037/emo0000876": {
+  "key": "10.1037/emo0000876",
+  "title": "Big smile, small self: Awe walks promote prosocial positive emotions in older adults.",
+  "doi": "10.1037/emo0000876",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O25",
+   "O32",
+   "O34",
+   "O35",
+   "O06",
+   "O07",
+   "O13",
+   "O33",
+   "O37",
+   "O38"
+  ],
+  "updatedAt": "2026-12-04T17:10:02.810Z"
+ },
+ "10.3389/fpubh.2021.758457": {
+  "key": "10.3389/fpubh.2021.758457",
+  "title": "Impact of Exposure to Natural and Built Environments on Positive and Negative Affect: A Systematic Review and Meta-Analysis",
+  "doi": "10.3389/fpubh.2021.758457",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O07",
+   "O16"
+  ],
+  "updatedAt": "2026-12-04T17:10:11.384Z"
+ },
+ "10.1016/j.envres.2020.109812": {
+  "key": "10.1016/j.envres.2020.109812",
+  "title": "Physical and mental health effects of repeated short walks in a blue space environment: A randomised crossover study",
+  "doi": "10.1016/j.envres.2020.109812",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O16",
+   "O36",
+   "O07"
+  ],
+  "updatedAt": "2026-12-04T17:10:45.848Z"
+ },
+ "10.1038/s41593-020-0636-4": {
+  "key": "10.1038/s41593-020-0636-4",
+  "title": "Association between real-world experiential diversity and positive affect relates to hippocampal–striatal functional connectivity",
+  "doi": "10.1038/s41593-020-0636-4",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O07",
+   "O11",
+   "O13",
+   "O15",
+   "O16",
+   "O10",
+   "O21",
+   "O22"
+  ],
+  "updatedAt": "2026-12-04T17:11:58.797Z"
+ },
+ "10.1093/biosci/bix149": {
+  "key": "10.1093/biosci/bix149",
+  "title": "Urban Mind: Using Smartphone Technologies to Investigate the Impact of Nature on Mental Well-Being in Real Time",
+  "doi": "10.1093/biosci/bix149",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O07",
+   "O16"
+  ],
+  "updatedAt": "2026-12-04T17:12:51.048Z"
+ },
+ "10.1080/17439760.2014.994224": {
+  "key": "10.1080/17439760.2014.994224",
+  "title": "The effect of contact with natural environments on positive and negative affect: A meta-analysis",
+  "doi": "10.1080/17439760.2014.994224",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O07",
+   "O14",
+   "O16",
+   "O36"
+  ],
+  "updatedAt": "2026-12-04T17:12:55.731Z"
+ },
+ "10.1037/a0037323": {
+  "key": "10.1037/a0037323",
+  "title": "Mistakenly seeking solitude.",
+  "doi": "10.1037/a0037323",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O18",
+   "O19",
+   "O20",
+   "O25"
+  ],
+  "updatedAt": "2026-12-04T17:14:17.748Z"
+ },
+ "10.1016/j.jenvp.2013.12.005": {
+  "key": "10.1016/j.jenvp.2013.12.005",
+  "title": "The influence of urban green environments on stress relief measures: A field experiment",
+  "doi": "10.1016/j.jenvp.2013.12.005",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O16",
+   "O17"
+  ],
+  "updatedAt": "2026-12-04T17:14:23.372Z"
+ },
+ "10.1016/j.gloenvcha.2013.03.010": {
+  "key": "10.1016/j.gloenvcha.2013.03.010",
+  "title": "Happiness is greater in natural environments",
+  "doi": "10.1016/j.gloenvcha.2013.03.010",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O28",
+   "O31"
+  ],
+  "updatedAt": "2026-12-04T17:14:31.181Z"
+ },
+ "10.1177/1948550613502990": {
+  "key": "10.1177/1948550613502990",
+  "title": "Is Efficiency Overrated?",
+  "doi": "10.1177/1948550613502990",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O18",
+   "O19",
+   "O20",
+   "O25"
+  ],
+  "updatedAt": "2026-12-04T17:15:13.592Z"
+ },
+ "10.1021/es903183r": {
+  "key": "10.1021/es903183r",
+  "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+  "doi": "10.1021/es903183r",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O07",
+   "O14",
+   "O23",
+   "O16"
+  ],
+  "updatedAt": "2026-12-04T17:16:02.382Z"
+ },
+ "10.1016/j.jenvp.2009.10.009": {
+  "key": "10.1016/j.jenvp.2009.10.009",
+  "title": "Vitalizing effects of being outdoors and in nature",
+  "doi": "10.1016/j.jenvp.2009.10.009",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O02",
+   "O06"
+  ],
+  "updatedAt": "2026-12-04T17:16:05.190Z"
+ },
+ "10.3389/fpsyg.2021.647863": {
+  "key": "10.3389/fpsyg.2021.647863",
+  "title": "Effect of Street Performance (Busking) on the Environmental Perception of Public Space",
+  "doi": "10.3389/fpsyg.2021.647863",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O28",
+   "O34",
+   "O35"
+  ],
+  "updatedAt": "2026-12-04T17:18:04.208Z"
+ },
+ "10.1080/01441647.2019.1649317": {
+  "key": "10.1080/01441647.2019.1649317",
+  "title": "Commuting and wellbeing: a critical overview of the literature with implications for policy and future research",
+  "doi": "10.1080/01441647.2019.1649317",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O16",
+   "O17"
+  ],
+  "updatedAt": "2026-12-04T17:18:36.269Z"
+ },
+ "10.1007/s12144-023-05112-z": {
+  "key": "10.1007/s12144-023-05112-z",
+  "title": "Effectiveness of nature-based walking interventions in improving mental health in adults: a systematic review",
+  "doi": "10.1007/s12144-023-05112-z",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O35",
+   "O36",
+   "O37",
+   "O38"
+  ],
+  "updatedAt": "2026-12-09T13:57:28.164Z"
+ },
+ "10.1038/s41598-022-20841-0": {
+  "key": "10.1038/s41598-022-20841-0",
+  "title": "Birdsongs alleviate anxiety and paranoia in healthy participants",
+  "doi": "10.1038/s41598-022-20841-0",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O16",
+   "O17",
+   "O36"
+  ],
+  "updatedAt": "2026-12-09T13:58:08.666Z"
+ },
+ "10.1037/xge0001118": {
+  "key": "10.1037/xge0001118",
+  "title": "Hello, stranger? Pleasant conversations are preceded by concerns about starting one.",
+  "doi": "10.1037/xge0001118",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O19",
+   "O20",
+   "O25"
+  ],
+  "updatedAt": "2026-12-09T13:59:28.028Z"
+ },
+ "10.1037/pspa0000281": {
+  "key": "10.1037/pspa0000281",
+  "title": "Overly shallow?: Miscalibrated expectations create a barrier to deeper conversation.",
+  "doi": "10.1037/pspa0000281",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O18",
+   "O19",
+   "O20",
+   "O25"
+  ],
+  "updatedAt": "2026-12-09T14:00:17.653Z"
+ },
+ "10.1287/orsc.2020.1370": {
+  "key": "10.1287/orsc.2020.1370",
+  "title": "Between Home and Work: Commuting as an Opportunity for Role Transitions",
+  "doi": "10.1287/orsc.2020.1370",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O40",
+   "O41"
+  ],
+  "updatedAt": "2026-12-09T14:00:31.890Z"
+ },
+ "10.3389/fpsyg.2019.00722": {
+  "key": "10.3389/fpsyg.2019.00722",
+  "title": "Urban Nature Experiences Reduce Stress in the Context of Daily Life Based on Salivary Biomarkers",
+  "doi": "10.3389/fpsyg.2019.00722",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O28",
+   "O31",
+   "O07",
+   "O16",
+   "O17",
+   "O35",
+   "O36"
+  ],
+  "updatedAt": "2026-12-09T14:00:51.767Z"
+ },
+ "10.3389/fpsyg.2019.01413": {
+  "key": "10.3389/fpsyg.2019.01413",
+  "title": "Positive Effects of Nature on Cognitive Performance Across Multiple Experiments: Test Order but Not Affect Modulates the Cognitive Effects",
+  "doi": "10.3389/fpsyg.2019.01413",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O08"
+  ],
+  "updatedAt": "2026-12-09T14:01:29.823Z"
+ },
+ "10.1038/s41598-019-40854-6": {
+  "key": "10.1038/s41598-019-40854-6",
+  "title": "Happiness is Greater in More Scenic Locations",
+  "doi": "10.1038/s41598-019-40854-6",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O33",
+   "O36",
+   "O37"
+  ],
+  "updatedAt": "2026-12-09T14:08:13.942Z"
+ },
+ "10.1080/10937404.2018.1505571": {
+  "key": "10.1080/10937404.2018.1505571",
+  "title": "Attention Restoration Theory II: a systematic review to clarify attention processes affected by exposure to natural environments",
+  "doi": "10.1080/10937404.2018.1505571",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O08"
+  ],
+  "updatedAt": "2026-12-09T14:08:25.375Z"
+ },
+ "10.5502/ijw.v8i1.621": {
+  "key": "10.5502/ijw.v8i1.621",
+  "title": "Savoring mediates the effect of nature on positive affect",
+  "doi": "10.5502/ijw.v8i1.621",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O33",
+   "O37",
+   "O38",
+   "O40"
+  ],
+  "updatedAt": "2026-12-09T14:09:34.820Z"
+ },
+ "10.1289/ehp.125-a71": {
+  "key": "10.1289/ehp.125-a71",
+  "title": "Way to Go: Identifying Routes for Walkers and Cyclists to Avoid Air Pollutants",
+  "doi": "10.1289/ehp.125-a71",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O27"
+  ],
+  "updatedAt": "2026-12-09T14:10:26.870Z"
+ },
+ "10.1177/0013916517718888": {
+  "key": "10.1177/0013916517718888",
+  "title": "Illuminating for Safety: Investigating the Role of Lighting Appraisals on the Perception of Safety in the Urban Environment",
+  "doi": "10.1177/0013916517718888",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O26"
+  ],
+  "updatedAt": "2026-12-09T14:11:18.699Z"
+ },
+ "10.1016/j.jenvp.2015.04.003": {
+  "key": "10.1016/j.jenvp.2015.04.003",
+  "title": "40-second green roof views sustain attention: The role of micro-breaks in attention restoration",
+  "doi": "10.1016/j.jenvp.2015.04.003",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O08"
+  ],
+  "updatedAt": "2026-12-09T14:11:54.177Z"
+ },
+ "10.1037/pspi0000018": {
+  "key": "10.1037/pspi0000018",
+  "title": "Awe, the small self, and prosocial behavior.",
+  "doi": "10.1037/pspi0000018",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O32",
+   "O33",
+   "O34"
+  ],
+  "updatedAt": "2026-12-09T14:12:26.074Z"
+ },
+ "10.1145/2631775.2631799": {
+  "key": "10.1145/2631775.2631799",
+  "title": "The shortest path to happiness",
+  "doi": "10.1145/2631775.2631799",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O28",
+   "O31"
+  ],
+  "updatedAt": "2026-12-09T14:15:41.869Z"
+ },
+ "10.1037/a0036577": {
+  "key": "10.1037/a0036577",
+  "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+  "doi": "10.1037/a0036577",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O08",
+   "O09"
+  ],
+  "updatedAt": "2026-12-09T14:16:10.343Z"
+ },
+ "10.1177/0146167214529799": {
+  "key": "10.1177/0146167214529799",
+  "title": "Social Interactions and Well-Being",
+  "doi": "10.1177/0146167214529799",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O18",
+   "O19",
+   "O20",
+   "O25"
+  ],
+  "updatedAt": "2026-12-09T14:17:25.767Z"
+ },
+ "10.1177/0956797612442551": {
+  "key": "10.1177/0956797612442551",
+  "title": "Giving Time Gives You Time",
+  "doi": "10.1177/0956797612442551",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O21",
+   "O30"
+  ],
+  "updatedAt": "2026-12-09T14:18:17.058Z"
+ },
+ "10.1037/0022-3514.52.1.119": {
+  "key": "10.1037/0022-3514.52.1.119",
+  "title": "Energy, tiredness, and tension effects of a sugar snack versus moderate exercise.",
+  "doi": "10.1037/0022-3514.52.1.119",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O02"
+  ],
+  "updatedAt": "2026-12-09T14:19:25.224Z"
+ },
+ "10.3389/fpsyg.2026.1904352": {
+  "key": "10.3389/fpsyg.2026.1904352",
+  "title": "Museum-based activities and psychological wellbeing: a pre–post study of visual thinking strategies and guided visits across two cultural settings",
+  "doi": "10.3389/fpsyg.2026.1904352",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O29",
+   "O30"
+  ],
+  "updatedAt": "2026-12-09T14:20:27.975Z"
+ },
+ "10.3389/frvir.2025.1532991": {
+  "key": "10.3389/frvir.2025.1532991",
+  "title": "Immersive videos of natural and urban environments can enhance awe and psychological well-being",
+  "doi": "10.3389/frvir.2025.1532991",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O32",
+   "O33",
+   "O34",
+   "O38"
+  ],
+  "updatedAt": "2026-12-09T14:21:07.992Z"
+ },
+ "10.3389/fmed.2025.1590145": {
+  "key": "10.3389/fmed.2025.1590145",
+  "title": "Physician-prescribed museum visit benefits on mental health: results of an experimental study",
+  "doi": "10.3389/fmed.2025.1590145",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O21",
+   "O30"
+  ],
+  "updatedAt": "2026-12-09T14:22:25.654Z"
+ },
+ "color colors cool design effects experience ground images mood murals pattern perceived promote restorative restorativen": {
+  "key": "color colors cool design effects experience ground images mood murals pattern perceived promote restorative restorativen",
+  "title": "Cool colors promote a restorative sidewalk experience: A study on effects of color and pattern design of ground murals on mood states and perceived restorativeness using 2D street view images",
+  "doi": null,
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O07",
+   "O14",
+   "O16"
+  ],
+  "updatedAt": "2026-12-09T14:22:51.101Z"
+ },
+ "10.1186/s12942-023-00334-7": {
+  "key": "10.1186/s12942-023-00334-7",
+  "title": "Assessing the association between overcrowding and human physiological stress response in different urban contexts: a case study in Salzburg, Austria",
+  "doi": "10.1186/s12942-023-00334-7",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O16",
+   "O17",
+   "O26",
+   "O37"
+  ],
+  "updatedAt": "2026-12-09T14:23:20.679Z"
+ },
+ "during intervention months nature noticing testing wellbeing winter": {
+  "key": "during intervention months nature noticing testing wellbeing winter",
+  "title": "Wellbeing in Winter: Testing the Noticing Nature Intervention During Winter Months",
+  "doi": null,
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O38",
+   "O39"
+  ],
+  "updatedAt": "2026-12-09T14:24:40.151Z"
+ },
+ "10.7717/peerj.10519": {
+  "key": "10.7717/peerj.10519",
+  "title": "A nature-based health intervention at a military healthcare center: a randomized, controlled, cross-over study",
+  "doi": "10.7717/peerj.10519",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O35",
+   "O36",
+   "O37"
+  ],
+  "updatedAt": "2026-12-09T14:25:10.612Z"
+ },
+ "10.1016/j.envres.2019.108606": {
+  "key": "10.1016/j.envres.2019.108606",
+  "title": "The effect of short-term exposure to the natural environment on depressive mood: A systematic review and meta-analysis",
+  "doi": "10.1016/j.envres.2019.108606",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O16",
+   "O17"
+  ],
+  "updatedAt": "2026-12-09T14:25:41.403Z"
+ },
+ "10.3389/fpsyg.2018.02450": {
+  "key": "10.3389/fpsyg.2018.02450",
+  "title": "From Broken Windows to Perceived Routine Activities: Examining Impacts of Environmental Interventions on Perceived Safety of Urban Alleys",
+  "doi": "10.3389/fpsyg.2018.02450",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O26"
+  ],
+  "updatedAt": "2026-12-09T14:25:51.578Z"
+ },
+ "10.1016/j.landurbplan.2016.02.001": {
+  "key": "10.1016/j.landurbplan.2016.02.001",
+  "title": "Soundscape descriptors and a conceptual framework for developing predictive soundscape models",
+  "doi": "10.1016/j.landurbplan.2016.02.001",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O28",
+   "O31"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1016/j.jenvp.2016.05.001": {
+  "key": "10.1016/j.jenvp.2016.05.001",
+  "title": "Up speeds you down. Awe-evoking monumental buildings trigger behavioral and perceived freezing",
+  "doi": "10.1016/j.jenvp.2016.05.001",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O32",
+   "O33"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1098/rspb.2013.2295": {
+  "key": "10.1098/rspb.2013.2295",
+  "title": "Do natural landscapes reduce future discounting in humans?",
+  "doi": "10.1098/rspb.2013.2295",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O11",
+   "O39"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1371/journal.pone.0069176": {
+  "key": "10.1371/journal.pone.0069176",
+  "title": "A Repeated Measures Experiment of Green Exercise to Improve Self-Esteem in UK School Children",
+  "doi": "10.1371/journal.pone.0069176",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O12",
+   "O15"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1177/0956797612438731": {
+  "key": "10.1177/0956797612438731",
+  "title": "Awe Expands People’s Perception of Time, Alters Decision Making, and Enhances Well-Being",
+  "doi": "10.1177/0956797612438731",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O12",
+   "O39",
+   "O21",
+   "O30"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1037/a0023987": {
+  "key": "10.1037/a0023987",
+  "title": "Noise effects on human performance: A meta-analytic synthesis.",
+  "doi": "10.1037/a0023987",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O08"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1177/0013916508328610": {
+  "key": "10.1177/0013916508328610",
+  "title": "Houses of Worship as Restorative Environments",
+  "doi": "10.1177/0013916508328610",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O32",
+   "O34"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.64628/aa.svnpfr7hu": {
+  "key": "10.64628/aa.svnpfr7hu",
+  "title": "Walking can prevent low back pain, a new study shows",
+  "doi": "10.64628/aa.svnpfr7hu",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O01"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1073/pnas.1718503115": {
+  "key": "10.1073/pnas.1718503115",
+  "title": "Citywide cluster randomized trial to restore blighted vacant land and its effects on violence, crime, and fear",
+  "doi": "10.1073/pnas.1718503115",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O26",
+   "O28"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.3389/fpsyg.2022.907637": {
+  "key": "10.3389/fpsyg.2022.907637",
+  "title": "The Effect of Chronic Exercise on Energy and Fatigue States: A Systematic Review and Meta-Analysis of Randomized Trials",
+  "doi": "10.3389/fpsyg.2022.907637",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O02"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1038/s41380-022-01720-6": {
+  "key": "10.1038/s41380-022-01720-6",
+  "title": "How nature nurtures: Amygdala activity decreases as the result of a one-hour walk in nature",
+  "doi": "10.1038/s41380-022-01720-6",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O16",
+   "O17"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1093/geront/gnac180": {
+  "key": "10.1093/geront/gnac180",
+  "title": "Third Places for Older Adults’ Social Engagement: A Scoping Review and Research Agenda",
+  "doi": "10.1093/geront/gnac180",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O18",
+   "O20",
+   "O24",
+   "O25"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1007/s10940-020-09490-6": {
+  "key": "10.1007/s10940-020-09490-6",
+  "title": "Reducing Crime Through Environmental Design: Evidence from a Randomized Experiment of Street Lighting in New York City",
+  "doi": "10.1007/s10940-020-09490-6",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O26"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.18261/issn.2535-7913-2020-01-08": {
+  "key": "10.18261/issn.2535-7913-2020-01-08",
+  "title": "Fancourt, D. and Finn, S. (2019).\n                    <i>What is the evidence on the role of the arts in improving health and well-being? A scoping review</i>",
+  "doi": "10.18261/issn.2535-7913-2020-01-08",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O28",
+   "O29",
+   "O30"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.3390/ijerph17103584": {
+  "key": "10.3390/ijerph17103584",
+  "title": "Are Community Gardening and Horticultural Interventions Beneficial for Psychosocial Well-Being? A Meta-Analysis",
+  "doi": "10.3390/ijerph17103584",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O18",
+   "O20",
+   "O24",
+   "O25"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1016/j.tbs.2018.02.005": {
+  "key": "10.1016/j.tbs.2018.02.005",
+  "title": "Walking (and cycling) to well-being: Modal and other determinants of subjective well-being during the commute",
+  "doi": "10.1016/j.tbs.2018.02.005",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O26",
+   "O31"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.3390/ijerph16030452": {
+  "key": "10.3390/ijerph16030452",
+  "title": "The Relationship between Social Cohesion and Urban Green Space: An Avenue for Health Promotion",
+  "doi": "10.3390/ijerph16030452",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O18",
+   "O20",
+   "O24"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1016/j.ijheh.2017.08.004": {
+  "key": "10.1016/j.ijheh.2017.08.004",
+  "title": "Outdoor blue spaces, human health and well-being: A systematic review of quantitative studies",
+  "doi": "10.1016/j.ijheh.2017.08.004",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O07",
+   "O16",
+   "O17"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1016/j.pmedr.2016.11.007": {
+  "key": "10.1016/j.pmedr.2016.11.007",
+  "title": "Gardening is beneficial for health: A meta-analysis",
+  "doi": "10.1016/j.pmedr.2016.11.007",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O20",
+   "O22",
+   "O24",
+   "O25"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1080/02701367.2017.1368976": {
+  "key": "10.1080/02701367.2017.1368976",
+  "title": "High Versus Low Theoretical Fidelity Pedometer Intervention Using Social-Cognitive Theory on Steps and Self-Efficacy",
+  "doi": "10.1080/02701367.2017.1368976",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O15"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1038/srep28551": {
+  "key": "10.1038/srep28551",
+  "title": "Health Benefits from Nature Experiences Depend on Dose",
+  "doi": "10.1038/srep28551",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O07",
+   "O16",
+   "O17"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1073/pnas.1510459112": {
+  "key": "10.1073/pnas.1510459112",
+  "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+  "doi": "10.1073/pnas.1510459112",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O16",
+   "O17",
+   "O36",
+   "O37"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1371/journal.pone.0122085": {
+  "key": "10.1371/journal.pone.0122085",
+  "title": "The Pet Factor - Companion Animals as a Conduit for Getting to Know People, Friendship Formation and Social Support",
+  "doi": "10.1371/journal.pone.0122085",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O18",
+   "O20",
+   "O25"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1136/bjsports-2014-094157": {
+  "key": "10.1136/bjsports-2014-094157",
+  "title": "Is there evidence that walking groups have health benefits? A systematic review and meta-analysis",
+  "doi": "10.1136/bjsports-2014-094157",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O18",
+   "O22",
+   "O23",
+   "O24"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1038/srep16899": {
+  "key": "10.1038/srep16899",
+  "title": "Quantifying the Impact of Scenic Environments on Health",
+  "doi": "10.1038/srep16899",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O33",
+   "O37"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1016/j.trf.2014.07.004": {
+  "key": "10.1016/j.trf.2014.07.004",
+  "title": "The happy commuter: A comparison of commuter satisfaction across modes",
+  "doi": "10.1016/j.trf.2014.07.004",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O31"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1080/02701367.2010.10599631": {
+  "key": "10.1080/02701367.2010.10599631",
+  "title": "The Impact of a Student-Led Pedometer Intervention Incorporating Cognitive-Behavioral Strategies on Step Count and Self-Efficacy",
+  "doi": "10.1080/02701367.2010.10599631",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O15"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.4073/csr.2008.13": {
+  "key": "10.4073/csr.2008.13",
+  "title": "Effects of Improved Street Lighting on Crime",
+  "doi": "10.4073/csr.2008.13",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O26"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1093/geronb/gbag182": {
+  "key": "10.1093/geronb/gbag182",
+  "title": "Same old, same old: daily sequence and well-being in later life using ecological momentary data",
+  "doi": "10.1093/geronb/gbag182",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O22",
+   "O29"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1016/j.scs.2024.105594": {
+  "key": "10.1016/j.scs.2024.105594",
+  "title": "Green commutes: Assessing the associations between green space exposure along GPS-track commuting routes and adults’ self-perceived stress",
+  "doi": "10.1016/j.scs.2024.105594",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O28",
+   "O31"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1037/rev0000317": {
+  "key": "10.1037/rev0000317",
+  "title": "A psychologically rich life: Beyond happiness and meaning.",
+  "doi": "10.1037/rev0000317",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O21",
+   "O22",
+   "O29"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1016/j.ccs.2021.100383": {
+  "key": "10.1016/j.ccs.2021.100383",
+  "title": "Underlying relationships between public urban green spaces and social cohesion: A systematic literature review",
+  "doi": "10.1016/j.ccs.2021.100383",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O18",
+   "O20"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1038/s41598-020-79924-5": {
+  "key": "10.1038/s41598-020-79924-5",
+  "title": "Urban street tree biodiversity and antidepressant prescriptions",
+  "doi": "10.1038/s41598-020-79924-5",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O07",
+   "O16",
+   "O28"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1177/0739456x19870295": {
+  "key": "10.1177/0739456x19870295",
+  "title": "Neighborhood Walkability or Third Places? Determinants of Social Support and Loneliness among Older Adults",
+  "doi": "10.1177/0739456x19870295",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O19",
+   "O20",
+   "O25"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1080/10937404.2016.1196155": {
+  "key": "10.1080/10937404.2016.1196155",
+  "title": "Attention Restoration Theory: A systematic review of the attention restoration potential of exposure to natural environments",
+  "doi": "10.1080/10937404.2016.1196155",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O08"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1016/j.socscimed.2016.08.044": {
+  "key": "10.1016/j.socscimed.2016.08.044",
+  "title": "“Benches become like porches”: Built and social environment influences on older adults’ experiences of mobility and well-being",
+  "doi": "10.1016/j.socscimed.2016.08.044",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O19",
+   "O20",
+   "O25"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.4135/9781452244723.n338": {
+  "key": "10.4135/9781452244723.n338",
+  "title": "MIT Media Lab",
+  "doi": "10.4135/9781452244723.n338",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O26",
+   "O28"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.2307/jj.41003893": {
+  "key": "10.2307/jj.41003893",
+  "title": "Cities for People",
+  "doi": "10.2307/jj.41003893",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O18",
+   "O20",
+   "O24",
+   "O25"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1016/j.jad.2012.03.012": {
+  "key": "10.1016/j.jad.2012.03.012",
+  "title": "Interacting with nature improves cognition and affect for individuals with depression",
+  "doi": "10.1016/j.jad.2012.03.012",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O08",
+   "O16",
+   "O17"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1080/17439760.2012.671345": {
+  "key": "10.1080/17439760.2012.671345",
+  "title": "Does savoring increase happiness? A daily diary study",
+  "doi": "10.1080/17439760.2012.671345",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O37",
+   "O40"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1016/j.tics.2010.08.001": {
+  "key": "10.1016/j.tics.2010.08.001",
+  "title": "Born to choose: the origins and value of the need for control",
+  "doi": "10.1016/j.tics.2010.08.001",
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O10",
+   "O11",
+   "O15"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1177/0305735610372611": {
+  "key": "10.1177/0305735610372611",
+  "title": "The impact of music festival attendance on young people’s psychological and social well-being",
+  "doi": "10.1177/0305735610372611",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O19",
+   "O20",
+   "O24"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1111/j.1467-9280.2008.02225.x": {
+  "key": "10.1111/j.1467-9280.2008.02225.x",
+  "title": "The Cognitive Benefits of Interacting With Nature",
+  "doi": "10.1111/j.1467-9280.2008.02225.x",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O02",
+   "O08",
+   "O09",
+   "O17"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1016/j.socscimed.2005.01.017": {
+  "key": "10.1016/j.socscimed.2005.01.017",
+  "title": "The pet connection: Pets as a conduit for social capital?",
+  "doi": "10.1016/j.socscimed.2005.01.017",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O20",
+   "O25"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.3389/fpsyg.2022.840273": {
+  "key": "10.3389/fpsyg.2022.840273",
+  "title": "Passmore H-A, Holder MD (2017). Noticing nature: Individual and social benefits of a two-week intervention. J Positive Psychol 12(6):537-546; replication Passmore et al. (2022) Front Psychol, doi:10.3389/fpsyg.2022.840273",
+  "doi": "10.3389/fpsyg.2022.840273",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O32",
+   "O33",
+   "O35",
+   "O38"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "opened thought wound": {
+  "key": "opened thought wound",
+  "title": "Gu et al. (2025), Environment and Planning B (seed paper; not opened by me)",
+  "doi": null,
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O28",
+   "O34",
+   "O35"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "about benefits commuting doesn getting home journey just more provide psychological remote than that there work": {
+  "key": "about benefits commuting doesn getting home journey just more provide psychological remote than that there work",
+  "title": "Piszczek & McAlpine (2023), reported in The Conversation/Fortune https://fortune.com/2023/02/02/remote-work-why-do-i-miss-commuting-psychological-detach-recovery-liminal-space-management-study/",
+  "doi": null,
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O40",
+   "O41"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "arxiv conceptual databases model other peer preprint review": {
+  "key": "arxiv conceptual databases model other peer preprint review",
+  "title": "Wang, Ding & Gath-Morad (2025), arXiv preprint; Ellard (2015) Aeon essay (seed items; not opened by me)",
+  "doi": null,
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O28",
+   "O31",
+   "O35"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "contents page table title": {
+  "key": "contents page table title",
+  "title": "Clow & Fredhoi (2006), Neuroendocrinology Letters; second-hand via PMC8246362 table. Original not opened.",
+  "doi": null,
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O28",
+   "O29"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1016/b978-0-12-816028-2.09976-7": {
+  "key": "10.1016/b978-0-12-816028-2.09976-7",
+  "title": "Appleyard (1981). Livable Streets. University of California Press. (not opened)",
+  "doi": "10.1016/b978-0-12-816028-2.09976-7",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O18",
+   "O20",
+   "O25"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "analysis being between connectedness eudaimonic meta nature relationship well": {
+  "key": "analysis being between connectedness eudaimonic meta nature relationship well",
+  "title": "Zeng et al. (2025) J Environ Psychol (meta-analysis, unopened); Capaldi, Dopko, Zelenski (2014) Front Psychol, PMC4157607; Pritchard et al. (2020) J Happiness Stud 21:1145 doi:10.1007/s10902-019-00118-6",
+  "doi": null,
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O32",
+   "O34",
+   "O40"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "bicyclists bike buffer comfort influence lane perceived potential safety types": {
+  "key": "bicyclists bike buffer comfort influence lane perceived potential safety types",
+  "title": "Portland State survey of protected lanes (Monsere et al. 2014) as reported by Streetsblog https://usa.streetsblog.org/2014/06/05/protected-bike-lanes-make-the-interested-but-concerned-feel-safer-biking ; TRR 2019 buffer study https://journals.sagepub.com/doi/10.3141/2520-15 (details unverified)",
+  "doi": null,
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O26",
+   "O31"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "challenges environmental impacts motorization transport urban": {
+  "key": "challenges environmental impacts motorization transport urban",
+  "title": "Hart & Parkhurst (2011). Driven to excess: impacts of motor vehicles on the quality of life of residents of three streets in Bristol, UK. World Transport Policy & Practice 17(2). https://uwe-repository.worktribe.com/output/968892",
+  "doi": null,
+  "verdict": "unsure",
+  "note": "",
+  "outcomes": [
+   "O18",
+   "O20",
+   "O25"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.21184/jkeia.2024.4.18.3.143": {
+  "key": "10.21184/jkeia.2024.4.18.3.143",
+  "title": "Colwill (2024). Cultural heritage capital and wellbeing: examining the relationship between heritage density and life satisfaction. Historic England Research Report 18/2024. https://historicengland.org.uk/research/results/reports/18-2024",
+  "doi": "10.21184/jkeia.2024.4.18.3.143",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O06",
+   "O28",
+   "O32",
+   "O35"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "canine first opened space therapy": {
+  "key": "canine first opened space therapy",
+  "title": "PMC9588291 (title not read); Exeter ORE record 199286 (J Occup Organ Psychol 2024), neither opened",
+  "doi": null,
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O41"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1163/9789004468900_005": {
+  "key": "10.1163/9789004468900_005",
+  "title": "Fujiwara, Cornwall & Dolan (2014). Heritage and wellbeing. Historic England/English Heritage report. https://prelive.historicengland.org.uk/content/heritage-counts/pub/2014/heritage-and-wellbeing-pdf (as per search)",
+  "doi": "10.1163/9789004468900_005",
+  "verdict": "keep",
+  "note": "",
+  "outcomes": [
+   "O28",
+   "O29",
+   "O35"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ },
+ "10.1093/geront/gnv601.01": {
+  "key": "10.1093/geront/gnv601.01",
+  "title": "Baltimore Experience Corps trial; HRS volunteering and purpose papers (PMC4903034, PMC7375895 appeared in search, not opened)",
+  "doi": "10.1093/geront/gnv601.01",
+  "verdict": "drop",
+  "note": "",
+  "outcomes": [
+   "O32",
+   "O34"
+  ],
+  "updatedAt": "2026-12-09T15:40:02.552Z"
+ }
+}

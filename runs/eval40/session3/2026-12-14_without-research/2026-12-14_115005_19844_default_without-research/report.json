@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r19",
+      "depart": "18:04",
+      "arrive": "18:38",
+      "extra_min": 8.0,
+      "stop_min": 9.0,
+      "places": [
+        {
+          "id": "p_ccb9538e26",
+          "name": "Cambridge Common",
+          "category": "social",
+          "subcategory": "pub",
+          "lat": 42.382068,
+          "lon": -71.11948,
+          "hours": "Mo-Th 12:00-24:00, Fr,Sa 12:00-01:00, Su 11:00-24:00",
+          "hours_source": "osm",
+          "stop_min": 9.0,
+          "dist_m": 39,
+          "at_min": 1084.3106580554754,
+          "at": "18:04",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 25.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.0 min incl. 9 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:04, arrive 18:38"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.183,
+          "diff": -0.032,
+          "stop_min": 9.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": {
+            "mean": 0.788,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.343,
+          "b": 0.267,
+          "diff": -0.076,
+          "stop_min": 9.0
+        },
+        "frontage": {
+          "a": 0.466,
+          "b": 0.595,
+          "diff": 0.129,
+          "stop_min": 9.0
+        },
+        "green": {
+          "a": 0.31,
+          "b": 0.256,
+          "diff": -0.054,
+          "stop_min": 9.0
+        },
+        "safety": {
+          "a": 0.63,
+          "b": 0.64,
+          "diff": 0.01,
+          "stop_min": 9.0
+        },
+        "sun": {
+          "a": 0.109,
+          "b": 0.122,
+          "diff": 0.013,
+          "stop_min": 9.0
+        },
+        "water": {
+          "a": 0.01,
+          "b": 0.005,
+          "diff": -0.005,
+          "stop_min": 9.0
+        },
+        "people": {
+          "a": 0.747,
+          "b": 0.724,
+          "diff": -0.023,
+          "stop_min": 9.0
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.021,
+          "diff": -0.001,
+          "stop_min": 9.0
+        },
+        "air": {
+          "a": 0.361,
+          "b": 0.318,
+          "diff": -0.043,
+          "stop_min": 9.0
+        },
+        "history": {
+          "a": 0.228,
+          "b": 0.184,
+          "diff": -0.044,
+          "stop_min": 9.0
+        },
+        "dogs": {
+          "a": 0.182,
+          "b": 0.183,
+          "diff": 0.001,
+          "stop_min": 9.0
+        },
+        "culture": {
+          "a": 0.13,
+          "b": 0.071,
+          "diff": -0.059,
+          "stop_min": 9.0
+        },
+        "local": {
+          "a": 0.509,
+          "b": 0.691,
+          "diff": 0.182,
+          "stop_min": 9.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Holt-Lunstad, Smith & Layton (2010) Social relationships and mortality risk: a meta-analytic review. PLoS Medicine",
+          "doi": "10.1371/journal.pmed.1000316",
+          "finding": "Stronger social relationships were linked to a substantially higher likelihood of survival, so regular contact with friends matters for health.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1371/journal.pmed.1000316",
+            "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+            "year": 2010,
+            "authors": "Holt-Lunstad, Smith, Layton",
+            "journal": "PLoS Medicine"
+          }
+        },
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: the surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People felt happier and more connected on days with more social interactions, including brief ones.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

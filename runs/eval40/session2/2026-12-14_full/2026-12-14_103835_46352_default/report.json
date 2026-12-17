@@ -1,0 +1,169 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "15:30",
+      "arrive": "15:43",
+      "extra_min": 9.0,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_d11f3295ac",
+          "name": "Shawn Megan Memorial Garden",
+          "category": "garden",
+          "subcategory": "garden",
+          "lat": 42.388654,
+          "lon": -71.133252,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 4.0,
+          "dist_m": 9,
+          "at_min": 935.306142112991,
+          "at": "15:35",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 4.1,
+        "route": 9.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.0 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:43"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.603,
+          "b": 0.652,
+          "diff": 0.049,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.558,
+          "b": 0.753,
+          "diff": 0.195,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.093,
+          "diff": -0.102,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.411,
+          "b": 0.805,
+          "diff": 0.394,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.911,
+          "b": 0.94,
+          "diff": 0.029,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.302,
+          "b": 0.337,
+          "diff": 0.035,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.064,
+          "b": 0.146,
+          "diff": 0.082,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.406,
+          "b": 0.402,
+          "diff": -0.004,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.124,
+          "b": 0.204,
+          "diff": 0.08,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.748,
+          "b": 0.842,
+          "diff": 0.094,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.319,
+          "diff": 0.11,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.115,
+          "diff": 0.115,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        "soci-09",
+        "soci-17"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

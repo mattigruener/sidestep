@@ -1,0 +1,82 @@
+{
+  "status": "submitted",
+  "pid": 51399,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r17",
+      "depart": "06:54",
+      "stops": [],
+      "change": "Leave at 06:54. Walk about 11 minutes to the Mt Auburn Hospital stop and take the 71 bus to Harvard. Then take the Red Line to Kendall/MIT as usual. This replaces the 75 bus from Huron Ave.",
+      "why": "You want to feel you are steering your life, and picking a different way in is a small choice that is yours. The walk to the hospital stop is much leafier than the baseline. Green goes from 0.24 to 0.45 and tree canopy from 0.27 to 0.62. Brief nature exposure is linked to valuing the future more. Routes that differ from the usual one are linked to better mood. It costs 4 extra minutes (28.6 vs 24.6). You still arrive at 07:23, four minutes before your 07:27 start.",
+      "evidence": [
+        "gaps-psych-00",
+        "feat-19",
+        "psyc-20"
+      ],
+      "scores": {
+        "green": [
+          0.24,
+          0.449
+        ],
+        "canopy": [
+          0.266,
+          0.623
+        ]
+      },
+      "when": "Morning commute, leaving home at 06:54 (8 minutes earlier than usual)",
+      "caveats": "You have to leave about 8 minutes earlier than usual. The timetable is for a weekday and may vary. The scores are modelled. The nature evidence is weak and indirect: it comes from lab tasks about valuing the future, not from real walks, and it does not show a greater sense of control.",
+      "index": 0,
+      "arrive": "07:23",
+      "extra_min": 4.0,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r10",
+      "depart": "16:33",
+      "stops": [],
+      "change": "Leave work at 16:33. Take the Red Line to Harvard, then the 71 bus to Mt Auburn St at Longfellow Rd. Walk the last 11 minutes home through the leafy streets instead of taking the 75.",
+      "why": "This is a different, greener way home that you pick yourself, which gives a small sense of agency after a day of contract uncertainty. Green rises from 0.20 to 0.45 and canopy from 0.22 to 0.62. It costs about 4 extra minutes (32.0 vs 27.8 door to door). You arrive around 17:05, and your work day ends at 16:30, so leaving at 16:33 respects that.",
+      "evidence": [
+        "gaps-psych-00",
+        "feat-19",
+        "psyc-20"
+      ],
+      "scores": {
+        "green": [
+          0.201,
+          0.452
+        ],
+        "canopy": [
+          0.218,
+          0.621
+        ]
+      },
+      "when": "Evening commute, leaving work at 16:33",
+      "caveats": "The 71 bus has a 1.6 minute wait in the timetable. If you miss it, the 73 is a similar option and adds about 1 more minute. It is daylight (sunset 18:37). The scores are modelled and the nature evidence is weak and indirect.",
+      "index": 1,
+      "arrive": "17:05",
+      "extra_min": 4.2,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Jonathan, here is a small experiment for both commutes. Take the 71 bus from the Mt Auburn Hospital stop instead of the 75. It means a short walk through tree-lined streets, and it costs about 4 extra minutes each way. In the morning, leave at 06:54 and you'll still get in before 07:27. In the evening, leave at 16:33 and walk the last stretch home under the trees. The point is to make a small choice of your own about how you travel. The greener streets are a pleasant bonus. Try it for a week and keep whichever way suits you.",
+  "considered": "I tried the walk from Harvard to home with green and canopy preferences. It was about 24 minutes against the 11-minute bus-plus-walk, and it was too slow. I tried the 73 and the 69, and the Route 1 bus options. They were slower or went over budget. I considered a 2-minute stop at Lowell School Park, but it lowered the average green score slightly, so I dropped it. Water scores are near zero on all of these options. A riverside route near work was not possible within the budget.",
+  "stats": {
+    "steps": 8,
+    "tool_calls": 21,
+    "input_tokens": 144922,
+    "output_tokens": 6752,
+    "cost_usd": 0.1215,
+    "seconds": 58.3
+  },
+  "error": null
+}

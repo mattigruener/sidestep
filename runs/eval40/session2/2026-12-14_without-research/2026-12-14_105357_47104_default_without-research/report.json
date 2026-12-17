@@ -1,0 +1,197 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "16:30",
+      "arrive": "17:04",
+      "extra_min": 8.4,
+      "stop_min": 8.0,
+      "places": [
+        {
+          "id": "p_7a9d540935",
+          "name": "Bench, Quincy Square",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.37245,
+          "lon": -71.114857,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 8.0,
+          "dist_m": 0,
+          "at_min": 999.1,
+          "at": "16:39",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 25.8,
+        "route": 26.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.4 min incl. 8 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:30, arrive 17:04"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Quincy Square: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.241,
+          "b": 0.202,
+          "diff": -0.039,
+          "stop_min": 8.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.529,
+          "b": 0.541,
+          "diff": 0.012,
+          "stop_min": 8.0
+        },
+        "frontage": {
+          "a": 0.205,
+          "b": 0.206,
+          "diff": 0.001,
+          "stop_min": 8.0
+        },
+        "green": {
+          "a": 0.432,
+          "b": 0.436,
+          "diff": 0.004,
+          "stop_min": 8.0
+        },
+        "safety": {
+          "a": 0.753,
+          "b": 0.714,
+          "diff": -0.039,
+          "stop_min": 8.0
+        },
+        "sun": {
+          "a": 0.055,
+          "b": 0.049,
+          "diff": -0.006,
+          "stop_min": 8.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 8.0
+        },
+        "people": {
+          "a": 0.646,
+          "b": 0.678,
+          "diff": 0.032,
+          "stop_min": 8.0
+        },
+        "birdsong": {
+          "a": 0.048,
+          "b": 0.041,
+          "diff": -0.007,
+          "stop_min": 8.0
+        },
+        "air": {
+          "a": 0.483,
+          "b": 0.44,
+          "diff": -0.043,
+          "stop_min": 8.0
+        },
+        "history": {
+          "a": 0.29,
+          "b": 0.305,
+          "diff": 0.015,
+          "stop_min": 8.0
+        },
+        "dogs": {
+          "a": 0.201,
+          "b": 0.264,
+          "diff": 0.063,
+          "stop_min": 8.0
+        },
+        "culture": {
+          "a": 0.336,
+          "b": 0.468,
+          "diff": 0.132,
+          "stop_min": 8.0
+        },
+        "local": {
+          "a": 0.194,
+          "b": 0.187,
+          "diff": -0.007,
+          "stop_min": 8.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "people",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Ryan, R. M., & Deci, E. L. (2000) Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist",
+          "doi": "10.1037/0003-066X.55.1.68",
+          "finding": "Feeling that one's actions are self-chosen (autonomy) is a basic psychological need, and meeting it supports wellbeing.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.55.1.68",
+            "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being.",
+            "year": 2000,
+            "authors": "Ryan, Deci",
+            "journal": "American Psychologist"
+          }
+        },
+        {
+          "citation": "Kaplan, S. (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Short breaks in settings with some green and a sense of being away help restore attention and mental energy.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

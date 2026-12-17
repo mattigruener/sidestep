@@ -1,0 +1,82 @@
+{
+  "status": "submitted",
+  "pid": 46259,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.36513,
+          -71.10305
+        ]
+      ],
+      "depart": "07:48",
+      "stops": [
+        {
+          "name": "1369 Coffee House (Central Square)",
+          "pt": [
+            42.36513,
+            -71.10305
+          ],
+          "minutes": 5
+        }
+      ],
+      "change": "Leave 12 minutes earlier, at 07:48. Walk to 1369 Coffee House on Mass Ave in Central Square and buy a coffee. Say hello to the barista, then walk the short way on to work. Aim for the same time each week.",
+      "why": "You want to belong in the neighbourhood but find big groups awkward. A coffee stop is a low-pressure way to start. A friendly chat with a barista raised belonging in a field experiment. Days with more everyday acquaintance chats felt happier, and going to the same place at the same time is how a face becomes familiar. The detour is about 4 minutes of extra walking plus a 5-minute stop. That is about 9 extra minutes, within your 10-minute budget. Leaving at 07:48 still gets you to work before 08:12.",
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03"
+      ],
+      "when": "Morning walk to work, leaving 07:48 on weekdays",
+      "caveats": "I have no routing or opening-hours data. The cafe location and its early opening are from memory, so check it is open by about 07:55. The detour length is my estimate. If the queue is long, shorten the stop so you arrive by 08:12. The evidence is from short single-visit studies, mostly with other groups, and it shows association more than cause.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "08:07",
+      "extra_min": 7.2,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "1369 Coffee House (Central Square)",
+            "pt": [
+              42.36513,
+              -71.10305
+            ]
+          },
+          "match": "places",
+          "off_m": 243,
+          "id": "p_d31082ebdd",
+          "name": "1369 Coffee House",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.366543,
+          "lon": -71.105304,
+          "hours": "Mo-Fr 07:00-15:00; Sa-Su 08:00-16:00; Nov Th[4] off; Dec 25 off",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 189,
+          "at_min": 477.9611609052319,
+          "at": "07:58",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Try this on workdays. Leave at 07:48 and stop for a coffee at 1369 in Central Square before work. Make small talk with whoever is behind the counter, and go at the same time each week. Staff and other regulars will start to recognise you without you having to walk into a group alone. It adds about 9 minutes and you still get to work before 08:12.",
+  "considered": "I considered an evening route home through Central Square. I dropped it because it is dark after 18:37, I could not verify shop hours, and one solid change seemed better than a weak second one. I also considered the library branch, but it is probably not open at 8 am. Parks and dog-walker routes were dropped because the short Port commute has no clear green route that fits the budget.",
+  "stats": {
+    "steps": 3,
+    "tool_calls": 4,
+    "input_tokens": 23718,
+    "output_tokens": 2594,
+    "cost_usd": 0.0485,
+    "seconds": 23.6
+  },
+  "error": null
+}

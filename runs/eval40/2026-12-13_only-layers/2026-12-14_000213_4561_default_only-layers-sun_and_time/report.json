@@ -1,0 +1,199 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "10:15",
+      "arrive": "10:38",
+      "extra_min": 8.3,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_ae23af22b0",
+          "name": "Bench on Hayes Street",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.366683,
+          "lon": -71.111972,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 4,
+          "at_min": 621.3,
+          "at": "10:21",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 14.7,
+        "route": 20.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.3 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 10:15, arrive 10:38"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench on Hayes Street: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.06,
+          "b": 0.455,
+          "diff": 0.395,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.487,
+          "b": 0.421,
+          "diff": -0.066,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.252,
+          "b": 0.143,
+          "diff": -0.109,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.434,
+          "b": 0.329,
+          "diff": -0.105,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.672,
+          "b": 0.828,
+          "diff": 0.156,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.387,
+          "b": 0.383,
+          "diff": -0.004,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.053,
+          "b": 0.033,
+          "diff": -0.02,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.638,
+          "b": 0.587,
+          "diff": -0.051,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.024,
+          "b": 0.067,
+          "diff": 0.043,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.265,
+          "b": 0.628,
+          "diff": 0.363,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.307,
+          "b": 0.163,
+          "diff": -0.144,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.128,
+          "b": 0.115,
+          "diff": -0.013,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.086,
+          "b": 0.099,
+          "diff": 0.013,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.304,
+          "b": 0.105,
+          "diff": -0.199,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Vanti C, et al. (2019) The effectiveness of walking versus exercise on pain and function in chronic low back pain: a systematic review and meta-analysis of randomized trials. Disability and Rehabilitation",
+          "finding": "Walking programmes reduce pain and improve function in chronic low back pain about as well as other exercise.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "not_found",
+            "title_match": 1.0,
+            "closest": {
+              "doi": "10.1080/09638288.2017.1410730",
+              "title": "The effectiveness of walking versus exercise on pain and function in chronic low back pain: a systematic review and meta-analysis of randomized trials",
+              "year": 2017,
+              "authors": "Vanti, Andreatta, Borghi",
+              "journal": "Disability and Rehabilitation"
+            }
+          }
+        },
+        {
+          "citation": "Pocovi NC, et al. (2024) Effectiveness and cost-effectiveness of an individualised, progressive walking and education intervention for the prevention of low back pain recurrence in Australia (WalkBack): a randomised controlled trial. The Lancet",
+          "finding": "A progressive walking and education programme lengthened the pain-free period for people recovering from low back pain.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1016/s0140-6736(24)00755-4",
+              "title": "Effectiveness and cost-effectiveness of an individualised, progressive walking and education intervention for the prevention of low back pain recurrence in Australia (WalkBack): a randomised controlled trial",
+              "year": 2024,
+              "authors": "Pocovi, Lin, French",
+              "journal": "The Lancet"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

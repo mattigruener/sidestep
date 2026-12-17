@@ -1,0 +1,374 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "16:10",
+      "arrive": "16:45",
+      "extra_min": 8.8,
+      "stop_min": 8.0,
+      "places": [
+        {
+          "id": "p_3201474c9a",
+          "name": "Flour Bakery and Cafe",
+          "category": "local",
+          "subcategory": "independent",
+          "lat": 42.357428,
+          "lon": -71.104228,
+          "hours": "Mo-Sa 10:00-18:00; Su 12:00-17:00",
+          "hours_source": "assumed",
+          "stop_min": 8.0,
+          "dist_m": 0,
+          "at_min": 991.4,
+          "at": "16:31",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 27.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 8 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:45"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Flour Bakery and Cafe: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.187,
+          "b": 0.188,
+          "diff": 0.001,
+          "stop_min": 8.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.229,
+          "diff": -0.034,
+          "stop_min": 8.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.181,
+          "diff": 0.019,
+          "stop_min": 8.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.225,
+          "diff": -0.025,
+          "stop_min": 8.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.707,
+          "diff": 0.015,
+          "stop_min": 8.0
+        },
+        "sun": {
+          "a": 0.211,
+          "b": 0.193,
+          "diff": -0.018,
+          "stop_min": 8.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 8.0
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.671,
+          "diff": -0.028,
+          "stop_min": 8.0
+        },
+        "birdsong": {
+          "a": 0.014,
+          "b": 0.014,
+          "diff": 0.0,
+          "stop_min": 8.0
+        },
+        "air": {
+          "a": 0.454,
+          "b": 0.482,
+          "diff": 0.028,
+          "stop_min": 8.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.039,
+          "diff": 0.014,
+          "stop_min": 8.0
+        },
+        "dogs": {
+          "a": 0.192,
+          "b": 0.216,
+          "diff": 0.024,
+          "stop_min": 8.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.064,
+          "diff": 0.006,
+          "stop_min": 8.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.133,
+          "diff": 0.084,
+          "stop_min": 8.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief interactions with weak ties, such as a barista, reported greater happiness and belonging on that day.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Kahneman, Krueger, Schkade, Schwarz & Stone (2004) A survey method for characterizing daily life experience: The Day Reconstruction Method. Science",
+          "doi": "10.1126/science.1103572",
+          "finding": "Commuting ranks among the least enjoyed parts of the day, while social and relaxing episodes rank high, so adding a small pleasant episode lifts the day's experience.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1126/science.1103572",
+            "title": "A Survey Method for Characterizing Daily Life Experience: The Day Reconstruction Method",
+            "year": 2004,
+            "authors": "Kahneman, Krueger, Schkade",
+            "journal": "Science"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r9",
+      "depart": "07:05",
+      "arrive": "07:35",
+      "extra_min": 3.8,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_5a87f63921",
+          "name": "Bench, Fort Washington Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.35691,
+          "lon": -71.104348,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 5,
+          "at_min": 430.59139084277155,
+          "at": "07:11",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 27.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.8 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:05, arrive 07:35"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Fort Washington Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.182,
+          "b": 0.186,
+          "diff": 0.004,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.295,
+          "diff": 0.032,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.156,
+          "diff": -0.006,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.277,
+          "diff": 0.027,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.701,
+          "diff": 0.009,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.185,
+          "b": 0.211,
+          "diff": 0.026,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.72,
+          "b": 0.703,
+          "diff": -0.017,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.026,
+          "b": 0.031,
+          "diff": 0.005,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.394,
+          "b": 0.409,
+          "diff": 0.015,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.075,
+          "diff": 0.05,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.214,
+          "b": 0.251,
+          "diff": 0.037,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.096,
+          "diff": 0.038,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.055,
+          "diff": 0.006,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "culture",
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination and related brain activity, compared with an urban walk.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

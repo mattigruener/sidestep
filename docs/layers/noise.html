@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quietness · data layer</title>
+<!-- layers-style:start, written by build_layout.py -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Shared look of the data-layer pages, written by build_layout.py: edit it there, not here.
+   Matches docs/guide and docs/outcomes/viewer.html: Inter, #fafafa ground, white cards, one blue. Light only. */
+:root{color-scheme:light;--bg:#fafafa;--panel:#fff;--fg:#111827;--ink:#111827;--body:#374151;--muted:#6b7280;--faint:#9ca3af;
+  --line:#e5e7eb;--band:#f3f4f6;--soft:#f3f4f6;--accent:#1d8bc0;--accent-ink:#0f6a96;--pale:#eef7fb;
+  --shadow:0 1px 2px rgba(17,24,39,.06);--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* top bar: breadcrumb and version stamp */
+.bar{position:sticky;top:0;z-index:5;background:var(--band);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:2px;
+  padding:8px clamp(12px,3vw,28px);font-size:13.5px;flex-wrap:wrap}
+.bar a{color:var(--muted);text-decoration:none;padding:3px 8px;border-radius:8px}.bar a:hover{background:#e7e9ec;color:var(--ink)}
+.bar .sep{color:var(--faint);padding:0 1px}.bar b{font-weight:600;padding:3px 8px}
+.bar .ver{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+main{max-width:1120px;margin:0 auto;padding:clamp(18px,3vw,32px) clamp(16px,3vw,28px) 72px}
+/* page header: meaning first, how to read the scale beside it */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px 32px;align-items:start}
+.eyebrow{margin:0 0 6px;font-size:13px;font-weight:500;color:var(--muted)}
+.eyebrow code{background:none;padding:0}
+h1{font-size:clamp(26px,3.2vw,34px);line-height:1.12;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+h1 small{font-size:15px;color:var(--muted);font-weight:400;letter-spacing:0}
+.lede{font-size:16.5px;line-height:1.6;color:var(--body);max-width:70ch;margin:0}
+.lede b{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:12.5px;color:var(--body)}
+.fact:first-child{background:var(--pale);border-color:#d3e9f4;color:var(--accent-ink);font-weight:500}
+.scale{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.scale h2{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 10px;letter-spacing:0}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;margin-bottom:6px}
+.ends span:last-child{text-align:right}.ends small{font-weight:500;color:var(--muted);font-size:12px}
+.ramp{height:12px;border-radius:4px}
+.ticks{position:relative;height:18px;margin-top:4px;font-size:12px;color:var(--muted)}
+.ticks span{position:absolute;top:0;white-space:nowrap;transform:translateX(-50%)}
+.ticks span.l{transform:none}.ticks span.r{transform:translateX(-100%)}
+.scale p{font-size:13.5px;line-height:1.5;margin:10px 0 0;color:var(--body)}
+.scale .when{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.when b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}
+  .scale{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 22px;align-items:start;padding:14px 16px}
+  .scale h2{grid-column:1/-1}.scale>p{grid-column:2;grid-row:2/4;margin:0}.scale>p.when{grid-row:4/6;align-self:end;border:0;padding:0;margin-top:8px}
+  .scale>.ends,.scale>.ramp,.scale>.ticks{grid-column:1}}
+@media(max-width:560px){.scale{display:block}.scale>p{margin:10px 0 0}.scale>p.when{border-top:1px solid var(--line);padding-top:10px}}
+/* common type */
+h2{font-size:20px;letter-spacing:-.01em;margin:40px 0 14px;font-weight:700;scroll-margin-top:64px}
+h3{font-size:15.5px;margin:26px 0 6px;color:var(--ink);font-weight:600}
+p{max-width:75ch}
+.muted{color:var(--muted)}
+.mono,code{font-family:var(--mono);font-size:.86em}
+code{background:var(--band);border-radius:5px;padding:1px 5px}
+pre code{background:none;padding:0}
+/* details tab */
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;font-size:13px}
+.toc a{color:var(--body);text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
+.toc a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:14px;margin:0 0 8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.cards .card{margin:0}
+.card h4{margin:0 0 3px;font-size:15.5px;font-weight:600;line-height:1.35}
+.card .who{font-size:12.5px;color:var(--muted);line-height:1.45}
+.card p{font-size:14px;margin:10px 0 0;color:var(--body)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:12px 0;box-shadow:var(--shadow)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;margin:12px 0}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--band);font-size:12.5px;color:var(--muted);font-weight:600}
+details.code{margin:10px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.code>summary{cursor:pointer;padding:9px 14px;color:var(--accent-ink);font-size:13.5px;font-weight:500}
+details.code>summary:hover{background:var(--pale)}
+details.code pre{margin:0;padding:12px 16px;overflow:auto;font:12.5px/1.55 var(--mono);background:#f9fafb;border-top:1px solid var(--line)}
+.caveat{background:#fdf6e7;border:1px solid #f1e0b5;border-left:4px solid #c98a12;border-radius:12px;padding:14px 18px;color:#3d3420;max-width:none}
+.caveat li{margin:4px 0}.caveat b{color:#5f4106}
+/* pipeline diagrams: drawn white-on-black, shown here as ink on a white card */
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;overflow-x:auto;box-shadow:var(--shadow)}
+.diagram svg{display:block;width:100%;height:auto;min-width:900px}
+.diagram svg>rect[fill="#000"]{fill:#fff}
+.diagram svg text{fill:#111827}
+.diagram svg .e,.diagram svg .h{fill:#6b7280}
+.diagram svg .box{fill:#fff;stroke:#4b5563}
+.diagram svg .ln,.diagram svg .bus{stroke:#4b5563}
+.diagram svg .dash,.diagram svg [stroke="#b5b5b5"]{stroke:#9ca3af}
+.diagram svg [fill="#fff"]{fill:#4b5563}
+.diagram svg a text{fill:#0f6a96}
+</style>
+<!-- layers-style:end -->
+</head>
+<body>
+<!-- layers-bar:start -->
+<header class="bar"><nav aria-label="Breadcrumb"><a href="../agent-architecture.html">Agent architecture</a><span class="sep">/</span><a href="index.html">Data layers</a><span class="sep">/</span><b>Quietness</b></nav><span class="ver">restyle v1.1</span></header>
+<!-- layers-bar:end -->
+<main>
+<header class="hero"><div class="hero-main">
+<p class="eyebrow">Data layer · score id <code>noise</code> · version 0.2</p>
+<h1>Quietness</h1>
+<p class="lede">How loud the street is where you walk: the estimated traffic and rail noise at the middle of each ~50 m sidewalk segment on a weekday, for six times of day. <b>1 = 45 dB or quieter</b> (a quiet street at night), <b>0 = 70 dB or louder</b> (beside a busy parkway). It is modelled from traffic counts, not measured.</p>
+<div class="facts"><span class="fact">changes by time of day (6 periods)</span><span class="fact">1 = quieter (1 = 45 dB or less)</span><span class="fact">unit dB(A), weekday hourly average</span><span class="fact">6 datasets</span></div>
+</div>
+<!-- layers-scale:start -->
+<aside class="scale" aria-label="How to read the score"><h2>How to read the score</h2><div class="ends"><span><small>0 ·</small> Loud</span><span>Quiet <small>· 1</small></span></div><div class="ramp" style="background:linear-gradient(90deg,#b42318 0%,#f08c3a 25%,#a99f8b 50%,#5aa6d6 75%,#1d4e9e 100%)" role="img" aria-label="Map colours from Loud (0) to Quiet (1)"></div><div class="ticks" aria-hidden="true"><span class="l" style="left:0%">70</span><span style="left:50%">57.5</span><span class="r" style="left:100%">45 dB</span></div><p>1 = 45 dB or quieter, 0 = 70 dB or louder</p><p class="when"><b>Six values a day</b>, one per weekday period: early morning 5–7 · morning peak 7–10 · midday 10–16 · evening peak 16–19 · evening 19–22 · night 22–5.</p></aside>
+<!-- layers-scale:end -->
+</header>
+<!-- summary:start, written by build_summaries.py -->
+<style>
+/* Summary tab, written by build_summaries.py (the rest of the page look is in build_layout.py) */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:30px 0 0}
+.tabs button{font:inherit;font-size:14.5px;font-weight:600;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;margin-bottom:-1px;cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--accent)}
+.sum{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px 28px 20px;margin:20px 0;box-shadow:var(--shadow)}
+.sum .k{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .idea{font-size:17px;line-height:1.55;margin:0 0 18px;max-width:72ch;color:var(--ink)}
+.sum .step{display:grid;grid-template-columns:28px minmax(0,5fr) minmax(0,8fr);gap:8px 22px;padding:20px 0;border-top:1px solid var(--line)}
+.sum .num{width:28px;height:28px;border-radius:50%;background:var(--pale);color:var(--accent-ink);font-weight:700;font-size:13px;display:grid;place-items:center}
+.sum .step h3{margin:2px 0 4px;font-size:15.5px;color:var(--ink)}
+.sum .step p{margin:0;color:var(--body);font-size:14.5px}
+.sum .f{overflow-x:auto;overflow-y:hidden;background:#f9fafb;border:1px solid #eef0f2;border-radius:10px;padding:12px 16px}
+.sum math{font-size:1.1em;font-family:"STIX Two Math","Cambria Math","Latin Modern Math",math}.sum math[display=block]{font-size:1.2em;text-align:left;margin:4px 0;width:max-content}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sum .cases mtd{padding:.2em .9em .2em .2em}
+.sum .where{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.sum .nums{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:1px solid var(--line);padding-top:20px}
+.sum .nums>div{background:#f9fafb;border-radius:12px;padding:14px 16px}
+.sum .nums h3{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .nums table{font-size:13.5px;background:none;border:0;border-radius:0;margin:0}.sum .nums td{padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
+.sum .nums tr:last-child td{border-bottom:0}.sum .nums td:first-child{width:42%;color:var(--muted)}
+.sum .foot{font-size:12.5px;color:var(--muted);margin:16px 0 0;max-width:none}
+@media(max-width:820px){.sum .step{grid-template-columns:28px minmax(0,1fr)}.sum .step>div:last-child{grid-column:2}.sum .nums{grid-template-columns:minmax(0,1fr)}.sum{padding:18px 16px}}
+</style>
+<div class="tabs" role="tablist" aria-label="Page view"><button role="tab" id="tab-summary" aria-controls="summary" aria-selected="true">Summary</button><button role="tab" id="tab-details" aria-controls="details" aria-selected="false">Details and code</button></div>
+<section id="summary" role="tabpanel" aria-labelledby="tab-summary">
+<div class="sum">
+<p class="k">How the score is worked out</p>
+<p class="idea">Every street and rail line is a row of small sound sources. Add up what reaches the sidewalk, take some off for buildings in the way, and turn the decibels into a score.</p>
+<div class="step"><div class="num" aria-hidden="true">1</div><div><h3><span class="sr">1. </span>Traffic each hour</h3><p>Daily traffic on the street, shared out over the hours. A truck or bus counts as 8 cars.</p></div><div><div class="f"><math display="block"><mrow><msub><mi>Q</mi><mi>i</mi></msub><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mi>D</mi><mi>i</mi></msub><mspace width="0.17em"/><mi>σ</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mspace width="0.17em"/><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mn>7</mn><mspace width="0.17em"/><msub><mi>κ</mi><mi>i</mi></msub><mspace width="0.17em"/><mi>η</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mrow></math></div><p class="where"><math><mrow><msub><mi>D</mi><mi>i</mi></msub></mrow></math> daily vehicles on street <math><mrow><mi>i</mi></mrow></math>; <math><mrow><mi>σ</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></math> share of the day's traffic in hour <math><mrow><mi>h</mi></mrow></math>; <math><mrow><mi>η</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></math> share of trucks and buses at the sensors; <math><mrow><msub><mi>κ</mi><mi>i</mi></msub></mrow></math> how much of that share applies: 1 on parkways and major roads, 0.8 minor arterials, 0.4 local streets.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">2</div><div><h3><span class="sr">2. </span>How loud the source is</h3><p>More vehicles and higher speeds are louder. Trains get their own line.</p></div><div><div class="f"><math display="block"><mrow><msub><mi>L</mi><mi>i</mi></msub><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mo>=</mo><mn>37</mn><mo>+</mo><mn>10</mn><msub><mo lspace="0.17em" rspace="0.17em" movablelimits="false">log</mo><mrow><mn>10</mn></mrow></msub><msub><mi>Q</mi><mi>i</mi></msub><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mo>+</mo><mn>30</mn><msub><mo lspace="0.17em" rspace="0.17em" movablelimits="false">log</mo><mrow><mn>10</mn></mrow></msub><mfrac><mrow><msub><mi>u</mi><mi>i</mi></msub></mrow><mrow><mn>40</mn></mrow></mfrac><mspace width="1em"/><mtext>(road,&#160;at&#160;10&#160;m)</mtext></mrow></math><math display="block"><mrow><msub><mi>L</mi><mi>i</mi></msub><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mo>=</mo><mn>54.4</mn><mo>+</mo><mn>10</mn><msub><mo lspace="0.17em" rspace="0.17em" movablelimits="false">log</mo><mrow><mn>10</mn></mrow></msub><msub><mi>N</mi><mi>i</mi></msub><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mspace width="1em"/><mtext>(rail,&#160;at&#160;25&#160;m)</mtext></mrow></math></div><p class="where"><math><mrow><msub><mi>u</mi><mi>i</mi></msub></mrow></math> speed in km/h (55, 40, 40 or 32 by class); <math><mrow><msub><mi>N</mi><mi>i</mi></msub><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></math> trains per hour.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">3</div><div><h3><span class="sr">3. </span>Add it up at the segment</h3><p>Sum the sound energy of every 10 m piece within 200 m. Each building in the way takes decibels off. A background level stands in for everything further away.</p></div><div><div class="f"><math display="block"><mrow><mi>E</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mo>=</mo><msup><mn>10</mn><mrow><mi>F</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mo>/</mo><mn>10</mn></mrow></msup><mo>+</mo><munder><mo movablelimits="false">∑</mo><mrow><msub><mi>r</mi><mi>i</mi></msub><mo>≤</mo><mn>200</mn></mrow></munder><mfrac><mrow><msub><mi>d</mi><mi>i</mi></msub><mspace width="0.17em"/><msub><mi>ℓ</mi><mi>i</mi></msub></mrow><mrow><mi>π</mi><mspace width="0.17em"/><mo lspace="0.17em" rspace="0" movablelimits="false">max</mo><mo stretchy="false">(</mo><msub><mi>r</mi><mi>i</mi></msub><mo>,</mo><mn>4</mn><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></mfrac><mspace width="0.17em"/><msup><mn>10</mn><mrow><mo stretchy="false">(</mo><msub><mi>L</mi><mi>i</mi></msub><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mo>−</mo><msub><mi>B</mi><mi>i</mi></msub><mo stretchy="false">)</mo><mo>/</mo><mn>10</mn></mrow></msup></mrow></math><math display="block"><mrow><msub><mi>B</mi><mi>i</mi></msub><mo>=</mo><mrow><mo stretchy="true">{</mo><mtable class="cases"><mtr><mtd style="text-align:left"><mrow><mn>0</mn></mrow></mtd><mtd style="text-align:left"><mrow><mtext>no&#160;building&#160;in&#160;the&#160;way</mtext></mrow></mtd></mtr><mtr><mtd style="text-align:left"><mrow><mo lspace="0.17em" rspace="0" movablelimits="false">min</mo><mo stretchy="false">(</mo><mn>10</mn><mo>+</mo><mn>5</mn><mo stretchy="false">(</mo><msub><mi>n</mi><mi>i</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mo>,</mo><mn>20</mn><mo stretchy="false">)</mo></mrow></mtd><mtd style="text-align:left"><mrow><msub><mi>n</mi><mi>i</mi></msub><mtext>&#160;buildings</mtext></mrow></mtd></mtr></mtable></mrow></mrow></math></div><p class="where"><math><mrow><msub><mi>r</mi><mi>i</mi></msub></mrow></math> distance in m; <math><mrow><msub><mi>ℓ</mi><mi>i</mi></msub></mrow></math> length of the piece (about 10 m); <math><mrow><msub><mi>d</mi><mi>i</mi></msub></mrow></math> the reference distance, 10 m for roads and 25 m for rail; <math><mrow><mi>F</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></math> background: 42 dB, or 37 dB from 23:00 to 5:00.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">4</div><div><h3><span class="sr">4. </span>Score</h3><p>Average the energy over the hours of the period and place it between 45 and 70 dB.</p></div><div><div class="f"><math display="block"><mrow><msub><mi>L</mi><mi>p</mi></msub><mo>=</mo><mn>10</mn><msub><mo lspace="0.17em" rspace="0.17em" movablelimits="false">log</mo><mrow><mn>10</mn></mrow></msub><mrow><mo stretchy="true">(</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mo stretchy="false">|</mo><mi>p</mi><mo stretchy="false">|</mo></mrow></mfrac><munder><mo movablelimits="false">∑</mo><mrow><mi>h</mi><mo>∈</mo><mi>p</mi></mrow></munder><mi>E</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow><mo stretchy="true">)</mo></mrow></mrow></math><math display="block"><mrow><msub><mi>v</mi><mi>p</mi></msub><mo>=</mo><msubsup><mrow><mo stretchy="true">[</mo><mrow><mfrac><mrow><mn>70</mn><mo>−</mo><msub><mi>L</mi><mi>p</mi></msub></mrow><mrow><mn>70</mn><mo>−</mo><mn>45</mn></mrow></mfrac></mrow><mo stretchy="true">]</mo></mrow><mn>0</mn><mn>1</mn></msubsup></mrow></math></div><p class="where"><math><mrow><mi>p</mi></mrow></math> is one of the six periods, <math><mrow><mo stretchy="false">|</mo><mi>p</mi><mo stretchy="false">|</mo></mrow></math> its number of hours.</p></div></div>
+<div class="nums"><div><h3>Numbers we chose</h3><table><tr><td>Score ends</td><td>45 dB = 1, 70 dB = 0</td></tr><tr><td>One truck or bus</td><td>8 cars</td></tr><tr><td>Building in the way</td><td>10, 15, then at most 20 dB off</td></tr><tr><td>Background</td><td>42 dB day, 37 dB night</td></tr><tr><td>Uncounted local streets</td><td>at most 1,000 vehicles a day</td></tr><tr><td>Heavy share off the main roads</td><td>× 0.8 minor arterials, × 0.4 local streets</td></tr><tr><td>Grand Junction freight</td><td>one train every 2 hours, 6:00 to 22:00</td></tr></table></div><div><h3>What comes from data</h3><table><tr><td>Daily traffic</td><td>city counts 1998–2017; class median where there is no count</td></tr><tr><td>Hourly share, heavy share</td><td>Miovision sensors</td></tr><tr><td>Fitchburg trains</td><td>MBTA timetable</td></tr><tr><td>Sight lines</td><td>city building footprints</td></tr></table></div></div>
+<p class="foot"><math><mrow><msubsup><mrow><mo stretchy="true">[</mo><mrow><mi>x</mi></mrow><mo stretchy="true">]</mo></mrow><mn>0</mn><mn>1</mn></msubsup></mrow></math> means x limited to between 0 and 1. Checked: redoing the last step from the stored values gives the published score on all 20,720 segments (largest difference 0.01, from rounding). The earlier steps were copied from the code, not recomputed.</p>
+</div>
+</section>
+<!-- summary:end -->
+<section id="details" role="tabpanel" aria-labelledby="tab-details">
+<!-- layers-toc:start -->
+<nav class="toc" aria-label="On this tab"><a href="#d-how-it-is-made">How it is made</a><a href="#d-datasets">Datasets</a><a href="#d-the-model-step-by-step">The model, step by step</a><a href="#d-what-it-can-t-tell-you">What it can't tell you</a></nav>
+<!-- layers-toc:end -->
+
+<h2 id="d-how-it-is-made">How it is made</h2>
+<div class="diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1982 1076" role="img">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#fff"/>
+    </marker>
+    <style>
+      text { font-family: 'Neue Haas Grotesk Display Pro', 'Neue Haas Grotesk Text Pro', 'Neue Haas Grotesk', 'Helvetica Neue', sans-serif; fill: #fff; }
+      .t { font-size: 22px; font-weight: 500; text-anchor: middle; dominant-baseline: middle; }
+      .s { font-size: 22px; font-weight: 500; dominant-baseline: middle; }
+      .d { font-size: 17px; font-weight: 300; text-anchor: middle; dominant-baseline: middle; }
+      .dl { font-size: 17px; font-weight: 300; dominant-baseline: middle; }
+      .e { font-size: 15px; font-weight: 400; fill: #b5b5b5; dominant-baseline: middle; }
+      .h { font-size: 15px; font-weight: 500; fill: #b5b5b5; letter-spacing: 1.5px; dominant-baseline: middle; }
+      .box { fill: #000; stroke: #fff; stroke-width: 1.6; }
+      .ln { fill: none; stroke: #fff; stroke-width: 1.6; }
+      .bus { fill: none; stroke: #fff; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#000"/>
+  <text class="h" x="510" y="50">STEPS</text>
+  <text class="h" x="40" y="316">DATASETS</text>
+  <text class="e" x="152" y="316">●  used in that step</text>
+  <path class="bus" d="M602.0,588.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M810.0,688.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1018.0,888.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1226.0,788.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1434.0,988.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M440,388.0 H1226.0"/>
+  <circle cx="1226.0" cy="388.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,488.0 H1226.0"/>
+  <circle cx="602.0" cy="488.0" r="5" fill="#fff"/>
+  <circle cx="1226.0" cy="488.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,588.0 H602.0"/>
+  <circle cx="602.0" cy="588.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,688.0 H810.0"/>
+  <circle cx="810.0" cy="688.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,788.0 H1226.0"/>
+  <circle cx="1018.0" cy="788.0" r="5" fill="#fff"/>
+  <circle cx="1226.0" cy="788.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,888.0 H1018.0"/>
+  <circle cx="1018.0" cy="888.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,988.0 H1434.0"/>
+  <circle cx="1434.0" cy="988.0" r="5" fill="#fff"/>
+  <path class="ln" d="M694,132 H716" marker-end="url(#a)"/>
+  <path class="ln" d="M902,132 H924" marker-end="url(#a)"/>
+  <path class="ln" d="M1110,132 H1132" marker-end="url(#a)"/>
+  <path class="ln" d="M1318,132 H1340" marker-end="url(#a)"/>
+  <path class="ln" d="M1526,132 H1548" marker-end="url(#a)"/>
+  <path class="ln" d="M1734,132 H1756" marker-end="url(#a)"/>
+  <rect class="box" x="510" y="80" width="184" height="196"/>
+  <text class="e" x="521" y="98">1</text>
+  <text class="t" x="602.0" y="132">Daily traffic</text>
+  <text class="d" x="602.0" y="177">Latest count, spread</text>
+  <text class="d" x="602.0" y="201">along the street;</text>
+  <text class="d" x="602.0" y="225">else class median</text>
+  <text class="e" x="602.0" y="256" text-anchor="middle">1,170 of 2,644 counted</text>
+  <rect class="box" x="718" y="80" width="184" height="196"/>
+  <text class="e" x="729" y="98">2</text>
+  <text class="t" x="810.0" y="132">Hour by hour</text>
+  <text class="d" x="810.0" y="177">Share of each hour</text>
+  <text class="d" x="810.0" y="201">and of trucks and</text>
+  <text class="d" x="810.0" y="225">buses, from sensors</text>
+  <text class="e" x="810.0" y="256" text-anchor="middle">20 intersections</text>
+  <rect class="box" x="926" y="80" width="184" height="196"/>
+  <text class="e" x="937" y="98">3</text>
+  <text class="t" x="1018.0" y="132">Trains</text>
+  <text class="d" x="1018.0" y="177">Fitchburg trains per</text>
+  <text class="d" x="1018.0" y="201">hour from GTFS; Grand</text>
+  <text class="d" x="1018.0" y="225">Junction assumed</text>
+  <rect class="box" x="1134" y="80" width="184" height="196"/>
+  <text class="e" x="1145" y="98">4</text>
+  <text class="t" x="1226.0" y="132">Add up sound</text>
+  <text class="d" x="1226.0" y="177">Every 10 m of road</text>
+  <text class="d" x="1226.0" y="201">and rail within</text>
+  <text class="d" x="1226.0" y="225">200 m of a segment</text>
+  <text class="e" x="1226.0" y="256" text-anchor="middle">28,380 sources</text>
+  <rect class="box" x="1342" y="80" width="184" height="196"/>
+  <text class="e" x="1353" y="98">5</text>
+  <text class="t" x="1434.0" y="132">Buildings</text>
+  <text class="d" x="1434.0" y="177">Each building in the</text>
+  <text class="d" x="1434.0" y="201">line of sight takes</text>
+  <text class="d" x="1434.0" y="225">off 10 to 20 dB</text>
+  <text class="e" x="1434.0" y="256" text-anchor="middle">75% of sight lines</text>
+  <rect class="box" x="1550" y="80" width="184" height="196"/>
+  <text class="e" x="1561" y="98">6</text>
+  <text class="t" x="1642.0" y="132">Score</text>
+  <text class="d" x="1642.0" y="177">Average each period;</text>
+  <text class="d" x="1642.0" y="201">45 dB or less → 1,</text>
+  <text class="d" x="1642.0" y="225">70 dB or more → 0</text>
+  <rect class="box" x="1758" y="80" width="184" height="196"/>
+  <text class="t" x="1850.0" y="132">Quietness</text>
+  <text class="d" x="1850.0" y="177">dB and a 0–1 score</text>
+  <text class="d" x="1850.0" y="201">for six times</text>
+  <text class="d" x="1850.0" y="225">of the weekday</text>
+  <rect class="box" x="40" y="346" width="400" height="84"/>
+  <text class="s" x="56" y="368">Walking segments</text>
+  <text class="e" x="424" y="369" text-anchor="end">City GIS + OSM</text>
+  <text class="dl" x="56" y="395">Sidewalks and paths cut</text>
+  <text class="dl" x="56" y="416">into ~50 m pieces</text>
+  <rect class="box" x="40" y="446" width="400" height="84"/>
+  <text class="s" x="56" y="468">Street centerlines</text>
+  <text class="e" x="424" y="469" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="495">Every street piece, its</text>
+  <text class="dl" x="56" y="516">name and road class</text>
+  <rect class="box" x="40" y="546" width="400" height="84"/>
+  <text class="s" x="56" y="568">Traffic counts</text>
+  <text class="e" x="424" y="569" text-anchor="end">Cambridge TP&amp;T</text>
+  <text class="dl" x="56" y="595">Average daily traffic at</text>
+  <text class="dl" x="56" y="616">309 points, 1998–2017</text>
+  <rect class="box" x="40" y="646" width="400" height="84"/>
+  <text class="s" x="56" y="668">Miovision sensors</text>
+  <text class="e" x="424" y="669" text-anchor="end">Cambridge TP&amp;T</text>
+  <text class="dl" x="56" y="695">Vehicles by hour and type,</text>
+  <text class="dl" x="56" y="716">weekdays, last 90 days</text>
+  <rect class="box" x="40" y="746" width="400" height="84"/>
+  <text class="s" x="56" y="768">Rail lines</text>
+  <text class="e" x="424" y="769" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="795">Active lines: Fitchburg</text>
+  <text class="dl" x="56" y="816">and Grand Junction</text>
+  <rect class="box" x="40" y="846" width="400" height="84"/>
+  <text class="s" x="56" y="868">MBTA GTFS</text>
+  <text class="e" x="424" y="869" text-anchor="end">MBTA, Fall 2026</text>
+  <text class="dl" x="56" y="895">Commuter rail timetable</text>
+  <text class="dl" x="56" y="916">for an ordinary Wednesday</text>
+  <rect class="box" x="40" y="946" width="400" height="84"/>
+  <text class="s" x="56" y="968">Buildings</text>
+  <text class="e" x="424" y="969" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="995">Building footprints</text>
+</svg>
+</div>
+
+<h2 id="d-datasets">Datasets</h2>
+<div class="cards">
+<div class="card"><h4>Walking segments: sidewalk centerlines and OpenStreetMap paths</h4><div class="who">City of Cambridge GIS (city) and OpenStreetMap contributors (crowdsourced, ODbL) · <span class="mono">sidewalk_centerlines + osm_paths</span></div>
+<p>Not a source of this layer's values but the thing it scores: every sidewalk in the city's sidewalk centerlines, plus park, riverside and shared-use paths from OpenStreetMap that the city layer lacks, cut into ~50 m segments by <code>scores/segments.py</code> (20,720 segments). Every layer is keyed by these segment ids.</p></div>
+<div class="card"><h4>Street centerlines</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">street_centerlines</span></div>
+<p>Every street in the city as a line, with its name and the <code>MajorRoad</code> field. Each street piece becomes a line of sound sources. Its class sets its speed and its default traffic: <code>MajorRoad</code> 1 is a major road, 2 a minor arterial, anything else a local street; names containing Pkwy, Hwy, Tpk, Memorial Dr, Greenough Blvd or Land Blvd count as parkways. 2,644 street pieces.</p></div>
+<div class="card"><h4>Average daily traffic counts, 1972–2017</h4><div class="who">Cambridge Traffic, Parking &amp; Transportation · city · PDDL 1.0 · <span class="mono">avg_daily_traffic_historical</span></div>
+<p>Vehicles per day counted at 309 points across the city over the years. The layer takes the latest valid year at each point (in practice 1998–2017), so the counts are old but cover far more streets than the sensors.</p></div>
+<div class="card"><h4>Miovision traffic volumes: hourly profile, last 90 days</h4><div class="who">Cambridge Traffic, Parking &amp; Transportation · city · PDDL 1.0 · <span class="mono">miovision_hourly_volumes</span></div>
+<p>Camera sensors at 20 intersections, aggregated to vehicles by type, day of week and hour. Used only for <em>when</em>: the share of a weekday's traffic in each hour, and the share of it that is trucks and buses. One citywide pattern, applied to every street.</p></div>
+<div class="card"><h4>Rail (surface)</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">rail_lines</span></div>
+<p>The commuter rail and freight lines. Only lines marked active are kept. North of latitude 42.38 is the Fitchburg commuter rail line; the rest is the Grand Junction freight line.</p></div>
+<div class="card"><h4>MBTA GTFS schedule feed</h4><div class="who">Massachusetts Bay Transportation Authority · state · MBTA Developer License Agreement · <span class="mono">mbta_gtfs</span></div>
+<p>The transit timetable, pinned to the Fall 2026 feed the synthetic trips also use. Gives the number of Fitchburg-line trains stopping at Porter in each hour of Wednesday 4 November 2026.</p></div>
+<div class="card"><h4>Buildings</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">buildings</span></div>
+<p>Building footprints (read from <code>data/raw/vector/buildings_2d.geojson</code>). A building standing between a sidewalk and a piece of road blocks part of that road's sound.</p></div>
+</div>
+
+<h2 id="d-the-model-step-by-step">The model, step by step</h2>
+<h3>1 · Daily traffic on every street</h3>
+<p>Each count point keeps its latest year (values under 50 or over 90,000 vehicles a day are dropped as errors) and is snapped to the nearest street piece within 30 m. A street piece then takes the median of the counts on the <em>same street</em> within 800 m of its middle. That gives 1,170 of the 2,644 pieces a real count. The rest get the median count of their class; for local streets that is capped at 1,000 a day, because the local streets that were counted are the busy ones.</p>
+<table><tr><th>Class</th><th>Speed</th><th>Default daily traffic</th><th>Pieces with a count</th><th>Median midday level beside it</th></tr><tr><td>Parkway</td><td>55 km/h</td><td>37,032</td><td>78 of 119</td><td>73.7 dB</td></tr><tr><td>Major road</td><td>40 km/h</td><td>16,995</td><td>161 of 168</td><td>67.7 dB</td></tr><tr><td>Minor arterial</td><td>40 km/h</td><td>9,018</td><td>477 of 633</td><td>65.9 dB</td></tr><tr><td>Local street</td><td>32 km/h</td><td>1,000</td><td>454 of 1,724</td><td>57.2 dB</td></tr></table>
+<p class="muted">Speeds: Cambridge's limits are 25 mph (20 mph on many local streets); parkways run faster.</p>
+<details class="code"><summary>Code: road class, speed and heavy-vehicle scaling</summary><pre>def road_class(p) -&gt; str:
+    name = p.get(&quot;Street&quot;) or &quot;&quot;
+    if any(k in name for k in FAST):
+        return &quot;parkway&quot;
+    return {1: &quot;major&quot;, 2: &quot;minor_arterial&quot;}.get(p.get(&quot;MajorRoad&quot;), &quot;local&quot;)
+
+
+SPEED = {&quot;parkway&quot;: 55, &quot;major&quot;: 40, &quot;minor_arterial&quot;: 40, &quot;local&quot;: 32}   # km/h; Cambridge limits are 25 / 20 mph
+HEAVY_SCALE = {&quot;parkway&quot;: 1.0, &quot;major&quot;: 1.0, &quot;minor_arterial&quot;: 0.8, &quot;local&quot;: 0.4}</pre></details>
+<h3>2 · Hour by hour</h3>
+<p>The Miovision counts give the share of a weekday's traffic in each hour and the share of it that is trucks and buses. The sensor time bins are in UTC (traffic is lowest at 07:00 UTC, which is 3 am in Cambridge), so they are shifted back 4 hours. A truck or bus counts as 8 cars (+9 dB). The sensors sit on arterials, where heavy vehicles concentrate, so minor arterials get 80% of the sensors' heavy share and local streets 40%.</p>
+<h3>3 · Trains</h3>
+<p>The Fitchburg line gets the number of trains per hour from the GTFS timetable. The Grand Junction line has no timetable; it is assumed to carry one train every two hours from 6 am to 10 pm. Each train pass is taken as 90 dB of sound exposure at 25 m.</p>
+<h3>4 · Add up the sound at each segment</h3>
+<p>The listening point is the middle of each segment. Every street and rail line is cut into ~10 m pieces, each a small source of sound; all pieces within <b>200 m</b> count (further away is left to the background floor). Next to a long road the level at 10 m is <b>37 + 10·log10(vehicles per hour) dB</b> at 40 km/h, so 1,000 vehicles an hour gives 67 dB; speed adds 30·log10(speed/40). Sound falls 3 dB each time the distance doubles. No source is closer than <b>4 m</b> (sidewalk to the nearest lane).</p>
+<details class="code"><summary>Code: sound emitted by each road and rail line, per hour</summary><pre># Per-source hourly emission A(h): energy such that an infinite line gives the target level.
+#   road: L10 = 37 + 10log10(Qeq) + 30log10(v/40) at 10 m  -&gt;  A = 10^(L10/10) * 10 / pi  per metre
+#   rail: L25 = 54.4 + 10log10(N) at 25 m (SEL 90 dB per pass)  -&gt;  A = 10^(L25/10) * 25 / pi
+road_em = np.zeros((len(road_lines), 24))
+for i, c in enumerate(cls):
+    q = adt[i] * share * (1 + (HEAVY_EQ - 1) * heavy * HEAVY_SCALE[c])
+    road_em[i] = 10 ** ((37 + 30 * math.log10(SPEED[c] / 40)) / 10) * q * 10 / math.pi
+rail_em = np.array([10 ** (54.4 / 10) * n * 25 / math.pi for n in rail_n]) if rail_lines else np.zeros((0, 24))</pre></details>
+<h3>5 · Buildings in the way</h3>
+<p>A straight line is drawn from the segment's middle to every source piece. If it crosses one building, that piece is 10 dB quieter; two buildings, 15 dB; three or more, 20 dB. 75% of all sight lines are blocked by at least one building.</p>
+<details class="code"><summary>Code: shielding by buildings</summary><pre>sight = shapely.linestrings(np.stack([np.column_stack([rx[ri], ry[ri]]), np.column_stack([sx[si], sy[si]])], axis=1))
+hit = shapely.STRtree(blds).query(sight, predicate=&quot;intersects&quot;)[0]
+nb = np.bincount(hit, minlength=len(ri))
+att = np.where(nb == 0, 0, np.minimum(10 + 5 * (nb - 1), 20))
+g = 10 ** (-att / 10) / r ** 2</pre></details>
+<h3>6 · From sound to score</h3>
+<p>A background floor stands in for everything further away: <b>42 dB</b> by day and <b>37 dB</b> at night (the code uses the night floor from 23:00 to 05:00). The hourly levels are averaged as energy within each of the six periods (early 5–7, morning peak 7–10, midday 10–16, evening peak 16–19, evening 19–22, night 22–5). The score is linear on a fixed scale so periods compare directly: <b>45 dB or quieter = 1</b> (a quiet street at night), <b>70 dB or louder = 0</b> (beside a busy parkway).</p>
+<details class="code"><summary>Code: background floor, period averages and the 0–1 scale</summary><pre>floor = np.array([FLOOR_NIGHT if h in NIGHT else FLOOR_DAY for h in range(24)])
+energy += 10 ** (floor / 10)
+
+out, per_db = {}, []
+for p in PERIODS:
+    hrs = period_hours(p)
+    per_db.append(10 * np.log10(energy[:, hrs].mean(axis=1)))
+per_db = np.column_stack(per_db)
+v = np.clip((LOUD_DB - per_db) / (LOUD_DB - QUIET_DB), 0, 1)</pre></details>
+<table><tr><th>Period</th><th>Median</th><th>Quietest 10%</th><th>Loudest 10%</th><th>Under 55 dB</th></tr><tr><td>Early morning (5–7)</td><td>55.6 dB</td><td>≤ 46.5 dB</td><td>≥ 66.4 dB</td><td>47%</td></tr><tr><td>Morning peak (7–10)</td><td>59.7 dB</td><td>≤ 49.5 dB</td><td>≥ 70.6 dB</td><td>22%</td></tr><tr><td>Midday (10–16)</td><td>59.4 dB</td><td>≤ 49.3 dB</td><td>≥ 70.3 dB</td><td>23%</td></tr><tr><td>Evening peak (16–19)</td><td>59.7 dB</td><td>≤ 49.5 dB</td><td>≥ 70.4 dB</td><td>22%</td></tr><tr><td>Evening (19–22)</td><td>57.7 dB</td><td>≤ 47.8 dB</td><td>≥ 68.3 dB</td><td>34%</td></tr><tr><td>Night (22–5)</td><td>52.3 dB</td><td>≤ 42.8 dB</td><td>≥ 63.0 dB</td><td>60%</td></tr></table>
+<p class="muted">All 20,720 segments, from <code>noise_report.json</code>. Parkways come out loudest (Memorial Dr about 74.5 dB at midday), then Mass Ave and the big arterials (about 67), then side streets (57–58).</p>
+
+<h2 id="d-what-it-can-t-tell-you">What it can't tell you</h2>
+<div class="caveat"><ul style="margin:0;padding-left:18px"><li><b>A model, not a measurement.</b> The absolute levels have not been checked against measurements; the BTS National Transportation Noise Map (<code>bts_noise_map</code>) is the obvious comparison.</li><li><b>Roads outside Cambridge are missing</b>: Storrow Drive and Soldiers Field Road across the river, Route 16 and McGrath Highway in Somerville. The riverfront and the city's edges read too quiet.</li><li><b>Old, patchy counts.</b> Counts are from 1998–2017 and cover 1,170 of 2,644 street pieces. Every uncounted local street gets 1,000 vehicles a day, so they all look alike, and cut-through streets read too quiet. Some results look odd: Oxford St (a minor arterial) is quieter than local Elm St; Prospect St is louder than Mass Ave.</li><li>One hourly pattern for the whole city; weekdays only.</li><li>Buses only through the sensors' heavy-vehicle share, not per street from the timetable.</li><li>No construction (<code>noise_variances</code>), aircraft, sirens, echoes in street canyons, or the softening effect of trees and parks.</li></ul></div>
+
+<p class="muted" style="margin-top:40px">Built by <code>scores/build_noise.py</code> · output <code>data/out/scores/noise.json</code></p>
+</section><!-- details:end -->
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button')),ids=['summary','details'];
+  function show(id,focus){ids.forEach(function(x,i){var on=x===id;document.getElementById(x).hidden=!on;
+    tabs[i].setAttribute('aria-selected',on);tabs[i].tabIndex=on?0:-1;if(on&&focus)tabs[i].focus()})}
+  function fromHash(){var h=location.hash.slice(1),el=h&&document.getElementById(h);
+    show(h==='tab=details'||el&&document.getElementById('details').contains(el)?'details':'summary');
+    if(el)el.scrollIntoView()}
+  tabs.forEach(function(b,i){b.onclick=function(){show(ids[i]);history.replaceState(null,'','#tab='+ids[i])};
+    b.onkeydown=function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){show(ids[1-i],true);history.replaceState(null,'','#tab='+ids[1-i])}}});
+  window.addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>
+</main>
+</body>
+</html>

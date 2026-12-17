@@ -1,0 +1,155 @@
+{
+  "pid": 23327,
+  "name": "Christina Santos",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "transit",
+  "home": {
+    "lat": 42.397449,
+    "lon": -71.132975,
+    "hood": "North Cambridge"
+  },
+  "work": {
+    "lat": 42.369623,
+    "lon": -71.103506,
+    "hood": "Mid-Cambridge"
+  },
+  "outcome": {
+    "id": "O02",
+    "area": "Physical",
+    "outcome": "Has enough energy for everyday life",
+    "subgoal": "I want to stop running out of steam by mid-afternoon.",
+    "scenario": "The user rides the Red Line both ways and sits at a desk in between, and by 3 p.m. most days they feel drained and reach for coffee or something sweet. They know moving more would help, but feel they have neither the time nor the energy to add exercise to an already full day.",
+    "fit": "Longest Red Line commute in the set, a ten-hour day",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:42 (trip 0)",
+    "work end 18:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "08:06",
+      "depart_planned": "08:00",
+      "arrive": "08:42",
+      "minutes": 35.5,
+      "mode": "transit",
+      "how": "walk > bus 77 > walk > subway Red Line > walk",
+      "from_pt": [
+        42.397449,
+        -71.132975
+      ],
+      "to_pt": [
+        42.369623,
+        -71.103506
+      ],
+      "km": 3.92,
+      "limits": {
+        "arrive_by": "08:42",
+        "next_depart": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 3.3,
+          "metres": 263
+        },
+        {
+          "mode": "bus",
+          "route": "77",
+          "minutes": 10.0,
+          "metres": 1443,
+          "wait_min": 0.7,
+          "board": "Massachusetts Ave @ Cedar St",
+          "alight": "Massachusetts Ave @ Upland Rd"
+        },
+        {
+          "mode": "walk",
+          "minutes": 5.2,
+          "metres": 413
+        },
+        {
+          "mode": "subway",
+          "route": "Red Line",
+          "minutes": 7.0,
+          "metres": 3255,
+          "wait_min": 0.8,
+          "board": "Porter",
+          "alight": "Central"
+        },
+        {
+          "mode": "walk",
+          "minutes": 8.5,
+          "metres": 683
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:06",
+      "depart_planned": "18:00",
+      "arrive": "18:37",
+      "minutes": 31.0,
+      "mode": "transit",
+      "how": "walk > subway Red Line > walk > bus 77 > walk",
+      "from_pt": [
+        42.369623,
+        -71.103506
+      ],
+      "to_pt": [
+        42.397449,
+        -71.132975
+      ],
+      "km": 3.92,
+      "limits": {
+        "depart_not_before": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 8.1,
+          "metres": 649
+        },
+        {
+          "mode": "subway",
+          "route": "Red Line",
+          "minutes": 7.0,
+          "metres": 3253,
+          "wait_min": 0.9,
+          "board": "Central",
+          "alight": "Porter"
+        },
+        {
+          "mode": "walk",
+          "minutes": 1.2,
+          "metres": 94
+        },
+        {
+          "mode": "bus",
+          "route": "77",
+          "minutes": 7.0,
+          "metres": 1461,
+          "wait_min": 2.8,
+          "board": "Massachusetts Ave @ Porter Red Line Sta",
+          "alight": "Massachusetts Ave @ Cameron Ave"
+        },
+        {
+          "mode": "walk",
+          "minutes": 4.0,
+          "metres": 318
+        }
+      ]
+    }
+  ]
+}

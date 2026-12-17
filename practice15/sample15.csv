@@ -1,0 +1,16 @@
+pid,age_band,kids,veh,mode,stops,depart,home_hood,work_hood,work_note,nhts_donor
+400,29_or_younger,none,0,transit,0,7-9am,East Cambridge,Neighborhood Nine,,9000213627-1
+5559,29_or_younger,none,1,walk,0,7-9am,Riverside,Riverside,,9000073545-1
+9000,55_or_older,none,2+,walk,0,7-9am,Cambridgeport,Baldwin,harvard (spread),9000164601-2
+9604,29_or_younger,none,1,transit,0,7-9am,Cambridgeport,East Cambridge,,9000073545-1
+13710,30_to_54,none,1,bike,0,7-9am,North Cambridge,Cambridgeport,,9000098111-2
+20030,30_to_54,none,0,walk,2,before 7am,East Cambridge,Area 2/MIT,,9000126963-1
+24120,30_to_54,none,2+,walk,3+,7-9am,Mid-Cambridge,Area 2/MIT,,9000107298-2
+26789,55_or_older,none,2+,bike,0,after 9am,West Cambridge,Area 2/MIT,,9000050214-2
+28250,30_to_54,6to17,1,transit,0,after 9am,The Port,Mid-Cambridge,harvard (spread),9000213853-2
+31732,30_to_54,none,1,walk,0,7-9am,Neighborhood Nine,West Cambridge,,9000098111-2
+33168,29_or_younger,none,1,walk,0,7-9am,Mid-Cambridge,The Port,,9000019105-1
+33688,30_to_54,none,0,walk,3+,7-9am,Wellington-Harrington,Wellington-Harrington,,9000107298-2
+34046,30_to_54,under6,0,walk,1,7-9am,Riverside,East Cambridge,,9000096782-1
+34478,29_or_younger,none,1,walk,2,after 9am,East Cambridge,Area 2/MIT,,9000071955-1
+38704,29_or_younger,none,0,walk,0,7-9am,Riverside,Baldwin,harvard (spread),9000019105-1

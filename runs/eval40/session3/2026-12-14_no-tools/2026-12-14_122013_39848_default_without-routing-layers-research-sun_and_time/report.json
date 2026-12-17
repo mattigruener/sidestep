@@ -1,0 +1,383 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:20",
+      "arrive": "07:53",
+      "extra_min": 6.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path at Anderson Bridge",
+            "pt": [
+              42.3704,
+              -71.117
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path at Anderson Bridge",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3704,
+          "lon": -71.117,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 456.6,
+          "at": "07:37",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.2,
+        "route": 33.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:20, arrive 07:53"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River path at Anderson Bridge: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.274,
+          "b": 0.113,
+          "diff": -0.161,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.457,
+          "b": 0.407,
+          "diff": -0.05,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.231,
+          "b": 0.313,
+          "diff": 0.082,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.349,
+          "b": 0.319,
+          "diff": -0.03,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.636,
+          "b": 0.591,
+          "diff": -0.045,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.239,
+          "b": 0.189,
+          "diff": -0.05,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.067,
+          "diff": 0.067,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.533,
+          "b": 0.665,
+          "diff": 0.132,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.113,
+          "b": 0.047,
+          "diff": -0.066,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.265,
+          "b": 0.255,
+          "diff": -0.01,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.152,
+          "b": 0.265,
+          "diff": 0.113,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.273,
+          "b": 0.212,
+          "diff": -0.061,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.127,
+          "b": 0.124,
+          "diff": -0.003,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.267,
+          "b": 0.29,
+          "diff": 0.023,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, while a walk along a busy road did not.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Sonnentag & Fritz (2007) The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work. Journal of Occupational Health Psychology",
+          "doi": "10.1037/1076-8998.12.3.204",
+          "finding": "Psychological detachment from work during non-work time is linked to better wellbeing.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/1076-8998.12.3.204",
+            "title": "The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work.",
+            "year": 2007,
+            "authors": "Sonnentag, Fritz",
+            "journal": "Journal of Occupational Health Psychology"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 2,
+      "route_id": "r5",
+      "depart": "19:30",
+      "arrive": "19:58",
+      "extra_min": 5.4,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common",
+            "pt": [
+              42.3768,
+              -71.1215
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 4.0,
+          "dist_m": 7,
+          "lock_min": 1.0,
+          "at_min": 1182.335791531207,
+          "at": "19:42",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 23.0,
+        "route": 23.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.4 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:30, arrive 19:58"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 21.0,
+        "route": 21.4
+      },
+      "scores": {
+        "noise": {
+          "a": 0.172,
+          "b": 0.196,
+          "diff": 0.024,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": 0.997,
+          "b": 0.988,
+          "diff": -0.009,
+          "stop_min": 4.0
+        },
+        "canopy": {
+          "a": 0.372,
+          "b": 0.386,
+          "diff": 0.014,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.35,
+          "b": 0.304,
+          "diff": -0.046,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.331,
+          "b": 0.382,
+          "diff": 0.051,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.595,
+          "b": 0.62,
+          "diff": 0.025,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.005,
+          "diff": -0.001,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.503,
+          "b": 0.508,
+          "diff": 0.005,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.035,
+          "b": 0.044,
+          "diff": 0.009,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.44,
+          "b": 0.434,
+          "diff": -0.006,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.36,
+          "diff": 0.017,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.188,
+          "b": 0.223,
+          "diff": 0.035,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.111,
+          "b": 0.11,
+          "diff": -0.001,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.388,
+          "b": 0.323,
+          "diff": -0.065,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sonnentag & Fritz (2007) The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work. Journal of Occupational Health Psychology",
+          "doi": "10.1037/1076-8998.12.3.204",
+          "finding": "Psychological detachment and relaxation after work are associated with better wellbeing.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/1076-8998.12.3.204",
+            "title": "The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work.",
+            "year": 2007,
+            "authors": "Sonnentag, Fritz",
+            "journal": "Journal of Occupational Health Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

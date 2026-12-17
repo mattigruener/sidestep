@@ -1,0 +1,97 @@
+{
+  "pid": 5559,
+  "name": "Joshua Russo",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.369557,
+    "lon": -71.113656,
+    "hood": "Riverside"
+  },
+  "work": {
+    "lat": 42.372277,
+    "lon": -71.116329,
+    "hood": "Riverside"
+  },
+  "outcome": {
+    "id": "O23",
+    "area": "Social",
+    "outcome": "Is satisfied with how active they are",
+    "subgoal": "My commute is over before my body notices it.",
+    "scenario": "The user lives a five-minute walk from work and likes that, but they haven't found a routine for exercise since moving and feel sluggish. They'd happily walk more if it didn't mean getting up earlier or staying out later.",
+    "fit": "370 m walk each way, done by 16:10: time and budget for a longer loop",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:17 (trip 0)",
+    "work end 16:10 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:10",
+      "arrive": "07:17",
+      "minutes": 6.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.369557,
+        -71.113656
+      ],
+      "to_pt": [
+        42.372277,
+        -71.116329
+      ],
+      "km": 0.37,
+      "limits": {
+        "arrive_by": "07:17",
+        "next_depart": "16:10"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 6.8,
+          "metres": 542
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "16:10",
+      "arrive": "16:17",
+      "minutes": 6.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.372277,
+        -71.116329
+      ],
+      "to_pt": [
+        42.369557,
+        -71.113656
+      ],
+      "km": 0.37,
+      "limits": {
+        "depart_not_before": "16:10"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 6.8,
+          "metres": 542
+        }
+      ]
+    }
+  ]
+}

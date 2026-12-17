@@ -1,0 +1,337 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "07:02",
+      "arrive": "07:30",
+      "extra_min": 5.7,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 28.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:02, arrive 07:30"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.211,
+          "b": 0.353,
+          "diff": 0.142
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.431,
+          "diff": -0.049
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.27,
+          "diff": 0.081
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.4,
+          "diff": 0.001
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.781,
+          "diff": 0.055
+        },
+        "sun": {
+          "a": 0.165,
+          "b": 0.197,
+          "diff": 0.032
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.005,
+          "diff": 0.003
+        },
+        "people": {
+          "a": 0.681,
+          "b": 0.744,
+          "diff": 0.063
+        },
+        "birdsong": {
+          "a": 0.058,
+          "b": 0.094,
+          "diff": 0.036
+        },
+        "air": {
+          "a": 0.325,
+          "b": 0.426,
+          "diff": 0.101
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.038,
+          "diff": -0.032
+        },
+        "dogs": {
+          "a": 0.236,
+          "b": 0.21,
+          "diff": -0.026
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.09,
+          "diff": 0.061
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.234,
+          "diff": 0.109
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Nisbet, E. K. & Zelenski, J. M. (2011) Underestimating nearby nature: Affective forecasting errors obscure the happy path to sustainability. Psychological Science",
+          "doi": "10.1177/0956797611418527",
+          "finding": "People walking through nearby green or natural settings felt happier than they expected to, so they tend to underrate the benefit of such routes.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797611418527",
+            "title": "Underestimating Nearby Nature",
+            "year": 2011,
+            "authors": "Nisbet, Zelenski",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Kaplan, S. (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Settings that gently hold attention, with variety and things to look at, help restore attention.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "16:10",
+      "arrive": "16:48",
+      "extra_min": 15.4,
+      "stop_min": 1.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park",
+            "pt": [
+              42.37,
+              -71.0775
+            ]
+          },
+          "match": "places",
+          "off_m": 44,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 1.0,
+          "dist_m": 4,
+          "at_min": 976.358840758473,
+          "at": "16:16",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 37.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+15.4 min incl. 1 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:48"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.346,
+          "diff": 0.131,
+          "stop_min": 1.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.365,
+          "diff": -0.115,
+          "stop_min": 1.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.223,
+          "diff": 0.034,
+          "stop_min": 1.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.36,
+          "diff": -0.039,
+          "stop_min": 1.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.834,
+          "diff": 0.108,
+          "stop_min": 1.0
+        },
+        "sun": {
+          "a": 0.101,
+          "b": 0.085,
+          "diff": -0.016,
+          "stop_min": 1.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.049,
+          "diff": 0.047,
+          "stop_min": 1.0
+        },
+        "people": {
+          "a": 0.696,
+          "b": 0.583,
+          "diff": -0.113,
+          "stop_min": 1.0
+        },
+        "birdsong": {
+          "a": 0.03,
+          "b": 0.048,
+          "diff": 0.018,
+          "stop_min": 1.0
+        },
+        "air": {
+          "a": 0.387,
+          "b": 0.55,
+          "diff": 0.163,
+          "stop_min": 1.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.185,
+          "diff": 0.115,
+          "stop_min": 1.0
+        },
+        "dogs": {
+          "a": 0.212,
+          "b": 0.274,
+          "diff": 0.062,
+          "stop_min": 1.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.109,
+          "diff": 0.08,
+          "stop_min": 1.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.101,
+          "diff": -0.024,
+          "stop_min": 1.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Kaplan, S. (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Short exposures to natural and water settings that hold attention gently support mental restoration.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "09:11",
+      "arrive": "09:25",
+      "extra_min": 7.1,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_87914ec955",
+          "name": "Garden near Divinity Avenue",
+          "category": "garden",
+          "subcategory": "garden",
+          "lat": 42.379517,
+          "lon": -71.114488,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 556.0,
+          "at": "09:16",
+          "open": true
+        },
+        {
+          "id": "p_14b24693e6",
+          "name": "Bench near Divinity Avenue",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.379367,
+          "lon": -71.114003,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "at_min": 557.5,
+          "at": "09:18",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 6.8,
+        "route": 7.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.1 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:11, arrive 09:25"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Bench near Divinity Avenue: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.817,
+          "b": 0.91,
+          "diff": 0.093,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.453,
+          "b": 0.38,
+          "diff": -0.073,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.13,
+          "b": 0.129,
+          "diff": -0.001,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.288,
+          "diff": -0.034,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.953,
+          "b": 0.977,
+          "diff": 0.024,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.062,
+          "b": 0.065,
+          "diff": 0.003,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.695,
+          "b": 0.651,
+          "diff": -0.044,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.165,
+          "b": 0.149,
+          "diff": -0.016,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.869,
+          "b": 0.936,
+          "diff": 0.067,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.035,
+          "b": 0.023,
+          "diff": -0.012,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.226,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.249,
+          "b": 0.24,
+          "diff": -0.009,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        "envi-16",
+        "envi-15",
+        "envi-12"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

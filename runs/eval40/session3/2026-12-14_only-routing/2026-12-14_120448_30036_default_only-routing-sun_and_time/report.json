@@ -1,0 +1,365 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r13",
+      "depart": "06:47",
+      "arrive": "07:25",
+      "extra_min": 2.5,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Broad Canal / Main St, Kendall Square",
+            "pt": [
+              42.3625,
+              -71.0835
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Broad Canal / Main St, Kendall Square",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3625,
+          "lon": -71.0835,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 438.6,
+          "at": "07:19",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 35.9,
+        "route": 38.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.5 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:47, arrive 07:25"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Broad Canal / Main St, Kendall Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.175,
+          "b": 0.248,
+          "diff": 0.073,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.497,
+          "b": 0.452,
+          "diff": -0.045,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.205,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.401,
+          "b": 0.376,
+          "diff": -0.025,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.71,
+          "diff": -0.013,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.153,
+          "b": 0.141,
+          "diff": -0.012,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.012,
+          "b": 0.077,
+          "diff": 0.065,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.675,
+          "b": 0.647,
+          "diff": -0.028,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.056,
+          "b": 0.096,
+          "diff": 0.04,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.347,
+          "b": 0.408,
+          "diff": 0.061,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.125,
+          "b": 0.117,
+          "diff": -0.008,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.249,
+          "b": 0.249,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.148,
+          "b": 0.143,
+          "diff": -0.005,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.141,
+          "b": 0.127,
+          "diff": -0.014,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination and brain activity linked to negative mood, while a walk along a busy road did not.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r12",
+      "depart": "15:50",
+      "arrive": "16:28",
+      "extra_min": 2.5,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Broad Canal / Main St, Kendall Square",
+            "pt": [
+              42.3625,
+              -71.0835
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Broad Canal / Main St, Kendall Square",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3625,
+          "lon": -71.0835,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 956.8,
+          "at": "15:57",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 35.9,
+        "route": 38.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.5 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:50, arrive 16:28"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Broad Canal / Main St, Kendall Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.177,
+          "b": 0.19,
+          "diff": 0.013,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.497,
+          "b": 0.452,
+          "diff": -0.045,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.205,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.401,
+          "b": 0.376,
+          "diff": -0.025,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.71,
+          "diff": -0.013,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.04,
+          "b": 0.084,
+          "diff": 0.044,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.012,
+          "b": 0.077,
+          "diff": 0.065,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.694,
+          "b": 0.709,
+          "diff": 0.015,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.028,
+          "b": 0.025,
+          "diff": -0.003,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.407,
+          "b": 0.385,
+          "diff": -0.022,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.125,
+          "b": 0.117,
+          "diff": -0.008,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.223,
+          "b": 0.207,
+          "diff": -0.016,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.148,
+          "b": 0.143,
+          "diff": -0.005,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.141,
+          "b": 0.127,
+          "diff": -0.014,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Twohig-Bennett, Jones (2018) The health benefits of the great outdoors: A systematic review and meta-analysis of greenspace exposure and health outcomes. Environmental Research",
+          "doi": "10.1016/j.envres.2018.06.030",
+          "finding": "Greater exposure to green space was linked to better mental and physical health outcomes, including lower stress.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.envres.2018.06.030",
+            "title": "The health benefits of the great outdoors: A systematic review and meta-analysis of greenspace exposure and health outcomes",
+            "year": 2018,
+            "authors": "Twohig-Bennett, Jones",
+            "journal": "Environmental Research"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

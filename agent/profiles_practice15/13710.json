@@ -1,0 +1,101 @@
+{
+  "pid": 13710,
+  "name": "Thomas Cruz",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "bike",
+  "home": {
+    "lat": 42.393807,
+    "lon": -71.124705,
+    "hood": "North Cambridge"
+  },
+  "work": {
+    "lat": 42.361151,
+    "lon": -71.097854,
+    "hood": "Cambridgeport"
+  },
+  "outcome": {
+    "id": "O27",
+    "area": "Environmental",
+    "outcome": "Spends their day in healthy, pleasant surroundings",
+    "subgoal": "I want to stop breathing traffic on the way to work.",
+    "scenario": "The user cycles from North Cambridge to Cambridgeport along busy roads and arrives with a headache from the fumes and noise on some days. They like cycling but are open to another way in on bad-air days.",
+    "fit": "Bikes 4.2 km each way along main roads",
+    "edits": "Usual trips are all by bike"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:44 (trip 0)",
+    "work end 16:35 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:20",
+      "arrive": "07:44",
+      "minutes": 23.7,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.393807,
+        -71.124705
+      ],
+      "to_pt": [
+        42.361151,
+        -71.097854
+      ],
+      "km": 4.23,
+      "limits": {
+        "arrive_by": "07:44",
+        "next_depart": "16:35"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 21.7,
+          "metres": 5062,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "16:35",
+      "arrive": "16:59",
+      "minutes": 23.7,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.361151,
+        -71.097854
+      ],
+      "to_pt": [
+        42.393807,
+        -71.124705
+      ],
+      "km": 4.23,
+      "limits": {
+        "depart_not_before": "16:35"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 21.7,
+          "metres": 5062,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    }
+  ]
+}

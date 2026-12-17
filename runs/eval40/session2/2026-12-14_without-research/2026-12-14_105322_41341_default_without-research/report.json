@@ -1,0 +1,188 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:00",
+      "arrive": "18:17",
+      "extra_min": 7.4,
+      "stop_min": 7.0,
+      "places": [
+        {
+          "id": "p_c832a7be87",
+          "name": "The Foundry",
+          "category": "social",
+          "subcategory": "community_centre",
+          "lat": 42.366615,
+          "lon": -71.082764,
+          "hours": "Mo-Tu,Th 10:00-20:00; We 14:00-20:00; Fr-Sa 09:00-22:00",
+          "hours_source": "osm",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 1084.3,
+          "at": "18:04",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.2,
+        "route": 9.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.4 min incl. 7 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:17"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.386,
+          "b": 0.53,
+          "diff": 0.144,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.351,
+          "b": 0.227,
+          "diff": -0.124,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.221,
+          "b": 0.299,
+          "diff": 0.078,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.302,
+          "b": 0.275,
+          "diff": -0.027,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.808,
+          "b": 0.841,
+          "diff": 0.033,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.097,
+          "b": 0.048,
+          "diff": -0.049,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.025,
+          "b": 0.015,
+          "diff": -0.01,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.596,
+          "b": 0.639,
+          "diff": 0.043,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.046,
+          "b": 0.038,
+          "diff": -0.008,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.601,
+          "b": 0.616,
+          "diff": 0.015,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.211,
+          "b": 0.241,
+          "diff": 0.03,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.206,
+          "diff": -0.023,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.186,
+          "b": 0.23,
+          "diff": 0.044,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.164,
+          "b": 0.336,
+          "diff": 0.172,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "people",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M. & Dunn, E. W. (2014) Social interactions and well-being: the surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "Brief interactions with acquaintances and people met in passing were linked to greater belonging and well-being, so small local contacts matter.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

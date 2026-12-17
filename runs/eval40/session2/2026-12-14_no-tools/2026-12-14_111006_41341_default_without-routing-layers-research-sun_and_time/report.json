@@ -1,0 +1,203 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:00",
+      "arrive": "18:14",
+      "extra_min": 5.1,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Margaret Fuller Neighborhood House (Cherry St) – notice board",
+            "pt": [
+              42.3706,
+              -71.0905
+            ]
+          },
+          "match": "places",
+          "off_m": 877,
+          "id": "p_5d586f916b",
+          "name": "Margaret Fuller Neighborhood House - Food Pantry",
+          "category": "food",
+          "subcategory": "restaurant",
+          "lat": 42.364595,
+          "lon": -71.097403,
+          "hours": "Mo,Tu off; We 16:00-18:30; Th 14:00-17:00; Fr 09:00-12:00; Sa 10:00-13:00; Su off",
+          "hours_source": "city",
+          "stop_min": 3.0,
+          "dist_m": 645,
+          "lock_min": 1.0,
+          "at_min": 1086.6913150077914,
+          "at": "18:07",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.2,
+        "route": 10.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.1 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:14"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Margaret Fuller Neighborhood House - Food Pantry is 645 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.386,
+          "b": 0.361,
+          "diff": -0.025,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.351,
+          "b": 0.343,
+          "diff": -0.008,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.221,
+          "b": 0.244,
+          "diff": 0.023,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.302,
+          "b": 0.297,
+          "diff": -0.005,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.808,
+          "b": 0.809,
+          "diff": 0.001,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.097,
+          "b": 0.075,
+          "diff": -0.022,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.025,
+          "b": 0.015,
+          "diff": -0.01,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.596,
+          "b": 0.616,
+          "diff": 0.02,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.046,
+          "b": 0.047,
+          "diff": 0.001,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.601,
+          "b": 0.59,
+          "diff": -0.011,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.211,
+          "b": 0.253,
+          "diff": 0.042,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.251,
+          "diff": 0.022,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.186,
+          "b": 0.217,
+          "diff": 0.031,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.164,
+          "b": 0.093,
+          "diff": -0.071,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Gollwitzer, P. M. & Sheeran, P. (2006) Implementation intentions and goal achievement: a meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69-119",
+          "doi": "10.1016/S0065-2601(06)38002-1",
+          "finding": "Linking a goal to a specific cue in a specific place (such as 'when I pass here, I check the board') makes people much more likely to act on it.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0065-2601(06)38002-1",
+            "title": "Implementation Intentions and Goal Achievement: A Meta‐analysis of Effects and Processes",
+            "year": 2006,
+            "authors": "Gollwitzer, Sheeran",
+            "journal": "Advances in Experimental Social Psychology"
+          }
+        },
+        {
+          "citation": "Holt-Lunstad, J., Smith, T. B. & Layton, J. B. (2010) Social relationships and mortality risk: a meta-analytic review. PLoS Medicine, 7(7), e1000316",
+          "doi": "10.1371/journal.pmed.1000316",
+          "finding": "Stronger social ties and community involvement are linked to a substantially lower risk of early death.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1371/journal.pmed.1000316",
+            "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+            "year": 2010,
+            "authors": "Holt-Lunstad, Smith, Layton",
+            "journal": "PLoS Medicine"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

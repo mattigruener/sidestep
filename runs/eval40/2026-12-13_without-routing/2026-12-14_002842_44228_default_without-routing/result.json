@@ -1,0 +1,156 @@
+{
+  "status": "submitted",
+  "pid": 44228,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.3663,
+          -71.08198
+        ],
+        [
+          42.36489,
+          -71.08168
+        ]
+      ],
+      "depart": "06:55",
+      "stops": [
+        {
+          "place_id": "p_d209c6af3e",
+          "minutes": 0
+        },
+        {
+          "place_id": "p_e8b723966b",
+          "minutes": 0
+        }
+      ],
+      "change": "Leave at 06:55 and go by Toomey Park, then through Henri A. Termeer Square, before turning to the office. Take a different street each week if you like.",
+      "why": "You are avoiding the unfamiliar, so this is a small, low-stakes new thing: same start and end, but a different path through parts of East Cambridge and Kendall you may not know. Research links varied daily routes and neighbourhood types to better mood (feat-19, psyc-14). You choose the route yourself, which supports a sense of control (psyc-20). Park-side streets score a bit greener (about 0.36 locally vs 0.31 on your usual route). I estimate 3-6 extra minutes; leaving 5 minutes earlier keeps your 07:19 start safe.",
+      "evidence": [
+        "feat-19",
+        "psyc-14",
+        "psyc-20"
+      ],
+      "scores": {
+        "green": [
+          0.308,
+          0.364
+        ]
+      },
+      "when": "Morning walk to work, leave 06:55 (instead of 07:00)",
+      "caveats": "I could not time the route, and the extra minutes are my estimate. The green figure is a local area average, not the scored route. The evidence is correlational and not about confidence in particular. Park hours are dawn-dusk rule-based, and it is daylight at this hour.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "07:16",
+      "extra_min": 1.4,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_d209c6af3e",
+          "name": "Timothy J. Toomey, Jr. Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.366534,
+          "lon": -71.08074,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 422.5,
+          "at": "07:02",
+          "open": true
+        },
+        {
+          "id": "p_e8b723966b",
+          "name": "Henri A. Termeer Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.364631,
+          "lon": -71.081486,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 425.5,
+          "at": "07:06",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.36489,
+          -71.08168
+        ],
+        [
+          42.365271,
+          -71.082776
+        ],
+        [
+          42.36599,
+          -71.08307
+        ]
+      ],
+      "depart": "18:00",
+      "stops": [
+        {
+          "place_id": "p_e1b5f23192",
+          "minutes": 2
+        }
+      ],
+      "change": "Walk home via Termeer Square. Spend 2 minutes at the little free library, then go past the old Blake & Knowles brick foundry buildings on Binney and Third Street.",
+      "why": "After the workday, this is a slightly new route with one tiny unfamiliar thing to try: browsing or swapping a book at a street library, which has no unwritten rules to get wrong. Passing the historic Blake & Knowles buildings shows a different side of the neighbourhood. Variety in route and place type is linked to better mood (feat-19, psyc-14), and choosing the detour yourself supports control (psyc-20). I estimate about 5-8 extra minutes including the stop, and nothing is fixed after 18:00. It is still light until about 18:37.",
+      "evidence": [
+        "feat-19",
+        "psyc-14",
+        "psyc-20"
+      ],
+      "scores": {},
+      "when": "Walk home after work, leaving 18:00",
+      "caveats": "Route and extra minutes are my estimate; the router decides the exact path. The library's hours are assumed (24/7), and its stock is unknown. This street is less green than your usual route (about 0.19 vs 0.31), so the benefit here is novelty, not nature.",
+      "index": 1,
+      "route_id": "r4",
+      "arrive": "18:22",
+      "extra_min": 3.4,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_e1b5f23192",
+          "name": "Little free library, Henri A. Termeer Square",
+          "category": "culture",
+          "subcategory": "public_bookcase",
+          "lat": 42.365271,
+          "lon": -71.082776,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 1091.5,
+          "at": "18:12",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Maya, here are two small ways to make your usual walk a bit new. In the morning, leave at 06:55 and go via Toomey Park and Termeer Square. On the way home, stop for a couple of minutes at the little free library in Termeer Square and walk past the old Blake & Knowles brick buildings. Each adds only a few minutes. Trying something unfamiliar in small, safe doses, and choosing it yourself, is a good way to rebuild the feeling that you can handle new things. Try one route each week and swap in other streets as you get comfortable.",
+  "considered": "I had no routing tool, so I could not check timings. I kept the detours short, within the 10-minute budget. Riverside or longer park loops risked the budget and the 07:19 start. Pedometer and step-goal findings were dropped because they are about physical-activity confidence only. Cafes and local shops were skipped because their hours are only assumed and the morning is too early.",
+  "stats": {
+    "steps": 6,
+    "tool_calls": 14,
+    "input_tokens": 103402,
+    "output_tokens": 5505,
+    "cost_usd": 0.1158,
+    "seconds": 46.5
+  },
+  "error": null
+}

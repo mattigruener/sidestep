@@ -1,0 +1,155 @@
+{
+  "pid": 400,
+  "name": "Olivia Jones",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "transit",
+  "home": {
+    "lat": 42.370191,
+    "lon": -71.071681,
+    "hood": "East Cambridge"
+  },
+  "work": {
+    "lat": 42.382298,
+    "lon": -71.120026,
+    "hood": "Neighborhood Nine"
+  },
+  "outcome": {
+    "id": "O02",
+    "area": "Physical",
+    "outcome": "Has enough energy for everyday life",
+    "subgoal": "I want to get home with something left in the tank.",
+    "scenario": "The user sits at a desk all day and changes from the Red Line to a crowded 77 bus twice a day. By the time they get home at seven they're too drained to cook or go out, and they suspect the stop-start commute and no daylight are part of it.",
+    "fit": "Long day (08:00 to 18:45 at work) with a two-ride transit commute each way",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:44 (trip 0)",
+    "work end 18:45 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "08:07",
+      "depart_planned": "08:00",
+      "arrive": "08:44",
+      "minutes": 36.5,
+      "mode": "transit",
+      "how": "walk > subway Red Line > walk > bus 77 > walk",
+      "from_pt": [
+        42.370191,
+        -71.071681
+      ],
+      "to_pt": [
+        42.382298,
+        -71.120026
+      ],
+      "km": 4.2,
+      "limits": {
+        "arrive_by": "08:44",
+        "next_depart": "18:45"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 22.4,
+          "metres": 1794
+        },
+        {
+          "mode": "subway",
+          "route": "Red Line",
+          "minutes": 6.0,
+          "metres": 3254,
+          "wait_min": 0.6,
+          "board": "Kendall/MIT",
+          "alight": "Harvard"
+        },
+        {
+          "mode": "walk",
+          "minutes": 1.7,
+          "metres": 136
+        },
+        {
+          "mode": "bus",
+          "route": "77",
+          "minutes": 2.0,
+          "metres": 907,
+          "wait_min": 2.3,
+          "board": "Harvard",
+          "alight": "Massachusetts Ave @ Wendell St"
+        },
+        {
+          "mode": "walk",
+          "minutes": 1.5,
+          "metres": 118
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:48",
+      "depart_planned": "18:45",
+      "arrive": "19:28",
+      "minutes": 40.4,
+      "mode": "transit",
+      "how": "walk > bus 77 > walk > subway Red Line > walk",
+      "from_pt": [
+        42.382298,
+        -71.120026
+      ],
+      "to_pt": [
+        42.370191,
+        -71.071681
+      ],
+      "km": 4.2,
+      "limits": {
+        "depart_not_before": "18:45"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 1.2,
+          "metres": 99
+        },
+        {
+          "mode": "bus",
+          "route": "77",
+          "minutes": 6.0,
+          "metres": 939,
+          "wait_min": 0.8,
+          "board": "Massachusetts Ave @ Shepard St",
+          "alight": "Harvard"
+        },
+        {
+          "mode": "walk",
+          "minutes": 1.9,
+          "metres": 149
+        },
+        {
+          "mode": "subway",
+          "route": "Red Line",
+          "minutes": 5.0,
+          "metres": 3254,
+          "wait_min": 3.1,
+          "board": "Harvard",
+          "alight": "Kendall/MIT"
+        },
+        {
+          "mode": "walk",
+          "minutes": 22.4,
+          "metres": 1792
+        }
+      ]
+    }
+  ]
+}

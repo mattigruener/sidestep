@@ -1,0 +1,126 @@
+{
+  "pid": 15513,
+  "name": "Rahul Thomas",
+  "age_band": "30_to_54",
+  "kids": "6to17",
+  "vehicles": "1",
+  "usual_mode": "transit",
+  "home": {
+    "lat": 42.35924,
+    "lon": -71.114033,
+    "hood": "Cambridgeport"
+  },
+  "work": {
+    "lat": 42.36202,
+    "lon": -71.0821,
+    "hood": "Area 2/MIT"
+  },
+  "outcome": {
+    "id": "O17",
+    "area": "Psychological",
+    "outcome": "Worries less about everyday things",
+    "subgoal": "I want my head to quiet down on the way to work.",
+    "scenario": "The user spends the Red Line ride rehearsing everything that might go wrong that day: a meeting, a bill, a child's cough. They know most of it never happens, but the worry starts before they leave home and they don't know how to switch it off.",
+    "fit": "Red Line ride, school-age kids to worry about",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:44 (trip 0)",
+    "work end 15:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "08:23",
+      "depart_planned": "08:20",
+      "arrive": "08:44",
+      "minutes": 21.3,
+      "mode": "transit",
+      "how": "walk > subway Red Line > walk",
+      "from_pt": [
+        42.35924,
+        -71.114033
+      ],
+      "to_pt": [
+        42.36202,
+        -71.0821
+      ],
+      "km": 2.64,
+      "limits": {
+        "arrive_by": "08:44",
+        "next_depart": "15:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 14.8,
+          "metres": 1186
+        },
+        {
+          "mode": "subway",
+          "route": "Red Line",
+          "minutes": 2.0,
+          "metres": 1585,
+          "wait_min": 0.2,
+          "board": "Central",
+          "alight": "Kendall/MIT"
+        },
+        {
+          "mode": "walk",
+          "minutes": 4.3,
+          "metres": 345
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "15:00",
+      "arrive": "15:22",
+      "minutes": 22.3,
+      "mode": "transit",
+      "how": "walk > subway Red Line > walk",
+      "from_pt": [
+        42.36202,
+        -71.0821
+      ],
+      "to_pt": [
+        42.35924,
+        -71.114033
+      ],
+      "km": 2.64,
+      "limits": {
+        "depart_not_before": "15:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 4.3,
+          "metres": 346
+        },
+        {
+          "mode": "subway",
+          "route": "Red Line",
+          "minutes": 2.0,
+          "metres": 1585,
+          "wait_min": 0.7,
+          "board": "Kendall/MIT",
+          "alight": "Central"
+        },
+        {
+          "mode": "walk",
+          "minutes": 15.3,
+          "metres": 1223
+        }
+      ]
+    }
+  ]
+}

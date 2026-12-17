@@ -1,0 +1,2065 @@
+# place_data catalog: what a walk feels like in Cambridge, MA
+#
+# One entry per dataset. This file is the single source of truth: the fetch
+# script reads it, and the routing agent can read it to learn what data exists
+# and what each dataset is good for.
+#
+# Fields
+#   id          stable snake_case key; downloads land in data/raw/place_data/<id>.<ext>
+#   name        human name
+#   signals     which route qualities it informs (see `signals:` below)
+#   tier        city | state | federal | research | nonprofit | crowdsourced | team
+#   publisher   who maintains it
+#   page        human-readable landing page / metadata
+#   fetch       how to get it (method: github | socrata | url | overpass | manual | local)
+#               `local` = a small file committed in place_data/ (path is relative to place_data/)
+#   format      what you get
+#   license     as stated by the publisher
+#   updated     how often the publisher refreshes it
+#   size_mb     rough download size (large ones can be skipped with --skip-large)
+#   notes       how to use it, joins, caveats
+#
+# Last verified against live endpoints: 2026-12-04
+
+sources:
+  github: https://raw.githubusercontent.com/cambridgegis/cambridgegis_data/main/   # City of Cambridge GIS (official repo)
+  socrata: https://data.cambridgema.gov/                                            # City of Cambridge Open Data Portal
+  city_shp: https://gis.cambridgema.gov/download/shp/                               # City GIS shapefile downloads
+
+signals:
+  art: public art, murals, poetry, small charming details
+  history: historic places, markers, memorials
+  nature: green space, gardens, vegetation
+  trees: individual trees and canopy cover
+  water: river, ponds, wetlands, waterfront access
+  quiet: (inverse) traffic, noise sources, construction
+  sunlight: shade and sun exposure (buildings + canopy)
+  time_of_day: lighting, opening hours, transit service by hour
+  liveliness: foot traffic, active storefronts, events, places to linger
+  air_smell: pollution sources, diesel, trash/rodents, bakeries
+  local_business: independent / family-owned vs chain
+  accessibility: ramps, stairs, sidewalk condition, benches
+  safety: crashes, lighting, bike infrastructure
+  routing_base: the walkable network itself
+
+datasets:
+
+  # ──────────────────────────── ROUTING BASE ────────────────────────────
+  - id: sidewalk_centerlines
+    name: Sidewalk Centerlines
+    signals: [routing_base, accessibility]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Trans/TRANS_SidewalkCenterlines
+    fetch: {method: github, path: Trans/Sidewalk_Centerlines/TRANS_SidewalkCenterlines.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 10
+    notes: >
+      Pedestrian network lines. The best base graph for walking routes; street
+      centerlines are a fallback. Score each segment, then route on the scores.
+
+  - id: street_centerlines
+    name: Street Centerlines
+    signals: [routing_base]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Trans/TRANS_Centerlines
+    fetch: {method: github, path: Trans/Street_Centerlines/TRANS_Centerlines.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 2
+
+  - id: public_footpaths
+    name: Public Footpaths
+    signals: [routing_base, nature]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Basemap/BASEMAP_PublicFootpaths
+    fetch: {method: github, path: Basemap/Public_Footpaths/BASEMAP_PublicFootpaths.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 4
+    notes: Paths through parks and plazas that sidewalk/street layers miss.
+
+  - id: intersections_master
+    name: Master Intersections List
+    signals: [routing_base]
+    tier: city
+    publisher: City of Cambridge
+    page: https://data.cambridgema.gov/d/7g3f-rtpe
+    fetch: {method: socrata, id: 7g3f-rtpe}
+    format: csv
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 1
+    notes: Join key for Miovision counts, which identify intersections by name only.
+
+  - id: city_boundary
+    name: City Boundary
+    signals: [routing_base]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Boundary/BOUNDARY_CityBoundary
+    fetch: {method: github, path: Boundary/City_Boundary/BOUNDARY_CityBoundary.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: rarely
+    size_mb: 0.1
+
+  - id: address_points
+    name: Address Points (city master address list)
+    signals: [routing_base]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Address/ADDRESS_AddressPoints
+    fetch: {method: github, path: Address/Address_Points/ADDRESS_AddressPoints.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 8
+    notes: >
+      Every official street address in Cambridge with lat/long. Used by
+      scripts/geocode.py to place curated and community-added places on the map
+      without sending addresses to an outside geocoding service.
+
+  - id: neighborhoods
+    name: CDD Neighborhoods
+    signals: [routing_base]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Boundary/BOUNDARY_CDDNeighborhoods
+    fetch: {method: github, path: Boundary/CDD_Neighborhoods/BOUNDARY_CDDNeighborhoods.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: rarely
+    size_mb: 0.3
+
+  # ──────────────────────────── ART ────────────────────────────
+  - id: public_art_points
+    name: Public Art (map layer)
+    signals: [art]
+    tier: city
+    publisher: City of Cambridge GIS / Cambridge Arts
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Landmark/LANDMARK_PublicArt
+    fetch: {method: github, path: Landmark/Public_Art/LANDMARK_PublicArt.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.7
+    notes: >
+      300+ works, typed as sculpture, mural, mosaic, stained glass, landscape
+      design, or electronic. Includes indoor works; filter to outdoor/visible
+      from the street. Join to public_art_master for titles, descriptions, links.
+
+  - id: public_art_master
+    name: Public Art Master Sheet
+    signals: [art]
+    tier: city
+    publisher: Cambridge Arts
+    page: https://data.cambridgema.gov/d/4f7v-hjxa
+    fetch: {method: socrata, id: 4f7v-hjxa}
+    format: csv
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 1
+    notes: >
+      Artist, title, year, short_description, condition_indicator, featured flag,
+      tour card / video URLs. No coordinates — join to public_art_points via
+      objectid/accession number. `featured` and `short_description` are useful
+      for the agent's "why this stop is worth it" copy.
+
+  - id: public_art_conservation
+    name: Public Art Conservation and Maintenance
+    signals: [art]
+    tier: city
+    publisher: Cambridge Arts
+    page: https://data.cambridgema.gov/d/taa9-avfg
+    fetch: {method: socrata, id: taa9-avfg}
+    format: csv
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 1
+    notes: Numeric condition scores per piece — a "is it worth stopping for right now" quality signal.
+
+  - id: sidewalk_poetry
+    name: Public Art — Sidewalk Poetry
+    signals: [art]
+    tier: city
+    publisher: Cambridge Arts
+    page: https://data.cambridgema.gov/d/a68d-rnzz
+    fetch: {method: socrata, id: a68d-rnzz}
+    format: csv
+    license: PDDL 1.0
+    updated: yearly (new poems each year)
+    size_mb: 0.5
+    notes: >
+      Full poem text, author (incl. age), lat/long, condition. Exactly the kind of
+      small, quietly delightful detail Sidestep wants. The agent can quote them.
+
+  - id: memorial_poles
+    name: Memorial Poles
+    signals: [art, history]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Landmark/LANDMARK_MemorialPoles
+    fetch: {method: github, path: Landmark/Memorial_Poles/LANDMARK_MemorialPoles.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.2
+    notes: Street-corner dedication signs honoring residents — small human stories along the way.
+
+  - id: art_organizations
+    name: Art Organizations in Cambridge
+    signals: [art, liveliness]
+    tier: city
+    publisher: Cambridge Arts
+    page: https://data.cambridgema.gov/d/b2gz-4dd7
+    fetch: {method: socrata, id: b2gz-4dd7}
+    format: csv
+    license: PDDL 1.0
+    updated: last 2024
+    size_mb: 0.1
+    notes: Galleries, studios, venues. Last updated mid-2024 — check for closures.
+
+  - id: billboards
+    name: Billboards
+    signals: [art]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Infra/INFRA_Billboards
+    fetch: {method: github, path: Infra/Billboards/INFRA_Billboards.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.1
+    notes: Negative visual signal (commercial clutter) — useful for penalizing segments.
+
+  # ──────────────────────────── HISTORY ────────────────────────────
+  - id: historical_markers
+    name: Historical Markers
+    signals: [history, art]
+    tier: city
+    publisher: Cambridge Historical Commission via City GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Historical/HISTORICAL_HistoricalMarkers
+    fetch: {method: github, path: Historical/Historical_Markers/HISTORICAL_HistoricalMarkers.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.1
+
+  - id: historic_districts
+    name: Historic Districts
+    signals: [history]
+    tier: city
+    publisher: Cambridge Historical Commission via City GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Historical/HISTORICAL_HistoricDistricts
+    fetch: {method: github, path: Historical/Historic_Districts/HISTORICAL_HistoricDistricts.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: rarely
+    size_mb: 0.1
+
+  - id: neighborhood_conservation_districts
+    name: Neighborhood Conservation Districts
+    signals: [history]
+    tier: city
+    publisher: Cambridge Historical Commission via City GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Historical/HISTORICAL_NhoodConservationDist
+    fetch: {method: github, path: Historical/Neighborhood_Conservation_Districts/HISTORICAL_NhoodConservationDist.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: rarely
+    size_mb: 0.1
+
+  - id: national_register_places
+    name: National Register of Historic Places
+    signals: [history]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Historical/HISTORICAL_NationalRegisterHistoricPlaces
+    fetch: {method: github, path: Historical/National_Register_of_Historic_Places/HISTORICAL_NationalRegisterHistoricPlaces.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: rarely
+    size_mb: 0.4
+
+  - id: landmarks_easements
+    name: Historical Landmarks and Easements
+    signals: [history]
+    tier: city
+    publisher: Cambridge Historical Commission via City GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Historical/HISTORICAL_LandmarksEasements
+    fetch: {method: github, path: Historical/Landmarks_and_Easements/HISTORICAL_LandmarksEasements.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.1
+
+  - id: mhc_historic_inventory
+    name: Massachusetts Historical Commission Inventory (MACRIS points), Cambridge
+    signals: [history, art]
+    tier: state
+    publisher: Massachusetts Historical Commission via MassGIS
+    page: https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/MHC_Inventory_GDB/FeatureServer/0
+    fetch:
+      method: url
+      url: "https://services1.arcgis.com/hGdibHYSPO59RG1h/arcgis/rest/services/MHC_Inventory_GDB/FeatureServer/0/query?where=TOWN_NAME%3D%27Cambridge%27&outFields=*&outSR=4326&f=geojson"
+    format: geojson
+    license: Public; MassGIS data policy, no restrictions on use. Credit Massachusetts Historical Commission.
+    updated: periodic (layer last edited 2026-06)
+    size_mb: 0.8
+    added_by: om (Dec 2026)
+    verified: >
+      2026-12-09: HTTP 200; 1,386 Cambridge points (1,197 buildings, 45 of them demolished;
+      97 structures; 90 objects; 2 burial grounds). Layer cap is 2,000 records per request,
+      so one request is enough for Cambridge.
+    notes: >
+      Every building, structure and object the state has surveyed in Cambridge, as points.
+      Use: historic sites and notable facades along a route, e.g. "Fuller, Margaret House,
+      71 Cherry St, 1806, Federal". Fields: MHCN (MACRIS id; look up at mhc-macris.net),
+      HISTORIC_N, ADDRESS, CONSTRUCTI (construction year, as text, sometimes blank),
+      ARCHITECTU (style, ";"-separated), DESIGNATIO / LEGEND (NRHP, local historic district,
+      preservation restriction...), TYPE, DEMOLISHED ("y" = gone, drop these),
+      SIGNIFICAN. Caveats: only surveyed properties, so it favours famous and
+      designated buildings and says nothing about the many old buildings never surveyed
+      (use cambridge_property_database for those). Overlaps national_register_places and
+      landmarks_easements; join on address. Historic areas are layer 1 of the same
+      service (59 polygons in Cambridge).
+
+  - id: cambridge_property_database
+    name: Cambridge Property Database FY2026 (building age, style and wall type)
+    signals: [history]
+    tier: city
+    publisher: Cambridge Assessing Department
+    page: https://data.cambridgema.gov/d/waa7-ibdu
+    fetch:
+      method: socrata
+      id: waa7-ibdu
+      soql:
+        $select: "pid, gisid, bldgnum, address, latitude, longitude, propertyclass, exterior_style, exterior_numstories, exterior_walltype, exterior_rooftype, exterior_roofmaterial, condition_yearbuilt"
+        $order: "pid"
+    format: csv
+    license: Open data (Cambridge Open Data Portal terms, no key needed)
+    updated: yearly (one dataset per fiscal year; waa7-ibdu is FY2026)
+    size_mb: 3
+    added_by: om (Dec 2026)
+    verified: >
+      2026-12-09: HTTP 200; 30,156 rows, all with condition_yearbuilt, 30,031 with
+      coordinates. About 7,300 distinct gisid parcels built before 1900, 5,500 in 1900-1939.
+    notes: >
+      Every assessed property with coordinates and building details. Use: a citywide
+      "old facade" signal beyond designated landmarks, i.e. share of pre-1900 or pre-1940
+      buildings along a segment, with wall type (clapboard, wood shingle, brick) as a
+      texture hint and vinyl or aluminium siding as a mild negative. Caveats: one row per
+      unit, so condos repeat the same building; keep one row per gisid + bldgnum.
+      Year built is the assessor's estimate and is 0 or missing for some non-residential
+      rows. Style and wall-type labels are inconsistent in case and spelling
+      (BRICK / Brick); normalise before use. Old is not the same as charming; combine with
+      mhc_historic_inventory. The query deliberately leaves out owner names, mailing
+      addresses, sale prices and values: we don't need them, so don't add them back.
+
+  # ──────────────────────────── TREES & NATURE ────────────────────────────
+  - id: street_trees
+    name: Street Trees
+    signals: [trees, nature, sunlight]
+    tier: city
+    publisher: Cambridge DPW Urban Forestry via City GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Environmental/ENVIRONMENTAL_StreetTrees
+    fetch: {method: github, path: Environmental/Trees/ENVIRONMENTAL_StreetTrees.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: continuous (DPW Cartegraph sync)
+    size_mb: 38
+    notes: >
+      Every city/DCR street tree and planting site: species, common name, trunk
+      diameter, plant date, memorial-tree flag. Filter out empty planting sites
+      and removed trees. Species + diameter supports "big old trees" and
+      "flowering trees" ideas. Also on the portal as 82zb-7qc9.
+
+  - id: tree_canopy_2024
+    name: Tree Canopy 2024
+    signals: [trees, nature, sunlight]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Environmental
+    fetch: {method: url, url: "https://gis.cambridgema.gov/download/shp/ENVIRONMENTAL_TreeCanopy2024.shp.zip"}
+    format: shapefile (zip)
+    license: PDDL 1.0
+    updated: every few years (2009, 2014, 2018, 2024)
+    size_mb: 34
+    notes: >
+      Canopy polygons from aerial imagery — includes private trees, unlike
+      street_trees. Best single layer for "% of segment under canopy" (shade + green).
+
+  - id: tree_canopy_2018
+    name: Tree Canopy 2018
+    signals: [trees]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Environmental/ENVIRONMENTAL_TreeCanopy2018
+    fetch: {method: url, url: "https://gis.cambridgema.gov/download/shp/ENVIRONMENTAL_TreeCanopy2018.shp.zip"}
+    format: shapefile (zip)
+    license: PDDL 1.0
+    updated: static
+    size_mb: 10
+    optional: true
+    notes: Only needed for change analysis; 2024 supersedes it.
+
+  - id: open_space
+    name: Open Space
+    signals: [nature, liveliness]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Recreation/RECREATION_OpenSpace
+    fetch: {method: github, path: Recreation/Open_Space/RECREATION_OpenSpace.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 1.3
+    notes: Parks, plazas, cemeteries, reservations. Check the type field — not every open space is green.
+
+  - id: community_gardens
+    name: Community Gardens
+    signals: [nature]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Recreation/RECREATION_CommunityGardens
+    fetch: {method: github, path: Recreation/Community_Gardens/RECREATION_CommunityGardens.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.01
+
+  - id: vegetation
+    name: Vegetation (basemap)
+    signals: [nature]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Basemap/BASEMAP_Vegetation
+    fetch: {method: github, path: Basemap/Vegetation/BASEMAP_Vegetation.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.8
+
+  - id: cemeteries
+    name: Cemeteries
+    signals: [nature, quiet, history]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Basemap/BASEMAP_Cemeteries
+    fetch: {method: github, path: Basemap/Cemeteries/BASEMAP_Cemeteries.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: rarely
+    size_mb: 0.1
+    notes: Mount Auburn and Cambridge Cemetery are among the quietest, greenest places in the city. Check gate hours.
+
+  # ──────────────────────────── WATER ────────────────────────────
+  - id: water_bodies
+    name: Water Bodies
+    signals: [water, nature]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Hydro/HYDRO_WaterBodies
+    fetch: {method: github, path: Hydro/Water_Bodies/HYDRO_WaterBodies.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: rarely
+    size_mb: 0.9
+    notes: Charles River, Fresh Pond, Alewife Brook, etc. Use distance-to-water per segment.
+
+  - id: wetlands
+    name: Wetlands
+    signals: [water, nature]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Hydro/HYDRO_Wetlands
+    fetch: {method: github, path: Hydro/Wetlands/HYDRO_Wetlands.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: rarely
+    size_mb: 0.3
+
+  - id: docks
+    name: Docks
+    signals: [water]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Basemap/BASEMAP_Docks
+    fetch: {method: github, path: Basemap/Docks/BASEMAP_Docks.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: rarely
+    size_mb: 0.05
+    notes: Points where you can actually get to the water's edge.
+
+  - id: waterplay
+    name: Waterplay (spray parks)
+    signals: [water, liveliness]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Recreation/RECREATION_Waterplay
+    fetch: {method: github, path: Recreation/Waterplay/RECREATION_Waterplay.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.01
+
+  # ──────────────────────────── QUIET / NOISE ────────────────────────────
+  - id: bts_noise_map
+    name: National Transportation Noise Map (road + aviation + rail)
+    signals: [quiet]
+    tier: federal
+    publisher: U.S. DOT Bureau of Transportation Statistics
+    page: https://www.bts.gov/geospatial/national-transportation-noise-map
+    fetch:
+      method: manual
+      instructions: >
+        Download the latest CONUS "road and aviation" (or combined) raster from the
+        BTS page, then clip to the Cambridge boundary (city_boundary) with GDAL:
+        gdalwarp -cutline data/raw/place_data/city_boundary.geojson -crop_to_cutline <in.tif> data/raw/place_data/bts_noise_cambridge.tif
+        The national raster is several GB — clip once and share the clipped file.
+    format: GeoTIFF raster (24-hr LAeq dB)
+    license: Public domain (U.S. Government)
+    updated: every ~2 years (2016, 2018, 2020; 2022 listed on data.gov)
+    size_mb: 3000+ (national); <5 clipped
+    notes: >
+      Modeled, not measured; BTS says to use it for trends, not impact
+      assessment. Coarse at block level but the only official noise surface.
+
+  - id: miovision_hourly_volumes
+    name: Miovision Traffic Volumes — hourly profile, last 90 days (aggregated)
+    signals: [quiet, air_smell, time_of_day, liveliness]
+    tier: city
+    publisher: Cambridge Traffic, Parking & Transportation
+    page: https://data.cambridgema.gov/d/jwtp-n65u
+    fetch:
+      method: socrata
+      id: jwtp-n65u
+      soql:
+        $select: "intersection, class, date_extract_dow(timebin) AS dow, date_extract_hh(timebin) AS hour, sum(qty) AS total"
+        $where: "timebin > '{days_ago:90}'"
+        $group: "intersection, class, dow, hour"
+        $order: "intersection, class, dow, hour"
+    format: csv
+    license: PDDL 1.0
+    updated: daily
+    size_mb: 5
+    notes: >
+      The raw table has 55M+ rows (15-min bins since 2020) — never download it whole.
+      This query returns total counts by intersection × vehicle class × day of
+      week × hour over the last 90 days; divide by ~13 for a typical-week average.
+      Classes: Light, MotorizedVehicle, SingleUnitTruck, ArticulatedTruck, Bus,
+      Bicycle, Pedestrian. Trucks + buses → noise and diesel; Pedestrian → liveliness.
+      Intersections are names only: join to intersections_master to get coordinates.
+
+  - id: miovision_daily_pedestrians
+    name: Miovision Daily Pedestrian Counts
+    signals: [liveliness, quiet]
+    tier: city
+    publisher: Cambridge Traffic, Parking & Transportation
+    page: https://data.cambridgema.gov/d/7zcp-kyfg
+    fetch: {method: socrata, id: 7zcp-kyfg}
+    format: csv
+    license: PDDL 1.0
+    updated: daily
+    size_mb: 2
+
+  - id: avg_daily_traffic_historical
+    name: Average Daily Traffic Counts 1972–2017
+    signals: [quiet]
+    tier: city
+    publisher: Cambridge Traffic, Parking & Transportation
+    page: https://data.cambridgema.gov/d/v43b-kqeq
+    fetch: {method: socrata, id: v43b-kqeq}
+    format: csv
+    license: PDDL 1.0
+    updated: static (historical)
+    size_mb: 0.5
+    notes: Much wider street coverage than Miovision, but old. Use the most recent year per street as a baseline.
+
+  - id: speed_studies
+    name: Traffic Speed Studies
+    signals: [quiet, safety]
+    tier: city
+    publisher: Cambridge Traffic, Parking & Transportation
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Traffic/TRAFFIC_SpeedStudies
+    fetch: {method: github, path: Traffic/Speed_Studies/TRAFFIC_SpeedStudies.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: historical
+    size_mb: 0.2
+
+  - id: major_roads
+    name: Major Roads
+    signals: [quiet, air_smell]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Trans/TRANS_MajorRoads
+    fetch: {method: github, path: Trans/Major_Roads/TRANS_MajorRoads.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: rarely
+    size_mb: 0.4
+    notes: Simple, robust proxy — distance from a major road correlates with both noise and air quality.
+
+  - id: rail_lines
+    name: Rail (surface)
+    signals: [quiet, air_smell]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Trans/TRANS_Rail
+    fetch: {method: github, path: Trans/Rail/TRANS_Rail.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: rarely
+    size_mb: 0.2
+    notes: Commuter rail and freight lines (Fitchburg line, Grand Junction). Diesel noise + exhaust.
+
+  - id: noise_variances
+    name: Special Noise Variances 2018–present
+    signals: [quiet, time_of_day]
+    tier: city
+    publisher: Cambridge Inspectional Services / Licensing
+    page: https://data.cambridgema.gov/d/bdwz-zbau
+    fetch: {method: socrata, id: bdwz-zbau}
+    format: csv
+    license: PDDL 1.0
+    updated: daily
+    size_mb: 1
+    notes: Permitted after-hours construction noise with start/end dates and dB limits — a time-bound "avoid here" signal.
+
+  - id: leaf_blower_permits
+    name: Leaf Blower Permits 2018–present
+    signals: [quiet]
+    tier: city
+    publisher: City of Cambridge License Commission
+    page: https://data.cambridgema.gov/d/c5zn-mn8i
+    fetch: {method: socrata, id: c5zn-mn8i}
+    format: csv
+    license: PDDL 1.0
+    updated: daily
+    size_mb: 0.2
+    optional: true
+
+  - id: service_requests_311
+    name: Commonwealth Connect (311) Service Requests — slim
+    signals: [quiet, air_smell, accessibility, art, time_of_day]
+    tier: city
+    publisher: City of Cambridge (SeeClickFix Open311)
+    page: https://data.cambridgema.gov/d/2z9k-mv9g
+    fetch:
+      method: socrata
+      id: 2z9k-mv9g
+      soql:
+        $select: "ticket_id, issue_type, issue_category, ticket_status, ticket_created_date_time, ticket_closed_date_time, address, lat, lng"
+        $order: "ticket_id"
+    format: csv
+    license: not stated on portal (city-published)
+    updated: daily
+    size_mb: 25
+    notes: >
+      ~160k resident reports. Useful issue_types: Construction Complaint, Leaf Blower
+      Complaint (noise); Rodent Sighting, Overflowing Public Trash, Dumping (smell);
+      Sidewalk Defect, Icy or Unshoveled Sidewalk, Botanical Obstruction (accessibility);
+      Streetlight Defect (night safety); Graffiti (ambiguous — vandalism, not murals).
+      Reflects who reports as much as conditions — normalize by area and treat as a weak signal.
+
+  # ──────────────────────────── SUNLIGHT / TIME OF DAY ────────────────────────────
+  - id: buildings
+    name: Buildings (footprints with heights)
+    signals: [sunlight]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Basemap/BASEMAP_Buildings
+    fetch: {method: github, path: Basemap/Buildings/BASEMAP_Buildings.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: photogrammetric updates (latest 2021 imagery)
+    size_mb: 19
+    notes: >
+      Footprints with height fields. With a sun-position library (e.g. pvlib or
+      suncalc) you can cast shadows onto sidewalk segments for a given time of
+      day. Combine with tree_canopy_2024 for total shade.
+
+  - id: buildings_3d
+    name: 3D Buildings (tiled models)
+    signals: [sunlight]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/3D/3ddata
+    fetch:
+      method: manual
+      instructions: >
+        Only needed for detailed shadow modeling. Download tiles (OBJ, glTF, FBX,
+        shapefile multipatch) from the page. The 2D buildings layer with heights is
+        usually enough for a class project.
+    format: 3D models
+    license: PDDL 1.0
+    updated: 2010 base, updates through 2021
+    size_mb: varies
+    optional: true
+
+  - id: street_lights
+    name: Street Lights (city-owned)
+    signals: [time_of_day, safety]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Infra/INFRA_StreetLights
+    fetch: {method: github, path: Infra/Street_Lights/INFRA_StreetLights.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 2.7
+    notes: After-dark comfort. Combine with street_lights_private and park_lights.
+
+  - id: street_lights_private
+    name: Street Lights (not city-owned)
+    signals: [time_of_day, safety]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Infra/INFRA_StreetLightsNotCityOwned
+    fetch: {method: github, path: Infra/Street_Lights_Not_City_Owned/INFRA_StreetLightsNotCityOwned.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.2
+
+  - id: park_lights
+    name: Park Lights
+    signals: [time_of_day, safety]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Infra/INFRA_ParkLights
+    fetch: {method: github, path: Infra/Park_Lights/INFRA_ParkLights.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.3
+    notes: Unlit parks are lovely at noon and uninviting at 9pm — key for time-of-day routing.
+
+  - id: mbta_gtfs
+    name: MBTA GTFS schedule feed
+    signals: [time_of_day, air_smell, quiet]
+    tier: state
+    publisher: Massachusetts Bay Transportation Authority
+    page: https://www.mbta.com/developers/gtfs
+    fetch: {method: url, url: "https://cdn.mbtace.com/archive/20261020.zip"}
+    format: GTFS (zip of CSVs)
+    license: MBTA Developer License Agreement (see page)
+    updated: pinned (Fall 2026, 2026-10-27 version D, archived)
+    size_mb: 22
+    notes: >
+      Pinned to the same archived feed synth/fetch.py uses, so place data and the
+      synthetic trips agree; synth/fetch.py's data/raw/transit/MBTA_GTFS.zip is the
+      same file if you already have it. shapes.txt gives bus route geometry; stop_times.txt gives
+      buses per hour on each street — more buses = more diesel/noise, but also a
+      way home. Also gives transit service hours for time-of-day planning.
+      (MassGIS's bus-route shapefile is from 2017, before the Bus Network
+      Redesign, so GTFS is the source to use for routes.)
+
+  # ──────────────────────────── LIVELINESS ────────────────────────────
+  - id: food_establishments
+    name: Food Establishment Permits
+    signals: [liveliness, local_business, air_smell, time_of_day]
+    tier: city
+    publisher: Cambridge Inspectional Services
+    page: https://data.cambridgema.gov/d/iect-ma2e
+    fetch: {method: socrata, id: iect-ma2e}
+    format: csv
+    license: PDDL 1.0
+    updated: daily
+    size_mb: 5
+    notes: >
+      Every café, restaurant, bakery, grocery: business_name, dba, permit_type,
+      number_of_seats, lat/long. Contains historical permits — keep the latest
+      issue_date per address+name. The best official list of "places to stop".
+      No hours and no ownership; see osm_pois and docs/GAPS.md.
+
+  - id: business_diversity_directory
+    name: Cambridge Business Diversity Directory
+    signals: [local_business]
+    tier: city
+    publisher: Cambridge Community Development Dept.
+    page: https://data.cambridgema.gov/d/2b3j-9kdn
+    fetch: {method: socrata, id: 2b3j-9kdn}
+    format: csv
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.3
+    notes: >
+      Self-listed, locally rooted businesses owned by women, people of color,
+      veterans, LGBTQ+ owners, people with disabilities. Has year_opened, category,
+      description, website, lat/long. Not a complete list of independents, but every
+      entry is a strong "local" signal.
+
+  - id: vacant_storefronts
+    name: Retail Vacant Storefronts — current
+    signals: [liveliness]
+    tier: city
+    publisher: Cambridge Community Development Dept.
+    page: https://data.cambridgema.gov/d/exmr-dxma
+    fetch: {method: socrata, id: exmr-dxma}
+    format: csv
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.1
+    notes: Dead frontage. Also has former_tenant — a hint at churn.
+
+  - id: land_use
+    name: Land Use (FY2027)
+    signals: [liveliness, quiet]
+    tier: city
+    publisher: Cambridge Community Development Dept.
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/CDD/CDD_LandUse
+    fetch: {method: github, path: CDD/Land_Use_FY2027/CDD_LandUseFY2027.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: yearly
+    size_mb: 13
+    notes: Parcel-level use (residential, retail, office, institutional…). Retail frontage = lively; residential side streets = calm.
+
+  - id: commercial_districts
+    name: Commercial Districts
+    signals: [liveliness]
+    tier: city
+    publisher: Cambridge Community Development Dept.
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/CDD/CDD_CommercialDistricts
+    fetch: {method: github, path: CDD/Commercial_Districts/CDD_CommercialDistricts.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: rarely
+    size_mb: 0.1
+
+  - id: park_events_future
+    name: Park Permits — Future Events
+    signals: [liveliness, time_of_day]
+    tier: city
+    publisher: City of Cambridge
+    page: https://data.cambridgema.gov/d/wsde-3xia
+    fetch: {method: socrata, id: wsde-3xia}
+    format: csv
+    license: PDDL 1.0
+    updated: daily
+    size_mb: 0.5
+    notes: Scheduled events in parks. Time-bound liveliness (or crowds, depending on the user's need).
+
+  - id: block_parties
+    name: Block Party Permits
+    signals: [liveliness, time_of_day]
+    tier: city
+    publisher: City of Cambridge
+    page: https://data.cambridgema.gov/d/i2em-9w6g
+    fetch: {method: socrata, id: i2em-9w6g}
+    format: csv
+    license: PDDL 1.0
+    updated: daily
+    size_mb: 0.3
+    optional: true
+
+  - id: farmers_markets
+    name: Farmer's Market Permits
+    signals: [liveliness, local_business, time_of_day]
+    tier: city
+    publisher: City of Cambridge
+    page: https://data.cambridgema.gov/d/kkbh-kxre
+    fetch: {method: socrata, id: kkbh-kxre}
+    format: csv
+    license: PDDL 1.0
+    updated: daily
+    size_mb: 0.1
+
+  - id: libraries
+    name: Cambridge Public Library Locations
+    signals: [liveliness, quiet]
+    tier: city
+    publisher: Cambridge Public Library
+    page: https://data.cambridgema.gov/d/d4vz-292e
+    fetch: {method: socrata, id: d4vz-292e}
+    format: csv
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.01
+    notes: A quiet indoor refuge; hours from the library website or osm_pois.
+
+  - id: bluebikes_summary
+    name: Bluebikes Data (Summarized)
+    signals: [liveliness]
+    tier: city
+    publisher: City of Cambridge
+    page: https://data.cambridgema.gov/d/cc2f-bntg
+    fetch: {method: socrata, id: cc2f-bntg}
+    format: csv
+    license: PDDL 1.0
+    updated: monthly
+    size_mb: 1
+    optional: true
+
+  # ──────────────────────────── AIR & SMELL ────────────────────────────
+  - id: epa_air_quality
+    name: EPA Air Quality Data — Pollutants (regional monitors)
+    signals: [air_smell, time_of_day]
+    tier: federal
+    publisher: U.S. EPA AQS, republished by City of Cambridge
+    page: https://data.cambridgema.gov/d/43k6-pjtt
+    fetch: {method: socrata, id: 43k6-pjtt}
+    format: csv
+    license: Public domain (U.S. Government)
+    updated: periodic
+    size_mb: 20
+    notes: >
+      Daily values from monitors around Cambridge (Kenmore, Roxbury, Von Hillern,
+      Chelsea). Not street-level — use for "is today a bad air day?" rather than
+      to score segments. For segments, use major_roads, rail_lines, and truck/bus
+      counts in miovision_hourly_volumes as exposure proxies.
+
+  - id: smart_rat_boxes
+    name: Smart Rat Boxes
+    signals: [air_smell]
+    tier: city
+    publisher: Cambridge Inspectional Services
+    page: https://data.cambridgema.gov/d/78bs-b5ig
+    fetch: {method: socrata, id: 78bs-b5ig}
+    format: csv
+    license: PDDL 1.0
+    updated: daily
+    size_mb: 1
+    optional: true
+    notes: Locations of rodent-control boxes — a weak proxy for trash/rodent hotspots.
+
+  - id: litter_barrels
+    name: Litter Barrels
+    signals: [air_smell, accessibility]
+    tier: city
+    publisher: Cambridge DPW
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/DPW/DPW_LitterBarrels
+    fetch: {method: github, path: DPW/Litter_Barrels/DPW_LitterBarrels.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.3
+
+  # ──────────────────────────── ACCESSIBILITY / COMFORT / SAFETY ────────────────────────────
+  - id: pedestrian_ramps
+    name: Pedestrian (Curb) Ramps
+    signals: [accessibility]
+    tier: city
+    publisher: Cambridge DPW
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/DPW/DPW_PedestrianRamps
+    fetch: {method: github, path: DPW/Pedestrian_Ramps/DPW_PedestrianRamps.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 2.3
+    notes: Essential if routing wheelchair users — missing ramps break a route.
+
+  - id: stairs
+    name: Stairs (basemap)
+    signals: [accessibility]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Basemap/BASEMAP_Stairs
+    fetch: {method: github, path: Basemap/Stairs/BASEMAP_Stairs.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 6
+
+  - id: park_benches
+    name: Park Benches
+    signals: [accessibility, liveliness]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Infra/INFRA_ParkBenches
+    fetch: {method: github, path: Infra/Park_Benches/INFRA_ParkBenches.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 1
+    notes: Places to rest — matters for older walkers and anyone wanting to linger.
+
+  - id: bus_shelters
+    name: Bus Shelters
+    signals: [accessibility]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Trans/TRANS_BusShelters
+    fetch: {method: github, path: Trans/Bus_Shelters/TRANS_BusShelters.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.04
+    optional: true
+
+  - id: bike_facilities
+    name: Bike Facilities
+    signals: [safety]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Recreation/RECREATION_BikeFacilities
+    fetch: {method: github, path: Recreation/Bike_Facilities/RECREATION_BikeFacilities.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.5
+
+  - id: crashes
+    name: Police Department Crash Data (updated)
+    signals: [safety]
+    tier: city
+    publisher: Cambridge Police Department
+    page: https://data.cambridgema.gov/d/gb5w-yva3
+    fetch: {method: socrata, id: gb5w-yva3}
+    format: csv
+    license: PDDL 1.0
+    updated: daily
+    size_mb: 8
+    notes: Filter to pedestrian/bicycle-involved crashes for walking/cycling risk.
+
+  - id: traffic_signals
+    name: Traffic Signals
+    signals: [safety, routing_base]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Traffic/TRAFFIC_Signals
+    fetch: {method: github, path: Traffic/Traffic_Signals/TRAFFIC_Signals.geojson}
+    format: geojson
+    license: PDDL 1.0
+    updated: periodic
+    size_mb: 0.2
+
+  # ──────────────────────────── LOCAL BUSINESS (non-city) ────────────────────────────
+  - id: osm_pois
+    name: OpenStreetMap places — shops, cafés, amenities, artwork (with hours & brand tags)
+    signals: [local_business, time_of_day, art, accessibility, water, liveliness]
+    tier: crowdsourced
+    publisher: OpenStreetMap contributors (via Overpass API)
+    page: https://wiki.openstreetmap.org/wiki/Overpass_API
+    fetch:
+      method: overpass
+      query: |
+        [out:json][timeout:120];
+        area["wikidata"="Q49111"]->.cambridge;
+        (
+          nwr["shop"](area.cambridge);
+          nwr["amenity"~"^(cafe|restaurant|bar|pub|ice_cream|fast_food|library|drinking_water|toilets|bench|fountain|marketplace|theatre|arts_centre|cinema)$"](area.cambridge);
+          nwr["tourism"~"^(artwork|viewpoint|museum|gallery)$"](area.cambridge);
+          nwr["leisure"~"^(park|garden)$"](area.cambridge);
+        );
+        out tags center;
+    format: json
+    license: ODbL 1.0 — attribution required; derived databases must stay ODbL
+    updated: continuous
+    size_mb: 5
+    notes: >
+      Fills the official gaps: opening_hours (time-of-day), brand / brand:wikidata
+      (chain detection — an entry with a brand tag is almost certainly a chain),
+      tourism=artwork with artwork_type=mural (crowdsourced mural locations),
+      drinking water, public toilets. Coverage of hours is incomplete; verify a
+      sample by hand. Q49111 = Cambridge, Massachusetts on Wikidata.
+
+  - id: name_suggestion_index
+    name: Name Suggestion Index (canonical chain/brand list)
+    signals: [local_business]
+    tier: crowdsourced
+    publisher: osmlab / OpenStreetMap community
+    page: https://github.com/osmlab/name-suggestion-index
+    fetch: {method: url, url: "https://cdn.jsdelivr.net/npm/name-suggestion-index@9.0.20261121/dist/json/nsi.min.json"}
+    format: json
+    license: BSD-3-Clause
+    updated: frequent
+    size_mb: 12
+    notes: >
+      Pinned to release 9.0.20261121 for reproducibility; bump the version in the
+      URL to refresh. Thousands of known chain brands with name variants. Match business names
+      from food_establishments against it to flag chains even when OSM lacks a
+      brand tag. Anything not matched is a candidate independent (not proof).
+
+  - id: cambridge_local_first_guide
+    name: Cambridge Local First — Small Business Shopping Guide (Summer 2026)
+    signals: [local_business, liveliness, art]
+    tier: nonprofit
+    publisher: Cambridge Local First (independent business alliance)
+    page: https://cambridgelocalfirst.org/shop-local/member-directory
+    fetch: {method: manual}
+    format: csv
+    license: >
+      Printed guide given to the team by Cambridge Local First. Not included in this
+      repository; the locations file below leaves out its descriptions.
+    updated: static (Issue 02, Summer 2026)
+    size_mb: 0.1
+    notes: >
+      174 member listings extracted from the printed guide: name, category, neighborhood (from the guide's
+      color code), address, website, Black Business Network membership, and the
+      guide's own description. Every listing is a self-identified independent, locally
+      owned business — the strongest "not a chain" signal we have. Only members who
+      chose to appear in this guide are listed (CLF has 450+ members), so absence
+      means nothing. See curated/README.md for columns.
+
+  - id: cambridge_local_first_locations
+    name: Cambridge Local First guide — one row per physical location, with lat/lon
+    signals: [local_business, liveliness]
+    tier: nonprofit
+    publisher: Derived from cambridge_local_first_guide + address_points
+    page: https://cambridgelocalfirst.org/shop-local/member-directory
+    fetch: {method: local, path: curated/cambridge_local_first_locations.csv}
+    format: csv
+    license: as cambridge_local_first_guide
+    updated: static
+    size_mb: 0.1
+    notes: >
+      Same listings, split so multi-location businesses (e.g. Flour's three cafés)
+      get a row each, geocoded against the city's address points by
+      scripts/geocode.py. geocode_match says how: exact (120), nearest_number (4),
+      not_found (8; mostly outside Cambridge), no_address (45; online or
+      service businesses). Use this file for maps and routing.
+
+  - id: cambridge_local_first_full_list
+    name: Cambridge Local First — full member list
+    signals: [local_business]
+    tier: nonprofit
+    publisher: Cambridge Local First
+    page: https://cambridgelocalfirst.org/shop-local/member-directory
+    fetch:
+      method: manual
+      instructions: >
+        Optional follow-up. The guide covers members who opted in; the online directory
+        only renders in a browser. If more coverage is needed, email Cambridge Local
+        First and ask for a member list (name, address, category) for the class project.
+        Don't scrape the site.
+    format: csv (once obtained)
+    license: ask the publisher
+    updated: n/a
+    size_mb: 0.1
+    optional: true
+
+  - id: sensor_community_air
+    name: Sensor.Community / PurpleAir low-cost PM2.5 sensors
+    signals: [air_smell, time_of_day]
+    tier: crowdsourced
+    publisher: Volunteer sensor networks
+    page: https://sensor.community/en/
+    fetch:
+      method: manual
+      instructions: >
+        Optional. Pull current/archived PM2.5 for sensors inside the Cambridge
+        boundary from https://archive.sensor.community/ (open) or the PurpleAir API
+        (needs a free key). Coverage is sparse (~a dozen stations) and uncalibrated.
+    format: csv
+    license: Sensor.Community data is ODbL; PurpleAir has its own terms
+    updated: real-time
+    size_mb: varies
+    optional: true
+
+  # ─────────────── ADDITIONS FROM THE REVIEW SWEEP (Dec 2026) ───────────────
+  # Found by two search agents for the research-sweep review page (docs/sweep/ on main),
+  # which ties datasets to the 41 personal outcomes. Not part of Om's original catalog.
+  # All are optional: fetch.py skips them unless you pass --include-optional or --only <id>.
+  # `verified` says what responded when checked; large files were not downloaded.
+  # Tier `research` = university or museum research data.
+
+  - id: inaturalist_observations
+    name: iNaturalist observations (birds, plants, sounds, flowering)
+    signals: [nature, trees]
+    tier: crowdsourced
+    publisher: iNaturalist / California Academy of Sciences & National Geographic
+    page: https://api.inaturalist.org/v1/docs/
+    fetch:
+      method: manual
+      instructions: >
+        Open REST API, no key for reads:
+        https://api.inaturalist.org/v1/observations?lat=42.3736&lng=-71.1097&radius=3&iconic_taxa=Aves&sounds=true
+        . Bulk CSV export needs a free account (inaturalist.org/observations/export).
+        Page 200 per_page max.
+    format: JSON via API; CSV export; photos and audio (m4a) links
+    license: 'Per observation: CC0, CC-BY, CC-BY-NC or all rights reserved. Check license_code before reuse.'
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Queried the API: 16,744 Aves obs and 668 with sounds within 3 km of
+      42.3736,-71.1097; 4,842 flowering-annotated obs (term_id=12, value 13). Returned
+      an m4a sound URL with license cc-by-nc.
+    notes: >
+      Geotagged wildlife and plant sightings with photos or sound recordings, and
+      optional annotations such as flowering or fruiting. Use: Count bird and wildlife
+      sightings (and recorded bird sounds) within about 100 m of each segment, by
+      season, as a proxy for birdsong and nature richness. Flowering annotations give a
+      bloom-season layer. Coverage: Cambridge and nearby, point observations, about 2008
+      to now. Within 3 km of Harvard Square: 16,744 bird observations, 668 with sound,
+      4,842 plant observations annotated as flowering. Caveats: Observer bias: more
+      records near parks, campuses and where people live. Locations can be obscured for
+      sensitive species. Counts reflect effort, not bird density. Sound files are not a
+      measure of ambient loudness. Review outcomes: O28, O34, O35, O36.
+
+  - id: gbif_ebird_occurrences
+    name: eBird Observation Dataset via GBIF (Cambridge bird records)
+    signals: [nature]
+    tier: research
+    publisher: Cornell Lab of Ornithology, served by GBIF
+    page: https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e
+    fetch:
+      method: manual
+      instructions: >
+        Search API with no key:
+        https://api.gbif.org/v1/occurrence/search?datasetKey=4fa7b334-ce0d-4e88-aaae-2e0c138d049e&decimalLatitude=42.35,42.40&decimalLongitude=-71.16,-71.06
+        . Full downloads (CSV/Darwin Core) need a free GBIF account via the download
+        API.
+    format: JSON via API; zipped CSV or Darwin Core Archive
+    license: CC0 or CC-BY depending on record and download (eBird data in GBIF is CC BY 4.0 by default).
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      GBIF search API responded: count 1,311,235 for the eBird dataset key in the
+      Cambridge box (and 1,342,193 bird records across all datasets); dataset page
+      returns 200.
+    notes: >
+      Bird checklist records from eBird, including species, count, date and time,
+      aggregated and open through GBIF without needing the eBird data request form. Use:
+      Build species richness and morning-chorus activity by season and time of day for
+      each park, hotspot or segment buffer. Use it as a birdsong potential score.
+      Coverage: Cambridge bounding box and wider; checklist records with date and time,
+      point locations (some snapped to hotspots). The same box holds about 1.3 million
+      GBIF bird occurrences (all datasets). Caveats: Locations are checklist or hotspot
+      points, not exact routes. Heavy bias to birding hotspots such as Fresh Pond and
+      Mount Auburn Cemetery. GBIF copy lags eBird by months. Check for overlap with
+      iNaturalist, which GBIF also carries. Review outcomes: O28, O35, O36, O34.
+
+  - id: ebird_api_hotspots
+    name: eBird API 2.0 (hotspots, recent sightings, checklists)
+    signals: [nature]
+    tier: research
+    publisher: Cornell Lab of Ornithology (eBird)
+    page: https://documenter.getpostman.com/view/664302/S1ENwy59
+    fetch:
+      method: manual
+      instructions: >
+        REST API at https://api.ebird.org/v2/ , free API key from ebird.org/api/keygen
+        (account needed). Example: /ref/hotspot/geo?lat=42.37&lng=-71.11&dist=5 . The
+        Basic Dataset (full history) needs a data request form.
+    format: JSON or CSV
+    license: eBird Terms of Use and API Terms. Free for non-commercial use with attribution. Do not redistribute raw data.
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Postman docs page HTTP 200; api.ebird.org hotspot call returned 403 without a key,
+      as expected. Not queried with data because no key is available.
+    notes: >
+      Official eBird interface for hotspot lists and near-real-time species sightings by
+      location. Use: Get the list of eBird hotspots and score segments by distance to a
+      hotspot and its recent species count. Gives a fresher signal than the GBIF copy.
+      Coverage: Global; Cambridge hotspots (for example Fresh Pond, Mount Auburn
+      Cemetery, Charles River) with recent observations in the last 30 days. Caveats:
+      Key needed. Only the last 30 days of recent sightings via the API. Overlaps with
+      gbif_ebird_occurrences, so use one as the main source. Weak: Overlaps
+      gbif_ebird_occurrences; needs a key. Review outcomes: O28, O35, O36.
+
+  - id: ebird_status_trends
+    name: eBird Status and Trends (weekly abundance surfaces)
+    signals: [nature, time_of_day]
+    tier: research
+    publisher: Cornell Lab of Ornithology
+    page: https://science.ebird.org/en/status-and-trends/download-data
+    fetch:
+      method: manual
+      instructions: >
+        Download through the R package ebirdst with a free access key (request form on
+        the page). GeoTIFF rasters, 2.96 km cells, one per species per week.
+    format: GeoTIFF rasters
+    license: eBird Status and Trends Data Products Terms of Use; non-commercial, attribution.
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Download page HTTP 200. Data not downloaded because an access key is needed.
+    notes: >
+      Modelled relative abundance of each bird species by week of the year. Use: Sum
+      modelled songbird abundance in the cell for each week to say when birdsong is
+      strongest, such as the May dawn chorus. Applies to a time-of-year weight, not to a
+      street. Coverage: Contiguous US including Cambridge; 52 weekly layers per species;
+      3 km resolution; latest release year. Caveats: 3 km cells, so all of Cambridge is
+      only a few cells. Seasonal weights, not route-level. Key needed. Review outcomes:
+      O35, O36, O28.
+
+  - id: boston_smartphone_noise
+    name: Smartphone sound-level maps at Harvard Square and other Boston sites (2017, 2020, 2021)
+    signals: [quiet]
+    tier: research
+    publisher: Zenodo / Dryad, Boston University research team
+    page: https://zenodo.org/records/10874734
+    fetch:
+      method: manual
+      instructions: >
+        Direct download of CSV and KML files from Zenodo, no account:
+        https://zenodo.org/api/records/10874734 (Harvard2020.csv, Harvard2021.csv, and
+        others). Also on Dryad:
+        https://datadryad.org/dataset/doi:10.5061/dryad.ncjsxkt35
+    format: CSV, KML
+    license: CC0 (Zenodo record lists cc-zero).
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Zenodo API returned the file list: Harvard2020.csv (20.5 kB), Harvard2021.csv
+      (27.2 kB), layer_Harvard.kml; license cc-zero.
+    notes: >
+      Measured noise levels from many short smartphone recordings around Harvard Square,
+      before and during the 2020 COVID lockdown. Use: Calibrate or validate modelled
+      road noise (bts_noise_map) in Harvard Square streets; use measured dB as a
+      ground-truth score for those blocks. Coverage: Four small Boston-area sites; one
+      is Harvard Square in Cambridge. Fall 2020 and 2021 (Harvard), median dB(A) per
+      spot from short recordings. Files are 20-30 kB each. Caveats: Harvard Square only,
+      and the 2020 data is lockdown-quiet. Not a citywide map. Small sample. Review
+      outcomes: O28, O36, O17, O04.
+
+  - id: caces_air_pollution
+    name: CACES land-use regression air pollution surfaces (NO2, PM2.5, UFP, black carbon)
+    signals: [air_smell]
+    tier: research
+    publisher: Center for Air, Climate and Energy Solutions (CACES), Univ. of Washington / Carnegie Mellon / Univ. of Minnesota
+    page: https://www.caces.us/data
+    fetch:
+      method: manual
+      instructions: >
+        Free download from the page by county, census tract, or block group (CSV);
+        gridded 'Caces' model estimates also available. No key. Registration not
+        required for the downloads on the page.
+    format: CSV by census geography; shapefile and raster on request
+    license: Free for research with citation (Kim et al. 2020); check page for terms.
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Data page HTTP 200; page text confirms downloads by county, tract and block group
+      for NO2, PM2.5, PM10, O3, CO, SO2, plus 2017 UFP/BC. Did not download a file.
+    notes: >
+      Modelled annual-average pollution (NO2, PM2.5, PM10, ozone, CO, SO2) from
+      regulatory monitors, satellites and land-use data, built to resolve
+      neighbourhood-scale differences. Use: Assign each segment the NO2 and PM2.5 value
+      of its census block group, then add a traffic-proximity adjustment. Shows which
+      parts of a route are on higher-pollution corridors. Coverage: Contiguous US
+      including Cambridge; annual averages 1979 to 2015 (NO2 to 2020, PM2.5 1999-2020,
+      CO and others); census block group, plus a 2017 ultrafine particle and black
+      carbon layer. Caveats: Annual averages, no time-of-day. Block-group resolution is
+      coarser than a street. Newest year is 2020 for the main pollutants. Review
+      outcomes: O27, O01, O02, O16.
+
+  - id: landsat_surface_temperature
+    name: Landsat Collection 2 Level-2 land surface temperature (30 m)
+    signals: [sunlight]
+    tier: federal
+    publisher: USGS / NASA, via Microsoft Planetary Computer STAC
+    page: https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
+    fetch:
+      method: manual
+      instructions: >
+        STAC search with no key: POST
+        https://planetarycomputer.microsoft.com/api/stac/v1/search (collection
+        landsat-c2-l2). Reading the GeoTIFF asset (lwir11) needs a free anonymous SAS
+        token from the same API. Also on USGS EarthExplorer (free account).
+    format: Cloud-optimised GeoTIFF (band lwir11 = surface temperature, 30 m)
+    license: Public domain (USGS Landsat data policy).
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      STAC search for Cambridge bbox, Jul-Aug 2024, cloud<10 returned
+      LC09_L2SP_012031_20240812 and ..._20240727 with a lwir11 asset.
+    notes: >
+      Satellite surface temperature maps that show which blocks are hot in summer, such
+      as asphalt and roofs, and which are cool, such as river and tree canopy. Use:
+      Average a clear-day summer surface temperature along a segment (for example the
+      median of several July and August scenes) as a heat-exposure score. Cool segments
+      score better on hot days. Coverage: Global; Cambridge scene path 12 row 31;
+      revisit every 8 days with Landsat 8 and 9; 2013 to now; resampled to 30 m from 100
+      m thermal. Caveats: Surface, not air temperature. Cloud-free daytime scenes only
+      (about 10:30 am). Needs raster processing. Heat of a street canyon is smoothed at
+      30 m. Review outcomes: O27, O28, O02, O31.
+
+  - id: wicked_hot_boston_2019
+    name: Wicked Hot Boston 2019 heat maps (3 pm air temperature, heat index, 3 pm minus 6 am)
+    signals: [sunlight, time_of_day]
+    tier: research
+    publisher: Museum of Science, Boston with CAPA Strategies, NOAA and Northeastern University
+    page: https://www.mos.org/case-study/wicked-hot-boston
+    fetch:
+      method: manual
+      instructions: >
+        ArcGIS layer package linked from the Museum of Science page (download for the
+        interactive map). Raw traverse points are not posted; CAPA Strategies may share
+        on request. No key stated.
+    format: ArcGIS layer package (rasters and traverse points)
+    license: Not stated on the page. Treat as research use with credit to the Museum of Science and CAPA Strategies.
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Museum of Science case-study page HTTP 200. The layer package link was not opened
+      and file size and format are unconfirmed.
+    notes: >
+      Modelled street-level air temperature built from sensors that volunteers drove
+      along routes during a July 2019 heat wave. Cambridge peak was 96.3 F on Broadway.
+      Use: Read the 3 pm temperature and the 3 pm minus 6 am layer along each segment to
+      rank hot and cool blocks, and cross-check the Landsat surface temperatures with
+      measured air temperatures. Coverage: Boston, Cambridge and Brookline; 10 volunteer
+      routes on 3 days in July 2019 at 6 am, 3 pm and 7 pm; modelled map at about 100 m
+      (not confirmed). Caveats: One heat wave in 2019. Layer package access unconfirmed.
+      Resolution unclear. Does not show winter cold. Review outcomes: O27, O28, O02.
+
+  - id: massgis_lidar_terrain
+    name: MassGIS lidar terrain and surface models (USGS 3DEP, 2021 Central/Eastern MA)
+    signals: [sunlight, trees]
+    tier: state
+    publisher: MassGIS (Commonwealth of Massachusetts) / USGS 3DEP
+    page: https://www.mass.gov/info-details/massgis-data-lidar-terrain-data
+    fetch:
+      method: manual
+      instructions: >
+        Free direct download of tiled DEM/DSM rasters and LAZ point clouds from the S3
+        bucket listed on the page (no key); index of latest and best tiles:
+        https://www.mass.gov/doc/latest-and-best-quality-lidar-terrain-data-index/download
+    format: GeoTIFF DEM/DSM, LAZ point cloud, tile index shapefile
+    license: Public; MassGIS data policy, no restrictions on use.
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Lidar page HTTP 200 and its tile-index download link returned 200; page links to
+      the download.massgis.digital.mass.gov S3 bucket. Did not download tiles.
+    notes: >
+      High-resolution elevation and surface models from airborne lidar, including
+      heights of buildings and trees. Use: Compute sky view factor and sunlit hours at
+      each point for shade and daylight, and run viewsheds toward the river and skyline
+      for the vistas score. Also find hills and rises for open views. Coverage: All of
+      Massachusetts including Cambridge; collected in 2021 for the central and eastern
+      region; about 1 m rasters; point clouds about 8 points per square metre or better.
+      Caveats: Big files; needs raster processing. Cambridge is flat, so views come from
+      buildings and trees rather than terrain. Existing buildings_3d may suffice for
+      building shade; lidar adds tree crowns. Review outcomes: O34, O35, O04, O28.
+
+  - id: cambridge_impervious_surface
+    name: Impervious Surface (city GIS)
+    signals: [nature, sunlight]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Environmental/ENVIRONMENTAL_ImperviousSurface
+    fetch: {method: github, path: Environmental/Impervious_Surface/ENVIRONMENTAL_ImperviousSurface.topojson}
+    format: TopoJSON (also shapefile on city GIS download page)
+    license: Open data, City of Cambridge GIS terms (see repo LICENSE.md).
+    size_mb: 17
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Raw GitHub TopoJSON URL HTTP 200 (17,317,805 bytes); data dictionary page HTTP
+      200.
+    notes: >
+      Polygons of surfaces that do not let water through: roads, roofs, parking and
+      paving. Use: Share of impervious surface within 50 m of a segment as a
+      fine-grained heat and 'hard surroundings' proxy that is easy to compute and
+      available at street scale. Coverage: Citywide polygons of paved and roofed
+      surfaces, from high-resolution land-cover mapping. Caveats: Complements the
+      existing tree canopy and vegetation layers, so partly redundant; its value is as
+      one simple heat proxy. Land-cover year not confirmed. Weak: Partly overlaps
+      tree_canopy_2024 and vegetation. Review outcomes: O28, O27, O02.
+
+  - id: cambridge_tree_canopy_change
+    name: Tree Canopy 2009 and 2014, and Canopy Change layers (2009-14, 2014-18, 2018-24)
+    signals: [trees]
+    tier: city
+    publisher: City of Cambridge GIS / Urban Forestry
+    page: https://www.cambridgema.gov/gis/gisdatadictionary/environmental/environmental_treecanopychange_2018_2024
+    fetch:
+      method: manual
+      instructions: >
+        2009 and 2014 canopy and the earlier change layers are in
+        https://github.com/cambridgegis/cambridgegis_data/tree/main/Environmental . The
+        2018-2024 change file is too large for GitHub; download it from the data
+        dictionary page. No key.
+    format: 'TopoJSON/shapefile polygons: No change, Gain, Loss'
+    license: Open data, City of Cambridge GIS terms.
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Data dictionary page HTTP 200; GitHub contents list shows Tree_Canopy_2009, 2014
+      and the three change folders. 2018-2024 file is not on GitHub (README says so).
+    notes: >
+      Change-detection maps of tree canopy gain and loss between survey years. Use: Flag
+      segments where canopy has been lost recently (a worse stretch than the static 2024
+      canopy suggests) or gained (maturing greener streets). Coverage: Citywide, four
+      periods 2009, 2014, 2018, 2024; high-resolution polygons. Caveats: The existing
+      catalog already has tree canopy 2018 and 2024; this adds history and change only.
+      Useful but second priority. Weak: Partly overlaps tree_canopy_2018 and
+      tree_canopy_2024. Review outcomes: O28, O27, O35.
+
+  - id: fresh_pond_usership
+    name: Fresh Pond Reservation Usership (people counters)
+    signals: [liveliness, nature, time_of_day]
+    tier: city
+    publisher: Cambridge Water Department
+    page: https://data.cambridgema.gov/d/6xy8-cstb
+    fetch: {method: socrata, id: 6xy8-cstb}
+    format: csv
+    license: PDDL (Open Data Commons Public Domain Dedication and License).
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Socrata API returned rows (2024-01-01 hourly counts); min/max date query gave
+      2011-01-08 to 2024-12-31, 122,568 rows.
+    notes: >
+      Hourly counts of people using the Fresh Pond Reservation trails, from sensors at
+      the perimeter road and entrances. Use: Gives season and time-of-day demand at
+      Fresh Pond, the largest nature stop in the city. Use it to weight how much a route
+      toward Fresh Pond is used, and when it is quiet. Coverage: Fresh Pond perimeter
+      road and entrances; hourly counts, 2011-01-08 to 2024-12-31 (122,568 rows); some
+      counters split walkers and cyclists. Caveats: One site only. Counters are fixed
+      points, not trails. Last updated Jan 2025. Review outcomes: O23, O36, O28, O30.
+
+  - id: crwa_flagging_api
+    name: CRWA Charles River Flagging Program (daily model, E. coli flag)
+    signals: [water, time_of_day]
+    tier: nonprofit
+    publisher: Charles River Watershed Association (code by Code for Boston)
+    page: https://crwa-flagging.herokuapp.com/
+    fetch:
+      method: manual
+      instructions: >
+        Public JSON API, no key: https://crwa-flagging.herokuapp.com/api/v1/model
+        (hourly predicted E. coli for the lower basin reaches, with a safe flag). Docs
+        at https://crwa-flagging.herokuapp.com/api . Code:
+        https://github.com/codeforboston/flagging
+    format: JSON
+    license: Not stated; open-source code on GitHub (codeforboston/flagging). Ask CRWA before bulk reuse.
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      /api/v1/model returned JSON with is_boating_season=false and hourly predictions
+      dated Oct 2026; the site banner said the database had not updated in 24 hours.
+    notes: >
+      A daily forecast of whether the lower Charles is safe for boating and swimming,
+      based on predicted E. coli, rain and overflow events. Use: On a given day, mark
+      river-edge segments (Memorial Drive, Esplanade-side paths) as blue-flag good or
+      red-flag poor, so a river route score is not just distance to water. Coverage:
+      Lower Charles River basin from Boston to Watertown, boating season roughly April
+      to October; hourly predictions. Boathouse flags at Community Boating, Harvard and
+      MIT. Caveats: Only in boating season. Flag is about contact water quality, not the
+      view. The service may be unmaintained (stale data warning). Reach-level, not
+      street-level. Review outcomes: O28, O36, O35.
+
+  - id: noaa_ncei_boston_weather
+    name: NOAA Boston Logan daily weather (GHCN-Daily) and NWS forecast API
+    signals: [time_of_day]
+    tier: federal
+    publisher: NOAA National Centers for Environmental Information / National Weather Service
+    page: https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries
+    fetch:
+      method: manual
+      instructions: >
+        No key:
+        https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00014739&startDate=2024-07-01&endDate=2024-07-02&format=json&dataTypes=TMAX,TMIN
+        . Forecast at https://api.weather.gov/points/42.3736,-71.1097 (send a
+        User-Agent).
+    format: JSON/CSV
+    license: Public domain (US government).
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      NCEI service returned TMAX 244 and TMIN 178 (tenths of C) for 2024-07-01 at
+      USW00014739; NWS points API returned HTTP 200.
+    notes: >
+      Official daily weather history for Boston, plus live forecasts for Cambridge. Use:
+      Attach the day's temperature, rain and snow to a walk so heat and cold effects can
+      be separated from route features, and trigger shade or river-wind scoring on hot
+      or windy days. Coverage: Boston Logan station USW00014739, 1936 to now, daily max
+      and min temperature, precipitation, snow; hourly data via the same service. About
+      6 km from Cambridge. Caveats: One airport station by the harbour, so it misses
+      Cambridge street-level heat. Use as context, not as a route score. Sunshine hours
+      are not in this station. Weak: Context only (citywide weather), not a per-segment
+      score. Review outcomes: O27, O02, O31, O04.
+
+  - id: usa_npn_phenology
+    name: USA National Phenology Network (Nature's Notebook) observations
+    signals: [trees, nature, time_of_day]
+    tier: research
+    publisher: USA National Phenology Network, University of Arizona
+    page: https://www.usanpn.org/data/observational
+    fetch:
+      method: manual
+      instructions: >
+        Open REST portal, no key but a request_src name is required:
+        https://services.usanpn.org/npn_portal/observations/getObservations.json?request_src=yourname&state=MA&species_id=3&start_date=2023-04-01&end_date=2023-06-01
+        . Bulk data via the Data Download Tool.
+    format: JSON/CSV
+    license: 'CC0 (USA-NPN data policy: open, cite the dataset).'
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      getObservations.json for MA, species 3 (red maple) returned records (site near
+      42.37,-71.26 in Waltham area).
+    notes: >
+      Dated records of leaf-out, flowering and fruiting for individual plants. Use:
+      Estimate the typical bloom and leaf-out week in greater Boston to time the
+      seasonal 'flowering' layer, and combine with street tree species to say which
+      streets bloom when. Coverage: Volunteer sites across the US; Massachusetts has
+      sites, including near Cambridge; individual plants, leaf-out and flowering dates
+      by year, 2009 to now. Caveats: Few observation sites inside Cambridge itself.
+      Better for a regional bloom calendar than street scores. Pair with street_trees
+      species. Review outcomes: O35, O34, O36.
+
+  - id: mapillary_street_imagery
+    name: Mapillary street-level imagery and map features
+    signals: [trees, art, accessibility]
+    tier: crowdsourced
+    publisher: Mapillary (Meta)
+    page: https://www.mapillary.com/developer/api-documentation
+    fetch:
+      method: manual
+      instructions: >
+        Graph API v4 at https://graph.mapillary.com/ ; free developer app and access
+        token needed (mapillary.com/dashboard/developers). Images and detections by
+        bounding box. Images and vector tiles are served over HTTPS.
+    format: JSON, vector tiles (MVT); JPEG images
+    license: Images CC-BY-SA 4.0; map features CC-BY-SA.
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Documentation page HTTP 200; graph.mapillary.com responded (HTTP 500 without
+      token). Image coverage not queried because no token.
+    notes: >
+      Crowd-captured street photos with automatic detection of objects such as trees,
+      benches, signs, and sky. Use: Run a sky and vegetation segmentation on the images
+      along each street to compute a sky view and a green view index, a visible-greenery
+      score the canopy map cannot give from above. Coverage: Cambridge streets are
+      covered by crowd and dashcam capture; capture dates vary, many since 2015.
+      Caveats: Token needed. Coverage and capture date are uneven. Requires running a
+      segmentation model. Image CC-BY-SA terms apply to derived products shown publicly.
+      Review outcomes: O28, O35, O34.
+
+  - id: find_it_events
+    name: Find It Cambridge Events & Programs
+    signals: [liveliness, time_of_day]
+    tier: city
+    publisher: Find It Cambridge / City of Cambridge
+    page: https://data.cambridgema.gov/d/evap-ti2v
+    fetch: {method: socrata, id: evap-ti2v}
+    format: csv
+    license: Open data (Cambridge Open Data Portal terms, no key needed)
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      HTTP 200 on resource JSON; count=151476; max start_time 2026-09-03; location
+      populated on 131,933 rows.
+    notes: >
+      Calendar of public events and programs: library storytimes and classes, community
+      centers, youth and senior programs, workshops. Use: Score a stop or segment by how
+      many free events and classes are held within a short walk, and when (start_time
+      gives day and hour). Coverage: Citywide, 2018-07 to 2026-09 (includes future
+      events); about 151k event rows, about 132k with a location text (library branches,
+      centers, parks). Text address only, needs geocoding. Caveats: Stale: Om's GAPS.md
+      notes updates paused in April 2025. Checked 4 Dec 2026: 67k events in 2024 but
+      only 14k dated after April 2025, mostly repeats of older series. Good for where
+      and what kinds of programs run, not for current listings. Location is free text,
+      so geocode via address_points. Many recurring entries repeat. Not all events are
+      free; check description. Review outcomes: O24, O29, O30, O22, O13, O20, O21.
+
+  - id: one_day_entertainment_licenses
+    name: One-Day Alcohol and/or Entertainment Licenses 2018-present
+    signals: [liveliness, time_of_day]
+    tier: city
+    publisher: City of Cambridge License Commission
+    page: https://data.cambridgema.gov/d/iwpg-n8qi
+    fetch: {method: socrata, id: iwpg-n8qi}
+    format: csv
+    license: Open data (Cambridge Open Data Portal terms, no key needed)
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      HTTP 200; count=4009; sample row has latitude/longitude and event_location.
+    notes: >
+      One-day licences for events with entertainment or alcohol (fundraisers, festivals,
+      parties, performances) with host and location. Use: Count licensed events near a
+      segment as a signal of live music, festivals and street life; split by Public vs
+      Private property. Coverage: Citywide, 2018 to 2026-11, about 4,000 rows with
+      lat/lon, event type, host, dates, public or private location. Caveats: event_type
+      is free text and noisy. Many are private parties. Not street busking (see gaps).
+      Review outcomes: O24, O30, O22, O06, O20.
+
+  - id: crime_reports
+    name: Cambridge Police Crime Reports (with Daily Police Log)
+    signals: [safety]
+    tier: city
+    publisher: Cambridge Police Department
+    page: https://data.cambridgema.gov/d/xuad-73uj
+    fetch: {method: socrata, id: xuad-73uj}
+    format: csv
+    license: Open data (Cambridge Open Data Portal terms, no key needed)
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      HTTP 200 on xuad-73uj (count 102097, max date 2026-10-31) and 3gki-wyrb (13459
+      rows).
+    notes: >
+      Police-reported crimes by type, date/time, reporting area and neighborhood. Use:
+      Join to route by reporting area; compute rate of street crimes (robbery, assault,
+      larceny) by area and hour for a perceived-safety layer. Use Daily Police Log for
+      recent block-level text. Coverage: Citywide, 2009 to 2026-10-31, about 102k
+      reports. Located to reporting area centroid (about 27 areas x neighborhoods), not
+      to the street. Companion Daily Police Log (3gki-wyrb, 2025-01 to 2026-12-02, about
+      13k rows, street-name locations, updated daily). Caveats: Coarse spatial
+      resolution (reporting area). Reported crime is not perceived safety. Existing
+      crashes dataset covers traffic only. Review outcomes: O26, O16, O17, O03.
+
+  - id: police_walking_routes
+    name: Police Walking (Foot Patrol) Routes
+    signals: [safety]
+    tier: city
+    publisher: Cambridge Police Department via City GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/PublicSafety
+    fetch: {method: github, path: Public_Safety/Police_Walking_Routes/PUBLICSAFETY_PoliceWalkingRoutes.geojson}
+    format: Polygons (GeoJSON, Socrata or GitHub)
+    license: Open data (Cambridge Open Data Portal terms, no key needed)
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Downloaded first bytes of GeoJSON (FeatureCollection of polygons, 214 KB); also in
+      Socrata catalog.
+    notes: >
+      Polygons where police run foot patrols. Use: Flag segments inside a foot-patrol
+      beat as having visible policing. Coverage: Citywide, static layer of foot-patrol
+      beats. Caveats: Beat boundaries only, no schedule. Probably date from about 2024.
+      Review outcomes: O26, O17.
+
+  - id: handicap_parking
+    name: Public Handicap Parking Spaces
+    signals: [accessibility]
+    tier: city
+    publisher: Cambridge Traffic, Parking & Transportation
+    page: https://data.cambridgema.gov/d/q5yt-bvvn
+    fetch: {method: socrata, id: q5yt-bvvn}
+    format: csv
+    license: Open data (Cambridge Open Data Portal terms, no key needed)
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      HTTP 200; count=183; point geometry present.
+    notes: >
+      Locations of public on-street accessible parking. Use: Count accessible spaces
+      near a stop or destination as an accessibility cue for people who drive or are
+      dropped off. Coverage: Citywide, 183 on-street accessible spaces with street, side
+      and from/to block text, point geometry; edited 2024. Caveats: Small, sparse; only
+      a proxy. Pair with pedestrian_ramps and MBTA elevator data. Review outcomes: O03,
+      O31.
+
+  - id: youth_centers
+    name: Youth Centers
+    signals: [liveliness]
+    tier: city
+    publisher: City of Cambridge (DHSP) via City GIS
+    page: https://data.cambridgema.gov/d/yrt7-q34w
+    fetch: {method: socrata, id: yrt7-q34w}
+    format: csv
+    license: Open data (Cambridge Open Data Portal terms, no key needed)
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      HTTP 200; count=6 with coordinates.
+    notes: >
+      Locations of the city's youth centers. Use: Mark youth-programme anchors near a
+      route. Coverage: 6 points, static. Caveats: Only 6 sites. Low value alone; combine
+      with find_it_events. Elderly Facilities layer is senior housing, not senior
+      centres. Review outcomes: O24, O20.
+
+  - id: dogs_of_cambridge
+    name: Dogs of Cambridge (licensed dogs, masked location)
+    signals: [liveliness]
+    tier: city
+    publisher: City Clerk / City of Cambridge
+    page: https://data.cambridgema.gov/d/sckh-3xyx
+    fetch: {method: socrata, id: sckh-3xyx}
+    format: csv
+    license: Open data (Cambridge Open Data Portal terms, no key needed)
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      HTTP 200; count=27971; fields latitude_masked/longitude_masked.
+    notes: >
+      Dog licences with masked home location. Use: Density of active dogs per segment as
+      a proxy for dog walkers and dog encounters on a route. Coverage: Citywide, about
+      28k records of licences, location masked to nearby point, neighborhood, breed,
+      birth year, is_active flag. Caveats: Locations are deliberately masked. Only
+      licensed dogs. Dog parks/off-leash areas exist only as a map image, no layer found
+      (see gaps). Review outcomes: O25, O23, O18.
+
+  - id: citywide_bicycle_counts
+    name: Citywide Bicycle Counts (manual, 2002-2024) plus Eco-Totem Broadway counts (q8v9-mcfg)
+    signals: [liveliness, safety]
+    tier: city
+    publisher: Cambridge Traffic, Parking & Transportation
+    page: https://data.cambridgema.gov/d/ijm6-q7em
+    fetch: {method: socrata, id: ijm6-q7em}
+    format: csv
+    license: Open data (Cambridge Open Data Portal terms, no key needed)
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      HTTP 200 both; ijm6-q7em count 238,799, max year 2024; q8v9-mcfg max date
+      2024-06-30. Existing catalog has pedestrian (Miovision) counts only.
+    notes: >
+      Hand-counted cyclists at intersections, with movement and location, plus a
+      continuous bike counter. Use: Cyclist volume per intersection as a bike-use and
+      crowding signal; sidewalk riding flags conflict. Coverage: About 239k manual count
+      rows at hundreds of intersections 2002-2024 (AM/PM, direction, sidewalk or street,
+      weather). Eco-Totem (q8v9-mcfg): 15-minute counts at Broadway, 2015-06 to 2024-06,
+      306,854 rows. Caveats: Counts not updated after 2024. Manual counts are sparse in
+      time. Review outcomes: O23, O31, O26.
+
+  - id: bluebikes_trips_cambridge
+    name: Bluebikes Trip Records (trip-level, Cambridge-hosted and Bluebikes S3)
+    signals: [liveliness, time_of_day]
+    tier: city
+    publisher: Bluebikes / Lyft, hosted by City of Cambridge
+    page: https://data.cambridgema.gov/d/bdjh-g8un
+    fetch:
+      method: manual
+      instructions: >
+        Socrata https://data.cambridgema.gov/resource/bdjh-g8un.json (no key); also
+        monthly zips https://s3.amazonaws.com/hubway-data/YYYYMM-bluebikes-tripdata.zip
+        and https://www.bluebikes.com/system-data
+    format: JSON/CSV; monthly zip of CSV
+    license: Bluebikes data license agreement (public, attribution)
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      HTTP 200 on Socrata (count 15,054,797; max started_at 2026-09-30); S3 202510 zip
+      HTTP 200; bluebikes.com/system-data HTTP 200.
+    notes: >
+      Every Bluebikes trip with start and end station, time and rider type. Use:
+      Origin-destination flows and hourly demand between stations give a measure of how
+      popular a corridor is for biking; station-level hourly demand. Coverage: Metro
+      Boston stations, 2015 to 2026-09-30, about 15 million trips with start/end station
+      id and lat/lng, times, member vs casual. Caveats: Existing bluebikes_summary is
+      aggregated; this is trip-level and very large, filter by
+      start_station_location='Cambridge'. No rider ids. Route between stations is not
+      recorded. Review outcomes: O23, O03, O31.
+
+  - id: mbta_v3_api
+    name: 'MBTA V3 API: facilities (elevators, escalators), alerts, predictions, stops'
+    signals: [accessibility, time_of_day]
+    tier: state
+    publisher: MBTA
+    page: https://www.mbta.com/developers/v3-api
+    fetch:
+      method: manual
+      instructions: >
+        REST https://api-v3.mbta.com/{facilities,alerts,predictions,stops}; JSON:API;
+        key optional (higher rate limit with free key from api-v3.mbta.com)
+    format: JSON:API (also GTFS-realtime feeds)
+    license: MBTA developer license (free, attribution)
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      HTTP 200 on /facilities?filter[type]=ELEVATOR (Central elevator 860 returned),
+      /alerts, /stops with radius filter. live_facilities needs a filter.
+    notes: >
+      Live and reference data on elevator and escalator status, service alerts,
+      predicted arrivals and stop accessibility. Use: Join elevator facilities to
+      Cambridge stations (Harvard, Central, Kendall, Porter, Alewife); log alerts over
+      time to compute elevator outage rate and delay rate by stop. Coverage: Whole MBTA
+      system, live. Facilities by stop, alerts with accessibility effect. Caveats: Live
+      only, no history; you must poll and store. Existing mbta_gtfs has schedules, not
+      realtime or elevator status. Review outcomes: O03, O05, O26, O31, O09.
+
+  - id: mbta_lamp_subway_otp
+    name: 'MBTA LAMP: Subway on-time performance and rail realtime archive'
+    signals: [time_of_day]
+    tier: state
+    publisher: MBTA Open Performance Management Initiative
+    page: https://performancedata.mbta.com/
+    fetch:
+      method: manual
+      instructions: >
+        Daily parquet:
+        https://performancedata.mbta.com/lamp/subway-on-time-performance-v1/YYYY-MM-DD-subway-on-time-performance-v1.parquet;
+        index
+        https://performancedata.mbta.com/lamp/subway-on-time-performance-v1/index.csv;
+        alerts parquet at /lamp/tableau/alerts/LAMP_RT_ALERTS.parquet (135 MB). No key.
+    format: Parquet
+    license: MBTA open data (free)
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      index.csv HTTP 200 (latest entry 2026-12-04); alerts parquet HTTP 200, 135,411,388
+      bytes.
+    notes: >
+      Per-trip, per-stop actual versus scheduled times for subway, plus archived GTFS
+      and alerts. Use: Compute headway and delay by station and hour for Red Line
+      Cambridge stops; flag times when waits are long or erratic. Coverage: Rapid
+      transit, stop-level events per trip, daily up to yesterday; history in index.csv.
+      Caveats: Large files; needs pyarrow. Subway only (no bus here). Directory listing
+      returns 403, use index.csv. Review outcomes: O05, O09, O17, O41, O03.
+
+  - id: mbta_ridership_by_stop
+    name: MBTA Rail and Bus Ridership by Hour/Time Period, Route and Stop
+    signals: [liveliness, time_of_day]
+    tier: state
+    publisher: MBTA / MassDOT Open Data
+    page: https://mbta-massdot.opendata.arcgis.com/datasets/6494749a29c648018820d0e49636205c
+    fetch:
+      method: manual
+      instructions: >
+        ArcGIS hub CSV download; feature service query e.g.
+        https://services1.arcgis.com/ceiitspzDAHrdGO1/arcgis/rest/services/Fall_2024_MBTA_Rail_Ridership_by_Hour_Route_Line_and_Stop/FeatureServer/0/query?where=1=1&f=json.
+        Bus:
+        https://mbta-massdot.opendata.arcgis.com/datasets/8daf4a33925a4df59183f860826d29ee.
+        No key.
+    format: CSV / ArcGIS feature service / GeoJSON
+    license: MBTA open data
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Hub pages HTTP 200 for rail-by-hour (Fall 2025), bus ridership collection; Fall
+      2024 feature service query returned fields.
+    notes: >
+      Average boardings and alightings by stop, route, time period and season. Use:
+      Hourly boardings at Harvard, Central, Porter, Kendall and bus stops as a crowding
+      and busyness score. Coverage: All MBTA stops, per season (Fall 2023, 2024, 2025
+      rail by hour; bus by trip and season), average weekday/Saturday/Sunday. Caveats:
+      Estimates from farebox and APC, seasonal not daily. Dataset names change each
+      season. Review outcomes: O05, O17, O26, O19.
+
+  - id: mbta_gated_entries
+    name: MBTA Gated Station Entries
+    signals: [liveliness, time_of_day]
+    tier: state
+    publisher: MBTA / MassDOT Open Data
+    page: https://mbta-massdot.opendata.arcgis.com/datasets/001c177f07594e7c99f193dde32284c9
+    fetch:
+      method: manual
+      instructions: >
+        ArcGIS hub download (CSV/GeoJSON); historical 2014-present at
+        https://mbta-massdot.opendata.arcgis.com/datasets/7859894afb5641ce91a2bb03599fdf5b.
+        No key.
+    format: CSV / feature service
+    license: MBTA open data
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Hub dataset pages HTTP 200; search API metadata confirms description (1-2 month
+      delay).
+    notes: >
+      Counts of passengers entering gated stations by station and time. Use: Compare
+      station entries across time of day and month for crowding and seasonality at
+      Cambridge Red Line stops. Coverage: All gated stations, daily-by-time-period
+      entries, last two years (current) or 2014 onward (historical). Caveats: Overlaps
+      with ridership_by_stop; not by exact stop for bus. I did not download the data
+      file itself. Review outcomes: O05, O17, O41.
+
+  - id: epa_smart_location_database
+    name: EPA Smart Location Database / National Walkability Index
+    signals: [routing_base, liveliness]
+    tier: federal
+    publisher: U.S. EPA Office of Sustainable Communities
+    page: https://www.epa.gov/smartgrowth/smart-location-mapping
+    fetch: {method: url, url: 'https://edg.epa.gov/EPADataCommons/public/OA/EPA_SmartLocationDatabase_V3_Jan_2021_Final.csv'}
+    format: CSV, file geodatabase (block group)
+    license: U.S. public domain
+    size_mb: 200
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      CSV HTTP 200, content-length 201,568,176; landing page HTTP 200.
+    notes: >
+      Block-group measures of walkability: street connectivity, density, land-use mix
+      and transit access. Use: Assign each route segment its block group walkability
+      score and transit frequency; use as a coarse baseline against the city's own
+      layers. Coverage: All US census block groups (2019 base), includes NatWalkInd
+      1-20, intersection density, transit frequency, jobs and housing mix, and commute
+      stats. Caveats: Block-group scale and 2019-2021 vintage. Could not confirm the
+      separate Technical Documentation URL (404), use the landing page. Review outcomes:
+      O31, O23, O03, O28.
+
+  - id: lehd_lodes
+    name: 'LEHD LODES: where people live and work (origin-destination, workplace and residence area characteristics)'
+    signals: [routing_base]
+    tier: federal
+    publisher: U.S. Census Bureau (LEHD)
+    page: https://lehd.ces.census.gov/data/
+    fetch: {method: url, url: 'https://lehd.ces.census.gov/data/lodes/LODES8/ma/od/ma_od_main_JT00_2021.csv.gz'}
+    format: gzip CSV (block level)
+    license: U.S. public domain
+    size_mb: 16
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      OD file HTTP 200 (16,340,591 bytes); WAC and xwalk HTTP 200.
+    notes: >
+      Counts of jobs by home and work census block, with age, earnings and industry
+      splits. Use: Estimate typical commute flows and job density by block along a
+      route; identify who works around a stop (industry mix). Coverage: Massachusetts,
+      census block, annual through about 2021-2022; jobs by home and work block,
+      earnings and industry bands. Caveats: Noise-infused for privacy; lags 2-3 years.
+      Cambridge also publishes commuting mode split by tract on the portal (8acn-zxjt,
+      eae8-5e88, 2012-2016, weaker, older). Review outcomes: O41, O22, O13, O20.
+
+  - id: acs_cambridge_neighborhood
+    name: ACS 5-Year Estimates by Cambridge Neighborhood (basic demographics, socio-economic, income, housing)
+    signals: [routing_base]
+    tier: city
+    publisher: City of Cambridge Community Development Dept. (from U.S. Census ACS)
+    page: https://data.cambridgema.gov/d/jabj-v7kz
+    fetch: {method: socrata, id: jabj-v7kz}
+    format: csv
+    license: Open data (derived from public ACS)
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      HTTP 200 on jabj-v7kz (14 rows) and m9gy-vc6p (neighborhood row with language and
+      education shares).
+    notes: >
+      Neighbourhood-level age, race, language, education, income, housing and related
+      shares. Use: Context layer: attach neighborhood demographics to each segment to
+      see who lives along a route and to adjust for fit and belonging. Coverage: 13
+      neighborhoods plus citywide, ACS 5-year, updated 2026-02. Caveats: Neighborhood
+      scale only, margins of error not shown. Census tract ACS via api.census.gov was
+      not verified (my test query returned a redirect), so I did not list it. Review
+      outcomes: O19, O20, O18.
+
+  - id: bike_racks
+    name: Bike Racks
+    signals: [accessibility]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Recreation/RECREATION_BikeRacks
+    fetch: {method: github, path: Recreation/Bike_Racks/RECREATION_BikeRacks.geojson}
+    format: GeoJSON (WGS84)
+    license: City of Cambridge GIS open data (public domain / PDDL)
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      First bytes of GeoJSON returned Point features with Capacity and Location.
+    notes: >
+      Public bike parking locations. Use: Count of bike parking near destinations along
+      a route as a cue for easy cycling and arrival. Coverage: Citywide points, about
+      960 KB, with location name, capacity, rack count, owner and status. Caveats:
+      Existing bike_facilities covers lanes, not parking. Review outcomes: O03, O23,
+      O31.
+
+  - id: athletic_facilities
+    name: Athletic Facilities, Sports Areas and Public Pools
+    signals: [liveliness, nature]
+    tier: city
+    publisher: City of Cambridge GIS
+    page: https://www.cambridgema.gov/GIS/gisdatadictionary/Recreation/RECREATION_AthleticFacilities
+    fetch: {method: github, path: Recreation/Athletic_Facilities/RECREATION_AthleticFacilities.geojson}
+    format: GeoJSON (WGS84)
+    license: City of Cambridge GIS open data (public domain / PDDL)
+    optional: true
+    added_by: review sweep (Dec 2026)
+    verified: >
+      Athletic_Facilities GeoJSON returned Point features with Athletics type; file list
+      lists Sports_Areas and Public_Pools.
+    notes: >
+      Fields, courts, tracks and pools open to the public. Use: Count sports and pool
+      sites within a short walk as chances for leisure and movement on a commute.
+      Coverage: Citywide points and polygons: athletics type (track, courts, fields),
+      also Sports_Areas and Public_Pools layers in the same repo folder. Caveats:
+      Playgrounds layer (ejhd-uvcf, Socrata) also exists. Public access hours not
+      included. Review outcomes: O23, O30, O22.

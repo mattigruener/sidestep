@@ -1,0 +1,168 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "09:35",
+      "arrive": "10:07",
+      "extra_min": 13.2,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_89f4884a17",
+          "name": "Dock",
+          "category": "waterfront",
+          "subcategory": "dock",
+          "lat": 42.360114,
+          "lon": -71.082843,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 600.6,
+          "at": "10:01",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 18.9,
+        "route": 29.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+13.2 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 10:07, after the fixed 09:59: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.343,
+          "b": 0.352,
+          "diff": 0.009,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.41,
+          "b": 0.274,
+          "diff": -0.136,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.327,
+          "b": 0.255,
+          "diff": -0.072,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.36,
+          "b": 0.292,
+          "diff": -0.068,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.794,
+          "b": 0.797,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.298,
+          "diff": 0.156,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.341,
+          "diff": 0.335,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.59,
+          "b": 0.648,
+          "diff": 0.058,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.089,
+          "b": 0.066,
+          "diff": -0.023,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.441,
+          "b": 0.349,
+          "diff": -0.092,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.286,
+          "b": 0.154,
+          "diff": -0.132,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.209,
+          "diff": -0.02,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.071,
+          "b": 0.113,
+          "diff": 0.042,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.344,
+          "b": 0.223,
+          "diff": -0.121,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "water"
+      ],
+      "evidence": [
+        "psyc-15",
+        "feat-19"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

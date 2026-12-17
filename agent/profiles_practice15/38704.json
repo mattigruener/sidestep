@@ -1,0 +1,97 @@
+{
+  "pid": 38704,
+  "name": "Kyle Santos",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.370722,
+    "lon": -71.115983,
+    "hood": "Riverside"
+  },
+  "work": {
+    "lat": 42.377071,
+    "lon": -71.115228,
+    "hood": "Baldwin"
+  },
+  "outcome": {
+    "id": "O25",
+    "area": "Social",
+    "outcome": "Feels a sense of companionship",
+    "subgoal": "I want my day to have a few friendly moments in it.",
+    "scenario": "The user moved to Cambridge for a job at Harvard, lives alone and works mostly on their own. Apart from short work meetings they can go a whole day without a real conversation.",
+    "fit": "700 m walk each way, 07:00 and 18:00",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:11 (trip 0)",
+    "work end 18:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:00",
+      "arrive": "07:11",
+      "minutes": 10.9,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.370722,
+        -71.115983
+      ],
+      "to_pt": [
+        42.377071,
+        -71.115228
+      ],
+      "km": 0.7,
+      "limits": {
+        "arrive_by": "07:11",
+        "next_depart": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 10.9,
+          "metres": 873
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:00",
+      "arrive": "18:11",
+      "minutes": 10.9,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.377071,
+        -71.115228
+      ],
+      "to_pt": [
+        42.370722,
+        -71.115983
+      ],
+      "km": 0.7,
+      "limits": {
+        "depart_not_before": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 10.9,
+          "metres": 873
+        }
+      ]
+    }
+  ]
+}

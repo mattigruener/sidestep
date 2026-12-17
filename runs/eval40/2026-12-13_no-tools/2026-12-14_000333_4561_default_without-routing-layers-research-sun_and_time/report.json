@@ -1,0 +1,221 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r5",
+      "depart": "17:25",
+      "arrive": "18:04",
+      "extra_min": 10.6,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path by Memorial Drive (riverside bench)",
+            "pt": [
+              42.3585,
+              -71.0985
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path by Memorial Drive (riverside bench)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3585,
+          "lon": -71.0985,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 1069.2,
+          "at": "17:49",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 28.4,
+        "route": 37.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+10.6 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:25, arrive 18:04"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River path by Memorial Drive (riverside bench): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.409,
+          "b": 0.314,
+          "diff": -0.095,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.442,
+          "b": 0.443,
+          "diff": 0.001,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.192,
+          "b": 0.136,
+          "diff": -0.056,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.397,
+          "b": 0.366,
+          "diff": -0.031,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.796,
+          "b": 0.748,
+          "diff": -0.048,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.068,
+          "b": 0.072,
+          "diff": 0.004,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.566,
+          "b": 0.624,
+          "diff": 0.058,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.067,
+          "b": 0.051,
+          "diff": -0.016,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.594,
+          "b": 0.551,
+          "diff": -0.043,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.381,
+          "b": 0.075,
+          "diff": -0.306,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.242,
+          "b": 0.232,
+          "diff": -0.01,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.08,
+          "diff": -0.071,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.215,
+          "b": 0.053,
+          "diff": -0.162,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Qaseem A, Wilt TJ, McLean RM, Forciea MA (2017) Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians. Annals of Internal Medicine",
+          "doi": "10.7326/M16-2367",
+          "finding": "Guidelines favour staying active and non-drug approaches such as exercise for low back pain.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.7326/m16-2367",
+            "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians",
+            "year": 2017,
+            "authors": "Qaseem, Wilt, McLean",
+            "journal": "Annals of Internal Medicine"
+          }
+        },
+        {
+          "citation": "Hartvigsen J et al. (2018) What low back pain is and why we need to pay attention. The Lancet",
+          "doi": "10.1016/S0140-6736(18)30480-X",
+          "finding": "Staying active, including walking, is recommended for low back pain and prolonged inactivity is discouraged.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(18)30480-x",
+            "title": "What low back pain is and why we need to pay attention",
+            "year": 2018,
+            "authors": "Hartvigsen, Hancock, Kongsted",
+            "journal": "The Lancet"
+          }
+        },
+        {
+          "citation": "Bratman GN et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination more than an urban walk.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

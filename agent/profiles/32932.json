@@ -1,0 +1,97 @@
+{
+  "pid": 32932,
+  "name": "Kenneth Li",
+  "age_band": "55_or_older",
+  "kids": "6to17",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.381834,
+    "lon": -71.118343,
+    "hood": "Baldwin"
+  },
+  "work": {
+    "lat": 42.3779,
+    "lon": -71.110228,
+    "hood": "Baldwin"
+  },
+  "outcome": {
+    "id": "O12",
+    "area": "Psychological",
+    "outcome": "Feels satisfied with what they have achieved",
+    "subgoal": "I want to feel proud of what I've already done.",
+    "scenario": "The user is in their fifties and has worked at the same Cambridge hospital for twenty years. Watching younger colleagues move up, they've started to feel their career amounted to little, even though patients and coworkers often thank them, praise they tend to brush off.",
+    "fit": "55+, long-settled near Harvard",
+    "edits": "Hospital → a workplace near Harvard Square"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:28 (trip 0)",
+    "work end 17:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "08:15",
+      "arrive": "08:28",
+      "minutes": 13.3,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.381834,
+        -71.118343
+      ],
+      "to_pt": [
+        42.3779,
+        -71.110228
+      ],
+      "km": 0.8,
+      "limits": {
+        "arrive_by": "08:28",
+        "next_depart": "17:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 13.3,
+          "metres": 1061
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "17:00",
+      "arrive": "17:13",
+      "minutes": 13.3,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.3779,
+        -71.110228
+      ],
+      "to_pt": [
+        42.381834,
+        -71.118343
+      ],
+      "km": 0.8,
+      "limits": {
+        "depart_not_before": "17:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 13.3,
+          "metres": 1061
+        }
+      ]
+    }
+  ]
+}

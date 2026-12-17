@@ -1,0 +1,199 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:30",
+      "arrive": "17:04",
+      "extra_min": 8.6,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_0c04b5a120",
+          "name": "Bench, Joan Lorentz Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.373644,
+          "lon": -71.110244,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "at_min": 1000.2,
+          "at": "16:40",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 25.8,
+        "route": 28.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.6 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:30, arrive 17:04"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Joan Lorentz Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.241,
+          "b": 0.415,
+          "diff": 0.174,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.529,
+          "b": 0.445,
+          "diff": -0.084,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.205,
+          "b": 0.136,
+          "diff": -0.069,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.432,
+          "b": 0.503,
+          "diff": 0.071,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.753,
+          "b": 0.842,
+          "diff": 0.089,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.055,
+          "b": 0.1,
+          "diff": 0.045,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.646,
+          "b": 0.61,
+          "diff": -0.036,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.048,
+          "b": 0.074,
+          "diff": 0.026,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.483,
+          "b": 0.57,
+          "diff": 0.087,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.29,
+          "b": 0.182,
+          "diff": -0.108,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.201,
+          "b": 0.318,
+          "diff": 0.117,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.336,
+          "b": 0.235,
+          "diff": -0.101,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.194,
+          "b": 0.082,
+          "diff": -0.112,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68-78.",
+          "doi": "10.1037/0003-066X.55.1.68",
+          "finding": "Feeling that you choose your own actions (autonomy) is a basic psychological need, and meeting it supports well-being.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.55.1.68",
+            "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being.",
+            "year": 2000,
+            "authors": "Ryan, Deci",
+            "journal": "American Psychologist"
+          }
+        },
+        {
+          "citation": "Berman, M. G., Jonides, J., & Kaplan, S. (2008). The cognitive benefits of interacting with nature. Psychological Science, 19(12), 1207-1212.",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "A short time in a natural setting improved attention and cognitive performance compared with an urban walk.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

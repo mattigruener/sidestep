@@ -1,0 +1,97 @@
+{
+  "pid": 28356,
+  "name": "Kelly Cruz",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.377837,
+    "lon": -71.117619,
+    "hood": "Baldwin"
+  },
+  "work": {
+    "lat": 42.379353,
+    "lon": -71.113071,
+    "hood": "Baldwin"
+  },
+  "outcome": {
+    "id": "O28",
+    "area": "Environmental",
+    "outcome": "Finds their surroundings pleasant to be in",
+    "subgoal": "I want my everyday surroundings to lift me, not wear me down.",
+    "scenario": "The user spends most of the day in a windowless lab and their lunch break in a food court, and realises they can go a whole weekday without seeing a tree. They'd like more pleasant places in their day, but their break is short and they don't want to waste it searching.",
+    "fit": "Ten-hour day near Harvard with almost no time outside",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 09:27 (trip 0)",
+    "work end 19:30 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "09:20",
+      "arrive": "09:27",
+      "minutes": 6.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.377837,
+        -71.117619
+      ],
+      "to_pt": [
+        42.379353,
+        -71.113071
+      ],
+      "km": 0.41,
+      "limits": {
+        "arrive_by": "09:27",
+        "next_depart": "19:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 6.8,
+          "metres": 542
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "19:30",
+      "arrive": "19:37",
+      "minutes": 6.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.379353,
+        -71.113071
+      ],
+      "to_pt": [
+        42.377837,
+        -71.117619
+      ],
+      "km": 0.41,
+      "limits": {
+        "depart_not_before": "19:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 6.8,
+          "metres": 542
+        }
+      ]
+    }
+  ]
+}

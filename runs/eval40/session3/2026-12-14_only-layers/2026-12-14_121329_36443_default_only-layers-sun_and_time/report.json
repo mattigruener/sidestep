@@ -1,0 +1,364 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:45",
+      "arrive": "16:59",
+      "extra_min": 11.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1011.6999999999999,
+          "at": "16:52",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 3.0,
+        "route": 14.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+11.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 16:59"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.432,
+          "b": 0.222,
+          "diff": -0.21,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.498,
+          "b": 0.571,
+          "diff": 0.073,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.057,
+          "b": 0.085,
+          "diff": 0.028,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.404,
+          "b": 0.566,
+          "diff": 0.162,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.884,
+          "b": 0.81,
+          "diff": -0.074,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.002,
+          "b": 0.181,
+          "diff": 0.179,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.42,
+          "diff": 0.406,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.562,
+          "b": 0.629,
+          "diff": 0.067,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.066,
+          "b": 0.052,
+          "diff": -0.014,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.422,
+          "b": 0.28,
+          "diff": -0.142,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.02,
+          "diff": 0.02,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.641,
+          "b": 0.389,
+          "diff": -0.252,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.116,
+          "diff": 0.116,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.007,
+          "diff": 0.007,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Paluch et al. (2022) Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. The Lancet Public Health",
+          "doi": "10.1016/S2468-2667(21)00302-9",
+          "finding": "Health benefits rise steadily with each extra thousand steps a day, with no need for a hard threshold, so small additions count.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s2468-2667(21)00302-9",
+            "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
+            "year": 2022,
+            "authors": "Paluch, Bajpai, Bassett",
+            "journal": "The Lancet Public Health"
+          }
+        },
+        {
+          "citation": "Gollwitzer (1999) Implementation intentions: Strong effects of simple plans. American Psychologist",
+          "doi": "10.1037/0003-066X.54.7.493",
+          "finding": "Tying a new behaviour to a specific time and place (\"after work, walk through the park\") makes people much more likely to follow through.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.54.7.493",
+            "title": "Implementation intentions: Strong effects of simple plans.",
+            "year": 1999,
+            "authors": "Gollwitzer",
+            "journal": "American Psychologist"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "06:37",
+      "arrive": "06:47",
+      "extra_min": 7.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_bbc6c47c72",
+          "name": "Richard McKinnon State Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368916,
+          "lon": -71.069626,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 401.6,
+          "at": "06:42",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 3.0,
+        "route": 10.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:37, arrive 06:47"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.593,
+          "b": 0.316,
+          "diff": -0.277,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.498,
+          "b": 0.336,
+          "diff": -0.162,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.057,
+          "b": 0.099,
+          "diff": 0.042,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.404,
+          "b": 0.332,
+          "diff": -0.072,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.884,
+          "b": 0.763,
+          "diff": -0.121,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.467,
+          "diff": 0.453,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.431,
+          "b": 0.393,
+          "diff": -0.038,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.266,
+          "b": 0.2,
+          "diff": -0.066,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.563,
+          "b": 0.394,
+          "diff": -0.169,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.649,
+          "b": 0.411,
+          "diff": -0.238,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Tudor-Locke & Bassett (2004) How many steps/day are enough? Preliminary pedometer indices for public health. Sports Medicine",
+          "doi": "10.2165/00007256-200434010-00001",
+          "finding": "Under about 5,000 steps a day is counted as a sedentary lifestyle, so adding steps from a low base like 3,000 moves a person toward more active categories.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.2165/00007256-200434010-00001",
+            "title": "How Many Steps/Day Are Enough?",
+            "year": 2004,
+            "authors": "Tudor-Locke, Bassett",
+            "journal": "Sports Medicine"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.2,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

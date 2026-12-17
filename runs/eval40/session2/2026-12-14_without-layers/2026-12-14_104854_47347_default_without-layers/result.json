@@ -1,0 +1,132 @@
+{
+  "status": "submitted",
+  "pid": 47347,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "06:35",
+      "stops": [
+        {
+          "name": "Charles River path (Riverside)",
+          "pt": [
+            42.3685,
+            -71.1175
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave at 6:35 instead of 6:45 and walk down to the Charles River path. Follow the water for a few minutes, then turn up to work, arriving about 7:04.",
+      "why": "The sun rises at 6:35, so this is the first light of the day, and the open river gets the most sky. The route is 8.6 min longer than your usual 20 min, within your 10 min budget. Short walks beside water and green lifted mood in studies, and morning outdoor light is linked to lower odds of depression. This tackles the flat, heavy feeling at the start of the day.",
+      "evidence": [
+        "feat-20",
+        "feat-06",
+        "psyc-07",
+        "psyc-06"
+      ],
+      "when": "Morning walk to work, leaving 6:35 am",
+      "caveats": "Arrival at 7:04 leaves only 1 minute spare, so leave on time. The river point is my estimate and the router snaps it to the nearest path. Sun and water scores are modelled. The studies are mostly of other groups, and the beach study is only an analogue for the Charles. The path may be cool and damp at that hour.",
+      "index": 0,
+      "arrive": "07:04",
+      "extra_min": 8.6,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path (Riverside)",
+            "pt": [
+              42.3685,
+              -71.1175
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path (Riverside)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3685,
+          "lon": -71.1175,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 417.7,
+          "at": "06:58",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "16:45",
+      "stops": [
+        {
+          "name": "Cambridge Common",
+          "pt": [
+            42.3764,
+            -71.1226
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave work at 4:45 and walk home through Cambridge Common, taking the tree-lined paths rather than the direct streets.",
+      "why": "It is still daylight until 6:37 pm, so you get a green, tree-and-bird stretch of outdoor light on the way home. It adds 6.9 min, within the 10 min budget. Even 10–20 min of green and tree views improves mood and lowers stress. It is a different place from the morning river route, and variety is linked to better mood.",
+      "evidence": [
+        "feat-00",
+        "psyc-21",
+        "psyc-09",
+        "feat-11"
+      ],
+      "when": "Walk home after work, 4:45 pm",
+      "caveats": "I did not check how busy the Common is or whether it is lit later in the year. It will be dark by this hour in winter, so check lighting then. The evidence is mostly about short-term mood, not about lasting change.",
+      "index": 1,
+      "arrive": "17:12",
+      "extra_min": 6.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common",
+            "pt": [
+              42.3764,
+              -71.1226
+            ]
+          },
+          "match": "places",
+          "off_m": 56,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 20,
+          "at_min": 1018.2037776267725,
+          "at": "16:58",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Here are two small changes to try. In the morning, leave at 6:35 and walk along the river, so your first light of the day comes by the water. It adds about 9 minutes. On the way home, cut through Cambridge Common for some trees and birds, which adds about 7 minutes. Both are short enough to repeat every week, and they put a bit of daylight, green and water into the days that feel flat.",
+  "considered": "I also routed a shorter river-edge loop for the evening (r4, +4 min) and a version through Harvard Law (r3, r9, +3 min). I kept the river for the morning, when light matters most, and the Common for the evening. I dropped the evening river option (r7, +8.6) because it repeated the morning route, and a ~10-minute extra was close to the limit.",
+  "stats": {
+    "steps": 7,
+    "tool_calls": 11,
+    "input_tokens": 97987,
+    "output_tokens": 5807,
+    "cost_usd": 0.0966,
+    "seconds": 52.3
+  },
+  "error": null
+}

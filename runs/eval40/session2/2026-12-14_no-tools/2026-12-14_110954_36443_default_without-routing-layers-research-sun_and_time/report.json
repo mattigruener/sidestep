@@ -1,0 +1,376 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:45",
+      "arrive": "16:58",
+      "extra_min": 10.3,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park",
+            "pt": [
+              42.3703,
+              -71.0765
+            ]
+          },
+          "match": "places",
+          "off_m": 39,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 2.0,
+          "dist_m": 42,
+          "at_min": 1011.0,
+          "at": "16:51",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 3.0,
+        "route": 11.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+10.3 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 16:58"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.432,
+          "b": 0.28,
+          "diff": -0.152,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.498,
+          "b": 0.435,
+          "diff": -0.063,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.057,
+          "b": 0.119,
+          "diff": 0.062,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.404,
+          "b": 0.363,
+          "diff": -0.041,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.884,
+          "b": 0.844,
+          "diff": -0.04,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.002,
+          "b": 0.12,
+          "diff": 0.118,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.134,
+          "diff": 0.12,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.562,
+          "b": 0.652,
+          "diff": 0.09,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.066,
+          "b": 0.05,
+          "diff": -0.016,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.422,
+          "b": 0.323,
+          "diff": -0.099,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.01,
+          "diff": 0.01,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.641,
+          "b": 0.352,
+          "diff": -0.289,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.026,
+          "diff": 0.026,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.02,
+          "diff": 0.02,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Tudor-Locke et al. (2011) How many steps/day are enough? For adults. International Journal of Behavioral Nutrition and Physical Activity",
+          "doi": "10.1186/1479-5868-8-79",
+          "finding": "Adults under about 5,000 steps a day are considered sedentary, and small increases in daily steps move people toward healthier activity levels.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1186/1479-5868-8-79",
+            "title": "How many steps/day are enough? for adults",
+            "year": 2011,
+            "authors": "Tudor-Locke, Craig, Brown",
+            "journal": "International Journal of Behavioral Nutrition and Physical Activity"
+          }
+        },
+        {
+          "citation": "Lally et al. (2010) How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology",
+          "doi": "10.1002/ejsp.674",
+          "finding": "New behaviours tied to a consistent daily cue become automatic over weeks, which supports attaching a small change to an existing trip.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1002/ejsp.674",
+            "title": "How are habits formed: Modelling habit formation in the real world",
+            "year": 2009,
+            "authors": "Lally, van Jaarsveld, Potts",
+            "journal": "European Journal of Social Psychology"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "06:38",
+      "arrive": "06:49",
+      "extra_min": 8.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park",
+            "pt": [
+              42.3703,
+              -71.0765
+            ]
+          },
+          "match": "places",
+          "off_m": 39,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 42,
+          "at_min": 403.3,
+          "at": "06:43",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 3.0,
+        "route": 11.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 06:49, after the fixed 06:48: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.593,
+          "b": 0.426,
+          "diff": -0.167,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.498,
+          "b": 0.437,
+          "diff": -0.061,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.057,
+          "b": 0.099,
+          "diff": 0.042,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.404,
+          "b": 0.335,
+          "diff": -0.069,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.884,
+          "b": 0.857,
+          "diff": -0.027,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.041,
+          "diff": 0.027,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.431,
+          "b": 0.511,
+          "diff": 0.08,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.266,
+          "b": 0.217,
+          "diff": -0.049,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.563,
+          "b": 0.478,
+          "diff": -0.085,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.649,
+          "b": 0.352,
+          "diff": -0.297,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Paluch et al. (2022) Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. Lancet Public Health",
+          "doi": "10.1016/S2468-2667(21)00302-9",
+          "finding": "Risk of death falls progressively as daily steps rise, with benefits starting well below 10,000 steps.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s2468-2667(21)00302-9",
+            "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
+            "year": 2022,
+            "authors": "Paluch, Bajpai, Bassett",
+            "journal": "The Lancet Public Health"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.2,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

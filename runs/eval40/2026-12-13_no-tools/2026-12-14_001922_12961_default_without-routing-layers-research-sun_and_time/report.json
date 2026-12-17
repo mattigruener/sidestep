@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "12:30",
+      "arrive": "13:14",
+      "extra_min": 8.8,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Public Library (Main Branch), 449 Broadway",
+            "pt": [
+              42.3733,
+              -71.1107
+            ]
+          },
+          "match": "places",
+          "off_m": 79,
+          "id": "p_6e2ac9367b",
+          "name": "Cambridge Public Library",
+          "category": "culture",
+          "subcategory": "library",
+          "lat": 42.373986,
+          "lon": -71.110467,
+          "hours": "Mo-Th 09:00-21:00; Fr,Sa 09:00-17:00; Su 13:00-17:00",
+          "hours_source": "osm",
+          "stop_min": 6.0,
+          "dist_m": 32,
+          "at_min": 756.4503915337615,
+          "at": "12:36",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 34.8,
+        "route": 37.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:30, arrive 13:14"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.093,
+          "b": 0.21,
+          "diff": 0.117,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.311,
+          "b": 0.314,
+          "diff": 0.003,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.403,
+          "b": 0.335,
+          "diff": -0.068,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.296,
+          "b": 0.394,
+          "diff": 0.098,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.609,
+          "b": 0.676,
+          "diff": 0.067,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.373,
+          "b": 0.343,
+          "diff": -0.03,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.638,
+          "b": 0.635,
+          "diff": -0.003,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.018,
+          "b": 0.039,
+          "diff": 0.021,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.351,
+          "b": 0.434,
+          "diff": 0.083,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.144,
+          "b": 0.134,
+          "diff": -0.01,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.138,
+          "b": 0.186,
+          "diff": 0.048,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.269,
+          "b": 0.26,
+          "diff": -0.009,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.377,
+          "b": 0.303,
+          "diff": -0.074,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Gollwitzer, P. M. (1999) Implementation intentions: Strong effects of simple plans. American Psychologist",
+          "doi": "10.1037/0003-066X.54.7.493",
+          "finding": "A simple if-then plan, such as 'after work I will stop at the library', makes people more likely to follow through on the intended activity.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.54.7.493",
+            "title": "Implementation intentions: Strong effects of simple plans.",
+            "year": 1999,
+            "authors": "Gollwitzer",
+            "journal": "American Psychologist"
+          }
+        },
+        {
+          "citation": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., Wardle, J. (2010) How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology",
+          "doi": "10.1002/ejsp.674",
+          "finding": "Repeating an action in the same context makes it more automatic over weeks, so a regular stop on the walk home can become a habit.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1002/ejsp.674",
+            "title": "How are habits formed: Modelling habit formation in the real world",
+            "year": 2009,
+            "authors": "Lally, van Jaarsveld, Potts",
+            "journal": "European Journal of Social Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

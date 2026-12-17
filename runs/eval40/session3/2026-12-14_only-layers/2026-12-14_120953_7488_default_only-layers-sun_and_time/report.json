@@ -1,0 +1,208 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:00",
+      "arrive": "18:31",
+      "extra_min": 7.3,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_c832a7be87",
+          "name": "The Foundry",
+          "category": "social",
+          "subcategory": "community_centre",
+          "lat": 42.366615,
+          "lon": -71.082764,
+          "hours": "Mo-Tu,Th 10:00-20:00; We 14:00-20:00; Fr-Sa 09:00-22:00",
+          "hours_source": "osm",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1093.7,
+          "at": "18:14",
+          "open": true
+        },
+        {
+          "id": "p_7158b42785",
+          "name": "Costa Lopez Taylor Community Garden",
+          "category": "garden",
+          "subcategory": "community",
+          "lat": 42.367669,
+          "lon": -71.079798,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 1098.4,
+          "at": "18:21",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 24.0,
+        "route": 26.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.3 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:31"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.246,
+          "b": 0.366,
+          "diff": 0.12,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.383,
+          "b": 0.343,
+          "diff": -0.04,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.273,
+          "b": 0.267,
+          "diff": -0.006,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.328,
+          "b": 0.315,
+          "diff": -0.013,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.784,
+          "b": 0.822,
+          "diff": 0.038,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.083,
+          "diff": -0.059,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.015,
+          "b": 0.011,
+          "diff": -0.004,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.66,
+          "b": 0.653,
+          "diff": -0.007,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.028,
+          "b": 0.037,
+          "diff": 0.009,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.379,
+          "b": 0.478,
+          "diff": 0.099,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.168,
+          "b": 0.186,
+          "diff": 0.018,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.208,
+          "diff": 0.013,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.051,
+          "b": 0.135,
+          "diff": 0.084,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.284,
+          "b": 0.275,
+          "diff": -0.009,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Steger, Frazier, Oishi & Kaler (2006) The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. Journal of Counseling Psychology",
+          "doi": "10.1037/0022-0167.53.1.80",
+          "finding": "Meaning in life has two parts, having it and searching for it, and both are measurable. Searching can be an active everyday process, not a crisis.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-0167.53.1.80",
+            "title": "The meaning in life questionnaire: Assessing the presence of and search for meaning in life.",
+            "year": 2006,
+            "authors": "Steger, Frazier, Oishi",
+            "journal": "Journal of Counseling Psychology"
+          }
+        },
+        {
+          "citation": "Kaplan (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Brief contact with green settings restores attention and supports reflection, which helps after a demanding workday.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

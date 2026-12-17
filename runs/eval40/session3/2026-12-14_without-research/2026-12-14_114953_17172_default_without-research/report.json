@@ -1,0 +1,168 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "19:40",
+      "arrive": "20:17",
+      "extra_min": 9.7,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 27.1,
+        "route": 36.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:40, arrive 20:17"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 10.1,
+        "route": 36.8
+      },
+      "scores": {
+        "noise": {
+          "a": 0.171,
+          "b": 0.204,
+          "diff": 0.033
+        },
+        "lighting": {
+          "a": 0.994,
+          "b": 0.96,
+          "diff": -0.034
+        },
+        "canopy": {
+          "a": 0.2,
+          "b": 0.385,
+          "diff": 0.185
+        },
+        "frontage": {
+          "a": 0.611,
+          "b": 0.393,
+          "diff": -0.218
+        },
+        "green": {
+          "a": 0.201,
+          "b": 0.305,
+          "diff": 0.104
+        },
+        "safety": {
+          "a": 0.429,
+          "b": 0.605,
+          "diff": 0.176
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.565,
+          "diff": -0.106
+        },
+        "birdsong": {
+          "a": 0.021,
+          "b": 0.031,
+          "diff": 0.01
+        },
+        "air": {
+          "a": 0.329,
+          "b": 0.386,
+          "diff": 0.057
+        },
+        "history": {
+          "a": 0.438,
+          "b": 0.26,
+          "diff": -0.178
+        },
+        "dogs": {
+          "a": 0.169,
+          "b": 0.193,
+          "diff": 0.024
+        },
+        "culture": {
+          "a": 0.108,
+          "b": 0.189,
+          "diff": 0.081
+        },
+        "local": {
+          "a": 0.672,
+          "b": 0.377,
+          "diff": -0.295
+        }
+      },
+      "cited_scores": [
+        "air",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Zuurbier, M., Hoek, G., Oldenwening, M., et al. (2010) Commuters' exposure to particulate matter air pollution is affected by mode of transport, fuel type, and route. Environmental Health Perspectives 118(6)",
+          "doi": "10.1289/ehp.0901622",
+          "finding": "Commuters' exposure to traffic-related pollution differed by route, and routes away from the busiest roads exposed people less.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1289/ehp.0901622",
+            "title": "Commuters’ Exposure to Particulate Matter Air Pollution Is Affected by Mode of Transport, Fuel Type, and Route",
+            "year": 2010,
+            "authors": "Zuurbier, Hoek, Oldenwening",
+            "journal": "Environmental Health Perspectives"
+          }
+        },
+        {
+          "citation": "Laumbach, R.J. & Kipen, H.M. (2012) Respiratory health effects of air pollution: update on biomass smoke and traffic pollution. Journal of Allergy and Clinical Immunology 129(1)",
+          "doi": "10.1016/j.jaci.2011.11.021",
+          "finding": "Traffic-related pollution worsens asthma symptoms and airway inflammation.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.jaci.2011.11.021",
+            "title": "Respiratory health effects of air pollution: Update on biomass smoke and traffic pollution",
+            "year": 2012,
+            "authors": "Laumbach, Kipen",
+            "journal": "Journal of Allergy and Clinical Immunology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

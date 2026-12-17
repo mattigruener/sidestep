@@ -1,0 +1,167 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:19",
+      "arrive": "18:40",
+      "extra_min": -0.4,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.7,
+        "route": 21.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "-0.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:19, arrive 18:40"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.113,
+          "b": 0.095,
+          "diff": -0.018
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.297,
+          "b": 0.318,
+          "diff": 0.021
+        },
+        "frontage": {
+          "a": 0.403,
+          "b": 0.212,
+          "diff": -0.191
+        },
+        "green": {
+          "a": 0.303,
+          "b": 0.393,
+          "diff": 0.09
+        },
+        "safety": {
+          "a": 0.565,
+          "b": 0.612,
+          "diff": 0.047
+        },
+        "sun": {
+          "a": 0.177,
+          "b": 0.182,
+          "diff": 0.005
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.053,
+          "diff": -0.017
+        },
+        "people": {
+          "a": 0.806,
+          "b": 0.757,
+          "diff": -0.049
+        },
+        "birdsong": {
+          "a": 0.017,
+          "b": 0.021,
+          "diff": 0.004
+        },
+        "air": {
+          "a": 0.233,
+          "b": 0.215,
+          "diff": -0.018
+        },
+        "history": {
+          "a": 0.144,
+          "b": 0.224,
+          "diff": 0.08
+        },
+        "dogs": {
+          "a": 0.151,
+          "b": 0.317,
+          "diff": 0.166
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.047,
+          "diff": -0.093
+        },
+        "local": {
+          "a": 0.211,
+          "b": 0.071,
+          "diff": -0.14
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, while a walk in an urban setting did not.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Verduyn, Lee, Park, Shablack, Orvell, Bayer, Ybarra, Jonides, Kross (2015) Passive Facebook usage undermines affective well-being: Experimental and longitudinal evidence. Journal of Experimental Psychology: General",
+          "doi": "10.1037/xge0000057",
+          "finding": "Passively scrolling social media lowered affective well-being, partly through envy.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/xge0000057",
+            "title": "Passive Facebook usage undermines affective well-being: Experimental and longitudinal evidence.",
+            "year": 2015,
+            "authors": "Verduyn, Lee, Park",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

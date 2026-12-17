@@ -1,0 +1,298 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "07:00",
+      "arrive": "07:40",
+      "extra_min": 13.4,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 39.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+13.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 07:40, after the fixed 07:36: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "6 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.182,
+          "b": 0.06,
+          "diff": -0.122
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.347,
+          "diff": 0.084
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.114,
+          "diff": -0.048
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.435,
+          "diff": 0.185
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.598,
+          "diff": -0.094
+        },
+        "sun": {
+          "a": 0.185,
+          "b": 0.441,
+          "diff": 0.256
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.674,
+          "diff": 0.674
+        },
+        "people": {
+          "a": 0.72,
+          "b": 0.606,
+          "diff": -0.114
+        },
+        "birdsong": {
+          "a": 0.026,
+          "b": 0.02,
+          "diff": -0.006
+        },
+        "air": {
+          "a": 0.394,
+          "b": 0.099,
+          "diff": -0.295
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.033,
+          "diff": 0.008
+        },
+        "dogs": {
+          "a": 0.214,
+          "b": 0.095,
+          "diff": -0.119
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.03,
+          "diff": -0.028
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.028,
+          "diff": -0.021
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "water"
+      ],
+      "evidence": [
+        "feat-06",
+        "psyc-07",
+        "feat-00",
+        "feat-09",
+        "feat-11",
+        "psyc-14"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "16:10",
+      "arrive": "16:47",
+      "extra_min": 10.5,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_ce70d25dfc",
+          "name": "Bosworth's Cafe",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.359104,
+          "lon": -71.093039,
+          "hours": "Mo-Fr 07:00-17:00; Sa,Su off",
+          "hours_source": "city",
+          "stop_min": 5.0,
+          "dist_m": 3,
+          "at_min": 982.6,
+          "at": "16:23",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 31.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+10.5 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:47"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.187,
+          "b": 0.143,
+          "diff": -0.044,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.325,
+          "diff": 0.062,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.186,
+          "diff": 0.024,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.252,
+          "diff": 0.002,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.626,
+          "diff": -0.066,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.211,
+          "b": 0.232,
+          "diff": 0.021,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.729,
+          "diff": 0.03,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.014,
+          "b": 0.015,
+          "diff": 0.001,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.454,
+          "b": 0.382,
+          "diff": -0.072,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.09,
+          "diff": 0.065,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.192,
+          "b": 0.122,
+          "diff": -0.07,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.206,
+          "diff": 0.148,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.057,
+          "diff": 0.008,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "people"
+      ],
+      "evidence": [
+        "feat-16",
+        "feat-17"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

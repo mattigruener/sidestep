@@ -1,0 +1,200 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "08:50",
+      "arrive": "09:14",
+      "extra_min": 9.8,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Weeks Footbridge, Charles River bank",
+            "pt": [
+              42.3708,
+              -71.1148
+            ]
+          },
+          "match": "osm",
+          "off_m": 323,
+          "id": null,
+          "name": "Weeks Footbridge",
+          "category": null,
+          "subcategory": "highway=footway",
+          "lat": 42.368863,
+          "lon": -71.117728,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 92,
+          "at_min": 534.1356457979398,
+          "at": "08:54",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Harvard Yard",
+            "pt": [
+              42.3744,
+              -71.117
+            ]
+          },
+          "match": "osm",
+          "off_m": 0,
+          "id": null,
+          "name": "Harvard Yard",
+          "category": null,
+          "subcategory": "tourism=yes",
+          "lat": 42.3744,
+          "lon": -71.117,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 3,
+          "at_min": 543.6954196565841,
+          "at": "09:06",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.7,
+        "route": 21.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.8 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 08:50, arrive 09:14"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Weeks Footbridge: hours unknown; Harvard Yard: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.243,
+          "b": 0.268,
+          "diff": 0.025,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.522,
+          "b": 0.563,
+          "diff": 0.041,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.317,
+          "b": 0.209,
+          "diff": -0.108,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.385,
+          "b": 0.482,
+          "diff": 0.097,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.612,
+          "b": 0.764,
+          "diff": 0.152,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.088,
+          "b": 0.182,
+          "diff": 0.094,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.253,
+          "diff": 0.183,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.818,
+          "b": 0.711,
+          "diff": -0.107,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.091,
+          "b": 0.091,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.192,
+          "b": 0.295,
+          "diff": 0.103,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.432,
+          "b": 0.323,
+          "diff": -0.109,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.263,
+          "b": 0.229,
+          "diff": -0.034,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.191,
+          "b": 0.264,
+          "diff": 0.073,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.317,
+          "b": 0.114,
+          "diff": -0.203,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-20",
+        "phys-05",
+        "phys-07",
+        "phys-10"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

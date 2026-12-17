@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:00",
+      "arrive": "18:14",
+      "extra_min": 5.2,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Inman Square (Vellucci Plaza)",
+            "pt": [
+              42.3737,
+              -71.1003
+            ]
+          },
+          "match": "osm",
+          "off_m": 28,
+          "id": null,
+          "name": "Inman Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.37365,
+          "lon": -71.100632,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 5.0,
+          "dist_m": 13,
+          "at_min": 1086.609452549863,
+          "at": "18:07",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.3,
+        "route": 9.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.2 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:14"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Inman Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.165,
+          "diff": -0.05,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.4,
+          "b": 0.31,
+          "diff": -0.09,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.313,
+          "b": 0.478,
+          "diff": 0.165,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.371,
+          "b": 0.294,
+          "diff": -0.077,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.69,
+          "diff": -0.085,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.016,
+          "b": 0.063,
+          "diff": 0.047,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.568,
+          "b": 0.609,
+          "diff": 0.041,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.037,
+          "b": 0.027,
+          "diff": -0.01,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.425,
+          "b": 0.352,
+          "diff": -0.073,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.399,
+          "b": 0.488,
+          "diff": 0.089,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.297,
+          "b": 0.309,
+          "diff": 0.012,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.059,
+          "b": 0.168,
+          "diff": 0.109,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.367,
+          "b": 0.574,
+          "diff": 0.207,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Oppezzo & Schwartz (2014) Give your ideas some legs: The positive effect of walking on creative thinking. Journal of Experimental Psychology: Learning, Memory, and Cognition",
+          "doi": "10.1037/a0036577",
+          "finding": "Walking increased creative idea generation compared with sitting, which supports using a walk for open-ended thinking.",
+          "sweep": {
+            "paper": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "year": 2014,
+            "authors": "Oppezzo, Schwartz",
+            "journal": "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+          }
+        },
+        {
+          "citation": "Hill & Turiano (2014) Purpose in life as a predictor of mortality across adulthood. Psychological Science",
+          "doi": "10.1177/0956797614531799",
+          "finding": "Adults with a greater sense of purpose lived longer across adulthood, so building purpose is worth small regular effort.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797614531799",
+            "title": "Purpose in Life as a Predictor of Mortality Across Adulthood",
+            "year": 2014,
+            "authors": "Hill, Turiano",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

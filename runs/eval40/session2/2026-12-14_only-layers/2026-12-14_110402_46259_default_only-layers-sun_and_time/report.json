@@ -1,0 +1,207 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:45",
+      "arrive": "19:09",
+      "extra_min": 11.9,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_dc233348aa",
+          "name": "Christina's Homemade Ice Cream",
+          "category": "food",
+          "subcategory": "ice_cream",
+          "lat": 42.373528,
+          "lon": -71.098405,
+          "hours": "Su-Th 11:30-21:30; Fr,Sa 11:30-22:30",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1140.5,
+          "at": "19:00",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 19.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+11.9 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:45, arrive 19:09"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.1,
+        "route": 19.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.42,
+          "b": 0.249,
+          "diff": -0.171,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": 0.975,
+          "b": 0.991,
+          "diff": 0.016,
+          "stop_min": 5.0
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.323,
+          "diff": -0.114,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.421,
+          "diff": 0.276,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.287,
+          "diff": -0.112,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.546,
+          "diff": -0.224,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.104,
+          "b": 0.095,
+          "diff": -0.009,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.57,
+          "b": 0.616,
+          "diff": 0.046,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.06,
+          "b": 0.038,
+          "diff": -0.022,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.57,
+          "b": 0.418,
+          "diff": -0.152,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.294,
+          "diff": -0.111,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.166,
+          "b": 0.181,
+          "diff": 0.015,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.092,
+          "diff": -0.048,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.509,
+          "diff": 0.295,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M., & Dunn, E. W. (2014) Social Interactions and Well-Being: The Surprising Power of Weak Ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief interactions with weak ties, such as baristas and acquaintances, reported greater belonging and happiness that day.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley, N., & Schroeder, J. (2014) Mistakenly Seeking Solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "Commuters expected talking to strangers to be unpleasant, but connecting with them made the trip more positive than staying isolated.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "09:10",
+      "arrive": "09:28",
+      "extra_min": 10.7,
+      "stop_min": 1.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Yard (Tercentenary Theatre, under the old elms)",
+            "pt": [
+              42.3745,
+              -71.1168
+            ]
+          },
+          "match": "osm",
+          "off_m": 0,
+          "id": null,
+          "name": "Harvard Yard",
+          "category": null,
+          "subcategory": "tourism=yes",
+          "lat": 42.3745,
+          "lon": -71.1168,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 1.0,
+          "dist_m": 21,
+          "at_min": 557.9396541220245,
+          "at": "09:18",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 6.8,
+        "route": 16.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+10.7 min incl. 1 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:10, arrive 09:28"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Harvard Yard: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.817,
+          "b": 0.605,
+          "diff": -0.212,
+          "stop_min": 1.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.453,
+          "b": 0.566,
+          "diff": 0.113,
+          "stop_min": 1.0
+        },
+        "frontage": {
+          "a": 0.13,
+          "b": 0.156,
+          "diff": 0.026,
+          "stop_min": 1.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.411,
+          "diff": 0.089,
+          "stop_min": 1.0
+        },
+        "safety": {
+          "a": 0.953,
+          "b": 0.891,
+          "diff": -0.062,
+          "stop_min": 1.0
+        },
+        "sun": {
+          "a": 0.062,
+          "b": 0.103,
+          "diff": 0.041,
+          "stop_min": 1.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 1.0
+        },
+        "people": {
+          "a": 0.695,
+          "b": 0.727,
+          "diff": 0.032,
+          "stop_min": 1.0
+        },
+        "birdsong": {
+          "a": 0.165,
+          "b": 0.151,
+          "diff": -0.014,
+          "stop_min": 1.0
+        },
+        "air": {
+          "a": 0.869,
+          "b": 0.572,
+          "diff": -0.297,
+          "stop_min": 1.0
+        },
+        "history": {
+          "a": 0.035,
+          "b": 0.204,
+          "diff": 0.169,
+          "stop_min": 1.0
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.256,
+          "diff": 0.03,
+          "stop_min": 1.0
+        },
+        "culture": {
+          "a": 0.249,
+          "b": 0.278,
+          "diff": 0.029,
+          "stop_min": 1.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.018,
+          "diff": 0.018,
+          "stop_min": 1.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "envi-12",
+        "envi-15",
+        "envi-16"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

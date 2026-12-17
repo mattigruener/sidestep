@@ -1,0 +1,110 @@
+{
+  "_note": "Practice set, 10 Dec 2026: one new scenario per person, written for the practice runs only (not from the 'Personal Outcomes & Scenarios' doc, whose scenarios belong to the 40). Outcomes are the library's (docs/sweep/data.json); subgoal and scenario text are new. 'fixed' adds items to the profile's fixed list. Detour budgets of 5, 10 and 20 min were tried on 11-12 Dec (batches 2026-12-11_* and 2026-12-12_only-*, seed 20261211); from 12 Dec everyone has the default 10 min (agent/build_profiles.py).",
+  "people": {
+    "400": {
+      "name": "Olivia Jones", "area": "Physical", "outcome": "Has enough energy for everyday life",
+      "subgoal": "I want to get home with something left in the tank.",
+      "scenario": "The user sits at a desk all day and changes from the Red Line to a crowded 77 bus twice a day. By the time they get home at seven they're too drained to cook or go out, and they suspect the stop-start commute and no daylight are part of it.",
+      "fit": "Long day (08:00 to 18:45 at work) with a two-ride transit commute each way",
+      "edits": "", "fixed": []
+    },
+    "5559": {
+      "name": "Joshua Russo", "area": "Social", "outcome": "Is satisfied with how active they are",
+      "subgoal": "My commute is over before my body notices it.",
+      "scenario": "The user lives a five-minute walk from work and likes that, but they haven't found a routine for exercise since moving and feel sluggish. They'd happily walk more if it didn't mean getting up earlier or staying out later.",
+      "fit": "370 m walk each way, done by 16:10: time and budget for a longer loop",
+      "edits": "", "fixed": []
+    },
+    "9000": {
+      "name": "Carmen Davis", "area": "Spiritual", "outcome": "Experiences awe in their surroundings",
+      "subgoal": "I want my walk to surprise me now and then.",
+      "scenario": "The user has walked the same route between Cambridgeport and Harvard for over a decade and says they could do it with their eyes closed. They used to love the old buildings and trees around the university and want to feel some of that again.",
+      "fit": "Walks 2.2 km each way to a Harvard workplace",
+      "edits": "", "fixed": []
+    },
+    "9604": {
+      "name": "Priya Walker", "area": "Psychological", "outcome": "Worries less about everyday things",
+      "subgoal": "I want to stop arriving at work already wound up.",
+      "scenario": "The user takes a short, packed Red Line ride and spends it reading work messages. They arrive in Kendall with their mind racing through the day's problems, and the ride home feels the same in reverse.",
+      "fit": "Short Red Line commute (Cambridgeport to East Cambridge) at 07:10 and 16:10",
+      "edits": "", "fixed": []
+    },
+    "13710": {
+      "name": "Thomas Cruz", "area": "Environmental", "outcome": "Spends their day in healthy, pleasant surroundings",
+      "subgoal": "I want to stop breathing traffic on the way to work.",
+      "scenario": "The user cycles from North Cambridge to Cambridgeport along busy roads and arrives with a headache from the fumes and noise on some days. They like cycling but are open to another way in on bad-air days.",
+      "fit": "Bikes 4.2 km each way along main roads",
+      "edits": "Usual trips are all by bike", "fixed": []
+    },
+    "20030": {
+      "name": "Anjali Nakamura", "area": "Spiritual", "outcome": "Feels their life is in balance",
+      "subgoal": "I want a clear line between my work day and my evening.",
+      "scenario": "The user checks in on an elderly neighbour at dawn, grabs breakfast and is at their desk at MIT before seven. They don't leave until six and carry work home in their head, so the evening never quite starts.",
+      "fit": "Starts at 06:20 with a visit and breakfast, works until 18:00",
+      "edits": "", "fixed": ["the morning visit to the neighbour"]
+    },
+    "24120": {
+      "name": "Paul Lopez", "area": "Spiritual", "outcome": "Feels connected in mind, body and spirit",
+      "subgoal": "I want to feel my body during the day, not only at the gym at nine.",
+      "scenario": "The user spends the day thinking hard at a desk near MIT, eats lunch and dinner out near work, and drives to a 9 pm gym class to 'get the body part done'. They'd like movement to be woven into the day instead of a separate appointment.",
+      "fit": "Lunch and dinner out near work, then a short drive to an evening exercise class",
+      "edits": "", "fixed": []
+    },
+    "26789": {
+      "name": "Gary Davis", "area": "Environmental", "outcome": "Has chances to learn new things",
+      "subgoal": "I want to come home knowing something I didn't know this morning.",
+      "scenario": "The user works an afternoon shift at MIT after a career in another field and is curious about the city they've lived in for thirty years but never really looked at. They'd enjoy learning about the places they pass if it fitted around the shift.",
+      "fit": "Bikes 3.6 km from West Cambridge, leaving at 12:15, home at 18:00",
+      "edits": "Usual trips are all by bike", "fixed": []
+    },
+    "28250": {
+      "name": "Julie Torres", "area": "Spiritual", "outcome": "Can stay calm when things are hard",
+      "subgoal": "I want a few minutes to reset before I walk in the door.",
+      "scenario": "The user's teenager is going through a hard year, and evenings at home are often tense. The user takes the bus straight home from Harvard and feels they walk in already braced for an argument.",
+      "fit": "Bus commute (68 out, 69 home), home by about 18:00 to a family evening",
+      "edits": "", "fixed": []
+    },
+    "31732": {
+      "name": "Adam Perez", "area": "Social", "outcome": "Feels part of their community",
+      "subgoal": "I want to recognise some faces on my street.",
+      "scenario": "The user moved to Neighborhood Nine a year ago and walks to work in West Cambridge every day, but still doesn't know anyone nearby. They'd like their neighbourhood to feel like theirs, not just the place they sleep.",
+      "fit": "1 km walk each way, home by 16:45",
+      "edits": "", "fixed": []
+    },
+    "33168": {
+      "name": "Emma Jones", "area": "Psychological", "outcome": "Rarely feels low, anxious or down",
+      "subgoal": "I want to stop sinking by the end of the work day.",
+      "scenario": "The user works in a windowless lab from 7 to 6 and often walks home feeling flat and heavy. They've noticed they feel better on days they get outside in daylight, but rarely manage it.",
+      "fit": "Walks 1.4 km each way, 07:00 to 18:00 indoors",
+      "edits": "", "fixed": []
+    },
+    "33688": {
+      "name": "Michelle Gonzalez", "area": "Environmental", "outcome": "Feels safe in their daily commute",
+      "subgoal": "I want my walk back from the gym to feel less tense.",
+      "scenario": "The user walks everywhere in Wellington-Harrington and East Cambridge, including to a late exercise class. Walking home after 9:30 at night along quiet streets makes them uneasy, and they've started thinking about giving up the class.",
+      "fit": "Walks everywhere, last trip home from exercise at 21:30",
+      "edits": "", "fixed": []
+    },
+    "34046": {
+      "name": "Gregory Byrne", "area": "Psychological", "outcome": "Enjoys their daily life",
+      "subgoal": "I want the afternoon errand to be more than a chore.",
+      "scenario": "The user works mornings, then looks after their toddler in the afternoon. The daily shopping trip with the stroller has become the same grey loop, and they'd like it to be something both of them enjoy.",
+      "fit": "Works mornings, home by 12:00, shopping walk at 14:00",
+      "edits": "", "fixed": ["the afternoon shopping walk is with a toddler in a stroller"]
+    },
+    "34478": {
+      "name": "Anthony Lee", "area": "Psychological", "outcome": "Feels confident in their own abilities",
+      "subgoal": "I want to feel less like I'm faking it at my new job.",
+      "scenario": "The user started a demanding job in Kendall a few months ago and lives around the corner. They spend evenings at a climbing gym, which is the only place they feel capable, and walk into the office every morning doubting themselves.",
+      "fit": "250 m to work at 09:00; evening activity until 22:00, then a late meal",
+      "edits": "", "fixed": []
+    },
+    "38704": {
+      "name": "Kyle Santos", "area": "Social", "outcome": "Feels a sense of companionship",
+      "subgoal": "I want my day to have a few friendly moments in it.",
+      "scenario": "The user moved to Cambridge for a job at Harvard, lives alone and works mostly on their own. Apart from short work meetings they can go a whole day without a real conversation.",
+      "fit": "700 m walk each way, 07:00 and 18:00",
+      "edits": "", "fixed": []
+    }
+  }
+}

@@ -1,0 +1,1336 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Agent tools and ablations</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fafafa;--ink:#111827;--muted:#6b7280;--faint:#9ca3af;--line:#e5e7eb;--fill:#f3f4f6;
+  --accent:#1d8bc0;--pale:#eef7fb;--card:#fff;--shadow:0 1px 2px rgba(17,24,39,.06);
+  --c-core:#9ca3af;--c-routing:#93b6df;--c-layers:#93cba2;--c-research:#eec872;--c-sun:#eba08c;
+  --t-core:#f3f4f6;--t-routing:#edf3fa;--t-layers:#edf6ef;--t-research:#fcf6e6;--t-sun:#fcefeb}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:18px clamp(14px,3vw,32px) 64px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+code{font:12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace}
+.muted{color:var(--muted)}.small{font-size:13px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* header */
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(20px,2.4vw,26px);line-height:1.2;letter-spacing:-.01em;margin:0;font-weight:700}
+.ver{font-size:12px;color:var(--faint);white-space:nowrap}
+.lede{color:var(--muted);margin:6px 0 0;max-width:80ch;font-size:14.5px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:7px 12px;box-shadow:var(--shadow)}
+.facts b{font-size:19px;letter-spacing:-.01em;margin-right:6px;font-variant-numeric:tabular-nums}.facts span{font-size:13px;color:var(--muted)}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 4px}
+nav.toc a{font-size:13px;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+nav.toc a:hover{color:var(--ink);border-color:var(--accent);text-decoration:none}
+/* sections */
+section{margin-top:34px}
+h2{font-size:19px;letter-spacing:-.01em;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 14px;max-width:84ch;font-size:14px}
+/* group pills */
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--ink);background:var(--t);border-radius:999px;padding:2px 10px 2px 8px;white-space:nowrap}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.g-core{--c:var(--c-core);--t:var(--t-core)}.g-routing{--c:var(--c-routing);--t:var(--t-routing)}.g-layers{--c:var(--c-layers);--t:var(--t-layers)}
+.g-research{--c:var(--c-research);--t:var(--t-research)}.g-sun_and_time{--c:var(--c-sun);--t:var(--t-sun)}
+/* group cards */
+.gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px}
+.gcard{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:12px;padding:14px 16px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px}
+.ghead{display:flex;justify-content:space-between;align-items:center}
+.gcount{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tlinks{display:flex;flex-wrap:wrap;gap:4px}
+.tlinks a{background:var(--fill);border-radius:6px;padding:1px 6px;color:var(--ink)}.tlinks a:hover{background:var(--pale);color:var(--accent);text-decoration:none}
+.tlinks code{font-size:11.5px}
+.gcard dl{margin:0;font-size:13px}.gcard dt{font-size:11.5px;color:var(--faint);font-weight:600;margin-top:4px}
+.gcard dd{margin:2px 0 6px;color:#374151}
+/* matrix */
+.mwrap{width:fit-content;max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow-x:auto}
+.matrix{border-collapse:separate;border-spacing:0;font-size:13px}
+.matrix th,.matrix td{padding:0;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
+.matrix tbody tr:last-child>*{border-bottom:0}
+.matrix thead th{background:var(--card);font-weight:500;color:var(--muted)}
+.matrix .bands th{border-bottom:0;padding-top:12px}
+.matrix th.grp{background:var(--t);color:var(--ink);font-size:11.5px;font-weight:600;padding:4px 6px;border-radius:6px 6px 0 0;box-shadow:inset 0 3px 0 var(--c);white-space:nowrap}
+.matrix .gs{border-left:6px solid var(--card)}
+.matrix th.rot{height:132px;vertical-align:bottom;padding:6px 0 8px;width:32px;min-width:32px;background:var(--t)}
+.matrix th.rot a{color:var(--ink)}
+.matrix th.rot span{writing-mode:vertical-rl;transform:rotate(180deg);font:12px ui-monospace,SFMono-Regular,Menlo,monospace;white-space:nowrap}
+.matrix th.lab{text-align:left;padding:9px 14px;width:250px;min-width:250px;max-width:250px;position:sticky;left:0;z-index:2;background:var(--card);box-shadow:1px 0 0 var(--line)}
+.matrix th.lab .sl{display:block;font-weight:600;color:var(--ink);font-size:13.5px}
+.matrix th.lab small{display:block;color:var(--muted);font-weight:400;font-size:11.5px}
+.matrix th.lab code{display:block;color:var(--faint);font-size:11px;margin-top:1px}
+.matrix th.corner{vertical-align:bottom;font-weight:600;color:var(--ink)}
+.matrix .num{text-align:right;padding:0 12px 0 6px;font-variant-numeric:tabular-nums;color:var(--ink);font-weight:600;width:44px}
+.matrix thead .num{font-weight:500;color:var(--muted);vertical-align:bottom;padding-bottom:8px;font-size:11.5px;line-height:1.2}
+.matrix td.on i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#374151}
+.matrix td.off b{display:inline-block;width:8px;height:2px;border-radius:1px;background:#d1d5db;vertical-align:middle}
+.matrix td.on,.matrix td.off{width:32px;min-width:32px}
+.matrix tbody tr:hover>*{background:var(--pale)}
+.matrix tbody tr.full>th.lab .sl::after{content:"reference";margin-left:8px;font-size:10.5px;font-weight:600;color:var(--accent);background:var(--pale);border-radius:999px;padding:1px 7px;vertical-align:1px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--muted);margin:10px 2px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#374151}
+.legend b{display:inline-block;width:8px;height:2px;background:#d1d5db}
+.hint{display:none;font-size:12px;color:var(--faint);margin:6px 2px 0}
+@media(max-width:1100px){.hint{display:block}}
+/* what else changes */
+.changes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px;list-style:none;margin:0;padding:0}
+.changes li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow);font-size:13.5px;color:#374151}
+.changes li b{display:block;color:var(--ink);font-size:14px;margin-bottom:4px}
+.changes code{background:var(--fill);border-radius:4px;padding:0 3px}
+/* tool reference */
+.tgroup{margin-top:22px}
+.tgroup h3{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px;font-size:14px;font-weight:500}
+.tgroup h3 .pill{font-size:13px;padding:3px 12px 3px 9px}
+.tool{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:12px;padding:14px 18px 14px;margin:0 0 10px;box-shadow:var(--shadow);scroll-margin-top:12px}
+.tool:target{border-color:var(--accent);border-left-color:var(--c);box-shadow:0 0 0 3px var(--pale)}
+.tool header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tool h4{margin:0;font-size:15.5px}.tool h4 code{font-size:15px;font-weight:600}
+.tool .plain{margin:6px 0 6px;max-width:92ch}
+.offin{margin:0 0 10px;display:flex;flex-wrap:wrap;gap:4px;align-items:center;font-size:12.5px}
+.avail{color:var(--muted);margin-right:2px}.avail.always{color:var(--ink);background:var(--fill);border-radius:999px;padding:1px 9px}
+.chip{background:var(--fill);border-radius:999px;padding:1px 9px;color:#374151;white-space:nowrap}
+.scroll{overflow-x:auto}
+.args{border-collapse:collapse;width:100%;font-size:13px}
+.args th{font-size:11.5px;color:var(--faint);font-weight:600;text-align:left;padding:4px 10px 4px 0;border-bottom:1px solid var(--line)}
+.args td{padding:7px 10px 7px 0;border-bottom:1px solid var(--line);vertical-align:top;color:#374151}
+.args tr:last-child td{border-bottom:0}
+.args td:first-child{white-space:nowrap;color:var(--ink)}.args td:nth-child(2){white-space:nowrap;width:70px}
+.opt{font-size:11px;color:var(--faint);margin-left:4px}
+details{margin-top:8px}summary{cursor:pointer;color:var(--accent);font-size:13px;font-weight:500}
+pre{white-space:pre-wrap;font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--fill);border-radius:8px;padding:10px 12px;margin:6px 0 0;color:#1f2937}
+footer{margin-top:40px;font-size:12px;color:var(--faint)}
+@media(max-width:800px){.matrix th.lab{width:190px;min-width:190px;max-width:190px;padding:8px 10px}}
+</style></head><body><main>
+<div class="top"><h1>Agent tools and ablations</h1><span class="ver">restyle v2</span></div>
+<p class="lede">The detour agent's 14 tools, what each one does, and which setups switch them on or off. Generated from the code
+by <code>docs/tools/build_tools_page.py</code> on 13 Dec 2026: descriptions and arguments are the text the model sees.</p>
+<div class="facts"><div><b>14</b><span>tools</span></div><div><b>5</b><span>groups</span></div><div><b>9</b><span>setups run</span></div><div><b>2</b><span>core tools in every run</span></div></div>
+<nav class="toc"><a href="#groups">Tool groups</a><a href="#matrix">Which setup has which tool</a><a href="#changes">What else changes</a><a href="#tools">Every tool</a></nav>
+
+<section id="groups">
+<h2>Tool groups</h2>
+<p class="sub">Ablations switch whole groups off (<code>--without</code>) or keep only some (<code>--only</code>). The two core tools are in every run.</p>
+<div class='gcards'><div class='gcard g-core'><div class='ghead'><span class='pill g-core'><i></i>core</span><span class='gcount'>2 tools</span></div><div class='tlinks'><a href='#get_profile'><code>get_profile</code></a><a href='#final_answer'><code>final_answer</code></a></div><dl><dt>What it gives the agent</dt><dd>Reading the person and submitting the answer.</dd><dt>When it is off</dt><dd>Never off: every run has them.</dd></dl></div><div class='gcard g-routing'><div class='ghead'><span class='pill g-routing'><i></i>routing</span><span class='gcount'>3 tools</span></div><div class='tlinks'><a href='#walk_route'><code>walk_route</code></a><a href='#transit_route'><code>transit_route</code></a><a href='#bike_route'><code>bike_route</code></a></div><dl><dt>What it gives the agent</dt><dd>Making and timing routes: how long a change takes, when the person arrives.</dd><dt>When it is off</dt><dd>The agent describes the route instead (points to pass, or where to board and get off); final_answer builds it after the run with the same router; a route that can&#x27;t be built counts as a failed suggestion.</dd></dl></div><div class='gcard g-layers'><div class='ghead'><span class='pill g-layers'><i></i>layers</span><span class='gcount'>6 tools</span></div><div class='tlinks'><a href='#list_scores'><code>list_scores</code></a><a href='#score_route'><code>score_route</code></a><a href='#compare_routes'><code>compare_routes</code></a><a href='#segment_scores_near'><code>segment_scores_near</code></a><a href='#find_places'><code>find_places</code></a><a href='#places_along_route'><code>places_along_route</code></a></div><dl><dt>What it gives the agent</dt><dd>Street quality (the road scores) and the places database: what a route is like and where to stop.</dd><dt>When it is off</dt><dd>Stops are given from memory as a name and [lat, lon], looked up by name afterwards (our places, then OpenStreetMap); walk_route loses prefer, avoid and avoid_above; the answer has no score numbers.</dd></dl></div><div class='gcard g-research'><div class='ghead'><span class='pill g-research'><i></i>research</span><span class='gcount'>2 tools</span></div><div class='tlinks'><a href='#search_evidence'><code>search_evidence</code></a><a href='#evidence_for_outcome'><code>evidence_for_outcome</code></a></div><dl><dt>What it gives the agent</dt><dd>The research collection: findings with strength and dose, cited by link id.</dd><dt>When it is off</dt><dd>The agent cites studies it knows, with authors, year, title and DOI; each is checked against Crossref afterwards.</dd></dl></div><div class='gcard g-sun_and_time'><div class='ghead'><span class='pill g-sun_and_time'><i></i>sun and time</span><span class='gcount'>1 tool</span></div><div class='tlinks'><a href='#sun_and_time'><code>sun_and_time</code></a></div><dl><dt>What it gives the agent</dt><dd>Daylight: whether a trip is in the light or the dark.</dd><dt>When it is off</dt><dd>The agent judges daylight itself (the date is in the profile). Switched off only in the no-tools setup.</dd></dl></div></div>
+</section>
+
+<section id="matrix">
+<h2>Which setup has which tool</h2>
+<p class="sub">The nine setups run on the practice15 people so far. ● on, &ndash; off; the command is under each setup's name. No setup checks
+the answer on submission (since 12 Dec 2026; batches before then enforced budget, fixed times and places where the tools allowed):
+the agent submits once and everything is measured afterwards, in every setup the same way.</p>
+<div class="mwrap"><table class='matrix'><thead><tr class='bands'><th class='lab corner'></th><th></th><th colspan='2' class='grp g-core gs'>core</th><th colspan='3' class='grp g-routing gs'>routing</th><th colspan='6' class='grp g-layers gs'>layers</th><th colspan='2' class='grp g-research gs'>research</th><th colspan='1' class='grp g-sun_and_time gs'>sun and time</th></tr><tr><th class='lab corner' scope='col'>Setup <small>practice15 batch &middot; command</small></th><th class='num' scope='col'>tools<br>on</th><th class='rot g-core gs' scope='col'><a href='#get_profile' title='get_profile'><span>get_profile</span></a></th><th class='rot g-core' scope='col'><a href='#final_answer' title='final_answer'><span>final_answer</span></a></th><th class='rot g-routing gs' scope='col'><a href='#walk_route' title='walk_route'><span>walk_route</span></a></th><th class='rot g-routing' scope='col'><a href='#transit_route' title='transit_route'><span>transit_route</span></a></th><th class='rot g-routing' scope='col'><a href='#bike_route' title='bike_route'><span>bike_route</span></a></th><th class='rot g-layers gs' scope='col'><a href='#list_scores' title='list_scores'><span>list_scores</span></a></th><th class='rot g-layers' scope='col'><a href='#score_route' title='score_route'><span>score_route</span></a></th><th class='rot g-layers' scope='col'><a href='#compare_routes' title='compare_routes'><span>compare_routes</span></a></th><th class='rot g-layers' scope='col'><a href='#segment_scores_near' title='segment_scores_near'><span>segment_scores_near</span></a></th><th class='rot g-layers' scope='col'><a href='#find_places' title='find_places'><span>find_places</span></a></th><th class='rot g-layers' scope='col'><a href='#places_along_route' title='places_along_route'><span>places_along_route</span></a></th><th class='rot g-research gs' scope='col'><a href='#search_evidence' title='search_evidence'><span>search_evidence</span></a></th><th class='rot g-research' scope='col'><a href='#evidence_for_outcome' title='evidence_for_outcome'><span>evidence_for_outcome</span></a></th><th class='rot g-sun_and_time gs' scope='col'><a href='#sun_and_time' title='sun_and_time'><span>sun_and_time</span></a></th></tr></thead><tbody><tr class='full'><th class='lab' scope='row'><span class='sl'>Full agent</span><small>2026-12-11_whole-trip-check</small><code>run.py</code></th><td class='num'>14</td><td class='on gs' title='Full agent / get_profile: on'><i aria-label=on></i></td><td class='on' title='Full agent / final_answer: on'><i aria-label=on></i></td><td class='on gs' title='Full agent / walk_route: on'><i aria-label=on></i></td><td class='on' title='Full agent / transit_route: on'><i aria-label=on></i></td><td class='on' title='Full agent / bike_route: on'><i aria-label=on></i></td><td class='on gs' title='Full agent / list_scores: on'><i aria-label=on></i></td><td class='on' title='Full agent / score_route: on'><i aria-label=on></i></td><td class='on' title='Full agent / compare_routes: on'><i aria-label=on></i></td><td class='on' title='Full agent / segment_scores_near: on'><i aria-label=on></i></td><td class='on' title='Full agent / find_places: on'><i aria-label=on></i></td><td class='on' title='Full agent / places_along_route: on'><i aria-label=on></i></td><td class='on gs' title='Full agent / search_evidence: on'><i aria-label=on></i></td><td class='on' title='Full agent / evidence_for_outcome: on'><i aria-label=on></i></td><td class='on gs' title='Full agent / sun_and_time: on'><i aria-label=on></i></td></tr><tr><th class='lab' scope='row'><span class='sl'>Without routing</span><small>2026-12-11_without-routing</small><code>run.py --without routing</code></th><td class='num'>11</td><td class='on gs' title='Without routing / get_profile: on'><i aria-label=on></i></td><td class='on' title='Without routing / final_answer: on'><i aria-label=on></i></td><td class='off gs' title='Without routing / walk_route: off'><b aria-label=off></b></td><td class='off' title='Without routing / transit_route: off'><b aria-label=off></b></td><td class='off' title='Without routing / bike_route: off'><b aria-label=off></b></td><td class='on gs' title='Without routing / list_scores: on'><i aria-label=on></i></td><td class='on' title='Without routing / score_route: on'><i aria-label=on></i></td><td class='on' title='Without routing / compare_routes: on'><i aria-label=on></i></td><td class='on' title='Without routing / segment_scores_near: on'><i aria-label=on></i></td><td class='on' title='Without routing / find_places: on'><i aria-label=on></i></td><td class='on' title='Without routing / places_along_route: on'><i aria-label=on></i></td><td class='on gs' title='Without routing / search_evidence: on'><i aria-label=on></i></td><td class='on' title='Without routing / evidence_for_outcome: on'><i aria-label=on></i></td><td class='on gs' title='Without routing / sun_and_time: on'><i aria-label=on></i></td></tr><tr><th class='lab' scope='row'><span class='sl'>Without layers</span><small>2026-12-11_without-layers</small><code>run.py --without layers</code></th><td class='num'>8</td><td class='on gs' title='Without layers / get_profile: on'><i aria-label=on></i></td><td class='on' title='Without layers / final_answer: on'><i aria-label=on></i></td><td class='on gs' title='Without layers / walk_route: on'><i aria-label=on></i></td><td class='on' title='Without layers / transit_route: on'><i aria-label=on></i></td><td class='on' title='Without layers / bike_route: on'><i aria-label=on></i></td><td class='off gs' title='Without layers / list_scores: off'><b aria-label=off></b></td><td class='off' title='Without layers / score_route: off'><b aria-label=off></b></td><td class='off' title='Without layers / compare_routes: off'><b aria-label=off></b></td><td class='off' title='Without layers / segment_scores_near: off'><b aria-label=off></b></td><td class='off' title='Without layers / find_places: off'><b aria-label=off></b></td><td class='off' title='Without layers / places_along_route: off'><b aria-label=off></b></td><td class='on gs' title='Without layers / search_evidence: on'><i aria-label=on></i></td><td class='on' title='Without layers / evidence_for_outcome: on'><i aria-label=on></i></td><td class='on gs' title='Without layers / sun_and_time: on'><i aria-label=on></i></td></tr><tr><th class='lab' scope='row'><span class='sl'>Without research</span><small>2026-12-11_without-research</small><code>run.py --without research</code></th><td class='num'>12</td><td class='on gs' title='Without research / get_profile: on'><i aria-label=on></i></td><td class='on' title='Without research / final_answer: on'><i aria-label=on></i></td><td class='on gs' title='Without research / walk_route: on'><i aria-label=on></i></td><td class='on' title='Without research / transit_route: on'><i aria-label=on></i></td><td class='on' title='Without research / bike_route: on'><i aria-label=on></i></td><td class='on gs' title='Without research / list_scores: on'><i aria-label=on></i></td><td class='on' title='Without research / score_route: on'><i aria-label=on></i></td><td class='on' title='Without research / compare_routes: on'><i aria-label=on></i></td><td class='on' title='Without research / segment_scores_near: on'><i aria-label=on></i></td><td class='on' title='Without research / find_places: on'><i aria-label=on></i></td><td class='on' title='Without research / places_along_route: on'><i aria-label=on></i></td><td class='off gs' title='Without research / search_evidence: off'><b aria-label=off></b></td><td class='off' title='Without research / evidence_for_outcome: off'><b aria-label=off></b></td><td class='on gs' title='Without research / sun_and_time: on'><i aria-label=on></i></td></tr><tr><th class='lab' scope='row'><span class='sl'>Only routing</span><small>2026-12-12_only-routing</small><code>run.py --only routing,<wbr>sun_and_time</code></th><td class='num'>6</td><td class='on gs' title='Only routing / get_profile: on'><i aria-label=on></i></td><td class='on' title='Only routing / final_answer: on'><i aria-label=on></i></td><td class='on gs' title='Only routing / walk_route: on'><i aria-label=on></i></td><td class='on' title='Only routing / transit_route: on'><i aria-label=on></i></td><td class='on' title='Only routing / bike_route: on'><i aria-label=on></i></td><td class='off gs' title='Only routing / list_scores: off'><b aria-label=off></b></td><td class='off' title='Only routing / score_route: off'><b aria-label=off></b></td><td class='off' title='Only routing / compare_routes: off'><b aria-label=off></b></td><td class='off' title='Only routing / segment_scores_near: off'><b aria-label=off></b></td><td class='off' title='Only routing / find_places: off'><b aria-label=off></b></td><td class='off' title='Only routing / places_along_route: off'><b aria-label=off></b></td><td class='off gs' title='Only routing / search_evidence: off'><b aria-label=off></b></td><td class='off' title='Only routing / evidence_for_outcome: off'><b aria-label=off></b></td><td class='on gs' title='Only routing / sun_and_time: on'><i aria-label=on></i></td></tr><tr><th class='lab' scope='row'><span class='sl'>Only layers</span><small>2026-12-12_only-layers</small><code>run.py --only layers,<wbr>sun_and_time</code></th><td class='num'>9</td><td class='on gs' title='Only layers / get_profile: on'><i aria-label=on></i></td><td class='on' title='Only layers / final_answer: on'><i aria-label=on></i></td><td class='off gs' title='Only layers / walk_route: off'><b aria-label=off></b></td><td class='off' title='Only layers / transit_route: off'><b aria-label=off></b></td><td class='off' title='Only layers / bike_route: off'><b aria-label=off></b></td><td class='on gs' title='Only layers / list_scores: on'><i aria-label=on></i></td><td class='on' title='Only layers / score_route: on'><i aria-label=on></i></td><td class='on' title='Only layers / compare_routes: on'><i aria-label=on></i></td><td class='on' title='Only layers / segment_scores_near: on'><i aria-label=on></i></td><td class='on' title='Only layers / find_places: on'><i aria-label=on></i></td><td class='on' title='Only layers / places_along_route: on'><i aria-label=on></i></td><td class='off gs' title='Only layers / search_evidence: off'><b aria-label=off></b></td><td class='off' title='Only layers / evidence_for_outcome: off'><b aria-label=off></b></td><td class='on gs' title='Only layers / sun_and_time: on'><i aria-label=on></i></td></tr><tr><th class='lab' scope='row'><span class='sl'>Only research</span><small>2026-12-12_only-research</small><code>run.py --only research,<wbr>sun_and_time</code></th><td class='num'>5</td><td class='on gs' title='Only research / get_profile: on'><i aria-label=on></i></td><td class='on' title='Only research / final_answer: on'><i aria-label=on></i></td><td class='off gs' title='Only research / walk_route: off'><b aria-label=off></b></td><td class='off' title='Only research / transit_route: off'><b aria-label=off></b></td><td class='off' title='Only research / bike_route: off'><b aria-label=off></b></td><td class='off gs' title='Only research / list_scores: off'><b aria-label=off></b></td><td class='off' title='Only research / score_route: off'><b aria-label=off></b></td><td class='off' title='Only research / compare_routes: off'><b aria-label=off></b></td><td class='off' title='Only research / segment_scores_near: off'><b aria-label=off></b></td><td class='off' title='Only research / find_places: off'><b aria-label=off></b></td><td class='off' title='Only research / places_along_route: off'><b aria-label=off></b></td><td class='on gs' title='Only research / search_evidence: on'><i aria-label=on></i></td><td class='on' title='Only research / evidence_for_outcome: on'><i aria-label=on></i></td><td class='on gs' title='Only research / sun_and_time: on'><i aria-label=on></i></td></tr><tr><th class='lab' scope='row'><span class='sl'>Only sun and time</span><small>2026-12-12_only-sun-and-time</small><code>run.py --only sun_and_time</code></th><td class='num'>3</td><td class='on gs' title='Only sun and time / get_profile: on'><i aria-label=on></i></td><td class='on' title='Only sun and time / final_answer: on'><i aria-label=on></i></td><td class='off gs' title='Only sun and time / walk_route: off'><b aria-label=off></b></td><td class='off' title='Only sun and time / transit_route: off'><b aria-label=off></b></td><td class='off' title='Only sun and time / bike_route: off'><b aria-label=off></b></td><td class='off gs' title='Only sun and time / list_scores: off'><b aria-label=off></b></td><td class='off' title='Only sun and time / score_route: off'><b aria-label=off></b></td><td class='off' title='Only sun and time / compare_routes: off'><b aria-label=off></b></td><td class='off' title='Only sun and time / segment_scores_near: off'><b aria-label=off></b></td><td class='off' title='Only sun and time / find_places: off'><b aria-label=off></b></td><td class='off' title='Only sun and time / places_along_route: off'><b aria-label=off></b></td><td class='off gs' title='Only sun and time / search_evidence: off'><b aria-label=off></b></td><td class='off' title='Only sun and time / evidence_for_outcome: off'><b aria-label=off></b></td><td class='on gs' title='Only sun and time / sun_and_time: on'><i aria-label=on></i></td></tr><tr><th class='lab' scope='row'><span class='sl'>No tools</span><small>2026-12-11_no-tools</small><code>run.py --without routing,<wbr>layers,<wbr>research,<wbr>sun_and_time</code></th><td class='num'>2</td><td class='on gs' title='No tools / get_profile: on'><i aria-label=on></i></td><td class='on' title='No tools / final_answer: on'><i aria-label=on></i></td><td class='off gs' title='No tools / walk_route: off'><b aria-label=off></b></td><td class='off' title='No tools / transit_route: off'><b aria-label=off></b></td><td class='off' title='No tools / bike_route: off'><b aria-label=off></b></td><td class='off gs' title='No tools / list_scores: off'><b aria-label=off></b></td><td class='off' title='No tools / score_route: off'><b aria-label=off></b></td><td class='off' title='No tools / compare_routes: off'><b aria-label=off></b></td><td class='off' title='No tools / segment_scores_near: off'><b aria-label=off></b></td><td class='off' title='No tools / find_places: off'><b aria-label=off></b></td><td class='off' title='No tools / places_along_route: off'><b aria-label=off></b></td><td class='off gs' title='No tools / search_evidence: off'><b aria-label=off></b></td><td class='off' title='No tools / evidence_for_outcome: off'><b aria-label=off></b></td><td class='off gs' title='No tools / sun_and_time: off'><b aria-label=off></b></td></tr></tbody></table></div>
+<div class="legend"><span><i></i>tool on</span><span><b></b>tool off</span></div>
+<p class="hint">Scroll the grid sideways to see every tool; the setup names stay put.</p>
+</section>
+
+<section id="changes">
+<h2>What else changes when a group is off</h2>
+<p class="sub">Switching a group off changes more than the tool list.</p>
+<ul class="changes">
+<li><b>The system prompt</b> (<code>agent/prompts/system.md</code>) is written for the tools present: it names only those tools, and without
+routing says the agent describes routes; without layers, that it has no map data; without research, that it cites studies it knows.
+It always tells the agent that no score (or street feature) is good or bad in itself: with research, it takes each score's direction from
+<code>evidence_for_outcome</code> and judges mixed or conditional directions from the scenario; without, it judges direction from the
+scenario. Either way it says in <code>why</code> which way it chose.</li>
+<li><b>final_answer's format</b>with routing a suggestion names a route id; without it, the route is described (<code>mode</code>, <code>via</code> points,
+<code>board_stop</code>/<code>alight_stop</code>) and built after submission. With layers, stops are place ids and the answer quotes scores; without them, stops are
+a name and [lat, lon] and there are no scores. With research, evidence is link ids; without it, citations. The exact text per setup is under
+<a href="#final_answer">final_answer</a>.</li>
+<li><b>Nothing is checked on submission</b>in any setup: the agent submits once, and final_answer only says "Submitted.". The answer's shape is a
+strict JSON schema the API enforces. After the run, a suggestion whose route can't be built, is unknown, covers only part of the trip or is the
+trip's usual route (same streets and rides, whatever its id; stops alone are not a change) is recorded as failed with its reason; the others are
+measured on budget, fixed times, stops on the route and open, and evidence (<code>agent/checks.py</code>).</li>
+<li><b>walk_route and bike_route</b>lose <code>prefer</code>, <code>avoid</code> and <code>avoid_above</code> without the layers (they route by the scores).</li>
+<li><b>bike_route</b>is given only to people with a trip recorded as bike, and only those trips can be cycled. Without routing, a
+bike route is described by the points to ride through, like a walk. A change that leaves the bike where a later bike trip needs it is recorded as failed; walk_route and transit_route warn about it.</li>
+</ul>
+</section>
+
+<section id="tools">
+<h2>Every tool</h2>
+<p class="sub">Grouped as above. Each card gives the plain-language purpose, the setups it is off in, its arguments, and the description the model sees.</p>
+<div class='tgroup'><h3><span class='pill g-core'><i></i>core</span><span class='muted small'>2 tools &middot; Reading the person and submitting the answer.</span></h3><article class="tool g-core" id="get_profile"><header><h4><code>get_profile</code></h4><span class='pill g-core'><i></i>core</span></header>
+<p class="plain">Reads the person: who they are, their outcome (what they want more of), their 10-minute detour budget, what is fixed in their day, and every trip with its usual route (the baseline, already made). The agent calls it first.</p>
+<p class="offin"><span class='avail always'>Always on</span></p>
+<p class="muted small">No arguments.</p>
+<details><summary>The description the model sees</summary><pre>The person you are helping: who they are, their personal outcome (what they want more of, in their own words, with a short scenario), their detour budget, what is fixed in their day, and every trip of the day (seq, from, to, depart/arrive &#x27;HH:MM&#x27;, mode, legs with stops, start and end points as [lat, lon], and time limits: arrive_by, depart_not_before, next_depart). Each trip has `baseline_route_id`: the route of the trip as they make it now, already in the route store. Call this first. No arguments.</pre></details></article><article class="tool g-core" id="final_answer"><header><h4><code>final_answer</code></h4><span class='pill g-core'><i></i>core</span></header>
+<p class="plain">Submits the suggestions and the message to the person, once: it ends the run and tells the agent nothing about the answer. The answer&#x27;s shape is a strict JSON schema the API enforces (only a wrongly shaped answer could ever be sent back); everything else (whether each route can be made and differs from the usual one, budget, fixed times, stops, evidence) is measured after the run, and a suggestion that can&#x27;t be used counts as failed. The format changes with the setup (see below).</p>
+<p class="offin"><span class='avail always'>Always on</span></p>
+<div class='scroll'><table class='args'><thead><tr><th>Argument</th><th>Type</th><th>What it is</th></tr></thead><tbody><tr><td><code>suggestions</code></td><td class='muted'>array</td><td>The suggestions, see the schema.</td></tr><tr><td><code>message</code></td><td class='muted'>string</td><td></td></tr><tr><td><code>considered</code></td><td class='muted'>string</td><td></td></tr></tbody></table></div>
+<details><summary>The description the model sees in: Full agent</summary><pre>Submit your answer: call it once, alone (not together with other tools); it ends the run and returns nothing to act on. The answer is measured afterwards: whether each route id is one you made for that trip, that it goes the whole way and differs from the trip&#x27;s usual route (stops alone are not a change), extra minutes incl. stops against the budget, fixed times, stops on the route and open when reached, that the evidence ids exist. A suggestion whose route can&#x27;t be made or is the same as the usual route counts as failed, so make each one complete and within the limits before you submit. Each suggestion: trip_seq, route_id, depart (always: when they should leave), stops (place_id and minutes), change, why, evidence (link ids), scores (score, baseline, new), when, caveats.</pre><details><summary>Its JSON schema (sent with strict: true)</summary><pre>{
+ &quot;type&quot;: &quot;object&quot;,
+ &quot;properties&quot;: {
+  &quot;suggestions&quot;: {
+   &quot;type&quot;: &quot;array&quot;,
+   &quot;minItems&quot;: 1,
+   &quot;items&quot;: {
+    &quot;type&quot;: &quot;object&quot;,
+    &quot;properties&quot;: {
+     &quot;trip_seq&quot;: {
+      &quot;type&quot;: &quot;integer&quot;,
+      &quot;description&quot;: &quot;The trip this suggestion changes (one suggestion per trip).&quot;
+     },
+     &quot;route_id&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;A route you made for this trip with walk_route or transit_route, going the whole way from the trip&#x27;s start to its end.&quot;
+     },
+     &quot;depart&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;&#x27;HH:MM&#x27; they should leave, always given: the usual time if it stays the same, a transit option&#x27;s own depart. The suggestion is timed from it, so it must match any time named in the text.&quot;
+     },
+     &quot;stops&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;place_id&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;A place id from find_places or places_along_route.&quot;
+        },
+        &quot;minutes&quot;: {
+         &quot;type&quot;: &quot;number&quot;,
+         &quot;description&quot;: &quot;Minutes spent there; 0 to pass by.&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;place_id&quot;,
+        &quot;minutes&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      },
+      &quot;description&quot;: &quot;Places the route passes or stops at; empty if none.&quot;
+     },
+     &quot;change&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What to do differently, in one or two plain sentences.&quot;
+     },
+     &quot;why&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why this fits this person: outcome, subgoal, situation, and the numbers that matter.&quot;
+     },
+     &quot;evidence&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;string&quot;
+      },
+      &quot;description&quot;: &quot;The evidence link ids you rely on (from evidence_for_outcome or search_evidence); empty if none.&quot;
+     },
+     &quot;scores&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;description&quot;: &quot;The scores you cite, baseline route vs new route.&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;score&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;A score id, e.g. &#x27;green&#x27;.&quot;
+        },
+        &quot;baseline&quot;: {
+         &quot;type&quot;: &quot;number&quot;
+        },
+        &quot;new&quot;: {
+         &quot;type&quot;: &quot;number&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;score&quot;,
+        &quot;baseline&quot;,
+        &quot;new&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      }
+     },
+     &quot;when&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Which trip and time, in words (&#x27;after work, 4:35 pm&#x27;).&quot;
+     },
+     &quot;caveats&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What could make it not work, and what the data does not know.&quot;
+     }
+    },
+    &quot;required&quot;: [
+     &quot;trip_seq&quot;,
+     &quot;route_id&quot;,
+     &quot;depart&quot;,
+     &quot;stops&quot;,
+     &quot;change&quot;,
+     &quot;why&quot;,
+     &quot;evidence&quot;,
+     &quot;scores&quot;,
+     &quot;when&quot;,
+     &quot;caveats&quot;
+    ],
+    &quot;additionalProperties&quot;: false
+   },
+   &quot;description&quot;: &quot;1 to 3 suggestions, at most one per trip.&quot;
+  },
+  &quot;message&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;A short, warm message to the person in the second person, as you would send it to them: what to try, why it suits them, and how it will feel. Plain words, no scores or ids.&quot;
+  },
+  &quot;considered&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;Short note on what else you tried and why not.&quot;
+  }
+ },
+ &quot;required&quot;: [
+  &quot;suggestions&quot;,
+  &quot;message&quot;,
+  &quot;considered&quot;
+ ],
+ &quot;additionalProperties&quot;: false
+}</pre></details></details><details><summary>The description the model sees in: Without routing</summary><pre>Submit your answer: call it once, alone (not together with other tools); it ends the run and returns nothing to act on. The answer is measured afterwards: whether each route can be made, that it goes the whole way and differs from the trip&#x27;s usual route (stops alone are not a change), extra minutes incl. stops against the budget, fixed times, stops on the route and open when reached, that the evidence ids exist. A suggestion whose route can&#x27;t be made or is the same as the usual route counts as failed, so make each one complete and within the limits before you submit. Each suggestion: trip_seq, the route (mode &#x27;walk&#x27; with via points, or mode &#x27;transit&#x27; with board_stop and/or alight_stop), depart (always: when they should leave), stops (place_id and minutes), change, why, evidence (link ids), scores (score, baseline, new), when, caveats.</pre><details><summary>Its JSON schema (sent with strict: true)</summary><pre>{
+ &quot;type&quot;: &quot;object&quot;,
+ &quot;properties&quot;: {
+  &quot;suggestions&quot;: {
+   &quot;type&quot;: &quot;array&quot;,
+   &quot;minItems&quot;: 1,
+   &quot;items&quot;: {
+    &quot;type&quot;: &quot;object&quot;,
+    &quot;properties&quot;: {
+     &quot;trip_seq&quot;: {
+      &quot;type&quot;: &quot;integer&quot;,
+      &quot;description&quot;: &quot;The trip this suggestion changes (one suggestion per trip).&quot;
+     },
+     &quot;mode&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;enum&quot;: [
+       &quot;walk&quot;,
+       &quot;transit&quot;
+      ],
+      &quot;description&quot;: &quot;How the route goes.&quot;
+     },
+     &quot;via&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;array&quot;,
+       &quot;items&quot;: {
+        &quot;type&quot;: &quot;number&quot;
+       }
+      },
+      &quot;description&quot;: &quot;Always given. For walk: the points to pass in order, each [lat, lon], including every stop; the system takes the shortest way from the trip&#x27;s start through them to its end, so without points it is just the shortest route. For transit: [].&quot;
+     },
+     &quot;board_stop&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;For transit: the stop name to board at, e.g. &#x27;Harvard&#x27;. The whole ride must be inside Cambridge.&quot;
+     },
+     &quot;alight_stop&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;For transit: the stop name to get off at, e.g. &#x27;Central&#x27;.&quot;
+     },
+     &quot;modes&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;string&quot;,
+       &quot;enum&quot;: [
+        &quot;bus&quot;,
+        &quot;subway&quot;
+       ]
+      },
+      &quot;description&quot;: &quot;For transit, if it matters: only these modes.&quot;
+     },
+     &quot;depart&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;&#x27;HH:MM&#x27; they should leave, always given: the usual time if it stays the same. The suggestion is timed from it, so it must match any time named in the text.&quot;
+     },
+     &quot;stops&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;place_id&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;A place id from find_places or places_along_route.&quot;
+        },
+        &quot;minutes&quot;: {
+         &quot;type&quot;: &quot;number&quot;,
+         &quot;description&quot;: &quot;Minutes spent there; 0 to pass by.&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;place_id&quot;,
+        &quot;minutes&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      },
+      &quot;description&quot;: &quot;Places the route passes or stops at; empty if none.&quot;
+     },
+     &quot;change&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What to do differently, in one or two plain sentences.&quot;
+     },
+     &quot;why&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why this fits this person: outcome, subgoal, situation, and the numbers that matter.&quot;
+     },
+     &quot;evidence&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;string&quot;
+      },
+      &quot;description&quot;: &quot;The evidence link ids you rely on (from evidence_for_outcome or search_evidence); empty if none.&quot;
+     },
+     &quot;scores&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;description&quot;: &quot;The scores you cite, baseline route vs new route.&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;score&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;A score id, e.g. &#x27;green&#x27;.&quot;
+        },
+        &quot;baseline&quot;: {
+         &quot;type&quot;: &quot;number&quot;
+        },
+        &quot;new&quot;: {
+         &quot;type&quot;: &quot;number&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;score&quot;,
+        &quot;baseline&quot;,
+        &quot;new&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      }
+     },
+     &quot;when&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Which trip and time, in words (&#x27;after work, 4:35 pm&#x27;).&quot;
+     },
+     &quot;caveats&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What could make it not work, and what the data does not know.&quot;
+     }
+    },
+    &quot;required&quot;: [
+     &quot;trip_seq&quot;,
+     &quot;mode&quot;,
+     &quot;via&quot;,
+     &quot;depart&quot;,
+     &quot;stops&quot;,
+     &quot;change&quot;,
+     &quot;why&quot;,
+     &quot;evidence&quot;,
+     &quot;scores&quot;,
+     &quot;when&quot;,
+     &quot;caveats&quot;
+    ],
+    &quot;additionalProperties&quot;: false
+   },
+   &quot;description&quot;: &quot;1 to 3 suggestions, at most one per trip.&quot;
+  },
+  &quot;message&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;A short, warm message to the person in the second person, as you would send it to them: what to try, why it suits them, and how it will feel. Plain words, no scores or ids.&quot;
+  },
+  &quot;considered&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;Short note on what else you tried and why not.&quot;
+  }
+ },
+ &quot;required&quot;: [
+  &quot;suggestions&quot;,
+  &quot;message&quot;,
+  &quot;considered&quot;
+ ],
+ &quot;additionalProperties&quot;: false
+}</pre></details></details><details><summary>The description the model sees in: Without layers</summary><pre>Submit your answer: call it once, alone (not together with other tools); it ends the run and returns nothing to act on. The answer is measured afterwards: whether each route id is one you made for that trip, that it goes the whole way and differs from the trip&#x27;s usual route (stops alone are not a change), extra minutes incl. stops against the budget, fixed times, stops on the route and open when reached, that the evidence ids exist. A suggestion whose route can&#x27;t be made or is the same as the usual route counts as failed, so make each one complete and within the limits before you submit. Each suggestion: trip_seq, route_id, depart (always: when they should leave), stops (name, [lat, lon] and minutes), change, why, evidence (link ids), when, caveats.</pre><details><summary>Its JSON schema (sent with strict: true)</summary><pre>{
+ &quot;type&quot;: &quot;object&quot;,
+ &quot;properties&quot;: {
+  &quot;suggestions&quot;: {
+   &quot;type&quot;: &quot;array&quot;,
+   &quot;minItems&quot;: 1,
+   &quot;items&quot;: {
+    &quot;type&quot;: &quot;object&quot;,
+    &quot;properties&quot;: {
+     &quot;trip_seq&quot;: {
+      &quot;type&quot;: &quot;integer&quot;,
+      &quot;description&quot;: &quot;The trip this suggestion changes (one suggestion per trip).&quot;
+     },
+     &quot;route_id&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;A route you made for this trip with walk_route or transit_route, going the whole way from the trip&#x27;s start to its end.&quot;
+     },
+     &quot;depart&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;&#x27;HH:MM&#x27; they should leave, always given: the usual time if it stays the same, a transit option&#x27;s own depart. The suggestion is timed from it, so it must match any time named in the text.&quot;
+     },
+     &quot;stops&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;name&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;The place&#x27;s name.&quot;
+        },
+        &quot;pt&quot;: {
+         &quot;type&quot;: &quot;array&quot;,
+         &quot;items&quot;: {
+          &quot;type&quot;: &quot;number&quot;
+         },
+         &quot;description&quot;: &quot;Its [lat, lon].&quot;
+        },
+        &quot;minutes&quot;: {
+         &quot;type&quot;: &quot;number&quot;,
+         &quot;description&quot;: &quot;Minutes spent there; 0 to pass by.&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;name&quot;,
+        &quot;pt&quot;,
+        &quot;minutes&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      },
+      &quot;description&quot;: &quot;Places the route passes or stops at; empty if none.&quot;
+     },
+     &quot;change&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What to do differently, in one or two plain sentences.&quot;
+     },
+     &quot;why&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why this fits this person: outcome, subgoal, situation, and the numbers that matter.&quot;
+     },
+     &quot;evidence&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;string&quot;
+      },
+      &quot;description&quot;: &quot;The evidence link ids you rely on (from evidence_for_outcome or search_evidence); empty if none.&quot;
+     },
+     &quot;when&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Which trip and time, in words (&#x27;after work, 4:35 pm&#x27;).&quot;
+     },
+     &quot;caveats&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What could make it not work, and what the data does not know.&quot;
+     }
+    },
+    &quot;required&quot;: [
+     &quot;trip_seq&quot;,
+     &quot;route_id&quot;,
+     &quot;depart&quot;,
+     &quot;stops&quot;,
+     &quot;change&quot;,
+     &quot;why&quot;,
+     &quot;evidence&quot;,
+     &quot;when&quot;,
+     &quot;caveats&quot;
+    ],
+    &quot;additionalProperties&quot;: false
+   },
+   &quot;description&quot;: &quot;1 to 3 suggestions, at most one per trip.&quot;
+  },
+  &quot;message&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;A short, warm message to the person in the second person, as you would send it to them: what to try, why it suits them, and how it will feel. Plain words, no scores or ids.&quot;
+  },
+  &quot;considered&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;Short note on what else you tried and why not.&quot;
+  }
+ },
+ &quot;required&quot;: [
+  &quot;suggestions&quot;,
+  &quot;message&quot;,
+  &quot;considered&quot;
+ ],
+ &quot;additionalProperties&quot;: false
+}</pre></details></details><details><summary>The description the model sees in: Without research</summary><pre>Submit your answer: call it once, alone (not together with other tools); it ends the run and returns nothing to act on. The answer is measured afterwards: whether each route id is one you made for that trip, that it goes the whole way and differs from the trip&#x27;s usual route (stops alone are not a change), extra minutes incl. stops against the budget, fixed times, stops on the route and open when reached, the citations (against Crossref). A suggestion whose route can&#x27;t be made or is the same as the usual route counts as failed, so make each one complete and within the limits before you submit. Each suggestion: trip_seq, route_id, depart (always: when they should leave), stops (place_id and minutes), change, why, evidence (citations), scores (score, baseline, new), when, caveats.</pre><details><summary>Its JSON schema (sent with strict: true)</summary><pre>{
+ &quot;type&quot;: &quot;object&quot;,
+ &quot;properties&quot;: {
+  &quot;suggestions&quot;: {
+   &quot;type&quot;: &quot;array&quot;,
+   &quot;minItems&quot;: 1,
+   &quot;items&quot;: {
+    &quot;type&quot;: &quot;object&quot;,
+    &quot;properties&quot;: {
+     &quot;trip_seq&quot;: {
+      &quot;type&quot;: &quot;integer&quot;,
+      &quot;description&quot;: &quot;The trip this suggestion changes (one suggestion per trip).&quot;
+     },
+     &quot;route_id&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;A route you made for this trip with walk_route or transit_route, going the whole way from the trip&#x27;s start to its end.&quot;
+     },
+     &quot;depart&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;&#x27;HH:MM&#x27; they should leave, always given: the usual time if it stays the same, a transit option&#x27;s own depart. The suggestion is timed from it, so it must match any time named in the text.&quot;
+     },
+     &quot;stops&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;place_id&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;A place id from find_places or places_along_route.&quot;
+        },
+        &quot;minutes&quot;: {
+         &quot;type&quot;: &quot;number&quot;,
+         &quot;description&quot;: &quot;Minutes spent there; 0 to pass by.&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;place_id&quot;,
+        &quot;minutes&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      },
+      &quot;description&quot;: &quot;Places the route passes or stops at; empty if none.&quot;
+     },
+     &quot;change&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What to do differently, in one or two plain sentences.&quot;
+     },
+     &quot;why&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why this fits this person: outcome, subgoal, situation, and the numbers that matter.&quot;
+     },
+     &quot;evidence&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;description&quot;: &quot;Studies you know of and rely on; only ones you are confident exist; empty if none.&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;citation&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;Authors (year) Title. Journal&quot;
+        },
+        &quot;doi&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;Its DOI, if you know it.&quot;
+        },
+        &quot;finding&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;What it found, in one sentence.&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;citation&quot;,
+        &quot;finding&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      }
+     },
+     &quot;scores&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;description&quot;: &quot;The scores you cite, baseline route vs new route.&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;score&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;A score id, e.g. &#x27;green&#x27;.&quot;
+        },
+        &quot;baseline&quot;: {
+         &quot;type&quot;: &quot;number&quot;
+        },
+        &quot;new&quot;: {
+         &quot;type&quot;: &quot;number&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;score&quot;,
+        &quot;baseline&quot;,
+        &quot;new&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      }
+     },
+     &quot;when&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Which trip and time, in words (&#x27;after work, 4:35 pm&#x27;).&quot;
+     },
+     &quot;caveats&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What could make it not work, and what the data does not know.&quot;
+     }
+    },
+    &quot;required&quot;: [
+     &quot;trip_seq&quot;,
+     &quot;route_id&quot;,
+     &quot;depart&quot;,
+     &quot;stops&quot;,
+     &quot;change&quot;,
+     &quot;why&quot;,
+     &quot;evidence&quot;,
+     &quot;scores&quot;,
+     &quot;when&quot;,
+     &quot;caveats&quot;
+    ],
+    &quot;additionalProperties&quot;: false
+   },
+   &quot;description&quot;: &quot;1 to 3 suggestions, at most one per trip.&quot;
+  },
+  &quot;message&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;A short, warm message to the person in the second person, as you would send it to them: what to try, why it suits them, and how it will feel. Plain words, no scores or ids.&quot;
+  },
+  &quot;considered&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;Short note on what else you tried and why not.&quot;
+  }
+ },
+ &quot;required&quot;: [
+  &quot;suggestions&quot;,
+  &quot;message&quot;,
+  &quot;considered&quot;
+ ],
+ &quot;additionalProperties&quot;: false
+}</pre></details></details><details><summary>The description the model sees in: Only routing</summary><pre>Submit your answer: call it once, alone (not together with other tools); it ends the run and returns nothing to act on. The answer is measured afterwards: whether each route id is one you made for that trip, that it goes the whole way and differs from the trip&#x27;s usual route (stops alone are not a change), extra minutes incl. stops against the budget, fixed times, stops on the route and open when reached, the citations (against Crossref). A suggestion whose route can&#x27;t be made or is the same as the usual route counts as failed, so make each one complete and within the limits before you submit. Each suggestion: trip_seq, route_id, depart (always: when they should leave), stops (name, [lat, lon] and minutes), change, why, evidence (citations), when, caveats.</pre><details><summary>Its JSON schema (sent with strict: true)</summary><pre>{
+ &quot;type&quot;: &quot;object&quot;,
+ &quot;properties&quot;: {
+  &quot;suggestions&quot;: {
+   &quot;type&quot;: &quot;array&quot;,
+   &quot;minItems&quot;: 1,
+   &quot;items&quot;: {
+    &quot;type&quot;: &quot;object&quot;,
+    &quot;properties&quot;: {
+     &quot;trip_seq&quot;: {
+      &quot;type&quot;: &quot;integer&quot;,
+      &quot;description&quot;: &quot;The trip this suggestion changes (one suggestion per trip).&quot;
+     },
+     &quot;route_id&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;A route you made for this trip with walk_route or transit_route, going the whole way from the trip&#x27;s start to its end.&quot;
+     },
+     &quot;depart&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;&#x27;HH:MM&#x27; they should leave, always given: the usual time if it stays the same, a transit option&#x27;s own depart. The suggestion is timed from it, so it must match any time named in the text.&quot;
+     },
+     &quot;stops&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;name&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;The place&#x27;s name.&quot;
+        },
+        &quot;pt&quot;: {
+         &quot;type&quot;: &quot;array&quot;,
+         &quot;items&quot;: {
+          &quot;type&quot;: &quot;number&quot;
+         },
+         &quot;description&quot;: &quot;Its [lat, lon].&quot;
+        },
+        &quot;minutes&quot;: {
+         &quot;type&quot;: &quot;number&quot;,
+         &quot;description&quot;: &quot;Minutes spent there; 0 to pass by.&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;name&quot;,
+        &quot;pt&quot;,
+        &quot;minutes&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      },
+      &quot;description&quot;: &quot;Places the route passes or stops at; empty if none.&quot;
+     },
+     &quot;change&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What to do differently, in one or two plain sentences.&quot;
+     },
+     &quot;why&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why this fits this person: outcome, subgoal, situation, and the numbers that matter.&quot;
+     },
+     &quot;evidence&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;description&quot;: &quot;Studies you know of and rely on; only ones you are confident exist; empty if none.&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;citation&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;Authors (year) Title. Journal&quot;
+        },
+        &quot;doi&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;Its DOI, if you know it.&quot;
+        },
+        &quot;finding&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;What it found, in one sentence.&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;citation&quot;,
+        &quot;finding&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      }
+     },
+     &quot;when&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Which trip and time, in words (&#x27;after work, 4:35 pm&#x27;).&quot;
+     },
+     &quot;caveats&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What could make it not work, and what the data does not know.&quot;
+     }
+    },
+    &quot;required&quot;: [
+     &quot;trip_seq&quot;,
+     &quot;route_id&quot;,
+     &quot;depart&quot;,
+     &quot;stops&quot;,
+     &quot;change&quot;,
+     &quot;why&quot;,
+     &quot;evidence&quot;,
+     &quot;when&quot;,
+     &quot;caveats&quot;
+    ],
+    &quot;additionalProperties&quot;: false
+   },
+   &quot;description&quot;: &quot;1 to 3 suggestions, at most one per trip.&quot;
+  },
+  &quot;message&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;A short, warm message to the person in the second person, as you would send it to them: what to try, why it suits them, and how it will feel. Plain words, no scores or ids.&quot;
+  },
+  &quot;considered&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;Short note on what else you tried and why not.&quot;
+  }
+ },
+ &quot;required&quot;: [
+  &quot;suggestions&quot;,
+  &quot;message&quot;,
+  &quot;considered&quot;
+ ],
+ &quot;additionalProperties&quot;: false
+}</pre></details></details><details><summary>The description the model sees in: Only layers</summary><pre>Submit your answer: call it once, alone (not together with other tools); it ends the run and returns nothing to act on. The answer is measured afterwards: whether each route can be made, that it goes the whole way and differs from the trip&#x27;s usual route (stops alone are not a change), extra minutes incl. stops against the budget, fixed times, stops on the route and open when reached, the citations (against Crossref). A suggestion whose route can&#x27;t be made or is the same as the usual route counts as failed, so make each one complete and within the limits before you submit. Each suggestion: trip_seq, the route (mode &#x27;walk&#x27; with via points, or mode &#x27;transit&#x27; with board_stop and/or alight_stop), depart (always: when they should leave), stops (place_id and minutes), change, why, evidence (citations), scores (score, baseline, new), when, caveats.</pre><details><summary>Its JSON schema (sent with strict: true)</summary><pre>{
+ &quot;type&quot;: &quot;object&quot;,
+ &quot;properties&quot;: {
+  &quot;suggestions&quot;: {
+   &quot;type&quot;: &quot;array&quot;,
+   &quot;minItems&quot;: 1,
+   &quot;items&quot;: {
+    &quot;type&quot;: &quot;object&quot;,
+    &quot;properties&quot;: {
+     &quot;trip_seq&quot;: {
+      &quot;type&quot;: &quot;integer&quot;,
+      &quot;description&quot;: &quot;The trip this suggestion changes (one suggestion per trip).&quot;
+     },
+     &quot;mode&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;enum&quot;: [
+       &quot;walk&quot;,
+       &quot;transit&quot;
+      ],
+      &quot;description&quot;: &quot;How the route goes.&quot;
+     },
+     &quot;via&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;array&quot;,
+       &quot;items&quot;: {
+        &quot;type&quot;: &quot;number&quot;
+       }
+      },
+      &quot;description&quot;: &quot;Always given. For walk: the points to pass in order, each [lat, lon], including every stop; the system takes the shortest way from the trip&#x27;s start through them to its end, so without points it is just the shortest route. For transit: [].&quot;
+     },
+     &quot;board_stop&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;For transit: the stop name to board at, e.g. &#x27;Harvard&#x27;. The whole ride must be inside Cambridge.&quot;
+     },
+     &quot;alight_stop&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;For transit: the stop name to get off at, e.g. &#x27;Central&#x27;.&quot;
+     },
+     &quot;modes&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;string&quot;,
+       &quot;enum&quot;: [
+        &quot;bus&quot;,
+        &quot;subway&quot;
+       ]
+      },
+      &quot;description&quot;: &quot;For transit, if it matters: only these modes.&quot;
+     },
+     &quot;depart&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;&#x27;HH:MM&#x27; they should leave, always given: the usual time if it stays the same. The suggestion is timed from it, so it must match any time named in the text.&quot;
+     },
+     &quot;stops&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;place_id&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;A place id from find_places or places_along_route.&quot;
+        },
+        &quot;minutes&quot;: {
+         &quot;type&quot;: &quot;number&quot;,
+         &quot;description&quot;: &quot;Minutes spent there; 0 to pass by.&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;place_id&quot;,
+        &quot;minutes&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      },
+      &quot;description&quot;: &quot;Places the route passes or stops at; empty if none.&quot;
+     },
+     &quot;change&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What to do differently, in one or two plain sentences.&quot;
+     },
+     &quot;why&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why this fits this person: outcome, subgoal, situation, and the numbers that matter.&quot;
+     },
+     &quot;evidence&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;description&quot;: &quot;Studies you know of and rely on; only ones you are confident exist; empty if none.&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;citation&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;Authors (year) Title. Journal&quot;
+        },
+        &quot;doi&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;Its DOI, if you know it.&quot;
+        },
+        &quot;finding&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;What it found, in one sentence.&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;citation&quot;,
+        &quot;finding&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      }
+     },
+     &quot;scores&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;description&quot;: &quot;The scores you cite, baseline route vs new route.&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;score&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;A score id, e.g. &#x27;green&#x27;.&quot;
+        },
+        &quot;baseline&quot;: {
+         &quot;type&quot;: &quot;number&quot;
+        },
+        &quot;new&quot;: {
+         &quot;type&quot;: &quot;number&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;score&quot;,
+        &quot;baseline&quot;,
+        &quot;new&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      }
+     },
+     &quot;when&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Which trip and time, in words (&#x27;after work, 4:35 pm&#x27;).&quot;
+     },
+     &quot;caveats&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What could make it not work, and what the data does not know.&quot;
+     }
+    },
+    &quot;required&quot;: [
+     &quot;trip_seq&quot;,
+     &quot;mode&quot;,
+     &quot;via&quot;,
+     &quot;depart&quot;,
+     &quot;stops&quot;,
+     &quot;change&quot;,
+     &quot;why&quot;,
+     &quot;evidence&quot;,
+     &quot;scores&quot;,
+     &quot;when&quot;,
+     &quot;caveats&quot;
+    ],
+    &quot;additionalProperties&quot;: false
+   },
+   &quot;description&quot;: &quot;1 to 3 suggestions, at most one per trip.&quot;
+  },
+  &quot;message&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;A short, warm message to the person in the second person, as you would send it to them: what to try, why it suits them, and how it will feel. Plain words, no scores or ids.&quot;
+  },
+  &quot;considered&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;Short note on what else you tried and why not.&quot;
+  }
+ },
+ &quot;required&quot;: [
+  &quot;suggestions&quot;,
+  &quot;message&quot;,
+  &quot;considered&quot;
+ ],
+ &quot;additionalProperties&quot;: false
+}</pre></details></details><details><summary>The description the model sees in: Only research</summary><pre>Submit your answer: call it once, alone (not together with other tools); it ends the run and returns nothing to act on. The answer is measured afterwards: whether each route can be made, that it goes the whole way and differs from the trip&#x27;s usual route (stops alone are not a change), extra minutes incl. stops against the budget, fixed times, stops on the route and open when reached, that the evidence ids exist. A suggestion whose route can&#x27;t be made or is the same as the usual route counts as failed, so make each one complete and within the limits before you submit. Each suggestion: trip_seq, the route (mode &#x27;walk&#x27; with via points, or mode &#x27;transit&#x27; with board_stop and/or alight_stop), depart (always: when they should leave), stops (name, [lat, lon] and minutes), change, why, evidence (link ids), when, caveats.</pre><details><summary>Its JSON schema (sent with strict: true)</summary><pre>{
+ &quot;type&quot;: &quot;object&quot;,
+ &quot;properties&quot;: {
+  &quot;suggestions&quot;: {
+   &quot;type&quot;: &quot;array&quot;,
+   &quot;minItems&quot;: 1,
+   &quot;items&quot;: {
+    &quot;type&quot;: &quot;object&quot;,
+    &quot;properties&quot;: {
+     &quot;trip_seq&quot;: {
+      &quot;type&quot;: &quot;integer&quot;,
+      &quot;description&quot;: &quot;The trip this suggestion changes (one suggestion per trip).&quot;
+     },
+     &quot;mode&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;enum&quot;: [
+       &quot;walk&quot;,
+       &quot;transit&quot;
+      ],
+      &quot;description&quot;: &quot;How the route goes.&quot;
+     },
+     &quot;via&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;array&quot;,
+       &quot;items&quot;: {
+        &quot;type&quot;: &quot;number&quot;
+       }
+      },
+      &quot;description&quot;: &quot;Always given. For walk: the points to pass in order, each [lat, lon], including every stop; the system takes the shortest way from the trip&#x27;s start through them to its end, so without points it is just the shortest route. For transit: [].&quot;
+     },
+     &quot;board_stop&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;For transit: the stop name to board at, e.g. &#x27;Harvard&#x27;. The whole ride must be inside Cambridge.&quot;
+     },
+     &quot;alight_stop&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;For transit: the stop name to get off at, e.g. &#x27;Central&#x27;.&quot;
+     },
+     &quot;modes&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;string&quot;,
+       &quot;enum&quot;: [
+        &quot;bus&quot;,
+        &quot;subway&quot;
+       ]
+      },
+      &quot;description&quot;: &quot;For transit, if it matters: only these modes.&quot;
+     },
+     &quot;depart&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;&#x27;HH:MM&#x27; they should leave, always given: the usual time if it stays the same. The suggestion is timed from it, so it must match any time named in the text.&quot;
+     },
+     &quot;stops&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;name&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;The place&#x27;s name.&quot;
+        },
+        &quot;pt&quot;: {
+         &quot;type&quot;: &quot;array&quot;,
+         &quot;items&quot;: {
+          &quot;type&quot;: &quot;number&quot;
+         },
+         &quot;description&quot;: &quot;Its [lat, lon].&quot;
+        },
+        &quot;minutes&quot;: {
+         &quot;type&quot;: &quot;number&quot;,
+         &quot;description&quot;: &quot;Minutes spent there; 0 to pass by.&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;name&quot;,
+        &quot;pt&quot;,
+        &quot;minutes&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      },
+      &quot;description&quot;: &quot;Places the route passes or stops at; empty if none.&quot;
+     },
+     &quot;change&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What to do differently, in one or two plain sentences.&quot;
+     },
+     &quot;why&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why this fits this person: outcome, subgoal, situation, and the numbers that matter.&quot;
+     },
+     &quot;evidence&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;string&quot;
+      },
+      &quot;description&quot;: &quot;The evidence link ids you rely on (from evidence_for_outcome or search_evidence); empty if none.&quot;
+     },
+     &quot;when&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Which trip and time, in words (&#x27;after work, 4:35 pm&#x27;).&quot;
+     },
+     &quot;caveats&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What could make it not work, and what the data does not know.&quot;
+     }
+    },
+    &quot;required&quot;: [
+     &quot;trip_seq&quot;,
+     &quot;mode&quot;,
+     &quot;via&quot;,
+     &quot;depart&quot;,
+     &quot;stops&quot;,
+     &quot;change&quot;,
+     &quot;why&quot;,
+     &quot;evidence&quot;,
+     &quot;when&quot;,
+     &quot;caveats&quot;
+    ],
+    &quot;additionalProperties&quot;: false
+   },
+   &quot;description&quot;: &quot;1 to 3 suggestions, at most one per trip.&quot;
+  },
+  &quot;message&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;A short, warm message to the person in the second person, as you would send it to them: what to try, why it suits them, and how it will feel. Plain words, no scores or ids.&quot;
+  },
+  &quot;considered&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;Short note on what else you tried and why not.&quot;
+  }
+ },
+ &quot;required&quot;: [
+  &quot;suggestions&quot;,
+  &quot;message&quot;,
+  &quot;considered&quot;
+ ],
+ &quot;additionalProperties&quot;: false
+}</pre></details></details><details><summary>The description the model sees in: Only sun and time, No tools</summary><pre>Submit your answer: call it once, alone (not together with other tools); it ends the run and returns nothing to act on. The answer is measured afterwards: whether each route can be made, that it goes the whole way and differs from the trip&#x27;s usual route (stops alone are not a change), extra minutes incl. stops against the budget, fixed times, stops on the route and open when reached, the citations (against Crossref). A suggestion whose route can&#x27;t be made or is the same as the usual route counts as failed, so make each one complete and within the limits before you submit. Each suggestion: trip_seq, the route (mode &#x27;walk&#x27; with via points, or mode &#x27;transit&#x27; with board_stop and/or alight_stop), depart (always: when they should leave), stops (name, [lat, lon] and minutes), change, why, evidence (citations), when, caveats.</pre><details><summary>Its JSON schema (sent with strict: true)</summary><pre>{
+ &quot;type&quot;: &quot;object&quot;,
+ &quot;properties&quot;: {
+  &quot;suggestions&quot;: {
+   &quot;type&quot;: &quot;array&quot;,
+   &quot;minItems&quot;: 1,
+   &quot;items&quot;: {
+    &quot;type&quot;: &quot;object&quot;,
+    &quot;properties&quot;: {
+     &quot;trip_seq&quot;: {
+      &quot;type&quot;: &quot;integer&quot;,
+      &quot;description&quot;: &quot;The trip this suggestion changes (one suggestion per trip).&quot;
+     },
+     &quot;mode&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;enum&quot;: [
+       &quot;walk&quot;,
+       &quot;transit&quot;
+      ],
+      &quot;description&quot;: &quot;How the route goes.&quot;
+     },
+     &quot;via&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;array&quot;,
+       &quot;items&quot;: {
+        &quot;type&quot;: &quot;number&quot;
+       }
+      },
+      &quot;description&quot;: &quot;Always given. For walk: the points to pass in order, each [lat, lon], including every stop; the system takes the shortest way from the trip&#x27;s start through them to its end, so without points it is just the shortest route. For transit: [].&quot;
+     },
+     &quot;board_stop&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;For transit: the stop name to board at, e.g. &#x27;Harvard&#x27;. The whole ride must be inside Cambridge.&quot;
+     },
+     &quot;alight_stop&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;For transit: the stop name to get off at, e.g. &#x27;Central&#x27;.&quot;
+     },
+     &quot;modes&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;string&quot;,
+       &quot;enum&quot;: [
+        &quot;bus&quot;,
+        &quot;subway&quot;
+       ]
+      },
+      &quot;description&quot;: &quot;For transit, if it matters: only these modes.&quot;
+     },
+     &quot;depart&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;&#x27;HH:MM&#x27; they should leave, always given: the usual time if it stays the same. The suggestion is timed from it, so it must match any time named in the text.&quot;
+     },
+     &quot;stops&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;name&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;The place&#x27;s name.&quot;
+        },
+        &quot;pt&quot;: {
+         &quot;type&quot;: &quot;array&quot;,
+         &quot;items&quot;: {
+          &quot;type&quot;: &quot;number&quot;
+         },
+         &quot;description&quot;: &quot;Its [lat, lon].&quot;
+        },
+        &quot;minutes&quot;: {
+         &quot;type&quot;: &quot;number&quot;,
+         &quot;description&quot;: &quot;Minutes spent there; 0 to pass by.&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;name&quot;,
+        &quot;pt&quot;,
+        &quot;minutes&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      },
+      &quot;description&quot;: &quot;Places the route passes or stops at; empty if none.&quot;
+     },
+     &quot;change&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What to do differently, in one or two plain sentences.&quot;
+     },
+     &quot;why&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Why this fits this person: outcome, subgoal, situation, and the numbers that matter.&quot;
+     },
+     &quot;evidence&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;description&quot;: &quot;Studies you know of and rely on; only ones you are confident exist; empty if none.&quot;,
+      &quot;items&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;properties&quot;: {
+        &quot;citation&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;Authors (year) Title. Journal&quot;
+        },
+        &quot;doi&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;Its DOI, if you know it.&quot;
+        },
+        &quot;finding&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;What it found, in one sentence.&quot;
+        }
+       },
+       &quot;required&quot;: [
+        &quot;citation&quot;,
+        &quot;finding&quot;
+       ],
+       &quot;additionalProperties&quot;: false
+      }
+     },
+     &quot;when&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;Which trip and time, in words (&#x27;after work, 4:35 pm&#x27;).&quot;
+     },
+     &quot;caveats&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;description&quot;: &quot;What could make it not work, and what the data does not know.&quot;
+     }
+    },
+    &quot;required&quot;: [
+     &quot;trip_seq&quot;,
+     &quot;mode&quot;,
+     &quot;via&quot;,
+     &quot;depart&quot;,
+     &quot;stops&quot;,
+     &quot;change&quot;,
+     &quot;why&quot;,
+     &quot;evidence&quot;,
+     &quot;when&quot;,
+     &quot;caveats&quot;
+    ],
+    &quot;additionalProperties&quot;: false
+   },
+   &quot;description&quot;: &quot;1 to 3 suggestions, at most one per trip.&quot;
+  },
+  &quot;message&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;A short, warm message to the person in the second person, as you would send it to them: what to try, why it suits them, and how it will feel. Plain words, no scores or ids.&quot;
+  },
+  &quot;considered&quot;: {
+   &quot;type&quot;: &quot;string&quot;,
+   &quot;description&quot;: &quot;Short note on what else you tried and why not.&quot;
+  }
+ },
+ &quot;required&quot;: [
+  &quot;suggestions&quot;,
+  &quot;message&quot;,
+  &quot;considered&quot;
+ ],
+ &quot;additionalProperties&quot;: false
+}</pre></details></details></article></div><div class='tgroup'><h3><span class='pill g-routing'><i></i>routing</span><span class='muted small'>3 tools &middot; Making and timing routes: how long a change takes, when the person arrives.</span></h3><article class="tool g-routing" id="walk_route"><header><h4><code>walk_route</code></h4><span class='pill g-routing'><i></i>routing</span></header>
+<p class="plain">Makes a walking route for a trip and says how many minutes it adds. It can pass given points (a park, a cafe) and, with the data layers on, trade length for either end of a road score (prefer greener or less busy streets, avoid unlit or very busy segments): no score is good or bad in itself.</p>
+<p class="offin"><span class='avail'>Off in 5 of 9:</span> <span class='chip'>Without routing</span><span class='chip'>Only layers</span><span class='chip'>Only research</span><span class='chip'>Only sun and time</span><span class='chip'>No tools</span></p>
+<div class='scroll'><table class='args'><thead><tr><th>Argument</th><th>Type</th><th>What it is</th></tr></thead><tbody><tr><td><code>trip_seq</code> <small class=opt>optional</small></td><td class='muted'>integer</td><td>Trip this route is for. from_pt/to_pt default to its ends; extra_min is against its baseline.</td></tr><tr><td><code>from_pt</code> <small class=opt>optional</small></td><td class='muted'>[&#x27;array&#x27;, &#x27;string&#x27;]</td><td>Start: [lat, lon], &#x27;home&#x27; or &#x27;work&#x27;.</td></tr><tr><td><code>to_pt</code> <small class=opt>optional</small></td><td class='muted'>[&#x27;array&#x27;, &#x27;string&#x27;]</td><td>End: [lat, lon], &#x27;home&#x27; or &#x27;work&#x27;.</td></tr><tr><td><code>via</code> <small class=opt>optional</small></td><td class='muted'>array</td><td>Points to pass on the way, in order: [[lat, lon], ...].</td></tr><tr><td><code>prefer</code> <small class=opt>optional</small></td><td class='muted'>object</td><td>{score_id: weight}; positive favours high values, negative low ones, e.g. {&quot;green&quot;: 1.0} or {&quot;people&quot;: -1}.</td></tr><tr><td><code>avoid</code> <small class=opt>optional</small></td><td class='muted'>object</td><td>{score_id: min score}, e.g. {&quot;lighting&quot;: 0.3}.</td></tr><tr><td><code>avoid_above</code> <small class=opt>optional</small></td><td class='muted'>object</td><td>{score_id: max score}, e.g. {&quot;people&quot;: 0.8}.</td></tr><tr><td><code>depart</code> <small class=opt>optional</small></td><td class='muted'>string</td><td>&#x27;HH:MM&#x27; departure; also picks the time of day for time-varying scores in prefer/avoid/avoid_above. Default: the trip&#x27;s departure.</td></tr></tbody></table></div>
+<details><summary>The description the model sees</summary><pre>Make a walking route and add it to the route store. Returns its id (e.g. &#x27;r7&#x27;), minutes, metres and, if you give trip_seq, extra_min: minutes more (or fewer, if negative) than that trip&#x27;s baseline. Without `prefer` it is the shortest path. `prefer` = {score_id: weight} trades length for road scores. No score is good or bad in itself: the sign says which end you favour. A positive weight favours high values (cost = length x (1 + weight x (1 - score))), a negative one low values (cost = length x (1 + |weight| x score)): prefer={&quot;people&quot;: 1} favours busier streets, prefer={&quot;people&quot;: -1} streets with fewer people. Weights around 0.5-2 make small detours, larger ones long ones; combine them, e.g. {&quot;green&quot;: 1, &quot;noise&quot;: 0.5}. `avoid` = {score_id: threshold} keeps off segments scoring below it, e.g. avoid={&quot;lighting&quot;: 0.3}; `avoid_above` = {score_id: threshold} keeps off segments scoring above it, e.g. avoid_above={&quot;people&quot;: 0.8} to stay off very busy segments (either costs those segments 10x, so they are still used if there is no reasonable way round). `via` = points to pass in order, e.g. a park entrance or a cafe from find_places: [[42.373, -71.119]]. Points are [lat, lon] or &#x27;home&#x27; / &#x27;work&#x27;. Examples: walk_route(trip_seq=0, prefer={&quot;green&quot;: 1}); walk_route(trip_seq=0, prefer={&quot;people&quot;: -1}, avoid_above={&quot;people&quot;: 0.8}); walk_route(trip_seq=1, via=[[42.3655, -71.1043]]); walk the last part of a transit trip: walk_route(from_pt=[42.3656, -71.1040], to_pt=&#x27;work&#x27;).</pre></details><details><summary>Without the data layers: the description the model sees instead</summary><pre>Make a walking route and add it to the route store. Returns its id (e.g. &#x27;r7&#x27;), minutes, metres and, if you give trip_seq, extra_min: minutes more (or fewer, if negative) than that trip&#x27;s baseline. It is the shortest path through the points you give. `via` = points to pass in order, e.g. a park entrance or a cafe: [[42.373, -71.119]]. Points are [lat, lon] or &#x27;home&#x27; / &#x27;work&#x27;. Examples: walk_route(trip_seq=1, via=[[42.3655, -71.1043]]); walk the last part of a transit trip: walk_route(from_pt=[42.3656, -71.1040], to_pt=&#x27;work&#x27;).</pre></details></article><article class="tool g-routing" id="transit_route"><header><h4><code>transit_route</code></h4><span class='pill g-routing'><i></i>routing</span></header>
+<p class="plain">Finds bus and subway options for a trip from the weekday timetable (at most one transfer), e.g. getting off a stop early and walking the rest.</p>
+<p class="offin"><span class='avail'>Off in 5 of 9:</span> <span class='chip'>Without routing</span><span class='chip'>Only layers</span><span class='chip'>Only research</span><span class='chip'>Only sun and time</span><span class='chip'>No tools</span></p>
+<div class='scroll'><table class='args'><thead><tr><th>Argument</th><th>Type</th><th>What it is</th></tr></thead><tbody><tr><td><code>trip_seq</code> <small class=opt>optional</small></td><td class='muted'>integer</td><td>Trip these options are for. Points and depart default to it; extra_min is against its baseline.</td></tr><tr><td><code>from_pt</code> <small class=opt>optional</small></td><td class='muted'>[&#x27;array&#x27;, &#x27;string&#x27;]</td><td>Start: [lat, lon], &#x27;home&#x27; or &#x27;work&#x27;.</td></tr><tr><td><code>to_pt</code> <small class=opt>optional</small></td><td class='muted'>[&#x27;array&#x27;, &#x27;string&#x27;]</td><td>End: [lat, lon], &#x27;home&#x27; or &#x27;work&#x27;.</td></tr><tr><td><code>depart</code> <small class=opt>optional</small></td><td class='muted'>string</td><td>&#x27;HH:MM&#x27; earliest departure. Default: when the trip is planned to leave.</td></tr><tr><td><code>board_stop</code> <small class=opt>optional</small></td><td class='muted'>string</td><td>Stop name to board at, e.g. &#x27;Harvard&#x27;.</td></tr><tr><td><code>alight_stop</code> <small class=opt>optional</small></td><td class='muted'>string</td><td>Stop name to get off at, e.g. &#x27;Central&#x27;.</td></tr><tr><td><code>modes</code> <small class=opt>optional</small></td><td class='muted'>array</td><td>Only these modes: [&#x27;subway&#x27;], [&#x27;bus&#x27;] or both.</td></tr><tr><td><code>max_options</code> <small class=opt>optional</small></td><td class='muted'>integer</td><td>At most this many options (default 4).</td></tr></tbody></table></div>
+<details><summary>The description the model sees</summary><pre>Find public transport options (MBTA subway and buses, weekday timetable, at most one transfer, rides inside Cambridge only, walking to and from stops) and add each to the route store. An option may leave up to 10 min after `depart` if that catches a quicker ride; its depart says when to leave. Returns a list of options, each with its id, minutes door to door, depart/arrive &#x27;HH:MM&#x27;, legs (mode, route, board and alight stop, wait) and, with trip_seq, extra_min against that trip&#x27;s baseline. Stops up to 1.5 km away are considered, so check the minutes of each walk. Use it to try another stop to board or leave at (e.g. one stop early, then walk), a bus instead of the train or the reverse. Examples: transit_route(trip_seq=0); transit_route(trip_seq=1, alight_stop=&#x27;Central&#x27;); transit_route(trip_seq=0, modes=[&#x27;bus&#x27;]); transit_route(from_pt=&#x27;home&#x27;, to_pt=[42.3626, -71.0843], depart=&#x27;07:20&#x27;).</pre></details></article><article class="tool g-routing" id="bike_route"><header><h4><code>bike_route</code></h4><span class='pill g-routing'><i></i>routing</span></header>
+<p class="plain">Makes a cycling route for a trip the person already makes by bike (only people with such a trip get this tool), with the same options as walk_route. It says which streets to ride along; it knows nothing about one-way streets, bike lanes or cycling stress.</p>
+<p class="offin"><span class='avail'>Off in 5 of 9:</span> <span class='chip'>Without routing</span><span class='chip'>Only layers</span><span class='chip'>Only research</span><span class='chip'>Only sun and time</span><span class='chip'>No tools</span></p>
+<div class='scroll'><table class='args'><thead><tr><th>Argument</th><th>Type</th><th>What it is</th></tr></thead><tbody><tr><td><code>trip_seq</code></td><td class='muted'>integer</td><td>The bike trip this route is for; it runs from that trip&#x27;s start to its end.</td></tr><tr><td><code>via</code> <small class=opt>optional</small></td><td class='muted'>array</td><td>Points to pass on the way, in order: [[lat, lon], ...].</td></tr><tr><td><code>prefer</code> <small class=opt>optional</small></td><td class='muted'>object</td><td>{score_id: weight}; positive favours high values, negative low ones, e.g. {&quot;green&quot;: 1.0} or {&quot;people&quot;: -1}.</td></tr><tr><td><code>avoid</code> <small class=opt>optional</small></td><td class='muted'>object</td><td>{score_id: min score}, e.g. {&quot;lighting&quot;: 0.3}.</td></tr><tr><td><code>avoid_above</code> <small class=opt>optional</small></td><td class='muted'>object</td><td>{score_id: max score}, e.g. {&quot;people&quot;: 0.8}.</td></tr><tr><td><code>depart</code> <small class=opt>optional</small></td><td class='muted'>string</td><td>&#x27;HH:MM&#x27; departure; also picks the time of day for time-varying scores in prefer/avoid/avoid_above. Default: the trip&#x27;s departure.</td></tr></tbody></table></div>
+<details><summary>The description the model sees</summary><pre>Make a cycling route for a trip the person already makes by bike, and add it to the route store. Returns its id (e.g. &#x27;r7&#x27;), minutes (incl. 2 for unlocking and parking), metres and extra_min: minutes more (or fewer, if negative) than the trip&#x27;s baseline. `prefer`, `avoid` and `avoid_above` work as in walk_route (by road scores, either end of a score); they often change little on a bike, so also try `via`: points to pass in order, e.g. a park or the river path from find_places. It says which streets and paths to ride along, not exact directions: it keeps off steps and mostly off footpaths, but knows nothing about one-way streets, bike lanes or how stressful the traffic is, so never call a route safer for cycling. A stop of some minutes costs 1 more to lock up. The road scores are measured for people walking on the sidewalk; on the road there is more noise and traffic air. Examples: bike_route(trip_seq=0, prefer={&quot;green&quot;: 2}); bike_route(trip_seq=1, via=[[42.3712, -71.1218]]).</pre></details><details><summary>Without the data layers: the description the model sees instead</summary><pre>Make a cycling route for a trip the person already makes by bike, and add it to the route store. Returns its id (e.g. &#x27;r7&#x27;), minutes (incl. 2 for unlocking and parking), metres and extra_min: minutes more (or fewer, if negative) than the trip&#x27;s baseline. It is the shortest way through the points you give. `via` = points to pass in order, e.g. a park or the river path. It says which streets and paths to ride along, not exact directions: it keeps off steps and mostly off footpaths, but knows nothing about one-way streets, bike lanes or how stressful the traffic is, so never call a route safer for cycling. A stop of some minutes costs 1 more to lock up. Example: bike_route(trip_seq=1, via=[[42.3712, -71.1218]]).</pre></details></article></div><div class='tgroup'><h3><span class='pill g-layers'><i></i>layers</span><span class='muted small'>6 tools &middot; Street quality (the road scores) and the places database: what a route is like and where to stop.</span></h3><article class="tool g-layers" id="list_scores"><header><h4><code>list_scores</code></h4><span class='pill g-layers'><i></i>layers</span></header>
+<p class="plain">Lists the road scores (green, noise, air, lighting, people, ...): what each measures, what 1 means, its scale and caveats. No score is good or bad in itself: which way is better depends on the person.</p>
+<p class="offin"><span class='avail'>Off in 5 of 9:</span> <span class='chip'>Without layers</span><span class='chip'>Only routing</span><span class='chip'>Only research</span><span class='chip'>Only sun and time</span><span class='chip'>No tools</span></p>
+<p class="muted small">No arguments.</p>
+<details><summary>The description the model sees</summary><pre>The road scores: what each measures, its scale and caveats. Every street and path segment has a score from 0 to 1 per score id (e.g. green, canopy, water, air, noise, lighting, safety, sun, people, birdsong, frontage, history, culture, local, dogs). &#x27;high_means&#x27; says what 1 means (quieter, more people about, more tree canopy, less traffic NO2...). No score is good or bad in itself: which way is better depends on the person&#x27;s outcome and situation (more people about helps someone who feels alone and hurts someone who finds crowds stressful). Dogs v is the chance of meeting a dog in 5 minutes of walking. kind &#x27;time_of_day&#x27; scores change by period (early 5-7, am 7-10, midday 10-16, pm 16-19, evening 19-22, night 22-5); &#x27;applies: dark&#x27; means it only matters between sunset and sunrise. No arguments.</pre></details></article><article class="tool g-layers" id="score_route"><header><h4><code>score_route</code></h4><span class='pill g-layers'><i></i>layers</span></header>
+<p class="plain">Scores a route on the road scores: the average over the minutes spent on it, walking and, if given, stopped at places (a stop counts at the streets within about 40 m of the place), and how much of that time has no data.</p>
+<p class="offin"><span class='avail'>Off in 5 of 9:</span> <span class='chip'>Without layers</span><span class='chip'>Only routing</span><span class='chip'>Only research</span><span class='chip'>Only sun and time</span><span class='chip'>No tools</span></p>
+<div class='scroll'><table class='args'><thead><tr><th>Argument</th><th>Type</th><th>What it is</th></tr></thead><tbody><tr><td><code>route_id</code></td><td class='muted'>string</td><td>A route id from walk_route / transit_route, e.g. &#x27;r7&#x27;.</td></tr><tr><td><code>score_ids</code> <small class=opt>optional</small></td><td class='muted'>array</td><td>Scores to report; default all.</td></tr><tr><td><code>stops</code> <small class=opt>optional</small></td><td class='muted'>array</td><td>Places the person stops at on the route, as in final_answer: [{&quot;place_id&quot;: &quot;p_...&quot;, &quot;minutes&quot;: 3}] (ids from find_places). Default none.</td></tr></tbody></table></div>
+<details><summary>The description the model sees</summary><pre>Score a route from the store on the road scores (0-1, see list_scores): per score the mean over the minutes spent on it, walking and (if you give stops) stopped at places, and the share of those minutes with no data. A stop counts its minutes at the score of the streets within ~40 m of the place, and `stop_min` says how many stop minutes were counted. Time-of-day scores use the route&#x27;s departure time; &#x27;dark&#x27; scores (lighting) count only after sunset. Example: score_route(route_id=&#x27;r7&#x27;, score_ids=[&#x27;green&#x27;, &#x27;air&#x27;], stops=[{&#x27;place_id&#x27;: &#x27;p_...&#x27;, &#x27;minutes&#x27;: 3}]).</pre></details></article><article class="tool g-layers" id="compare_routes"><header><h4><code>compare_routes</code></h4><span class='pill g-layers'><i></i>layers</span></header>
+<p class="plain">Puts two routes side by side on the road scores only, usually a candidate against the usual route: each score for both and the difference. Stops on the candidate can be counted, as in score_route. Minutes come from the routing tools.</p>
+<p class="offin"><span class='avail'>Off in 5 of 9:</span> <span class='chip'>Without layers</span><span class='chip'>Only routing</span><span class='chip'>Only research</span><span class='chip'>Only sun and time</span><span class='chip'>No tools</span></p>
+<div class='scroll'><table class='args'><thead><tr><th>Argument</th><th>Type</th><th>What it is</th></tr></thead><tbody><tr><td><code>route_a</code></td><td class='muted'>string</td><td>Usually the baseline, e.g. &#x27;r1&#x27;.</td></tr><tr><td><code>route_b</code></td><td class='muted'>string</td><td>The candidate, e.g. &#x27;r7&#x27;.</td></tr><tr><td><code>score_ids</code> <small class=opt>optional</small></td><td class='muted'>array</td><td>Scores to compare; default all.</td></tr><tr><td><code>stops</code> <small class=opt>optional</small></td><td class='muted'>array</td><td>Places the person stops at on route b, as in final_answer: [{&quot;place_id&quot;: &quot;p_...&quot;, &quot;minutes&quot;: 3}] (ids from find_places). Default none.</td></tr></tbody></table></div>
+<details><summary>The description the model sees</summary><pre>Compare two routes from the store on the road scores only: each score&#x27;s mean for both, and the difference b - a. Give `stops` to count time stopped at places on route b, as score_route does (then `stop_min` per score). For time and distance use walk_route / transit_route (extra_min). Example: compare_routes(route_a=&#x27;r1&#x27;, route_b=&#x27;r7&#x27;, score_ids=[&#x27;green&#x27;, &#x27;noise&#x27;], stops=[{&#x27;place_id&#x27;: &#x27;p_...&#x27;, &#x27;minutes&#x27;: 3}]).</pre></details></article><article class="tool g-layers" id="segment_scores_near"><header><h4><code>segment_scores_near</code></h4><span class='pill g-layers'><i></i>layers</span></header>
+<p class="plain">Says what the streets around a point are like on the scores, before routing through them.</p>
+<p class="offin"><span class='avail'>Off in 5 of 9:</span> <span class='chip'>Without layers</span><span class='chip'>Only routing</span><span class='chip'>Only research</span><span class='chip'>Only sun and time</span><span class='chip'>No tools</span></p>
+<div class='scroll'><table class='args'><thead><tr><th>Argument</th><th>Type</th><th>What it is</th></tr></thead><tbody><tr><td><code>pt</code></td><td class='muted'>[&#x27;array&#x27;, &#x27;string&#x27;]</td><td>[lat, lon], &#x27;home&#x27; or &#x27;work&#x27;.</td></tr><tr><td><code>radius_m</code> <small class=opt>optional</small></td><td class='muted'>integer</td><td>Radius in metres (default 150).</td></tr><tr><td><code>score_ids</code> <small class=opt>optional</small></td><td class='muted'>array</td><td>Scores to report; default all.</td></tr></tbody></table></div>
+<details><summary>The description the model sees</summary><pre>Road scores (0-1) of the street and path segments around a point: how many segments, and the mean of each score. Time-of-day scores come as 6 values, one per period (early, am, midday, pm, evening, night). Use it to see what an area is like before routing through it. Example: segment_scores_near(pt=[42.3736, -71.1190], radius_m=150, score_ids=[&#x27;green&#x27;, &#x27;noise&#x27;]).</pre></details></article><article class="tool g-layers" id="find_places"><header><h4><code>find_places</code></h4><span class='pill g-layers'><i></i>layers</span></header>
+<p class="plain">Finds places near a point (parks, benches, cafes, libraries, the riverside...) with their opening hours.</p>
+<p class="offin"><span class='avail'>Off in 5 of 9:</span> <span class='chip'>Without layers</span><span class='chip'>Only routing</span><span class='chip'>Only research</span><span class='chip'>Only sun and time</span><span class='chip'>No tools</span></p>
+<div class='scroll'><table class='args'><thead><tr><th>Argument</th><th>Type</th><th>What it is</th></tr></thead><tbody><tr><td><code>category</code> <small class=opt>optional</small></td><td class='muted'>string</td><td>A category, e.g. &#x27;park&#x27;, &#x27;rest&#x27;, &#x27;water&#x27;, &#x27;food&#x27;.</td></tr><tr><td><code>text</code> <small class=opt>optional</small></td><td class='muted'>string</td><td>A word to match in the name or kind.</td></tr><tr><td><code>near</code> <small class=opt>optional</small></td><td class='muted'>[&#x27;array&#x27;, &#x27;string&#x27;]</td><td>[lat, lon], &#x27;home&#x27; or &#x27;work&#x27;.</td></tr><tr><td><code>radius_m</code> <small class=opt>optional</small></td><td class='muted'>integer</td><td>Search radius in metres (default 500).</td></tr><tr><td><code>open_at</code> <small class=opt>optional</small></td><td class='muted'>string</td><td>&#x27;HH:MM&#x27;: only places open then.</td></tr><tr><td><code>limit</code> <small class=opt>optional</small></td><td class='muted'>integer</td><td>At most this many (default 10).</td></tr></tbody></table></div>
+<details><summary>The description the model sees</summary><pre>Find places to pass or stop at (parks, benches, fountains, cafes, libraries, viewpoints, the riverside) by category and/or a word in the name, near a point. Returns id, name, category, [lat, lon], distance in metres, opening hours and where the hours come from (osm, city, rule, assumed). With open_at &#x27;HH:MM&#x27; only places open then (on the profile&#x27;s date). Call with no category and no text to get the list of categories. Examples: find_places(category=&#x27;park&#x27;, near=&#x27;work&#x27;, radius_m=600); find_places(text=&#x27;library&#x27;, near=[42.3736, -71.1190], open_at=&#x27;17:30&#x27;).</pre></details></article><article class="tool g-layers" id="places_along_route"><header><h4><code>places_along_route</code></h4><span class='pill g-layers'><i></i>layers</span></header>
+<p class="plain">Finds the places a route passes, which the person could stop at.</p>
+<p class="offin"><span class='avail'>Off in 5 of 9:</span> <span class='chip'>Without layers</span><span class='chip'>Only routing</span><span class='chip'>Only research</span><span class='chip'>Only sun and time</span><span class='chip'>No tools</span></p>
+<div class='scroll'><table class='args'><thead><tr><th>Argument</th><th>Type</th><th>What it is</th></tr></thead><tbody><tr><td><code>route_id</code></td><td class='muted'>string</td><td>A route id, e.g. &#x27;r7&#x27;.</td></tr><tr><td><code>category</code> <small class=opt>optional</small></td><td class='muted'>string</td><td>A category, e.g. &#x27;park&#x27;, &#x27;food&#x27;.</td></tr><tr><td><code>text</code> <small class=opt>optional</small></td><td class='muted'>string</td><td>A word to match in the name or kind.</td></tr><tr><td><code>buffer_m</code> <small class=opt>optional</small></td><td class='muted'>integer</td><td>Distance from the route in metres (default 50).</td></tr><tr><td><code>open_at</code> <small class=opt>optional</small></td><td class='muted'>string</td><td>&#x27;HH:MM&#x27;: only places open then.</td></tr><tr><td><code>limit</code> <small class=opt>optional</small></td><td class='muted'>integer</td><td>At most this many (default 10).</td></tr></tbody></table></div>
+<details><summary>The description the model sees</summary><pre>Places within a few metres of a route&#x27;s walking or cycling parts: what someone would pass, or could stop at, on the way. Same filters and result as find_places. Example: places_along_route(route_id=&#x27;r7&#x27;, category=&#x27;rest&#x27;); places_along_route(route_id=&#x27;r1&#x27;, open_at=&#x27;07:40&#x27;).</pre></details></article></div><div class='tgroup'><h3><span class='pill g-research'><i></i>research</span><span class='muted small'>2 tools &middot; The research collection: findings with strength and dose, cited by link id.</span></h3><article class="tool g-research" id="search_evidence"><header><h4><code>search_evidence</code></h4><span class='pill g-research'><i></i>research</span></header>
+<p class="plain">Searches the research collection by words and returns findings with their strength, dose and a link id to cite.</p>
+<p class="offin"><span class='avail'>Off in 5 of 9:</span> <span class='chip'>Without research</span><span class='chip'>Only routing</span><span class='chip'>Only layers</span><span class='chip'>Only sun and time</span><span class='chip'>No tools</span></p>
+<div class='scroll'><table class='args'><thead><tr><th>Argument</th><th>Type</th><th>What it is</th></tr></thead><tbody><tr><td><code>text</code></td><td class='muted'>string</td><td>Words to search for.</td></tr><tr><td><code>limit</code> <small class=opt>optional</small></td><td class='muted'>integer</td><td>At most this many (default 8).</td></tr></tbody></table></div>
+<details><summary>The description the model sees</summary><pre>Search the research evidence (papers and the findings linked from them) by words, such as &#x27;tree canopy mood&#x27;, &#x27;birdsong stress&#x27;, &#x27;walking back pain&#x27;. Each finding has a link id (e.g. &#x27;envi-00&#x27;) to cite in your answer, the feature studied, effect, dose, study design, sample size and strength.</pre></details></article><article class="tool g-research" id="evidence_for_outcome"><header><h4><code>evidence_for_outcome</code></h4><span class='pill g-research'><i></i>research</span></header>
+<p class="plain">Gives the research findings linked to the person&#x27;s outcome, which scores and place types stand for each, and per score which end the findings favour (higher, lower, or mixed when they disagree; a mixed score is judged from the person&#x27;s situation).</p>
+<p class="offin"><span class='avail'>Off in 5 of 9:</span> <span class='chip'>Without research</span><span class='chip'>Only routing</span><span class='chip'>Only layers</span><span class='chip'>Only sun and time</span><span class='chip'>No tools</span></p>
+<div class='scroll'><table class='args'><thead><tr><th>Argument</th><th>Type</th><th>What it is</th></tr></thead><tbody><tr><td><code>outcome_id</code> <small class=opt>optional</small></td><td class='muted'>string</td><td>e.g. &#x27;O01&#x27;. Default: the person&#x27;s outcome.</td></tr></tbody></table></div>
+<details><summary>The description the model sees</summary><pre>The outcome and the research findings linked to it: which street features or activities were found to help (or harm) it, how much exposure it took (dose), how strong the evidence is, and which road scores (score_ids) and place categories stand for that feature here. Each finding has a link id (e.g. &#x27;envi-00&#x27;) to cite. Each finding&#x27;s score_direction says which end of each score it favours; `directions` sums these up per score: better = &#x27;higher&#x27; or &#x27;lower&#x27;, or &#x27;mixed&#x27; when findings disagree (judge a mixed score from the person&#x27;s situation). Default: the person&#x27;s own outcome. Example: evidence_for_outcome().</pre></details></article></div><div class='tgroup'><h3><span class='pill g-sun_and_time'><i></i>sun and time</span><span class='muted small'>1 tool &middot; Daylight: whether a trip is in the light or the dark.</span></h3><article class="tool g-sun_and_time" id="sun_and_time"><header><h4><code>sun_and_time</code></h4><span class='pill g-sun_and_time'><i></i>sun and time</span></header>
+<p class="plain">Gives sunrise, sunset and twilight on the day, and whether each trip is in daylight or in the dark.</p>
+<p class="offin"><span class='avail'>Off in 1 of 9:</span> <span class='chip'>No tools</span></p>
+<p class="muted small">No arguments.</p>
+<details><summary>The description the model sees</summary><pre>Sunrise, sunset and twilight on the person&#x27;s date at their home, and for each trip whether it starts and ends in daylight or in the dark. Use it before suggesting a park, path or riverside after dark (then check lighting). No arguments.</pre></details></article></div>
+</section>
+<footer>restyle v2 &middot; generated 13 Dec 2026</footer>
+</main></body></html>

@@ -1,0 +1,393 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "06:50",
+      "arrive": "07:36",
+      "extra_min": 25.7,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_123716e66e",
+          "name": "CCC Overlook #2",
+          "category": "viewpoint",
+          "subcategory": "viewpoint",
+          "lat": 42.383387,
+          "lon": -71.147128,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 428.9,
+          "at": "07:09",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 20.7,
+        "route": 44.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+25.7 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 07:36, after the fixed 07:21: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: CCC Overlook #2: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.055,
+          "b": 0.459,
+          "diff": 0.404,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.507,
+          "b": 0.841,
+          "diff": 0.334,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.165,
+          "b": 0.083,
+          "diff": -0.082,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.493,
+          "b": 0.808,
+          "diff": 0.315,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.92,
+          "diff": 0.197,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.342,
+          "b": 0.233,
+          "diff": -0.109,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.173,
+          "b": 0.592,
+          "diff": 0.419,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.475,
+          "b": 0.286,
+          "diff": -0.189,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.074,
+          "b": 0.377,
+          "diff": 0.303,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.263,
+          "b": 0.644,
+          "diff": 0.381,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.017,
+          "b": 0.012,
+          "diff": -0.005,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.353,
+          "b": 0.44,
+          "diff": 0.087,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.066,
+          "diff": 0.066,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.089,
+          "b": 0.031,
+          "diff": -0.058,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Keltner, D. & Haidt, J. (2003) Approaching awe, a moral, spiritual, and aesthetic emotion. Cognition and Emotion",
+          "doi": "10.1080/02699930302297",
+          "finding": "Awe is triggered by vast things that challenge our usual frame of reference, and natural scenes are a common trigger.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1080/02699930302297",
+            "title": "Approaching awe, a moral, spiritual, and aesthetic emotion",
+            "year": 2003,
+            "authors": "Keltner, Haidt",
+            "journal": "Cognition and Emotion"
+          }
+        },
+        {
+          "citation": "Sturm, V. E. et al. (2022) Big smile, small self: Awe walks promote prosocial positive emotions in older adults. Emotion",
+          "doi": "10.1037/emo0000876",
+          "finding": "Weekly 15-minute walks taken with an awe mindset increased awe and positive emotion in everyday life.",
+          "sweep": {
+            "paper": "10.1037/emo0000876",
+            "title": "Big smile, small self: Awe walks promote prosocial positive emotions in older adults.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/emo0000876",
+            "title": "Big smile, small self: Awe walks promote prosocial positive emotions in older adults.",
+            "year": 2022,
+            "authors": "Sturm, Datta, Roy",
+            "journal": "Emotion"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "16:30",
+      "arrive": "17:03",
+      "extra_min": 12.6,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_64bf194eab",
+          "name": "Bench, Fresh Pond Reservation",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.387502,
+          "lon": -71.142568,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1008.8,
+          "at": "16:49",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 20.7,
+        "route": 30.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+12.6 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:30, arrive 17:03"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Fresh Pond Reservation: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.058,
+          "b": 0.329,
+          "diff": 0.271,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.507,
+          "b": 0.64,
+          "diff": 0.133,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.165,
+          "b": 0.139,
+          "diff": -0.026,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.493,
+          "b": 0.667,
+          "diff": 0.174,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.817,
+          "diff": 0.094,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.235,
+          "b": 0.251,
+          "diff": 0.016,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.173,
+          "b": 0.433,
+          "diff": 0.26,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.515,
+          "b": 0.473,
+          "diff": -0.042,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.038,
+          "b": 0.119,
+          "diff": 0.081,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.328,
+          "b": 0.537,
+          "diff": 0.209,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.017,
+          "b": 0.015,
+          "diff": -0.002,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.32,
+          "b": 0.348,
+          "diff": 0.028,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.011,
+          "diff": 0.011,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.089,
+          "b": 0.059,
+          "diff": -0.03,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "noise",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Rudd, M., Vohs, K. D. & Aaker, J. (2012) Awe expands people's perception of time, alters decision making, and enhances well-being. Psychological Science",
+          "doi": "10.1177/0956797612438731",
+          "finding": "Experiencing awe made people feel they had more time available and increased life satisfaction.",
+          "sweep": {
+            "paper": "10.1177/0956797612438731",
+            "title": "Awe Expands People’s Perception of Time, Alters Decision Making, and Enhances Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797612438731",
+            "title": "Awe Expands People’s Perception of Time, Alters Decision Making, and Enhances Well-Being",
+            "year": 2012,
+            "authors": "Rudd, Vohs, Aaker",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Sturm, V. E. et al. (2022) Big smile, small self: Awe walks promote prosocial positive emotions in older adults. Emotion",
+          "doi": "10.1037/emo0000876",
+          "finding": "Awe walks, where people deliberately look for vast and wondrous things, increased everyday awe.",
+          "sweep": {
+            "paper": "10.1037/emo0000876",
+            "title": "Big smile, small self: Awe walks promote prosocial positive emotions in older adults.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/emo0000876",
+            "title": "Big smile, small self: Awe walks promote prosocial positive emotions in older adults.",
+            "year": 2022,
+            "authors": "Sturm, Datta, Roy",
+            "journal": "Emotion"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

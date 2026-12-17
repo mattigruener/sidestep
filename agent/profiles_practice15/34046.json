@@ -1,0 +1,157 @@
+{
+  "pid": 34046,
+  "name": "Gregory Byrne",
+  "age_band": "30_to_54",
+  "kids": "under6",
+  "vehicles": "0",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.366056,
+    "lon": -71.107177,
+    "hood": "Riverside"
+  },
+  "work": {
+    "lat": 42.372102,
+    "lon": -71.085942,
+    "hood": "East Cambridge"
+  },
+  "outcome": {
+    "id": "O06",
+    "area": "Psychological",
+    "outcome": "Enjoys their daily life",
+    "subgoal": "I want the afternoon errand to be more than a chore.",
+    "scenario": "The user works mornings, then looks after their toddler in the afternoon. The daily shopping trip with the stroller has become the same grey loop, and they'd like it to be something both of them enjoy.",
+    "fit": "Works mornings, home by 12:00, shopping walk at 14:00",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:30 (trip 0)",
+    "work end 11:30 (trip 1)",
+    "the afternoon shopping walk is with a toddler in a stroller"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "08:00",
+      "arrive": "08:30",
+      "minutes": 30.5,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.366056,
+        -71.107177
+      ],
+      "to_pt": [
+        42.372102,
+        -71.085942
+      ],
+      "km": 1.87,
+      "limits": {
+        "arrive_by": "08:30",
+        "next_depart": "11:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 30.5,
+          "metres": 2440
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "11:30",
+      "arrive": "12:00",
+      "minutes": 30.5,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.372102,
+        -71.085942
+      ],
+      "to_pt": [
+        42.366056,
+        -71.107177
+      ],
+      "km": 1.87,
+      "limits": {
+        "depart_not_before": "11:30",
+        "next_depart": "14:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 30.5,
+          "metres": 2440
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "home",
+      "to": "shopping",
+      "purpose": "shop",
+      "depart": "14:00",
+      "arrive": "14:18",
+      "minutes": 17.7,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.366056,
+        -71.107177
+      ],
+      "to_pt": [
+        42.356837,
+        -71.11377
+      ],
+      "km": 1.15,
+      "limits": {
+        "next_depart": "14:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 17.7,
+          "metres": 1419
+        }
+      ]
+    },
+    {
+      "seq": 3,
+      "from": "shopping",
+      "to": "home",
+      "purpose": "home",
+      "depart": "14:30",
+      "arrive": "14:48",
+      "minutes": 17.7,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.356837,
+        -71.11377
+      ],
+      "to_pt": [
+        42.366056,
+        -71.107177
+      ],
+      "km": 1.15,
+      "limits": {},
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 17.7,
+          "metres": 1419
+        }
+      ]
+    }
+  ]
+}

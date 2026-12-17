@@ -1,0 +1,396 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "07:12",
+      "arrive": "07:39",
+      "extra_min": 5.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_7e9700003e",
+          "name": "Hoyt Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.36362,
+          "lon": -71.112233,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 447.09999999999997,
+          "at": "07:27",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 27.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:12, arrive 07:39"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.153,
+          "b": 0.265,
+          "diff": 0.112,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.486,
+          "diff": 0.058,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.194,
+          "diff": -0.03,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.376,
+          "diff": -0.005,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.721,
+          "diff": 0.015,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.183,
+          "b": 0.178,
+          "diff": -0.005,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.06,
+          "diff": 0.046,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.68,
+          "b": 0.647,
+          "diff": -0.033,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.057,
+          "b": 0.092,
+          "diff": 0.035,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.29,
+          "b": 0.41,
+          "diff": 0.12,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.151,
+          "diff": -0.002,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.234,
+          "b": 0.211,
+          "diff": -0.023,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.138,
+          "diff": -0.021,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.128,
+          "diff": -0.055,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, unlike a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Berman, Jonides, Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Time in or looking at natural settings improved attention and mood compared with urban settings.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "17:00",
+      "arrive": "17:31",
+      "extra_min": 9.3,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_7e9700003e",
+          "name": "Hoyt Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.36362,
+          "lon": -71.112233,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 1034.1,
+          "at": "17:14",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 27.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.3 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:31"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.157,
+          "b": 0.291,
+          "diff": 0.134,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.515,
+          "diff": 0.087,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.187,
+          "diff": -0.037,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.412,
+          "diff": 0.031,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.737,
+          "diff": 0.031,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.099,
+          "diff": -0.028,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.053,
+          "diff": 0.039,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.679,
+          "b": 0.623,
+          "diff": -0.056,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.029,
+          "b": 0.055,
+          "diff": 0.026,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.354,
+          "b": 0.468,
+          "diff": 0.114,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.141,
+          "diff": -0.012,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.211,
+          "b": 0.206,
+          "diff": -0.005,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.123,
+          "diff": -0.036,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.121,
+          "diff": -0.062,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "noise"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "Time in nature reduced rumination, a driver of anger and panic under stress.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Berman, Jonides, Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Brief nature exposure improved attention and mood.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

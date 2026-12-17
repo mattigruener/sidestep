@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:00",
+      "arrive": "18:21",
+      "extra_min": 12.1,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park",
+            "pt": [
+              42.3689,
+              -71.0968
+            ]
+          },
+          "match": "places",
+          "off_m": 197,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 2.0,
+          "dist_m": 154,
+          "at_min": 1087.8540370181688,
+          "at": "18:08",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.3,
+        "route": 19.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+12.1 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:21"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Sennott Park is 154 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.153,
+          "diff": -0.062,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.4,
+          "b": 0.356,
+          "diff": -0.044,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.313,
+          "b": 0.375,
+          "diff": 0.062,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.371,
+          "b": 0.361,
+          "diff": -0.01,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.598,
+          "diff": -0.177,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.016,
+          "b": 0.117,
+          "diff": 0.101,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.568,
+          "b": 0.619,
+          "diff": 0.051,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.037,
+          "b": 0.028,
+          "diff": -0.009,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.425,
+          "b": 0.358,
+          "diff": -0.067,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.399,
+          "b": 0.205,
+          "diff": -0.194,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.297,
+          "b": 0.265,
+          "diff": -0.032,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.059,
+          "b": 0.121,
+          "diff": 0.062,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.367,
+          "b": 0.407,
+          "diff": 0.04,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Hill, P. L., & Turiano, N. A. (2014) Purpose in life as a predictor of mortality across adulthood. Psychological Science",
+          "doi": "10.1177/0956797614531799",
+          "finding": "Adults with a stronger sense of purpose lived longer across adulthood, so building purpose is worth some deliberate attention.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797614531799",
+            "title": "Purpose in Life as a Predictor of Mortality Across Adulthood",
+            "year": 2014,
+            "authors": "Hill, Turiano",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Boyle, P. A., Barnes, L. L., Buchman, A. S., & Bennett, D. A. (2009) Purpose in life is associated with mortality among community-dwelling older persons. Psychosomatic Medicine",
+          "doi": "10.1097/PSY.0b013e3181a5a7c0",
+          "finding": "Older adults with higher purpose in life had a lower risk of death, which is why finding purpose matters later in life.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1097/psy.0b013e3181a5a7c0",
+            "title": "Purpose in Life Is Associated With Mortality Among Community-Dwelling Older Persons",
+            "year": 2009,
+            "authors": "Boyle, Barnes, Buchman",
+            "journal": "Psychosomatic Medicine"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

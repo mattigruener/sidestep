@@ -1,0 +1,167 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:05",
+      "arrive": "18:30",
+      "extra_min": -1.0,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 25.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "-1.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:05, arrive 18:30"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.146,
+          "diff": -0.069
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.343,
+          "b": 0.336,
+          "diff": -0.007
+        },
+        "frontage": {
+          "a": 0.466,
+          "b": 0.292,
+          "diff": -0.174
+        },
+        "green": {
+          "a": 0.31,
+          "b": 0.375,
+          "diff": 0.065
+        },
+        "safety": {
+          "a": 0.63,
+          "b": 0.65,
+          "diff": 0.02
+        },
+        "sun": {
+          "a": 0.109,
+          "b": 0.13,
+          "diff": 0.021
+        },
+        "water": {
+          "a": 0.01,
+          "b": 0.005,
+          "diff": -0.005
+        },
+        "people": {
+          "a": 0.747,
+          "b": 0.707,
+          "diff": -0.04
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.023,
+          "diff": 0.001
+        },
+        "air": {
+          "a": 0.361,
+          "b": 0.291,
+          "diff": -0.07
+        },
+        "history": {
+          "a": 0.228,
+          "b": 0.242,
+          "diff": 0.014
+        },
+        "dogs": {
+          "a": 0.182,
+          "b": 0.282,
+          "diff": 0.1
+        },
+        "culture": {
+          "a": 0.13,
+          "b": 0.052,
+          "diff": -0.078
+        },
+        "local": {
+          "a": 0.509,
+          "b": 0.259,
+          "diff": -0.25
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Holt-Lunstad, Smith & Layton (2010) Social relationships and mortality risk: a meta-analytic review. PLoS Medicine",
+          "doi": "10.1371/journal.pmed.1000316",
+          "finding": "Stronger social relationships were linked to a substantially higher likelihood of survival.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1371/journal.pmed.1000316",
+            "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+            "year": 2010,
+            "authors": "Holt-Lunstad, Smith, Layton",
+            "journal": "PLoS Medicine"
+          }
+        },
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: the surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "More frequent brief in-person interactions were associated with greater happiness and belonging.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "pid": 28250,
+  "name": "Julie Torres",
+  "age_band": "30_to_54",
+  "kids": "6to17",
+  "vehicles": "1",
+  "usual_mode": "transit",
+  "home": {
+    "lat": 42.367802,
+    "lon": -71.094921,
+    "hood": "The Port"
+  },
+  "work": {
+    "lat": 42.373437,
+    "lon": -71.114405,
+    "hood": "Mid-Cambridge"
+  },
+  "outcome": {
+    "id": "O37",
+    "area": "Spiritual",
+    "outcome": "Can stay calm when things are hard",
+    "subgoal": "I want a few minutes to reset before I walk in the door.",
+    "scenario": "The user's teenager is going through a hard year, and evenings at home are often tense. The user takes the bus straight home from Harvard and feels they walk in already braced for an argument.",
+    "fit": "Bus commute (68 out, 69 home), home by about 18:00 to a family evening",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 09:24 (trip 0)",
+    "work end 17:30 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "09:10",
+      "depart_planned": "09:00",
+      "arrive": "09:24",
+      "minutes": 13.7,
+      "mode": "transit",
+      "how": "walk > bus 68 > walk",
+      "from_pt": [
+        42.367802,
+        -71.094921
+      ],
+      "to_pt": [
+        42.373437,
+        -71.114405
+      ],
+      "km": 1.72,
+      "limits": {
+        "arrive_by": "09:24",
+        "next_depart": "17:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 1.5,
+          "metres": 119
+        },
+        {
+          "mode": "bus",
+          "route": "68",
+          "minutes": 7.0,
+          "metres": 1591,
+          "wait_min": 2.5,
+          "board": "Broadway @ Windsor St",
+          "alight": "Broadway @ Felton St"
+        },
+        {
+          "mode": "walk",
+          "minutes": 2.7,
+          "metres": 215
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "17:40",
+      "depart_planned": "17:30",
+      "arrive": "18:01",
+      "minutes": 21.3,
+      "mode": "transit",
+      "how": "walk > bus 69 > walk",
+      "from_pt": [
+        42.373437,
+        -71.114405
+      ],
+      "to_pt": [
+        42.367802,
+        -71.094921
+      ],
+      "km": 1.72,
+      "limits": {
+        "depart_not_before": "17:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 3.8,
+          "metres": 305
+        },
+        {
+          "mode": "bus",
+          "route": "69",
+          "minutes": 8.0,
+          "metres": 1405,
+          "wait_min": 0.2,
+          "board": "Cambridge St @ Prescott St",
+          "alight": "Cambridge St @ Norfolk St"
+        },
+        {
+          "mode": "walk",
+          "minutes": 9.3,
+          "metres": 746
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r6",
+      "depart": "18:30",
+      "arrive": "19:06",
+      "extra_min": 8.9,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_009907aa5e",
+          "name": "Brothers Marketplace",
+          "category": "groceries",
+          "subcategory": "supermarket",
+          "lat": 42.362493,
+          "lon": -71.083428,
+          "hours": "Mo-Sa 07:00-20:00; Su 08:00-20:00",
+          "hours_source": "osm",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "at_min": 1120.0,
+          "at": "18:40",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 27.4,
+        "route": 30.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.9 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:30, arrive 19:06"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 27.4,
+        "route": 20.3
+      },
+      "scores": {
+        "noise": {
+          "a": 0.262,
+          "b": 0.193,
+          "diff": -0.069,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": 0.958,
+          "b": 0.911,
+          "diff": -0.047,
+          "stop_min": 6.0
+        },
+        "canopy": {
+          "a": 0.34,
+          "b": 0.243,
+          "diff": -0.097,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.23,
+          "b": 0.342,
+          "diff": 0.112,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.265,
+          "diff": -0.057,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.798,
+          "b": 0.693,
+          "diff": -0.105,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.181,
+          "diff": 0.054,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.04,
+          "b": 0.044,
+          "diff": 0.004,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.684,
+          "b": 0.741,
+          "diff": 0.057,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.032,
+          "b": 0.021,
+          "diff": -0.011,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.44,
+          "b": 0.365,
+          "diff": -0.075,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.149,
+          "b": 0.133,
+          "diff": -0.016,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.231,
+          "b": 0.186,
+          "diff": -0.045,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.046,
+          "b": 0.128,
+          "diff": 0.082,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.21,
+          "b": 0.291,
+          "diff": 0.081,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "lighting",
+        "people",
+        "safety"
+      ],
+      "evidence": [
+        "phys-01"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.2,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r21",
+      "depart": "18:10",
+      "arrive": "18:37",
+      "extra_min": 5.6,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_9e3c969ac2",
+          "name": "Bench, Cambridge Common",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.376196,
+          "lon": -71.119718,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 6.0,
+          "dist_m": 27,
+          "at_min": 1104.855567331845,
+          "at": "18:25",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.7,
+        "route": 21.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.6 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:10, arrive 18:37"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Cambridge Common: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.113,
+          "b": 0.112,
+          "diff": -0.001,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.297,
+          "b": 0.396,
+          "diff": 0.099,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.403,
+          "b": 0.162,
+          "diff": -0.241,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.303,
+          "b": 0.533,
+          "diff": 0.23,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.565,
+          "b": 0.66,
+          "diff": 0.095,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.177,
+          "b": 0.211,
+          "diff": 0.034,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.037,
+          "diff": -0.033,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.806,
+          "b": 0.745,
+          "diff": -0.061,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.017,
+          "b": 0.032,
+          "diff": 0.015,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.233,
+          "b": 0.217,
+          "diff": -0.016,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.144,
+          "b": 0.329,
+          "diff": 0.185,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.151,
+          "b": 0.399,
+          "diff": 0.248,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.032,
+          "diff": -0.108,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.211,
+          "b": 0.049,
+          "diff": -0.162,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "birdsong",
+        "canopy",
+        "green",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced self-reported rumination and related brain activity, compared with a walk in an urban setting.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Vogel, Rose, Roberts, Eckles (2014) Social comparison, social media, and self-esteem. Psychology of Popular Media Culture",
+          "doi": "10.1037/ppm0000047",
+          "finding": "More exposure to upward social comparison on social media was linked to lower self-esteem.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/ppm0000047",
+            "title": "Social comparison, social media, and self-esteem.",
+            "year": 2014,
+            "authors": "Vogel, Rose, Roberts",
+            "journal": "Psychology of Popular Media Culture"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

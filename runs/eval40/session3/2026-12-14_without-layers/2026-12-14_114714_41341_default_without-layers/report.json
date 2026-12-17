@@ -1,0 +1,175 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "18:00",
+      "arrive": "18:18",
+      "extra_min": 8.8,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park (Broadway & Norfolk St)",
+            "pt": [
+              42.3693,
+              -71.0963
+            ]
+          },
+          "match": "places",
+          "off_m": 250,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 251,
+          "lock_min": 1.0,
+          "at_min": 1089.3418059701864,
+          "at": "18:09",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.2,
+        "route": 14.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:18"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Sennott Park is 251 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.386,
+          "b": 0.2,
+          "diff": -0.186,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.351,
+          "b": 0.447,
+          "diff": 0.096,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.221,
+          "b": 0.24,
+          "diff": 0.019,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.302,
+          "b": 0.42,
+          "diff": 0.118,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.808,
+          "b": 0.666,
+          "diff": -0.142,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.097,
+          "b": 0.053,
+          "diff": -0.044,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.025,
+          "b": 0.047,
+          "diff": 0.022,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.596,
+          "b": 0.66,
+          "diff": 0.064,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.046,
+          "b": 0.031,
+          "diff": -0.015,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.601,
+          "b": 0.383,
+          "diff": -0.218,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.211,
+          "b": 0.106,
+          "diff": -0.105,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.248,
+          "diff": 0.019,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.186,
+          "b": 0.146,
+          "diff": -0.04,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.164,
+          "b": 0.161,
+          "diff": -0.003,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "soci-07",
+        "soci-05"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

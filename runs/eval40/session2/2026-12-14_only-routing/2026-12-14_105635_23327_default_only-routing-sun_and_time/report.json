@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:54",
+      "arrive": "08:31",
+      "extra_min": 1.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Station",
+            "pt": [
+              42.3734,
+              -71.119
+            ]
+          },
+          "match": "places",
+          "off_m": 232,
+          "id": "p_e78c4bb6cf",
+          "name": "Harvard Square History Station",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.375448,
+          "lon": -71.119515,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 99,
+          "at_min": 491.11620510497494,
+          "at": "08:11",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 35.5,
+        "route": 37.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+1.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:54, arrive 08:31"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Harvard Square History Station: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.198,
+          "b": 0.268,
+          "diff": 0.07,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.31,
+          "b": 0.451,
+          "diff": 0.141,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.313,
+          "b": 0.166,
+          "diff": -0.147,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.285,
+          "b": 0.373,
+          "diff": 0.088,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.707,
+          "b": 0.723,
+          "diff": 0.016,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.217,
+          "b": 0.214,
+          "diff": -0.003,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.666,
+          "b": 0.62,
+          "diff": -0.046,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.069,
+          "b": 0.095,
+          "diff": 0.026,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.263,
+          "b": 0.479,
+          "diff": 0.216,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.316,
+          "b": 0.367,
+          "diff": 0.051,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.303,
+          "b": 0.332,
+          "diff": 0.029,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.137,
+          "b": 0.149,
+          "diff": 0.012,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.423,
+          "b": 0.17,
+          "diff": -0.253,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Thayer, R. E. (1987) Energy, tiredness, and tension effects of a sugar snack versus moderate exercise. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.52.1.119",
+          "finding": "A 10-minute brisk walk raised self-rated energy and reduced tiredness for up to about an hour, more durably than a sugar snack.",
+          "sweep": {
+            "paper": "10.1037/0022-3514.52.1.119",
+            "title": "Energy, tiredness, and tension effects of a sugar snack versus moderate exercise.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.52.1.119",
+            "title": "Energy, tiredness, and tension effects of a sugar snack versus moderate exercise.",
+            "year": 1987,
+            "authors": "Thayer",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        },
+        {
+          "citation": "Puetz, T. W., O'Connor, P. J., Dishman, R. K. (2006) Effects of chronic exercise on feelings of energy and fatigue: a quantitative synthesis. Psychological Bulletin",
+          "doi": "10.1037/0033-2909.132.6.866",
+          "finding": "Regular physical activity reliably increases feelings of energy and reduces fatigue.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-2909.132.6.866",
+            "title": "Effects of chronic exercise on feelings of energy and fatigue: A quantitative synthesis.",
+            "year": 2006,
+            "authors": "Puetz, O'Connor, Dishman",
+            "journal": "Psychological Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

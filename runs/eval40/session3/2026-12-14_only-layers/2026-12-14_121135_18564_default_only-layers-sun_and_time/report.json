@@ -1,0 +1,369 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:10",
+      "arrive": "16:53",
+      "extra_min": 16.3,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_0c18ab1f57",
+          "name": "Bench, Charles River Basin",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.356246,
+          "lon": -71.094839,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "at_min": 986.4,
+          "at": "16:26",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 38.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+16.3 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:53"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Charles River Basin: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.187,
+          "b": 0.055,
+          "diff": -0.132,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.415,
+          "diff": 0.152,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.114,
+          "diff": -0.048,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.442,
+          "diff": 0.192,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.59,
+          "diff": -0.102,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.211,
+          "b": 0.289,
+          "diff": 0.078,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.657,
+          "diff": 0.657,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.574,
+          "diff": -0.125,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.014,
+          "b": 0.007,
+          "diff": -0.007,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.454,
+          "b": 0.135,
+          "diff": -0.319,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.032,
+          "diff": 0.007,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.192,
+          "b": 0.08,
+          "diff": -0.112,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.046,
+          "diff": -0.012,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.025,
+          "diff": -0.024,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "White, M., Pahl, S., Ashbullock, K., Herbert, S., Depledge, M. (2010) Blue space: The importance of water for preference, affect, and restorativeness ratings of natural and built scenes. Journal of Environmental Psychology",
+          "doi": "10.1016/j.jenvp.2010.04.004",
+          "finding": "Scenes with water were rated as more pleasant and more restorative than similar scenes without water.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.jenvp.2010.04.004",
+            "title": "Blue space: The importance of water for preference, affect, and restorativeness ratings of natural and built scenes",
+            "year": 2010,
+            "authors": "White, Smith, Humphryes",
+            "journal": "Journal of Environmental Psychology"
+          }
+        },
+        {
+          "citation": "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C., Gross, J. J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in nature, but not along a busy road, reduced rumination. This is a longer walk than the one proposed, so the effect here is probably smaller.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "06:55",
+      "arrive": "07:31",
+      "extra_min": 9.5,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_ce70d25dfc",
+          "name": "Bosworth's Cafe",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.359104,
+          "lon": -71.093039,
+          "hours": "Mo-Fr 07:00-17:00; Sa,Su off",
+          "hours_source": "city",
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "at_min": 434.3,
+          "at": "07:14",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 31.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.5 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:55, arrive 07:31"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.182,
+          "b": 0.139,
+          "diff": -0.043,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.32,
+          "diff": 0.057,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.183,
+          "diff": 0.021,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.25,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.629,
+          "diff": -0.063,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.185,
+          "b": 0.143,
+          "diff": -0.042,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.72,
+          "b": 0.761,
+          "diff": 0.041,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.026,
+          "b": 0.028,
+          "diff": 0.002,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.394,
+          "b": 0.322,
+          "diff": -0.072,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.08,
+          "diff": 0.055,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.214,
+          "b": 0.139,
+          "diff": -0.075,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.184,
+          "diff": 0.126,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.053,
+          "diff": 0.004,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M., Dunn, E. W. (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief interactions with acquaintances and strangers on a given day felt happier and more connected that day.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

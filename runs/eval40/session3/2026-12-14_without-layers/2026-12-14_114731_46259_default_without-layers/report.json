@@ -1,0 +1,340 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "07:50",
+      "arrive": "08:10",
+      "extra_min": 7.5,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Square cafe stop (Mass Ave at Pearl St)",
+            "pt": [
+              42.3654,
+              -71.1036
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Central Square cafe stop (Mass Ave at Pearl St)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3654,
+          "lon": -71.1036,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 481.9,
+          "at": "08:02",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 14.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.5 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:50, arrive 08:10"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Central Square cafe stop (Mass Ave at Pearl St): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.423,
+          "b": 0.045,
+          "diff": -0.378,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.266,
+          "diff": -0.171,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.507,
+          "diff": 0.362,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.256,
+          "diff": -0.143,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.467,
+          "diff": -0.303,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.117,
+          "b": 0.142,
+          "diff": 0.025,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.532,
+          "b": 0.774,
+          "diff": 0.242,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.122,
+          "b": 0.016,
+          "diff": -0.106,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.516,
+          "b": 0.138,
+          "diff": -0.378,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.384,
+          "diff": -0.021,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.186,
+          "b": 0.203,
+          "diff": 0.017,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.059,
+          "diff": -0.081,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.562,
+          "diff": 0.348,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03",
+        "soci-00"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "18:45",
+      "arrive": "19:00",
+      "extra_min": 2.5,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Square (Mass Ave at Pearl St)",
+            "pt": [
+              42.3654,
+              -71.1036
+            ]
+          },
+          "match": "osm",
+          "off_m": 35,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.365509,
+          "lon": -71.104001,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 19,
+          "at_min": 1128.1230438460966,
+          "at": "18:48",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 14.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.5 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:45, arrive 19:00"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Central Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.1,
+        "route": 14.6
+      },
+      "scores": {
+        "noise": {
+          "a": 0.42,
+          "b": 0.039,
+          "diff": -0.381,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.975,
+          "b": 0.991,
+          "diff": 0.016,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.357,
+          "diff": -0.08,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.422,
+          "diff": 0.277,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.321,
+          "diff": -0.078,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.479,
+          "diff": -0.291,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.104,
+          "b": 0.121,
+          "diff": 0.017,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.57,
+          "b": 0.745,
+          "diff": 0.175,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.06,
+          "b": 0.01,
+          "diff": -0.05,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.57,
+          "b": 0.225,
+          "diff": -0.345,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.315,
+          "diff": -0.09,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.166,
+          "b": 0.14,
+          "diff": -0.026,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.081,
+          "diff": -0.059,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.428,
+          "diff": 0.214,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "soci-03",
+        "feat-17",
+        "soci-01"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

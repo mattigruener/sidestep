@@ -1,0 +1,68 @@
+{
+  "suggestions": [],
+  "failed": [
+    {
+      "index": 0,
+      "trip_seq": 1,
+      "kind": "same_as_usual",
+      "reason": "r17 takes the same streets and rides as the usual route r2",
+      "suggestion": {
+        "trip_seq": 1,
+        "route_id": "r17",
+        "depart": "16:56",
+        "stops": [
+          {
+            "place_id": "p_118fa40d0d",
+            "minutes": 8
+          }
+        ],
+        "change": "After work, sit on a bench in the Kendall Square Rooftop Park, a minute from your door, from about 16:48 to 16:56. Use the time to write down one or two decisions you can make now about the four months ahead, and the first small step for each. Then walk to Kendall/MIT, take the 16:59 Red Line to Harvard and the 75 bus home as usual.",
+        "why": "Your contract may not be renewed and you are putting decisions off until you know more. A short fixed time to plan lets you steer without waiting for the answer. Examples are updating your CV, listing three target employers, booking one networking chat, or setting a savings buffer. Writing a plan as 'if X, then I do Y' (for example, if not renewed by month 2, I start applying) is a known way to turn intentions into action. The stop is 8 min. The trip then takes 21.8 min plus the 8 min stop, which is about 2 min more than your usual 27.8 min, well inside your 10 min budget. You still leave after 16:30 and arrive home about 17:18. The bench spot has more green (0.37 vs 0.20 for the usual route) and more tree canopy (0.47 vs 0.22). It also scores better on traffic safety (0.65 vs 0.50). It is still busy and loud, so it works as a short break, not as a quiet retreat.",
+        "evidence": [
+          {
+            "citation": "Gollwitzer, P. M., & Sheeran, P. (2006) Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69-119",
+            "doi": "10.1016/S0065-2601(06)38002-1",
+            "finding": "Making specific if-then plans has a medium-to-large effect on whether people act on their goals."
+          },
+          {
+            "citation": "Gollwitzer, P. M. (1999) Implementation intentions: Strong effects of simple plans. American Psychologist, 54(7), 493-503",
+            "doi": "10.1037/0003-066X.54.7.493",
+            "finding": "Simple plans that say when and where you will act make it much more likely that you start, which helps with putting things off."
+          }
+        ],
+        "scores": [
+          {
+            "score": "green",
+            "baseline": 0.201,
+            "new": 0.368
+          },
+          {
+            "score": "canopy",
+            "baseline": 0.218,
+            "new": 0.466
+          },
+          {
+            "score": "safety",
+            "baseline": 0.498,
+            "new": 0.646
+          },
+          {
+            "score": "noise",
+            "baseline": 0.175,
+            "new": 0.147
+          }
+        ],
+        "when": "After work, sitting from about 4:48 pm, leaving the bench at 4:56 pm",
+        "caveats": "The scores are modelled, and the bench hours are assumed (the rooftop park is dawn to dusk, and sunset is 18:37, so it is open). The park is privately owned. The evidence is about planning in general, not about contract uncertainty specifically. The 16:59 train and the 75 bus time come from the timetable, and the bus wait is 1.2 min. If you miss the train, the next one is a few minutes later and you still stay within budget. Rain or cold would make the bench unpleasant, so a cafe seat such as Blue Bottle (open until 18:00) would work instead."
+      }
+    }
+  ],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

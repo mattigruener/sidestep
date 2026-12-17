@@ -1,0 +1,187 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "16:35",
+      "arrive": "17:16",
+      "extra_min": 14.1,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Public Library (Main Branch, 449 Broadway)",
+            "pt": [
+              42.3735,
+              -71.1112
+            ]
+          },
+          "match": "places",
+          "off_m": 61,
+          "id": "p_20d2f1bfc2",
+          "name": "Cambridge Public Library",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.374032,
+          "lon": -71.111044,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 4.0,
+          "dist_m": 59,
+          "at_min": 1018.8133476772468,
+          "at": "16:59",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.8,
+        "route": 36.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+14.1 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 17:16, after the next trip leaves (17:15)"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Cambridge Public Library: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.283,
+          "b": 0.256,
+          "diff": -0.027,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.401,
+          "b": 0.368,
+          "diff": -0.033,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.366,
+          "b": 0.3,
+          "diff": -0.066,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.316,
+          "b": 0.399,
+          "diff": 0.083,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.664,
+          "b": 0.695,
+          "diff": 0.031,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.032,
+          "b": 0.054,
+          "diff": 0.022,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.612,
+          "b": 0.632,
+          "diff": 0.02,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.047,
+          "b": 0.047,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.489,
+          "b": 0.465,
+          "diff": -0.024,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.222,
+          "b": 0.135,
+          "diff": -0.087,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.281,
+          "b": 0.313,
+          "diff": 0.032,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.153,
+          "diff": 0.002,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.337,
+          "b": 0.252,
+          "diff": -0.085,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sonnentag, S., & Fritz, C. (2007) The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work. Journal of Occupational Health Psychology",
+          "doi": "10.1037/1076-8998.12.3.204",
+          "finding": "Psychological detachment, relaxation and mastery experiences outside work are linked to better well-being, and even short leisure moments help recovery.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/1076-8998.12.3.204",
+            "title": "The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work.",
+            "year": 2007,
+            "authors": "Sonnentag, Fritz",
+            "journal": "Journal of Occupational Health Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

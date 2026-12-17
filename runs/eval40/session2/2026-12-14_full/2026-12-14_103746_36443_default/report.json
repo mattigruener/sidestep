@@ -1,0 +1,355 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r10",
+      "depart": "06:38",
+      "arrive": "06:47",
+      "extra_min": 6.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_bdc35f91b6",
+          "name": "The Common at CX",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.37157,
+          "lon": -71.07391,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 402.8,
+          "at": "06:43",
+          "open": true
+        },
+        {
+          "id": "p_c2ba5e44ac",
+          "name": "Amelia Earhart Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.371084,
+          "lon": -71.074378,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 404.04323227275046,
+          "at": "06:44",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 3.0,
+        "route": 9.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:38, arrive 06:47"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.593,
+          "b": 0.69,
+          "diff": 0.097,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.498,
+          "b": 0.757,
+          "diff": 0.259,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.057,
+          "b": 0.044,
+          "diff": -0.013,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.404,
+          "b": 0.712,
+          "diff": 0.308,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.884,
+          "b": 0.903,
+          "diff": 0.019,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.001,
+          "diff": -0.013,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.431,
+          "b": 0.442,
+          "diff": 0.011,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.266,
+          "b": 0.435,
+          "diff": 0.169,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.563,
+          "b": 0.655,
+          "diff": 0.092,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.649,
+          "b": 0.63,
+          "diff": -0.019,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        "feat-05",
+        "feat-13"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r11",
+      "depart": "16:45",
+      "arrive": "16:51",
+      "extra_min": 3.4,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_bdc35f91b6",
+          "name": "The Common at CX",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.37157,
+          "lon": -71.07391,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1006.9,
+          "at": "16:47",
+          "open": true
+        },
+        {
+          "id": "p_c2ba5e44ac",
+          "name": "Amelia Earhart Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.371084,
+          "lon": -71.074378,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1008.1432322727504,
+          "at": "16:48",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 3.0,
+        "route": 6.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 16:51"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.432,
+          "b": 0.53,
+          "diff": 0.098,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.498,
+          "b": 0.635,
+          "diff": 0.137,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.057,
+          "b": 0.051,
+          "diff": -0.006,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.404,
+          "b": 0.62,
+          "diff": 0.216,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.884,
+          "b": 0.917,
+          "diff": 0.033,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.002,
+          "b": 0.097,
+          "diff": 0.095,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.002,
+          "diff": -0.012,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.562,
+          "b": 0.586,
+          "diff": 0.024,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.066,
+          "b": 0.107,
+          "diff": 0.041,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.422,
+          "b": 0.514,
+          "diff": 0.092,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.641,
+          "b": 0.563,
+          "diff": -0.078,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        "feat-05",
+        "feat-13"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.2,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

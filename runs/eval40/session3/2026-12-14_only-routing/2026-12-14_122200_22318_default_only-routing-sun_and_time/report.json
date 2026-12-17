@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r12",
+      "depart": "16:35",
+      "arrive": "17:09",
+      "extra_min": 7.5,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park (Broadway/Norfolk St side)",
+            "pt": [
+              42.3686,
+              -71.0985
+            ]
+          },
+          "match": "places",
+          "off_m": 53,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 5.0,
+          "dist_m": 33,
+          "at_min": 1009.5802313353273,
+          "at": "16:50",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.8,
+        "route": 29.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.5 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:35, arrive 17:09"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.283,
+          "b": 0.368,
+          "diff": 0.085,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.401,
+          "b": 0.464,
+          "diff": 0.063,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.366,
+          "b": 0.165,
+          "diff": -0.201,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.316,
+          "b": 0.445,
+          "diff": 0.129,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.664,
+          "b": 0.786,
+          "diff": 0.122,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.032,
+          "b": 0.082,
+          "diff": 0.05,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.612,
+          "b": 0.578,
+          "diff": -0.034,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.047,
+          "b": 0.063,
+          "diff": 0.016,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.489,
+          "b": 0.553,
+          "diff": 0.064,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.222,
+          "b": 0.157,
+          "diff": -0.065,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.281,
+          "b": 0.295,
+          "diff": 0.014,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.201,
+          "diff": 0.05,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.337,
+          "b": 0.095,
+          "diff": -0.242,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Ryan, R. M., Weinstein, N., Bernstein, J., Brown, K. W., Mistretta, L., & Gagné, M. (2010) Vitalizing effects of being outdoors and in nature. Journal of Environmental Psychology",
+          "doi": "10.1016/j.jenvp.2009.10.009",
+          "finding": "Time outdoors in natural settings increased people's feelings of vitality and energy.",
+          "sweep": {
+            "paper": "10.1016/j.jenvp.2009.10.009",
+            "title": "Vitalizing effects of being outdoors and in nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.jenvp.2009.10.009",
+            "title": "Vitalizing effects of being outdoors and in nature",
+            "year": 2010,
+            "authors": "Ryan, Weinstein, Bernstein",
+            "journal": "Journal of Environmental Psychology"
+          }
+        },
+        {
+          "citation": "Sonnentag, S., & Fritz, C. (2007) The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work. Journal of Occupational Health Psychology",
+          "doi": "10.1037/1076-8998.12.3.204",
+          "finding": "Psychological detachment and relaxation during non-work time are linked to better well-being.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/1076-8998.12.3.204",
+            "title": "The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work.",
+            "year": 2007,
+            "authors": "Sonnentag, Fritz",
+            "journal": "Journal of Occupational Health Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "19:40",
+      "arrive": "20:20",
+      "extra_min": 12.6,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 27.1,
+        "route": 39.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+12.6 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:40, arrive 20:20"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 10.1,
+        "route": 39.7
+      },
+      "scores": {
+        "noise": {
+          "a": 0.171,
+          "b": 0.276,
+          "diff": 0.105
+        },
+        "lighting": {
+          "a": 0.994,
+          "b": 0.984,
+          "diff": -0.01
+        },
+        "canopy": {
+          "a": 0.2,
+          "b": 0.397,
+          "diff": 0.197
+        },
+        "frontage": {
+          "a": 0.611,
+          "b": 0.376,
+          "diff": -0.235
+        },
+        "green": {
+          "a": 0.201,
+          "b": 0.347,
+          "diff": 0.146
+        },
+        "safety": {
+          "a": 0.429,
+          "b": 0.621,
+          "diff": 0.192
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.528,
+          "diff": -0.143
+        },
+        "birdsong": {
+          "a": 0.021,
+          "b": 0.041,
+          "diff": 0.02
+        },
+        "air": {
+          "a": 0.329,
+          "b": 0.485,
+          "diff": 0.156
+        },
+        "history": {
+          "a": 0.438,
+          "b": 0.311,
+          "diff": -0.127
+        },
+        "dogs": {
+          "a": 0.169,
+          "b": 0.215,
+          "diff": 0.046
+        },
+        "culture": {
+          "a": 0.108,
+          "b": 0.133,
+          "diff": 0.025
+        },
+        "local": {
+          "a": 0.672,
+          "b": 0.382,
+          "diff": -0.29
+        }
+      },
+      "cited_scores": [
+        "air",
+        "noise"
+      ],
+      "evidence": [
+        {
+          "citation": "McCreanor et al. (2007) Respiratory effects of exposure to diesel traffic in persons with asthma. New England Journal of Medicine 357:2348-2358",
+          "doi": "10.1056/NEJMoa071535",
+          "finding": "People with mild or moderate asthma who walked on a busy diesel-traffic street had more lung-function decline and more respiratory symptoms than after walking in a park.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1056/nejmoa071535",
+            "title": "Respiratory Effects of Exposure to Diesel Traffic in Persons with Asthma",
+            "year": 2007,
+            "authors": "McCreanor, Cullinan, Nieuwenhuijsen",
+            "journal": "New England Journal of Medicine"
+          }
+        },
+        {
+          "citation": "Sinharay et al. (2018) Respiratory and cardiovascular responses to walking down a traffic-polluted road compared with walking in a traffic-free area in participants aged 60 years and older with chronic lung or heart disease. The Lancet 391:339-349",
+          "doi": "10.1016/S0140-6736(17)32643-0",
+          "finding": "Walking along a busy road produced worse lung and heart responses than walking in a traffic-free park, and the difference was linked to pollution levels.",
+          "sweep": {
+            "paper": "10.1016/s0140-6736(17)32643-0",
+            "title": "Respiratory and cardiovascular responses to walking down a traffic-polluted road compared with walking in a traffic-free area in participants aged 60 years and older with chronic lung or heart disease and age-matched healthy controls: a randomised, crossover study",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 0.87,
+            "doi": "10.1016/s0140-6736(17)32643-0",
+            "title": "Respiratory and cardiovascular responses to walking down a traffic-polluted road compared with walking in a traffic-free area in participants aged 60 years and older with chronic lung or heart disease and age-matched healthy controls: a randomised, crossover study",
+            "year": 2018,
+            "authors": "Sinharay, Gong, Barratt",
+            "journal": "The Lancet"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

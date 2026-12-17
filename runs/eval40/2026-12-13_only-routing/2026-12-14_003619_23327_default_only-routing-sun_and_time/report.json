@@ -1,0 +1,389 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r8",
+      "depart": "07:54",
+      "arrive": "08:37",
+      "extra_min": 7.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Square (bus 77 terminus)",
+            "pt": [
+              42.3736,
+              -71.119
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_9e9c2c6c63",
+          "name": "Harvard Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.3735,
+          "lon": -71.118981,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 10,
+          "at_min": 498.3792357677016,
+          "at": "08:18",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 35.5,
+        "route": 43.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:54, arrive 08:37"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.198,
+          "b": 0.245,
+          "diff": 0.047,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.31,
+          "b": 0.45,
+          "diff": 0.14,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.313,
+          "b": 0.201,
+          "diff": -0.112,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.285,
+          "b": 0.362,
+          "diff": 0.077,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.707,
+          "b": 0.696,
+          "diff": -0.011,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.217,
+          "b": 0.259,
+          "diff": 0.042,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.666,
+          "b": 0.654,
+          "diff": -0.012,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.069,
+          "b": 0.084,
+          "diff": 0.015,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.263,
+          "b": 0.437,
+          "diff": 0.174,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.316,
+          "b": 0.37,
+          "diff": 0.054,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.303,
+          "b": 0.323,
+          "diff": 0.02,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.137,
+          "b": 0.137,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.423,
+          "b": 0.235,
+          "diff": -0.188,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Puetz, O'Connor & Dishman (2006) Effects of chronic exercise on feelings of energy and fatigue: a quantitative synthesis. Psychological Bulletin",
+          "doi": "10.1037/0033-2909.132.6.866",
+          "finding": "Regular exercise, including low-intensity activity, reliably increased feelings of energy and reduced fatigue in sedentary people.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-2909.132.6.866",
+            "title": "Effects of chronic exercise on feelings of energy and fatigue: A quantitative synthesis.",
+            "year": 2006,
+            "authors": "Puetz, O'Connor, Dishman",
+            "journal": "Psychological Bulletin"
+          }
+        },
+        {
+          "citation": "Thayer (1987) Energy, tiredness, and tension effects of a sugar snack versus moderate exercise. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.52.1.119",
+          "finding": "A brisk 10-minute walk raised energy for up to about an hour, and the lift lasted longer than the lift from a sugar snack.",
+          "sweep": {
+            "paper": "10.1037/0022-3514.52.1.119",
+            "title": "Energy, tiredness, and tension effects of a sugar snack versus moderate exercise.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.52.1.119",
+            "title": "Energy, tiredness, and tension effects of a sugar snack versus moderate exercise.",
+            "year": 1987,
+            "authors": "Thayer",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r16",
+      "depart": "18:10",
+      "arrive": "18:47",
+      "extra_min": 6.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Square (bus 77 stop)",
+            "pt": [
+              42.3736,
+              -71.119
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_9e9c2c6c63",
+          "name": "Harvard Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.3735,
+          "lon": -71.118981,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 10,
+          "at_min": 1108.8776346248837,
+          "at": "18:29",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 31.0,
+        "route": 37.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:10, arrive 18:47"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 4.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.22,
+          "b": 0.241,
+          "diff": 0.021,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": {
+            "mean": 0.948,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.342,
+          "b": 0.435,
+          "diff": 0.093,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.248,
+          "b": 0.205,
+          "diff": -0.043,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.284,
+          "b": 0.35,
+          "diff": 0.066,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.717,
+          "b": 0.681,
+          "diff": -0.036,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.117,
+          "b": 0.096,
+          "diff": -0.021,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.659,
+          "b": 0.668,
+          "diff": 0.009,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.04,
+          "b": 0.042,
+          "diff": 0.002,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.351,
+          "b": 0.488,
+          "diff": 0.137,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.362,
+          "b": 0.366,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.295,
+          "b": 0.29,
+          "diff": -0.005,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.113,
+          "b": 0.143,
+          "diff": 0.03,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.287,
+          "b": 0.249,
+          "diff": -0.038,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bergouignan et al. (2016) Effect of frequent interruptions of prolonged sitting on self-perceived levels of energy, mood, food cravings and cognitive function. International Journal of Behavioral Nutrition and Physical Activity",
+          "doi": "10.1186/s12966-016-0437-z",
+          "finding": "Breaking up long periods of sitting with short bouts of walking improved self-rated energy and mood and reduced food cravings.",
+          "sweep": {
+            "paper": "cognitive cravings effect energy food frequent function interruptions levels mood perceived prolonged self sitting",
+            "title": "Effect of frequent interruptions of prolonged sitting on self-perceived levels of energy, mood, food cravings and cognitive function",
+            "by": "title"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1186/s12966-016-0437-z",
+            "title": "Effect of frequent interruptions of prolonged sitting on self-perceived levels of energy, mood, food cravings and cognitive function",
+            "year": 2016,
+            "authors": "Bergouignan, Legget, De Jong",
+            "journal": "International Journal of Behavioral Nutrition and Physical Activity"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

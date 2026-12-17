@@ -1,0 +1,187 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "15:30",
+      "arrive": "15:42",
+      "extra_min": 7.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Huron Avenue (west of home)",
+            "pt": [
+              42.388,
+              -71.1352
+            ]
+          },
+          "match": "osm",
+          "off_m": 668,
+          "id": null,
+          "name": "Huron Avenue",
+          "category": null,
+          "subcategory": "highway=residential",
+          "lat": 42.383864,
+          "lon": -71.129316,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 527,
+          "at_min": 941.7554327881011,
+          "at": "15:42",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 4.1,
+        "route": 12.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:42"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Huron Avenue is 527 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.603,
+          "b": 0.643,
+          "diff": 0.04,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.558,
+          "b": 0.683,
+          "diff": 0.125,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.113,
+          "diff": -0.082,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.411,
+          "b": 0.764,
+          "diff": 0.353,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.911,
+          "b": 0.925,
+          "diff": 0.014,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.302,
+          "b": 0.343,
+          "diff": 0.041,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.064,
+          "b": 0.208,
+          "diff": 0.144,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.406,
+          "b": 0.376,
+          "diff": -0.03,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.124,
+          "b": 0.186,
+          "diff": 0.062,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.748,
+          "b": 0.827,
+          "diff": 0.079,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.315,
+          "diff": 0.106,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Menec, V. H. (2003) The relation between everyday activities and successful aging: a 6-year longitudinal study. Journals of Gerontology: Series B",
+          "doi": "10.1093/geronb/58.2.S74",
+          "finding": "Older adults who were more engaged in everyday social and productive activities reported better wellbeing, function and survival over six years.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1093/geronb/58.2.s74",
+            "title": "The Relation Between Everyday Activities and Successful Aging: A 6-Year Longitudinal Study",
+            "year": 2003,
+            "authors": "Menec",
+            "journal": "The Journals of Gerontology Series B: Psychological Sciences and Social Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

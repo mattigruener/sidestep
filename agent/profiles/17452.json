@@ -1,0 +1,97 @@
+{
+  "pid": 17452,
+  "name": "Allison Kaur",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.38356,
+    "lon": -71.133764,
+    "hood": "West Cambridge"
+  },
+  "work": {
+    "lat": 42.390909,
+    "lon": -71.148541,
+    "hood": "Cambridge Highlands"
+  },
+  "outcome": {
+    "id": "O34",
+    "area": "Spiritual",
+    "outcome": "Experiences awe in their surroundings",
+    "subgoal": "I want to feel moved by something in my everyday life again.",
+    "scenario": "The user has taken the same way between home and work for six years and no longer notices anything along it; their weekdays have started to blur together. They miss the wonder they used to feel travelling or outdoors, but doubt their own familiar city has anything left to surprise them.",
+    "fit": "The same short walk every day",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:21 (trip 0)",
+    "work end 16:30 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:00",
+      "arrive": "07:21",
+      "minutes": 20.7,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.38356,
+        -71.133764
+      ],
+      "to_pt": [
+        42.390909,
+        -71.148541
+      ],
+      "km": 1.46,
+      "limits": {
+        "arrive_by": "07:21",
+        "next_depart": "16:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 20.7,
+          "metres": 1658
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "16:30",
+      "arrive": "16:51",
+      "minutes": 20.7,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.390909,
+        -71.148541
+      ],
+      "to_pt": [
+        42.38356,
+        -71.133764
+      ],
+      "km": 1.46,
+      "limits": {
+        "depart_not_before": "16:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 20.7,
+          "metres": 1658
+        }
+      ]
+    }
+  ]
+}

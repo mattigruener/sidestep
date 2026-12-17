@@ -1,0 +1,147 @@
+{
+  "status": "submitted",
+  "pid": 33470,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.3762,
+          -71.1222
+        ]
+      ],
+      "depart": "08:50",
+      "stops": [
+        {
+          "name": "Cambridge Common",
+          "pt": [
+            42.3762,
+            -71.1222
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave at 8:50 instead of 9:00 and walk to work through Cambridge Common, in the morning sun, instead of the direct streets.",
+      "why": "You want to fall asleep faster. Morning outdoor light is the clearest lever in the evidence: it is linked to shorter time to fall asleep and fewer insomnia symptoms, and it costs none of your evening. The Common is open and green, and in the morning the sun comes in low and direct. The detour adds about 2–4 minutes. Leaving 10 minutes earlier keeps you in time for the 9:14 start.",
+      "evidence": [
+        "phys-07",
+        "phys-05",
+        "feat-20"
+      ],
+      "when": "Morning commute, leaving 8:50 am",
+      "caveats": "Evidence is observational and about total daylight hours, not this specific route. I couldn't time the route, so the extra minutes are my estimate. Tree shade on the Common may block some direct sun.",
+      "index": 0,
+      "route_id": "r5",
+      "arrive": "09:10",
+      "extra_min": 6.6,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common",
+            "pt": [
+              42.3762,
+              -71.1222
+            ]
+          },
+          "match": "places",
+          "off_m": 42,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 542.5526981942421,
+          "at": "09:03",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 3,
+      "mode": "walk",
+      "via": [
+        [
+          42.3688,
+          -71.1222
+        ],
+        [
+          42.369,
+          -71.1195
+        ]
+      ],
+      "depart": "23:00",
+      "stops": [
+        {
+          "name": "Charles River bank path",
+          "pt": [
+            42.3688,
+            -71.1222
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Walk home along the river path, with your phone in your pocket, instead of the direct street. Leave at 23:00 as usual.",
+      "why": "Your after-work time is yours, so this keeps it. The walk is a calm, screen-free stretch between the meal and bed, which may help you wind down. It adds about 4–5 minutes, and you still leave at 23:00. The riverside has trees and green space. These are linked to better sleep in the research, though that research is long-term and about where people live.",
+      "evidence": [
+        "phys-10",
+        "phys-18"
+      ],
+      "when": "Walk home after the meal, 11:00 pm",
+      "caveats": "Evidence for a short evening walk is thin, and the green-space findings are about living near greenery, not a single walk. Memorial Drive can be noisy, and I couldn't check the lighting on the path. Take the streets instead if it feels dark or empty. The path position is approximate.",
+      "index": 1,
+      "route_id": "r6",
+      "arrive": "23:19",
+      "extra_min": 12.8,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank path",
+            "pt": [
+              42.3688,
+              -71.1222
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank path",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3688,
+          "lon": -71.1222,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1387.4,
+          "at": "23:07",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Two small tweaks. In the morning, leave at 8:50 and cut through Cambridge Common. Morning light is the best-supported way to fall asleep sooner, and it costs you none of your evening. After the meal, walk home along the river with your phone away. It adds a few minutes of quiet and keeps your 11 pm time yours. Skip the river if it feels too dark or empty, and take the streets instead.",
+  "considered": "I looked at the 18:10 walk to the evening activity. It's in daylight, but evening light is less useful for sleep and the time is tight, so I dropped it. I also skipped Riverside Press Park, which is too far for the 10-minute budget. For the evening walk I kept to a short loop so you don't lose time from the night. Noise findings were not used, since they concern the bedroom rather than the route.",
+  "stats": {
+    "steps": 3,
+    "tool_calls": 4,
+    "input_tokens": 21874,
+    "output_tokens": 3061,
+    "cost_usd": 0.0474,
+    "seconds": 29.5
+  },
+  "error": null
+}

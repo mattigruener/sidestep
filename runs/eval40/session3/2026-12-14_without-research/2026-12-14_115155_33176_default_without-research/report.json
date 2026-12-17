@@ -1,0 +1,225 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "07:24",
+      "arrive": "07:47",
+      "extra_min": 6.0,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_b6d7cbdcb1",
+          "name": "Garden, Bergstrom Garden",
+          "category": "garden",
+          "subcategory": "garden",
+          "lat": 42.361697,
+          "lon": -71.082585,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 5.0,
+          "dist_m": 19,
+          "at_min": 461.66817714944,
+          "at": "07:42",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 17.3,
+        "route": 18.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.0 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:24, arrive 07:47"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.295,
+          "b": 0.277,
+          "diff": -0.018,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.431,
+          "b": 0.459,
+          "diff": 0.028,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.373,
+          "b": 0.256,
+          "diff": -0.117,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.332,
+          "b": 0.343,
+          "diff": 0.011,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.593,
+          "b": 0.721,
+          "diff": 0.128,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.176,
+          "b": 0.102,
+          "diff": -0.074,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.023,
+          "b": 0.046,
+          "diff": 0.023,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.738,
+          "b": 0.723,
+          "diff": -0.015,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.116,
+          "b": 0.099,
+          "diff": -0.017,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.408,
+          "b": 0.335,
+          "diff": -0.073,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.158,
+          "b": 0.148,
+          "diff": -0.01,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.127,
+          "b": 0.2,
+          "diff": 0.073,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.117,
+          "b": 0.169,
+          "diff": 0.052,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.246,
+          "b": 0.144,
+          "diff": -0.102,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination compared with a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Berman, Jonides & Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Walking in nature, or even looking at it, improved directed-attention performance more than an urban walk.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Oppezzo & Schwartz (2014) Give your ideas some legs: the positive effect of walking on creative thinking. Journal of Experimental Psychology: Learning, Memory, and Cognition",
+          "doi": "10.1037/a0036577",
+          "finding": "Walking raised creative idea generation compared with sitting.",
+          "sweep": {
+            "paper": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "year": 2014,
+            "authors": "Oppezzo, Schwartz",
+            "journal": "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

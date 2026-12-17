@@ -1,0 +1,288 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r9",
+      "depart": "08:53",
+      "arrive": "09:13",
+      "extra_min": 6.7,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.7,
+        "route": 20.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 08:53, arrive 09:13"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.243,
+          "b": 0.217,
+          "diff": -0.026
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.522,
+          "b": 0.454,
+          "diff": -0.068
+        },
+        "frontage": {
+          "a": 0.317,
+          "b": 0.295,
+          "diff": -0.022
+        },
+        "green": {
+          "a": 0.385,
+          "b": 0.441,
+          "diff": 0.056
+        },
+        "safety": {
+          "a": 0.612,
+          "b": 0.67,
+          "diff": 0.058
+        },
+        "sun": {
+          "a": 0.088,
+          "b": 0.141,
+          "diff": 0.053
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.05,
+          "diff": -0.02
+        },
+        "people": {
+          "a": 0.818,
+          "b": 0.748,
+          "diff": -0.07
+        },
+        "birdsong": {
+          "a": 0.091,
+          "b": 0.085,
+          "diff": -0.006
+        },
+        "air": {
+          "a": 0.192,
+          "b": 0.271,
+          "diff": 0.079
+        },
+        "history": {
+          "a": 0.432,
+          "b": 0.418,
+          "diff": -0.014
+        },
+        "dogs": {
+          "a": 0.263,
+          "b": 0.311,
+          "diff": 0.048
+        },
+        "culture": {
+          "a": 0.191,
+          "b": 0.287,
+          "diff": 0.096
+        },
+        "local": {
+          "a": 0.317,
+          "b": 0.285,
+          "diff": -0.032
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Wright et al. (2013) Entrainment of the human circadian clock to the natural light-dark cycle. Current Biology",
+          "doi": "10.1016/j.cub.2013.06.039",
+          "finding": "A week of living in natural outdoor light moved participants' melatonin timing earlier, so they became sleepy earlier.",
+          "sweep": {
+            "paper": "10.1016/j.cub.2013.06.039",
+            "title": "Entrainment of the Human Circadian Clock to the Natural Light-Dark Cycle",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.cub.2013.06.039",
+            "title": "Entrainment of the Human Circadian Clock to the Natural Light-Dark Cycle",
+            "year": 2013,
+            "authors": "Wright, McHill, Birks",
+            "journal": "Current Biology"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 3,
+      "route_id": "r7",
+      "depart": "23:00",
+      "arrive": "23:10",
+      "extra_min": 4.0,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 6.4,
+        "route": 10.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 23:00, arrive 23:10"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 6.4,
+        "route": 10.4
+      },
+      "scores": {
+        "noise": {
+          "a": 0.368,
+          "b": 0.373,
+          "diff": 0.005
+        },
+        "lighting": {
+          "a": 0.981,
+          "b": 0.779,
+          "diff": -0.202
+        },
+        "canopy": {
+          "a": 0.543,
+          "b": 0.888,
+          "diff": 0.345
+        },
+        "frontage": {
+          "a": 0.361,
+          "b": 0.184,
+          "diff": -0.177
+        },
+        "green": {
+          "a": 0.444,
+          "b": 0.761,
+          "diff": 0.317
+        },
+        "safety": {
+          "a": 0.596,
+          "b": 0.677,
+          "diff": 0.081
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null
+        },
+        "water": {
+          "a": 0.157,
+          "b": 0.506,
+          "diff": 0.349
+        },
+        "people": {
+          "a": 0.323,
+          "b": 0.218,
+          "diff": -0.105
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.011,
+          "diff": 0.001
+        },
+        "air": {
+          "a": 0.557,
+          "b": 0.655,
+          "diff": 0.098
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.066,
+          "diff": -0.277
+        },
+        "dogs": {
+          "a": 0.015,
+          "b": 0.029,
+          "diff": 0.014
+        },
+        "culture": {
+          "a": 0.24,
+          "b": 0.062,
+          "diff": -0.178
+        },
+        "local": {
+          "a": 0.412,
+          "b": 0.105,
+          "diff": -0.307
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Kredlow et al. (2015) The effects of physical activity on sleep: a meta-analytic review. Journal of Behavioral Medicine",
+          "doi": "10.1007/s10865-015-9617-6",
+          "finding": "Physical activity is linked to modest gains in sleep quality and shorter time to fall asleep.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1007/s10865-015-9617-6",
+            "title": "The effects of physical activity on sleep: a meta-analytic review",
+            "year": 2015,
+            "authors": "Kredlow, Capozzoli, Hearon",
+            "journal": "Journal of Behavioral Medicine"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

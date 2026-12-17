@@ -1,0 +1,183 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "05:40",
+      "arrive": "06:08",
+      "extra_min": 2.6,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 25.5,
+        "route": 28.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.6 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 05:40, arrive 06:08"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 23.5,
+        "route": 26.1
+      },
+      "scores": {
+        "noise": {
+          "a": 0.325,
+          "b": 0.304,
+          "diff": -0.021
+        },
+        "lighting": {
+          "a": 0.954,
+          "b": 0.977,
+          "diff": 0.023
+        },
+        "canopy": {
+          "a": 0.506,
+          "b": 0.438,
+          "diff": -0.068
+        },
+        "frontage": {
+          "a": 0.177,
+          "b": 0.306,
+          "diff": 0.129
+        },
+        "green": {
+          "a": 0.429,
+          "b": 0.384,
+          "diff": -0.045
+        },
+        "safety": {
+          "a": 0.729,
+          "b": 0.618,
+          "diff": -0.111
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.066,
+          "diff": 0.066
+        },
+        "people": {
+          "a": 0.354,
+          "b": 0.413,
+          "diff": 0.059
+        },
+        "birdsong": {
+          "a": 0.25,
+          "b": 0.203,
+          "diff": -0.047
+        },
+        "air": {
+          "a": 0.577,
+          "b": 0.482,
+          "diff": -0.095
+        },
+        "history": {
+          "a": 0.296,
+          "b": 0.265,
+          "diff": -0.031
+        },
+        "dogs": {
+          "a": 0.277,
+          "b": 0.196,
+          "diff": -0.081
+        },
+        "culture": {
+          "a": 0.141,
+          "b": 0.112,
+          "diff": -0.029
+        },
+        "local": {
+          "a": 0.107,
+          "b": 0.344,
+          "diff": 0.237
+        }
+      },
+      "cited_scores": [
+        "lighting",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Welsh, B. C. & Farrington, D. P. (2008) Effects of improved street lighting on crime. Campbell Systematic Reviews",
+          "doi": "10.4073/csr.2008.13",
+          "finding": "Improved street lighting was linked to lower crime in the areas studied, which supports choosing well-lit streets after dark.",
+          "sweep": {
+            "paper": "10.4073/csr.2008.13",
+            "title": "Effects of Improved Street Lighting on Crime",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.4073/csr.2008.13",
+            "title": "Effects of Improved Street Lighting on Crime",
+            "year": 2008,
+            "authors": "Welsh, Farrington",
+            "journal": "Campbell Systematic Reviews: Better Evidence for a Better World"
+          }
+        },
+        {
+          "citation": "Foster, S. & Giles-Corti, B. (2008) The built environment, neighborhood crime and constructive fear: a review of the evidence. Preventive Medicine 47(3)",
+          "doi": "10.1016/j.ypmed.2008.03.017",
+          "finding": "Perceived safety is linked to the street environment, including lighting and activity, and people avoid places that feel unsafe.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_other_paper",
+            "doi_points_to": {
+              "doi": "10.1016/j.ypmed.2008.03.017",
+              "title": "The built environment, neighborhood crime and constrained physical activity: An exploration of inconsistent findings",
+              "year": 2008,
+              "authors": "Foster, Giles-Corti",
+              "journal": "Preventive Medicine"
+            },
+            "search": {
+              "verdict": "not_found",
+              "title_match": 0.67,
+              "closest": {
+                "doi": "10.1016/j.ypmed.2008.03.017",
+                "title": "The built environment, neighborhood crime and constrained physical activity: An exploration of inconsistent findings",
+                "year": 2008,
+                "authors": "Foster, Giles-Corti",
+                "journal": "Preventive Medicine"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.6,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r7",
+      "depart": "15:30",
+      "arrive": "15:49",
+      "extra_min": 8.8,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank at Memorial Drive (near Weeks Footbridge)",
+            "pt": [
+              42.3703,
+              -71.1175
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank at Memorial Drive (near Weeks Footbridge)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3703,
+          "lon": -71.1175,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 936.9,
+          "at": "15:37",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 10.5,
+        "route": 15.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:49"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank at Memorial Drive (near Weeks Footbridge): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.165,
+          "b": 0.281,
+          "diff": 0.116,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.484,
+          "b": 0.405,
+          "diff": -0.079,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.124,
+          "b": 0.217,
+          "diff": 0.093,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.445,
+          "b": 0.349,
+          "diff": -0.096,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.764,
+          "b": 0.73,
+          "diff": -0.034,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.494,
+          "b": 0.31,
+          "diff": -0.184,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.041,
+          "diff": 0.041,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.632,
+          "b": 0.68,
+          "diff": 0.048,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.039,
+          "b": 0.042,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.393,
+          "b": 0.43,
+          "diff": 0.037,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.27,
+          "b": 0.39,
+          "diff": 0.12,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.17,
+          "b": 0.119,
+          "diff": -0.051,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.238,
+          "b": 0.198,
+          "diff": -0.04,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.037,
+          "b": 0.165,
+          "diff": 0.128,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "gaps-psych-00",
+        "gaps-psych-01",
+        "spir-11",
+        "spir-12"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

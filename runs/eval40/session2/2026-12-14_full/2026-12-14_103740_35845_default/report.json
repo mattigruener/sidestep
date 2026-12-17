@@ -1,0 +1,343 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "18:00",
+      "arrive": "18:15",
+      "extra_min": 5.5,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_368a4b88eb",
+          "name": "Bench, Paine Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.370928,
+          "lon": -71.10146,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 6,
+          "at_min": 1084.3020736506874,
+          "at": "18:04",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.3,
+        "route": 11.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.5 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:15"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Paine Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.343,
+          "diff": 0.128,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.4,
+          "b": 0.496,
+          "diff": 0.096,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.313,
+          "b": 0.237,
+          "diff": -0.076,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.371,
+          "b": 0.398,
+          "diff": 0.027,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.82,
+          "diff": 0.045,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.016,
+          "b": 0.068,
+          "diff": 0.052,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.568,
+          "b": 0.544,
+          "diff": -0.024,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.037,
+          "b": 0.061,
+          "diff": 0.024,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.425,
+          "b": 0.488,
+          "diff": 0.063,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.399,
+          "b": 0.418,
+          "diff": 0.019,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.297,
+          "b": 0.36,
+          "diff": 0.063,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.059,
+          "b": 0.147,
+          "diff": 0.088,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.367,
+          "b": 0.247,
+          "diff": -0.12,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "birdsong",
+        "canopy",
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        "spir-06",
+        "spir-11",
+        "spir-02"
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "06:55",
+      "arrive": "07:08",
+      "extra_min": 4.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_aa760880f8",
+          "name": "Vellucci Plaza",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.374017,
+          "lon": -71.101137,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 418.5,
+          "at": "06:58",
+          "open": true
+        },
+        {
+          "id": "p_8db3ac2f47",
+          "name": "Paine Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.371004,
+          "lon": -71.101475,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 424.1,
+          "at": "07:04",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 9.3,
+        "route": 13.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:55, arrive 07:08"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.22,
+          "b": 0.278,
+          "diff": 0.058,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.4,
+          "b": 0.452,
+          "diff": 0.052,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.313,
+          "b": 0.318,
+          "diff": 0.005,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.371,
+          "b": 0.381,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.778,
+          "diff": 0.003,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.114,
+          "b": 0.122,
+          "diff": 0.008,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.517,
+          "b": 0.514,
+          "diff": -0.003,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.074,
+          "b": 0.093,
+          "diff": 0.019,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.374,
+          "b": 0.384,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.399,
+          "b": 0.467,
+          "diff": 0.068,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.329,
+          "b": 0.384,
+          "diff": 0.055,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.059,
+          "b": 0.233,
+          "diff": 0.174,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.367,
+          "b": 0.377,
+          "diff": 0.01,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "birdsong",
+        "canopy",
+        "noise"
+      ],
+      "evidence": [
+        "spir-00",
+        "spir-06",
+        "spir-11"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

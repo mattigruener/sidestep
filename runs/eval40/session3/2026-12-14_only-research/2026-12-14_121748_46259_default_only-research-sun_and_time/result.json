@@ -1,0 +1,148 @@
+{
+  "status": "submitted",
+  "pid": 46259,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.3654,
+          -71.1038
+        ],
+        [
+          42.365,
+          -71.104
+        ]
+      ],
+      "depart": "07:50",
+      "stops": [
+        {
+          "name": "Independent cafe on Massachusetts Ave, Central Square (same one each visit)",
+          "pt": [
+            42.365,
+            -71.104
+          ],
+          "minutes": 4
+        }
+      ],
+      "change": "Leave ten minutes earlier at 07:50. Walk via Massachusetts Ave in Central Square and pick up a coffee at the same small cafe each time. Then walk the short way on to work.",
+      "why": "You want to belong in the neighbourhood but find groups awkward. A short, friendly chat with a barista raised belonging in field experiments, and the same cafe at the same time builds familiar faces without any event to walk into alone. The detour is about 4 extra minutes of walking plus a 4-minute stop, which is about 8-10 minutes in total. You'd still arrive around 08:10, before the 08:12 start.",
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03"
+      ],
+      "when": "Morning walk to work, leaving 07:50",
+      "caveats": "I couldn't check cafe names or opening hours, so choose a small independent cafe that is open by about 08:00 and swap the stop if needed. Walking times are estimated. The evidence is single-purchase experiments and daily-diary correlations, not proof it builds friendships. If the queue is long, skip the stop and keep walking so you aren't late.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "08:11",
+      "extra_min": 8.5,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Independent cafe on Massachusetts Ave, Central Square (same one each visit)",
+            "pt": [
+              42.365,
+              -71.104
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Independent cafe on Massachusetts Ave, Central Square (same one each visit)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.365,
+          "lon": -71.104,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "at_min": 483.0,
+          "at": "08:03",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.3654,
+          -71.1038
+        ]
+      ],
+      "depart": "18:45",
+      "stops": [
+        {
+          "name": "Central Square, Massachusetts Ave",
+          "pt": [
+            42.3654,
+            -71.1038
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Walk home via Massachusetts Ave in Central Square rather than the direct way, then head north to your door.",
+      "why": "Busy, lit, shop-lined streets mean more familiar faces and small nods, which is the low-pressure way to start feeling known locally. The detour adds about 4 minutes, well inside your 10-minute budget. Repeating the same route at the same hour lets you start to recognise shopkeepers and regulars. It's dark by 18:45, so a busy, well-lit street is better than a quiet side street.",
+      "evidence": [
+        "feat-17",
+        "soci-00",
+        "soci-03"
+      ],
+      "when": "Walk home after work, 18:45",
+      "caveats": "Street lighting and shop hours at that hour are not checked. The evidence is about talking to strangers on commutes and about acquaintance contact, not about this exact street. If you'd rather not walk through a busy area in the dark, take the direct route.",
+      "index": 1,
+      "route_id": "r4",
+      "arrive": "19:00",
+      "extra_min": 3.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Square, Massachusetts Ave",
+            "pt": [
+              42.3654,
+              -71.1038
+            ]
+          },
+          "match": "osm",
+          "off_m": 21,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.365509,
+          "lon": -71.104001,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 9,
+          "at_min": 1128.4036024235302,
+          "at": "18:48",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Hi Sophia! Two small tweaks to your usual walks. In the morning, leave at 07:50, wander through Central Square and grab a coffee at the same small cafe each day. A few friendly words with the staff, repeated, is an easy way to start feeling known. On the way home, go via Mass Ave, where it's busy and lit, so you see the same faces and shops. Each adds only a few minutes, and neither needs you to turn up alone to a group.",
+  "considered": "Library or community centre stops: hours at 08:00 and 18:45 are uncertain, so I dropped them. Park and green-space routes: they're dark at the evening hour, and the evidence for them is long-term rather than short-dose. Dog-related routes: you don't have a dog and I don't know whether you like them. I couldn't verify specific cafe names, so the cafe stop is generic.",
+  "stats": {
+    "steps": 3,
+    "tool_calls": 4,
+    "input_tokens": 23718,
+    "output_tokens": 3844,
+    "cost_usd": 0.061,
+    "seconds": 34.1
+  },
+  "error": null
+}

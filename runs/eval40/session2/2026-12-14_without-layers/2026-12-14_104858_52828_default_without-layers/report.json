@@ -1,0 +1,386 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r14",
+      "depart": "16:10",
+      "arrive": "16:40",
+      "extra_min": 7.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Broad Canal / Kendall Square waterside",
+            "pt": [
+              42.3625,
+              -71.083
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Broad Canal / Kendall Square waterside",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3625,
+          "lon": -71.083,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 979.7,
+          "at": "16:20",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Albany St near MIT",
+            "pt": [
+              42.3619,
+              -71.0903
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Albany St near MIT",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3619,
+          "lon": -71.0903,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 989.3000000000001,
+          "at": "16:29",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 29.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:40"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Broad Canal / Kendall Square waterside: hours unknown; Albany St near MIT: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.249,
+          "diff": 0.034,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.321,
+          "diff": -0.159,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.231,
+          "diff": 0.042,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.294,
+          "diff": -0.105,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.729,
+          "diff": 0.003,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.101,
+          "b": 0.084,
+          "diff": -0.017,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.165,
+          "diff": 0.163,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.696,
+          "b": 0.754,
+          "diff": 0.058,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.03,
+          "b": 0.03,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.387,
+          "b": 0.352,
+          "diff": -0.035,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.054,
+          "diff": -0.016,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.212,
+          "b": 0.154,
+          "diff": -0.058,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.144,
+          "diff": 0.115,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.128,
+          "diff": 0.003,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-00",
+        "feat-18",
+        "spir-11",
+        "feat-24"
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r12",
+      "depart": "07:02",
+      "arrive": "07:32",
+      "extra_min": 7.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Albany St near MIT",
+            "pt": [
+              42.3619,
+              -71.0903
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Albany St near MIT",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3619,
+          "lon": -71.0903,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 432.4,
+          "at": "07:12",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Broad Canal / Kendall Square waterside",
+            "pt": [
+              42.3625,
+              -71.083
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Broad Canal / Kendall Square waterside",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3625,
+          "lon": -71.083,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 442.0,
+          "at": "07:22",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 29.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:02, arrive 07:32"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Albany St near MIT: hours unknown; Broad Canal / Kendall Square waterside: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.211,
+          "b": 0.246,
+          "diff": 0.035,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.321,
+          "diff": -0.159,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.231,
+          "diff": 0.042,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.294,
+          "diff": -0.105,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.729,
+          "diff": 0.003,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.165,
+          "b": 0.16,
+          "diff": -0.005,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.165,
+          "diff": 0.163,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.681,
+          "b": 0.76,
+          "diff": 0.079,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.058,
+          "b": 0.061,
+          "diff": 0.003,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.325,
+          "b": 0.296,
+          "diff": -0.029,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.054,
+          "diff": -0.016,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.236,
+          "b": 0.171,
+          "diff": -0.065,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.144,
+          "diff": 0.115,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.128,
+          "diff": 0.003,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-00",
+        "feat-18",
+        "spir-11"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lighting at night · data layer</title>
+<!-- layers-style:start, written by build_layout.py -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Shared look of the data-layer pages, written by build_layout.py: edit it there, not here.
+   Matches docs/guide and docs/outcomes/viewer.html: Inter, #fafafa ground, white cards, one blue. Light only. */
+:root{color-scheme:light;--bg:#fafafa;--panel:#fff;--fg:#111827;--ink:#111827;--body:#374151;--muted:#6b7280;--faint:#9ca3af;
+  --line:#e5e7eb;--band:#f3f4f6;--soft:#f3f4f6;--accent:#1d8bc0;--accent-ink:#0f6a96;--pale:#eef7fb;
+  --shadow:0 1px 2px rgba(17,24,39,.06);--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* top bar: breadcrumb and version stamp */
+.bar{position:sticky;top:0;z-index:5;background:var(--band);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:2px;
+  padding:8px clamp(12px,3vw,28px);font-size:13.5px;flex-wrap:wrap}
+.bar a{color:var(--muted);text-decoration:none;padding:3px 8px;border-radius:8px}.bar a:hover{background:#e7e9ec;color:var(--ink)}
+.bar .sep{color:var(--faint);padding:0 1px}.bar b{font-weight:600;padding:3px 8px}
+.bar .ver{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+main{max-width:1120px;margin:0 auto;padding:clamp(18px,3vw,32px) clamp(16px,3vw,28px) 72px}
+/* page header: meaning first, how to read the scale beside it */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px 32px;align-items:start}
+.eyebrow{margin:0 0 6px;font-size:13px;font-weight:500;color:var(--muted)}
+.eyebrow code{background:none;padding:0}
+h1{font-size:clamp(26px,3.2vw,34px);line-height:1.12;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+h1 small{font-size:15px;color:var(--muted);font-weight:400;letter-spacing:0}
+.lede{font-size:16.5px;line-height:1.6;color:var(--body);max-width:70ch;margin:0}
+.lede b{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:12.5px;color:var(--body)}
+.fact:first-child{background:var(--pale);border-color:#d3e9f4;color:var(--accent-ink);font-weight:500}
+.scale{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.scale h2{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 10px;letter-spacing:0}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;margin-bottom:6px}
+.ends span:last-child{text-align:right}.ends small{font-weight:500;color:var(--muted);font-size:12px}
+.ramp{height:12px;border-radius:4px}
+.ticks{position:relative;height:18px;margin-top:4px;font-size:12px;color:var(--muted)}
+.ticks span{position:absolute;top:0;white-space:nowrap;transform:translateX(-50%)}
+.ticks span.l{transform:none}.ticks span.r{transform:translateX(-100%)}
+.scale p{font-size:13.5px;line-height:1.5;margin:10px 0 0;color:var(--body)}
+.scale .when{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.when b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}
+  .scale{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 22px;align-items:start;padding:14px 16px}
+  .scale h2{grid-column:1/-1}.scale>p{grid-column:2;grid-row:2/4;margin:0}.scale>p.when{grid-row:4/6;align-self:end;border:0;padding:0;margin-top:8px}
+  .scale>.ends,.scale>.ramp,.scale>.ticks{grid-column:1}}
+@media(max-width:560px){.scale{display:block}.scale>p{margin:10px 0 0}.scale>p.when{border-top:1px solid var(--line);padding-top:10px}}
+/* common type */
+h2{font-size:20px;letter-spacing:-.01em;margin:40px 0 14px;font-weight:700;scroll-margin-top:64px}
+h3{font-size:15.5px;margin:26px 0 6px;color:var(--ink);font-weight:600}
+p{max-width:75ch}
+.muted{color:var(--muted)}
+.mono,code{font-family:var(--mono);font-size:.86em}
+code{background:var(--band);border-radius:5px;padding:1px 5px}
+pre code{background:none;padding:0}
+/* details tab */
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;font-size:13px}
+.toc a{color:var(--body);text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
+.toc a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:14px;margin:0 0 8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.cards .card{margin:0}
+.card h4{margin:0 0 3px;font-size:15.5px;font-weight:600;line-height:1.35}
+.card .who{font-size:12.5px;color:var(--muted);line-height:1.45}
+.card p{font-size:14px;margin:10px 0 0;color:var(--body)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:12px 0;box-shadow:var(--shadow)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;margin:12px 0}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--band);font-size:12.5px;color:var(--muted);font-weight:600}
+details.code{margin:10px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.code>summary{cursor:pointer;padding:9px 14px;color:var(--accent-ink);font-size:13.5px;font-weight:500}
+details.code>summary:hover{background:var(--pale)}
+details.code pre{margin:0;padding:12px 16px;overflow:auto;font:12.5px/1.55 var(--mono);background:#f9fafb;border-top:1px solid var(--line)}
+.caveat{background:#fdf6e7;border:1px solid #f1e0b5;border-left:4px solid #c98a12;border-radius:12px;padding:14px 18px;color:#3d3420;max-width:none}
+.caveat li{margin:4px 0}.caveat b{color:#5f4106}
+/* pipeline diagrams: drawn white-on-black, shown here as ink on a white card */
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;overflow-x:auto;box-shadow:var(--shadow)}
+.diagram svg{display:block;width:100%;height:auto;min-width:900px}
+.diagram svg>rect[fill="#000"]{fill:#fff}
+.diagram svg text{fill:#111827}
+.diagram svg .e,.diagram svg .h{fill:#6b7280}
+.diagram svg .box{fill:#fff;stroke:#4b5563}
+.diagram svg .ln,.diagram svg .bus{stroke:#4b5563}
+.diagram svg .dash,.diagram svg [stroke="#b5b5b5"]{stroke:#9ca3af}
+.diagram svg [fill="#fff"]{fill:#4b5563}
+.diagram svg a text{fill:#0f6a96}
+</style>
+<!-- layers-style:end -->
+</head>
+<body>
+<!-- layers-bar:start -->
+<header class="bar"><nav aria-label="Breadcrumb"><a href="../agent-architecture.html">Agent architecture</a><span class="sep">/</span><a href="index.html">Data layers</a><span class="sep">/</span><b>Lighting at night</b></nav><span class="ver">restyle v1.1</span></header>
+<!-- layers-bar:end -->
+<main>
+<header class="hero"><div class="hero-main">
+<p class="eyebrow">Data layer · score id <code>lighting</code> · version 0.2</p>
+<h1>Lighting at night</h1>
+<p class="lede">Whether the sidewalk is lit after dark: the share of each ~50 m segment that lies within reach of a street or park light. <b>1 = the whole segment is within reach of a light</b>, <b>0 = none of it</b>. It only counts between sunset and sunrise, and it is built from the city's light inventories, not measured brightness.</p>
+<div class="facts"><span class="fact">static, counted only after dark</span><span class="fact">1 = more of the path lit after dark</span><span class="fact">unit % of length within reach of a light</span><span class="fact">5 datasets</span></div>
+</div>
+<!-- layers-scale:start -->
+<aside class="scale" aria-label="How to read the score"><h2>How to read the score</h2><div class="ends"><span><small>0 ·</small> Dark</span><span>Well lit <small>· 1</small></span></div><div class="ramp" style="background:linear-gradient(90deg,#1b1f4b 0%,#4b3f8f 25%,#9a5a9e 50%,#e08a3c 75%,#c98a00 100%)" role="img" aria-label="Map colours from Dark (0) to Well lit (1)"></div><div class="ticks" aria-hidden="true"><span class="l" style="left:0%">0%</span><span style="left:50%">50%</span><span class="r" style="left:100%">100% lit</span></div><p>1 = the whole segment is within reach of a street or park light, 0 = none of it; counts only between sunset and sunrise</p><p class="when"><b>One value per segment</b>, the same all day.</p></aside>
+<!-- layers-scale:end -->
+</header>
+<!-- summary:start, written by build_summaries.py -->
+<style>
+/* Summary tab, written by build_summaries.py (the rest of the page look is in build_layout.py) */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:30px 0 0}
+.tabs button{font:inherit;font-size:14.5px;font-weight:600;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;margin-bottom:-1px;cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--accent)}
+.sum{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px 28px 20px;margin:20px 0;box-shadow:var(--shadow)}
+.sum .k{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .idea{font-size:17px;line-height:1.55;margin:0 0 18px;max-width:72ch;color:var(--ink)}
+.sum .step{display:grid;grid-template-columns:28px minmax(0,5fr) minmax(0,8fr);gap:8px 22px;padding:20px 0;border-top:1px solid var(--line)}
+.sum .num{width:28px;height:28px;border-radius:50%;background:var(--pale);color:var(--accent-ink);font-weight:700;font-size:13px;display:grid;place-items:center}
+.sum .step h3{margin:2px 0 4px;font-size:15.5px;color:var(--ink)}
+.sum .step p{margin:0;color:var(--body);font-size:14.5px}
+.sum .f{overflow-x:auto;overflow-y:hidden;background:#f9fafb;border:1px solid #eef0f2;border-radius:10px;padding:12px 16px}
+.sum math{font-size:1.1em;font-family:"STIX Two Math","Cambria Math","Latin Modern Math",math}.sum math[display=block]{font-size:1.2em;text-align:left;margin:4px 0;width:max-content}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sum .cases mtd{padding:.2em .9em .2em .2em}
+.sum .where{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.sum .nums{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:1px solid var(--line);padding-top:20px}
+.sum .nums>div{background:#f9fafb;border-radius:12px;padding:14px 16px}
+.sum .nums h3{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .nums table{font-size:13.5px;background:none;border:0;border-radius:0;margin:0}.sum .nums td{padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
+.sum .nums tr:last-child td{border-bottom:0}.sum .nums td:first-child{width:42%;color:var(--muted)}
+.sum .foot{font-size:12.5px;color:var(--muted);margin:16px 0 0;max-width:none}
+@media(max-width:820px){.sum .step{grid-template-columns:28px minmax(0,1fr)}.sum .step>div:last-child{grid-column:2}.sum .nums{grid-template-columns:minmax(0,1fr)}.sum{padding:18px 16px}}
+</style>
+<div class="tabs" role="tablist" aria-label="Page view"><button role="tab" id="tab-summary" aria-controls="summary" aria-selected="true">Summary</button><button role="tab" id="tab-details" aria-controls="details" aria-selected="false">Details and code</button></div>
+<section id="summary" role="tabpanel" aria-labelledby="tab-summary">
+<div class="sum">
+<p class="k">How the score is worked out</p>
+<p class="idea">Give every lamp a reach that depends on its type, then measure how much of the segment is inside at least one lamp's reach.</p>
+<div class="step"><div class="num" aria-hidden="true">1</div><div><h3><span class="sr">1. </span>Is this point lit?</h3><p>Check points at most 5 m apart along the segment.</p></div><div><div class="f"><math display="block"><mrow><msub><mi>λ</mi><mi>k</mi></msub><mo>=</mo><mrow><mo stretchy="true">{</mo><mtable class="cases"><mtr><mtd style="text-align:left"><mrow><mn>1</mn></mrow></mtd><mtd style="text-align:left"><mrow><mtext>some&#160;lamp&#160;</mtext><mi>j</mi><mtext>&#160;has&#160;</mtext><msub><mi>d</mi><mrow><mi>j</mi><mi>k</mi></mrow></msub><mo>≤</mo><msub><mi>ρ</mi><mi>j</mi></msub></mrow></mtd></mtr><mtr><mtd style="text-align:left"><mrow><mn>0</mn></mrow></mtd><mtd style="text-align:left"><mrow><mtext>otherwise</mtext></mrow></mtd></mtr></mtable></mrow></mrow></math></div><p class="where"><math><mrow><msub><mi>d</mi><mrow><mi>j</mi><mi>k</mi></mrow></msub></mrow></math> distance from lamp <math><mrow><mi>j</mi></mrow></math> to point <math><mrow><mi>k</mi></mrow></math>; <math><mrow><msub><mi>ρ</mi><mi>j</mi></msub></mrow></math> reach: road lights 30, 25 or 20 m by class (22 if unknown), shoebox and flood 20 m, post-top 15 m, unknown type 15 m, bollard 6 m.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">2</div><div><h3><span class="sr">2. </span>Score</h3><p>The share of the length that is lit. Two lamps count no more than one.</p></div><div><div class="f"><math display="block"><mrow><mi>v</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>K</mi></mrow></mfrac><munderover><mo movablelimits="false">∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>K</mi></mrow></munderover><mfrac><mrow><msub><mi>λ</mi><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>λ</mi><mi>k</mi></msub></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></math></div><p class="where"><math><mrow><mi>K</mi></mrow></math> the number of gaps between points. Counts only between sunset and sunrise.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">3</div><div><h3><span class="sr">3. </span>When we don't know</h3><p>Some low scores are probably missing data, not darkness, so they get no score.</p></div><div><div class="f"><math display="block"><mrow><mi>v</mi><mo>=</mo><mtext>unknown</mtext><mspace width="1em"/><mtext>if&#160;</mtext><mi>v</mi><mo>&lt;</mo><mn>0.5</mn><mtext>&#160;and&#160;the&#160;segment&#160;is&#160;</mtext><mrow><mo stretchy="true">{</mo><mtable class="cases"><mtr><mtd style="text-align:left"><mrow><mtext>on&#160;a&#160;state&#160;parkway,&#160;or</mtext></mrow></mtd></mtr><mtr><mtd style="text-align:left"><mrow><mtext>over&#160;25&#160;m&#160;from&#160;any&#160;street,&#160;or</mtext></mrow></mtd></mtr><mtr><mtd style="text-align:left"><mrow><mtext>outside&#160;Cambridge</mtext></mrow></mtd></mtr></mtable></mrow></mrow></math></div><p class="where">This applies to 25.8% of segments.</p></div></div>
+<div class="nums"><div><h3>Numbers we chose</h3><table><tr><td>Reach per lamp type</td><td>all the values of ρ in step 1</td></tr><tr><td>Unknown rule</td><td>under 50% lit, in one of three places</td></tr></table></div><div><h3>What comes from data</h3><table><tr><td>Lamps and types</td><td>city street lights, park lights and lights the city doesn't own (8,472)</td></tr></table></div></div>
+<div class="caveat" style="margin-top:16px"><b>Description and code disagree.</b> The note under the “probably misses lights” table in <code>lighting_report.json</code> says the score is not changed for these segments. The code does change it: it sets the score to unknown.</div><p class="foot">Checked: redoing the last step from the stored values gives the published score on all 20,720 segments (largest difference 0.01, from rounding). The earlier steps were copied from the code, not recomputed.</p>
+</div>
+</section>
+<!-- summary:end -->
+<section id="details" role="tabpanel" aria-labelledby="tab-details">
+<!-- layers-toc:start -->
+<nav class="toc" aria-label="On this tab"><a href="#d-how-it-is-made">How it is made</a><a href="#d-datasets">Datasets</a><a href="#d-the-model-step-by-step">The model, step by step</a><a href="#d-what-it-can-t-tell-you">What it can't tell you</a></nav>
+<!-- layers-toc:end -->
+
+<h2 id="d-how-it-is-made">How it is made</h2>
+<div class="diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1566 976" role="img">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#fff"/>
+    </marker>
+    <style>
+      text { font-family: 'Neue Haas Grotesk Display Pro', 'Neue Haas Grotesk Text Pro', 'Neue Haas Grotesk', 'Helvetica Neue', sans-serif; fill: #fff; }
+      .t { font-size: 22px; font-weight: 500; text-anchor: middle; dominant-baseline: middle; }
+      .s { font-size: 22px; font-weight: 500; dominant-baseline: middle; }
+      .d { font-size: 17px; font-weight: 300; text-anchor: middle; dominant-baseline: middle; }
+      .dl { font-size: 17px; font-weight: 300; dominant-baseline: middle; }
+      .e { font-size: 15px; font-weight: 400; fill: #b5b5b5; dominant-baseline: middle; }
+      .h { font-size: 15px; font-weight: 500; fill: #b5b5b5; letter-spacing: 1.5px; dominant-baseline: middle; }
+      .box { fill: #000; stroke: #fff; stroke-width: 1.6; }
+      .ln { fill: none; stroke: #fff; stroke-width: 1.6; }
+      .bus { fill: none; stroke: #fff; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#000"/>
+  <text class="h" x="510" y="50">STEPS</text>
+  <text class="h" x="40" y="316">DATASETS</text>
+  <text class="e" x="152" y="316">●  used in that step</text>
+  <path class="bus" d="M602.0,688.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M810.0,388.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1226.0,888.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M440,388.0 H810.0"/>
+  <circle cx="810.0" cy="388.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,488.0 H602.0"/>
+  <circle cx="602.0" cy="488.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,588.0 H602.0"/>
+  <circle cx="602.0" cy="588.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,688.0 H602.0"/>
+  <circle cx="602.0" cy="688.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,788.0 H1226.0"/>
+  <circle cx="1226.0" cy="788.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,888.0 H1226.0"/>
+  <circle cx="1226.0" cy="888.0" r="5" fill="#fff"/>
+  <path class="ln" d="M694,132 H716" marker-end="url(#a)"/>
+  <path class="ln" d="M902,132 H924" marker-end="url(#a)"/>
+  <path class="ln" d="M1110,132 H1132" marker-end="url(#a)"/>
+  <path class="ln" d="M1318,132 H1340" marker-end="url(#a)"/>
+  <rect class="box" x="510" y="80" width="184" height="196"/>
+  <text class="e" x="521" y="98">1</text>
+  <text class="t" x="602.0" y="132">Lights &amp; reach</text>
+  <text class="d" x="602.0" y="177">Each light gets a</text>
+  <text class="d" x="602.0" y="201">reach by its fixture,</text>
+  <text class="d" x="602.0" y="225">from 6 m to 30 m</text>
+  <text class="e" x="602.0" y="256" text-anchor="middle">8,472 lights</text>
+  <rect class="box" x="718" y="80" width="184" height="196"/>
+  <text class="e" x="729" y="98">2</text>
+  <text class="t" x="810.0" y="132">Lit points</text>
+  <text class="d" x="810.0" y="177">A point every 5 m;</text>
+  <text class="d" x="810.0" y="201">lit if any light is</text>
+  <text class="d" x="810.0" y="225">within its reach</text>
+  <text class="e" x="810.0" y="256" text-anchor="middle">154,787 points</text>
+  <rect class="box" x="926" y="80" width="184" height="196"/>
+  <text class="e" x="937" y="98">3</text>
+  <text class="t" x="1018.0" y="132">Lit share</text>
+  <text class="d" x="1018.0" y="177">% of the segment&#x27;s</text>
+  <text class="d" x="1018.0" y="201">length that is lit;</text>
+  <text class="d" x="1018.0" y="225">score = % ÷ 100</text>
+  <rect class="box" x="1134" y="80" width="184" height="196"/>
+  <text class="e" x="1145" y="98">4</text>
+  <text class="t" x="1226.0" y="132">Data holes</text>
+  <text class="d" x="1226.0" y="177">Dark segments where</text>
+  <text class="d" x="1226.0" y="201">lights are probably</text>
+  <text class="d" x="1226.0" y="225">missing: no score</text>
+  <text class="e" x="1226.0" y="256" text-anchor="middle">25.8% flagged</text>
+  <rect class="box" x="1342" y="80" width="184" height="196"/>
+  <text class="t" x="1434.0" y="132">Lighting at night</text>
+  <text class="d" x="1434.0" y="177">0–1, counted only</text>
+  <text class="d" x="1434.0" y="201">between sunset</text>
+  <text class="d" x="1434.0" y="225">and sunrise</text>
+  <rect class="box" x="40" y="346" width="400" height="84"/>
+  <text class="s" x="56" y="368">Walking segments</text>
+  <text class="e" x="424" y="369" text-anchor="end">City GIS + OSM</text>
+  <text class="dl" x="56" y="395">Sidewalks and paths cut</text>
+  <text class="dl" x="56" y="416">into ~50 m pieces</text>
+  <rect class="box" x="40" y="446" width="400" height="84"/>
+  <text class="s" x="56" y="468">City street lights</text>
+  <text class="e" x="424" y="469" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="495">6,117 lights with</text>
+  <text class="dl" x="56" y="516">their fixture type</text>
+  <rect class="box" x="40" y="546" width="400" height="84"/>
+  <text class="s" x="56" y="568">Other street lights</text>
+  <text class="e" x="424" y="569" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="595">1,590 lights the city</text>
+  <text class="dl" x="56" y="616">doesn&#x27;t own; no type</text>
+  <rect class="box" x="40" y="646" width="400" height="84"/>
+  <text class="s" x="56" y="668">Park lights</text>
+  <text class="e" x="424" y="669" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="695">858 park lights; the</text>
+  <text class="dl" x="56" y="716">sports floods left out</text>
+  <rect class="box" x="40" y="746" width="400" height="84"/>
+  <text class="s" x="56" y="768">Street centerlines</text>
+  <text class="e" x="424" y="769" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="795">The street beside each</text>
+  <text class="dl" x="56" y="816">segment, and its name</text>
+  <rect class="box" x="40" y="846" width="400" height="84"/>
+  <text class="s" x="56" y="868">City boundary</text>
+  <text class="e" x="424" y="869" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="895">The city line</text>
+</svg>
+</div>
+
+<h2 id="d-datasets">Datasets</h2>
+<div class="cards">
+<div class="card"><h4>Walking segments: sidewalk centerlines and OpenStreetMap paths</h4><div class="who">City of Cambridge GIS (city) and OpenStreetMap contributors (crowdsourced, ODbL) · <span class="mono">sidewalk_centerlines + osm_paths</span></div>
+<p>Not a source of this layer's values but the thing it scores: every sidewalk in the city's sidewalk centerlines, plus park, riverside and shared-use paths from OpenStreetMap that the city layer lacks, cut into ~50 m segments by <code>scores/segments.py</code> (20,720 segments). Every layer is keyed by these segment ids.</p></div>
+<div class="card"><h4>Street lights (city-owned)</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">street_lights</span></div>
+<p>6,117 points. The <code>Description</code> field names the fixture (cobrahead, 1907, Acorn, Selux, shoebox, ornamental, floods) and, for cobraheads, <code>FixtureType</code> A1, A2 or A3. The classes follow the streets: A1 is almost all Mass Ave, A2 the arterials, A3 the residential streets, so they are read as size classes and bigger ones get a longer reach. 163 lights have no type. Nearly all are LED.</p></div>
+<div class="card"><h4>Street lights (not city-owned)</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">street_lights_private</span></div>
+<p>1,590 points with no fixture type, mostly around MIT, Kendall, East Cambridge and North Cambridge; none in Harvard Yard. All get the reach of a pedestrian post-top light. 44 sit within 3 m of a city light, probably the same pole twice; that does no harm, because two lights don't count more than one.</p></div>
+<div class="card"><h4>Park lights</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">park_lights</span></div>
+<p>858 points with fixture and park name. The 93 sports floods are left out: they light the field, and only during games. The other 765 (bollards, post-tops, shoeboxes, security floods) count.</p></div>
+<div class="card"><h4>Street centerlines</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">street_centerlines</span></div>
+<p>Not a light source. Names the street beside each segment, so segments on state parkways can be flagged, and measures how far a segment is from any street, to flag off-street paths.</p></div>
+<div class="card"><h4>City boundary</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">city_boundary</span></div>
+<p>The city line. Segments outside it (plus 15 m) have no lights in the city's layers and are flagged.</p></div>
+</div>
+
+<h2 id="d-the-model-step-by-step">The model, step by step</h2>
+<h3>1 · Every light and how far it reaches</h3>
+<p>Each light is a point with a <b>reach</b>: the distance within which it lights a sidewalk well enough to see the ground and faces. Light that's brighter than "lit" isn't modelled. The reach depends on the fixture: an arm-mounted cobrahead at 8–9 m gives a usable pool about 2–3 times its height; a post-top at about 4 m fades past 3–4 times that; a knee-high bollard lights little but the path beside it.</p>
+<table><tr><th>Fixture</th><th>Lights</th><th>Reach</th><th>Share of lit sidewalk it is nearest to</th></tr><tr><td>Cobrahead A1 (main road)</td><td>276</td><td>30 m</td><td>4%</td></tr><tr><td>Cobrahead A2 (arterial)</td><td>1,910</td><td>25 m</td><td>34%</td></tr><tr><td>Cobrahead A3 (residential)</td><td>2,610</td><td>20 m</td><td>36%</td></tr><tr><td>Cobrahead, class unknown</td><td>19</td><td>22 m</td><td>0%</td></tr><tr><td>Shoebox / Selux / flood</td><td>388</td><td>20 m</td><td>3%</td></tr><tr><td>Post-top pedestrian (1907, Acorn, ornamental)</td><td>919</td><td>15 m</td><td>9%</td></tr><tr><td>Park post-top and other park fixtures</td><td>410</td><td>15 m</td><td>2%</td></tr><tr><td>Bollard (Bega)</td><td>187</td><td>6 m</td><td>0%</td></tr><tr><td>Street light, type unknown</td><td>163</td><td>15 m</td><td>1%</td></tr><tr><td>Not city-owned (no attributes)</td><td>1,590</td><td>15 m</td><td>10%</td></tr></table>
+<p class="muted">Lights with no type get 15 m, the cautious end: assume a pedestrian-scale light.</p>
+<details class="code"><summary>Code: reach per fixture group</summary><pre># Fixture group -&gt; reach in metres. Order is the table order in the report.
+REACH = {
+    &quot;Cobrahead A1 (main road)&quot;: 30,
+    &quot;Cobrahead A2 (arterial)&quot;: 25,
+    &quot;Cobrahead A3 (residential)&quot;: 20,
+    &quot;Cobrahead, class unknown&quot;: 22,
+    &quot;Shoebox / Selux / flood&quot;: 20,
+    &quot;Post-top pedestrian (1907, Acorn, ornamental)&quot;: 15,
+    &quot;Park post-top and other park fixtures&quot;: 15,
+    &quot;Bollard (Bega)&quot;: 6,
+    &quot;Street light, type unknown&quot;: 15,
+    &quot;Not city-owned (no attributes)&quot;: 15,
+}
+WIDE = {&quot;Shoebox&quot;, &quot;Selux&quot;, &quot;Security Flood&quot;, &quot;Central Sq High Bay&quot;, &quot;Harvard Sq Barrell Flood&quot;}
+POSTTOP = {&quot;1907&quot;, &quot;Acorn&quot;, &quot;Ornamental Central Sq&quot;, &quot;Ornamental Tear Drop&quot;, &quot;Ornamental Gas&quot;}
+BOLLARD = {&quot;Bega&quot;, &quot;Bollard&quot;}
+SKIP = {&quot;Sports Flood&quot;}</pre></details>
+<h3>2 · Lit points every 5 m</h3>
+<p>Points are placed along each segment at most <b>5 m</b> apart, ends included. A point is lit if any light is within that light's reach. Lights across the street count too: on most Cambridge streets the far-side light still reaches the sidewalk. Every light is assumed to work, every night, and nothing (trees, buildings) blocks it.</p>
+<details class="code"><summary>Code: sample points and which ones are lit</summary><pre># Sample points: segment ends included, at most STEP apart.
+seg_of, pos = [], []
+for k, ln in enumerate(lines):
+    n = max(1, int(np.ceil(ln.length / STEP)))
+    seg_of.append(np.full(n + 1, k)); pos.append(np.linspace(0, 1, n + 1))
+seg_of = np.concatenate(seg_of); pos = np.concatenate(pos)
+sp = shapely.line_interpolate_point(np.array(lines, dtype=object)[seg_of], pos, normalized=True)
+sx, sy = shapely.get_x(sp), shapely.get_y(sp)
+
+pi, li = tree.query(sp, predicate=&quot;dwithin&quot;, distance=float(lreach.max()))
+d = np.hypot(sx[pi] - lx[li], sy[pi] - ly[li])
+ok = d &lt;= lreach[li]
+pi, li, d = pi[ok], li[ok], d[ok]
+lit = np.zeros(len(sp), bool); lit[pi] = True</pre></details>
+<h3>3 · Lit share</h3>
+<p><code>raw</code> is the percentage of the segment's length that is lit (each 5 m step counts by its lit ends); the score is that share, <b>v = raw ÷ 100</b>. Each segment also keeps details the agent can quote: lights within 25 m per 100 m of segment (<code>n100</code>), the longest unlit stretch in metres (<code>gap</code>) and the type of the nearest light (<code>src</code>).</p>
+<details class="code"><summary>Code: lit share of one segment</summary><pre># trapezoid: each interval counts as lit in proportion to its lit ends
+pct[k] = 100 * (m[:-1].astype(float) + m[1:]).mean() / 2 if b - a &gt; 1 else 100.0 * m[0]</pre></details>
+<h3>4 · Data holes: unknown, not dark</h3>
+<p>Some places are dark only because their lights are missing from the city's layers. A segment that is under <b>50% lit</b> is flagged and gets <b>no score</b> (grey on the map) if the street beside it is a state (DCR) road such as Memorial Drive, if it lies more than <b>25 m</b> from any street (a path in a park or campus), or if it lies outside Cambridge. The agent can then tell missing data from a dark street.</p>
+<details class="code"><summary>Code: the flags, and no score where flagged</summary><pre>inside = shapely.contains(city.buffer(15), mids)
+unsure = np.full(n_seg, &quot;&quot;, dtype=object)
+weak = pct &lt; 50
+unsure[weak &amp; np.isin(seg_name, list(DCR))] = &quot;state road&quot;
+unsure[weak &amp; (unsure == &quot;&quot;) &amp; (near_d &gt; OFF_STREET)] = &quot;off-street path&quot;
+unsure[weak &amp; ~inside] = &quot;outside Cambridge&quot;
+...
+out[sid] = {&quot;v&quot;: None if unsure[k] else round(float(v[k]), 2), &quot;raw&quot;: round(float(pct[k]), 1), &quot;extra&quot;: extra}</pre></details>
+<table><tr><th>Flag</th><th>Segments</th><th>Length</th><th>Lit</th></tr><tr><td>State road</td><td>725</td><td>24.4 km</td><td>5%</td></tr><tr><td>Off-street path</td><td>3,784</td><td>82.2 km</td><td>3%</td></tr><tr><td>Outside Cambridge</td><td>830</td><td>26.0 km</td><td>2%</td></tr><tr><td>Not flagged</td><td>15,381</td><td>485.8 km</td><td>89%</td></tr></table>
+<h3>5 · Only after dark</h3>
+<p>Light coverage doesn't change through the day, so the score is stored once (<code>static</code>) and marked <code>applies: dark</code>. The agent's route scorer counts it only between sunset and sunrise, from the trip's date and time.</p>
+<p class="muted">Overall (from <code>lighting_report.json</code>): 71% of sidewalk length is within reach of a light, 54% of segments are fully lit; away from the flagged data holes, 89% is lit.</p>
+
+<h2 id="d-what-it-can-t-tell-you">What it can't tell you</h2>
+<div class="caveat"><ul style="margin:0;padding-left:18px"><li><b>Coverage, not brightness.</b> Reach is a fixed radius per fixture type, not measured light; a point next to three lights scores the same as next to one. Reading A1/A2/A3 as size classes is an inference; there is no data dictionary.</li><li><b>Lights not in the city's layers</b>: state parkways and riverside paths, Harvard's campus, some private streets, everything across the city line. These segments get no score rather than a low one.</li><li>Light from shops, restaurants, porches and entrances is not counted, so busy streets in the evening are brighter than the score says.</li><li>Every light counts as working (311 streetlight reports are not used); summer trees shading lamps are ignored.</li><li>Park closing hours are not modelled: a lit path in a closed park is not a real option at night.</li><li>Not yet checked on the ground.</li></ul></div>
+
+<p class="muted" style="margin-top:40px">Built by <code>scores/build_lighting.py</code> · output <code>data/out/scores/lighting.json</code></p>
+</section><!-- details:end -->
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button')),ids=['summary','details'];
+  function show(id,focus){ids.forEach(function(x,i){var on=x===id;document.getElementById(x).hidden=!on;
+    tabs[i].setAttribute('aria-selected',on);tabs[i].tabIndex=on?0:-1;if(on&&focus)tabs[i].focus()})}
+  function fromHash(){var h=location.hash.slice(1),el=h&&document.getElementById(h);
+    show(h==='tab=details'||el&&document.getElementById('details').contains(el)?'details':'summary');
+    if(el)el.scrollIntoView()}
+  tabs.forEach(function(b,i){b.onclick=function(){show(ids[i]);history.replaceState(null,'','#tab='+ids[i])};
+    b.onkeydown=function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){show(ids[1-i],true);history.replaceState(null,'','#tab='+ids[1-i])}}});
+  window.addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>
+</main>
+</body>
+</html>

@@ -1,0 +1,210 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "05:35",
+      "arrive": "06:04",
+      "extra_min": 4.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Square (Mass Ave)",
+            "pt": [
+              42.3655,
+              -71.1037
+            ]
+          },
+          "match": "osm",
+          "off_m": 25,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.365509,
+          "lon": -71.104001,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 19,
+          "at_min": 360.0846880673755,
+          "at": "06:00",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 25.5,
+        "route": 29.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 05:35, arrive 06:04"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Central Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 23.5,
+        "route": 27.5
+      },
+      "scores": {
+        "noise": {
+          "a": 0.325,
+          "b": 0.329,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.954,
+          "b": 0.966,
+          "diff": 0.012,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.506,
+          "b": 0.474,
+          "diff": -0.032,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.177,
+          "b": 0.274,
+          "diff": 0.097,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.429,
+          "b": 0.381,
+          "diff": -0.048,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.729,
+          "b": 0.651,
+          "diff": -0.078,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.024,
+          "diff": 0.024,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.354,
+          "b": 0.378,
+          "diff": 0.024,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.25,
+          "b": 0.23,
+          "diff": -0.02,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.577,
+          "b": 0.532,
+          "diff": -0.045,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.296,
+          "b": 0.331,
+          "diff": 0.035,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.277,
+          "b": 0.195,
+          "diff": -0.082,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.141,
+          "b": 0.07,
+          "diff": -0.071,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.107,
+          "b": 0.32,
+          "diff": 0.213,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Welsh, B.C. & Farrington, D.P. (2008) Effects of improved street lighting on crime. Campbell Systematic Reviews",
+          "finding": "Improved street lighting was linked to lower crime in the areas studied, which supports choosing lit streets.",
+          "sweep": {
+            "paper": "10.4073/csr.2008.13",
+            "title": "Effects of Improved Street Lighting on Crime",
+            "by": "title"
+          },
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.4073/csr.2008.13",
+              "title": "Effects of Improved Street Lighting on Crime",
+              "year": 2008,
+              "authors": "Welsh, Farrington",
+              "journal": "Campbell Systematic Reviews: Better Evidence for a Better World"
+            }
+          }
+        },
+        {
+          "citation": "Painter, K. (1996) The influence of street lighting improvements on crime, fear and pedestrian street use, after dark. Landscape and Urban Planning",
+          "finding": "Better lighting increased pedestrians' feelings of safety and use of streets after dark.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1016/0169-2046(96)00311-8",
+              "title": "The influence of street lighting improvements on crime, fear and pedestrian street use, after dark",
+              "year": 1996,
+              "authors": "Painter",
+              "journal": "Landscape and Urban Planning"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.6,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

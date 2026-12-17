@@ -1,0 +1,82 @@
+{
+  "status": "submitted",
+  "pid": 23327,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:54",
+      "stops": [
+        {
+          "name": "Harvard Station",
+          "pt": [
+            42.3734,
+            -71.119
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave at 7:54. Take the 83 bus to Porter, ride the Red Line one stop to Harvard instead of Central, then walk down Mass Ave to work (about 20 minutes).",
+      "why": "You want to stop running out of steam by 3 p.m., and you don't have time to add exercise. This swaps the 8-minute walk from Central for a 20-minute brisk walk, so the movement is part of the commute. It costs only about 2 extra minutes door to door. You'd get in around 8:31, well before the 8:42 start. A morning walk outdoors in daylight (sunrise 6:35) is a gentle way to bank energy for the afternoon without extra effort.",
+      "evidence": [
+        {
+          "citation": "Thayer, R. E. (1987) Energy, tiredness, and tension effects of a sugar snack versus moderate exercise. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.52.1.119",
+          "finding": "A 10-minute brisk walk raised self-rated energy and reduced tiredness for up to about an hour, more durably than a sugar snack."
+        },
+        {
+          "citation": "Puetz, T. W., O'Connor, P. J., Dishman, R. K. (2006) Effects of chronic exercise on feelings of energy and fatigue: a quantitative synthesis. Psychological Bulletin",
+          "doi": "10.1037/0033-2909.132.6.866",
+          "finding": "Regular physical activity reliably increases feelings of energy and reduces fatigue."
+        }
+      ],
+      "when": "Morning commute, leaving home 7:54 am",
+      "caveats": "It means leaving about 12 minutes earlier than your usual 8:06. Bus and train times are timetable-based, so real delays could eat into the buffer, though you'd still have about 11 minutes spare. The evidence comes from general adult samples, and a morning walk's effect on 3 p.m. energy is inferred, not measured for you.",
+      "index": 0,
+      "arrive": "08:31",
+      "extra_min": 1.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Station",
+            "pt": [
+              42.3734,
+              -71.119
+            ]
+          },
+          "match": "places",
+          "off_m": 232,
+          "id": "p_e78c4bb6cf",
+          "name": "Harvard Square History Station",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.375448,
+          "lon": -71.119515,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 99,
+          "at_min": 491.11620510497494,
+          "at": "08:11",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Try getting off the Red Line at Harvard instead of Central on your way to work, and walk down Mass Ave the rest of the way. Leave home at 7:54 and take the 83 bus to Porter. It adds about 2 minutes overall, and you'd still arrive around 8:31, well before your 8:42 start. The 20-minute walk is a built-in bit of movement in morning daylight. It may help with the mid-afternoon slump, and you won't need extra time or a gym session.",
+  "considered": "Evening walk to Harvard then bus 77 (+6 min) was feasible but is less useful for the 3 p.m. slump. Other morning options (bus 77 to Harvard then walking, +7.7; via 87 or 96) were slower or used more of the budget for the same walking. Evening options via the Red Line from Harvard exceeded the 10-minute budget.",
+  "stats": {
+    "steps": 3,
+    "tool_calls": 6,
+    "input_tokens": 22406,
+    "output_tokens": 2727,
+    "cost_usd": 0.042,
+    "seconds": 23.0
+  },
+  "error": null
+}

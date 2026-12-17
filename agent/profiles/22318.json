@@ -1,0 +1,246 @@
+{
+  "pid": 22318,
+  "name": "Kimberly Lopez",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.367669,
+    "lon": -71.10975,
+    "hood": "Riverside"
+  },
+  "work": {
+    "lat": 42.371659,
+    "lon": -71.090356,
+    "hood": "Wellington-Harrington"
+  },
+  "outcome": {
+    "id": "O30",
+    "area": "Environmental",
+    "outcome": "Has time and chances for leisure",
+    "subgoal": "I want some time in my week that's just for fun.",
+    "scenario": "Between a full-time job and caring for an elderly parent, the user hasn't had a free afternoon in months. They feel guilty taking time for themselves and assume leisure must wait until things calm down, which never seems to happen.",
+    "fit": "Three shopping runs after work: fits caring for a parent",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:27 (trip 0)",
+    "work end 16:35 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:00",
+      "arrive": "07:27",
+      "minutes": 26.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.367669,
+        -71.10975
+      ],
+      "to_pt": [
+        42.371659,
+        -71.090356
+      ],
+      "km": 1.66,
+      "limits": {
+        "arrive_by": "07:27",
+        "next_depart": "16:35"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 26.8,
+          "metres": 2145
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "16:35",
+      "arrive": "17:02",
+      "minutes": 26.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.371659,
+        -71.090356
+      ],
+      "to_pt": [
+        42.367669,
+        -71.10975
+      ],
+      "km": 1.66,
+      "limits": {
+        "depart_not_before": "16:35",
+        "next_depart": "17:15"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 26.8,
+          "metres": 2145
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "home",
+      "to": "shopping",
+      "purpose": "shop",
+      "depart": "17:15",
+      "arrive": "17:26",
+      "minutes": 10.5,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.367669,
+        -71.10975
+      ],
+      "to_pt": [
+        42.364827,
+        -71.11478
+      ],
+      "km": 0.52,
+      "limits": {
+        "next_depart": "17:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 10.5,
+          "metres": 843
+        }
+      ]
+    },
+    {
+      "seq": 3,
+      "from": "shopping",
+      "to": "shopping",
+      "purpose": "shop",
+      "depart": "17:30",
+      "arrive": "17:46",
+      "minutes": 15.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.364827,
+        -71.11478
+      ],
+      "to_pt": [
+        42.372893,
+        -71.119164
+      ],
+      "km": 0.96,
+      "limits": {
+        "next_depart": "17:51"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 15.8,
+          "metres": 1265
+        }
+      ]
+    },
+    {
+      "seq": 4,
+      "from": "shopping",
+      "to": "home",
+      "purpose": "home",
+      "depart": "17:51",
+      "arrive": "18:05",
+      "minutes": 14.2,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.372893,
+        -71.119164
+      ],
+      "to_pt": [
+        42.367669,
+        -71.10975
+      ],
+      "km": 0.97,
+      "limits": {
+        "next_depart": "18:10"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 14.2,
+          "metres": 1139
+        }
+      ]
+    },
+    {
+      "seq": 5,
+      "from": "home",
+      "to": "shopping",
+      "purpose": "shop",
+      "depart": "18:10",
+      "arrive": "18:22",
+      "minutes": 11.7,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.367669,
+        -71.10975
+      ],
+      "to_pt": [
+        42.367851,
+        -71.102787
+      ],
+      "km": 0.57,
+      "limits": {
+        "next_depart": "18:27"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 11.7,
+          "metres": 939
+        }
+      ]
+    },
+    {
+      "seq": 6,
+      "from": "shopping",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:27",
+      "arrive": "18:39",
+      "minutes": 11.7,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.367851,
+        -71.102787
+      ],
+      "to_pt": [
+        42.367669,
+        -71.10975
+      ],
+      "km": 0.57,
+      "limits": {},
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 11.7,
+          "metres": 939
+        }
+      ]
+    }
+  ]
+}

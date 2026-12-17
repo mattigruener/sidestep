@@ -1,0 +1,336 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r12",
+      "depart": "06:47",
+      "arrive": "07:25",
+      "extra_min": 2.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park (Broadway at Norfolk St)",
+            "pt": [
+              42.3674,
+              -71.0988
+            ]
+          },
+          "match": "places",
+          "off_m": 82,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 54,
+          "at_min": 416.55475366948633,
+          "at": "06:57",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 35.9,
+        "route": 38.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:47, arrive 07:25"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.175,
+          "b": 0.301,
+          "diff": 0.126,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.497,
+          "b": 0.471,
+          "diff": -0.026,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.161,
+          "diff": -0.034,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.401,
+          "b": 0.388,
+          "diff": -0.013,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.78,
+          "diff": 0.057,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.153,
+          "b": 0.158,
+          "diff": 0.005,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.012,
+          "b": 0.011,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.675,
+          "b": 0.561,
+          "diff": -0.114,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.056,
+          "b": 0.112,
+          "diff": 0.056,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.347,
+          "b": 0.498,
+          "diff": 0.151,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.125,
+          "b": 0.13,
+          "diff": 0.005,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.249,
+          "b": 0.261,
+          "diff": 0.012,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.148,
+          "b": 0.108,
+          "diff": -0.04,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.141,
+          "b": 0.078,
+          "diff": -0.063,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "envi-12",
+        "envi-15"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r11",
+      "depart": "15:50",
+      "arrive": "16:28",
+      "extra_min": 2.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park (Broadway at Norfolk St)",
+            "pt": [
+              42.3674,
+              -71.0988
+            ]
+          },
+          "match": "places",
+          "off_m": 82,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 54,
+          "at_min": 978.4452408200145,
+          "at": "16:18",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 35.9,
+        "route": 38.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:50, arrive 16:28"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.177,
+          "b": 0.254,
+          "diff": 0.077,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.497,
+          "b": 0.471,
+          "diff": -0.026,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.161,
+          "diff": -0.034,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.401,
+          "b": 0.388,
+          "diff": -0.013,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.78,
+          "diff": 0.057,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.04,
+          "b": 0.102,
+          "diff": 0.062,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.012,
+          "b": 0.011,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.694,
+          "b": 0.62,
+          "diff": -0.074,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.028,
+          "b": 0.036,
+          "diff": 0.008,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.407,
+          "b": 0.489,
+          "diff": 0.082,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.125,
+          "b": 0.13,
+          "diff": 0.005,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.223,
+          "b": 0.204,
+          "diff": -0.019,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.148,
+          "b": 0.108,
+          "diff": -0.04,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.141,
+          "b": 0.078,
+          "diff": -0.063,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "envi-12",
+        "envi-15",
+        "envi-16"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "07:50",
+      "arrive": "08:09",
+      "extra_min": 6.8,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_a509b7f28e",
+          "name": "Caphe Collective",
+          "category": "food",
+          "subcategory": "restaurant",
+          "lat": 42.364635,
+          "lon": -71.102114,
+          "hours": "Mo-Su 07:00-23:00",
+          "hours_source": "city",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "at_min": 482.2,
+          "at": "08:02",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 12.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.8 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:50, arrive 08:09"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.423,
+          "b": 0.352,
+          "diff": -0.071,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.391,
+          "diff": -0.046,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.377,
+          "diff": 0.232,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.369,
+          "diff": -0.03,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.601,
+          "diff": -0.169,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.117,
+          "b": 0.126,
+          "diff": 0.009,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.532,
+          "b": 0.613,
+          "diff": 0.081,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.122,
+          "b": 0.092,
+          "diff": -0.03,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.516,
+          "b": 0.407,
+          "diff": -0.109,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.505,
+          "diff": 0.1,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.186,
+          "b": 0.188,
+          "diff": 0.002,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.154,
+          "diff": 0.014,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.496,
+          "diff": 0.282,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more interactions with weak ties (such as a barista) felt a stronger sense of belonging and were happier on that day.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley & Schroeder (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "People expected small talk with strangers to be unpleasant, but it made the commute more pleasant than staying to themselves.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "18:45",
+      "arrive": "19:06",
+      "extra_min": 9.3,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_0a3615626a",
+          "name": "Tropical Dimension Food Store",
+          "category": "groceries",
+          "subcategory": "supermarket",
+          "lat": 42.373344,
+          "lon": -71.098593,
+          "hours": "Mo-Su 07:00-22:00",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1140.1,
+          "at": "19:00",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 18.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.3 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:45, arrive 19:06"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Tropical Dimension Food Store: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.1,
+        "route": 18.4
+      },
+      "scores": {
+        "noise": {
+          "a": 0.42,
+          "b": 0.276,
+          "diff": -0.144,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": 0.975,
+          "b": 0.986,
+          "diff": 0.011,
+          "stop_min": 3.0
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.328,
+          "diff": -0.109,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.385,
+          "diff": 0.24,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.315,
+          "diff": -0.084,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.569,
+          "diff": -0.201,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.104,
+          "b": 0.107,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.57,
+          "b": 0.605,
+          "diff": 0.035,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.06,
+          "b": 0.04,
+          "diff": -0.02,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.57,
+          "b": 0.442,
+          "diff": -0.128,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.294,
+          "diff": -0.111,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.166,
+          "b": 0.175,
+          "diff": 0.009,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.099,
+          "diff": -0.041,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.452,
+          "diff": 0.238,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "lighting",
+        "local",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "Brief interactions with acquaintances and service staff raise feelings of belonging and well-being.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

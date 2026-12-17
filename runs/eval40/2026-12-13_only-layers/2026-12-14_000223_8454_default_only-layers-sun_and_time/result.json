@@ -1,0 +1,83 @@
+{
+  "status": "submitted",
+  "pid": 8454,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "bike",
+      "via": [
+        [
+          42.360042,
+          -71.104932
+        ]
+      ],
+      "depart": "12:05",
+      "stops": [
+        {
+          "place_id": "p_ca8c0aa323",
+          "minutes": 3
+        }
+      ],
+      "change": "Leave at 12:05, ten minutes earlier than usual. Ride the same way toward work but swing past Emily Garden, the little community garden off Pacific Street. Lock up and spend 3 minutes looking at what is growing, then ride the last block to work.",
+      "why": "You want to feel that things can get better. A garden is a small, concrete place where things are visibly growing, and it costs almost nothing. A 3-minute pause before a shift that starts at 12:24 gives you a calm moment of your own before work. I estimate about 5 extra minutes: 3 at the garden, 1 to lock up, and about 1 of riding. Leaving at 12:05 keeps you in the building before 12:24. The streets around the garden score about 0.39 for green, against 0.38 for your usual route. That is only a small difference, so the value is the stop itself. People about is moderate (about 0.5 at midday), so it is neither lonely nor crowded.",
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in nature, but not along a busy road, lowered rumination (repetitive negative self-focus) and its brain correlate. The walk was far longer than this stop, so the effect here is likely smaller."
+        },
+        {
+          "citation": "Soga, Gaston, Yamaura (2017) Gardening is beneficial for health: A meta-analysis. Preventive Medicine Reports",
+          "doi": "10.1016/j.pmedr.2016.11.007",
+          "finding": "Gardening was linked to lower depression and anxiety, and better wellbeing. This concerns doing gardening, not just looking at a garden."
+        }
+      ],
+      "scores": {
+        "green": [
+          0.379,
+          0.39
+        ]
+      },
+      "when": "Trip to work, leaving 12:05 pm (arrive before 12:24)",
+      "caveats": "The garden is small (about 220 m²) and privately owned, though listed as open dawn to dusk from city rules. Check that you can see in from the street, and enjoy it from the sidewalk if the gate is shut. Scores are modelled, and the new green figure is taken from the area around the garden, not a routed trip. The map knows nothing about bike lanes, one-way streets or cycling stress, so this is not a claim that the route is safer to ride. Choose the streets you are comfortable on. Bike parking at the garden is not confirmed, so you can lock to a post nearby. Evidence comes from other groups and longer exposures. Skip the stop on a rainy day or when you are short of time.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "12:18",
+      "extra_min": 4.1,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_ca8c0aa323",
+          "name": "Emily Garden",
+          "category": "garden",
+          "subcategory": "community",
+          "lat": 42.360042,
+          "lon": -71.104932,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 731.2,
+          "at": "12:11",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Julia, here is one small idea for the walk to work. Leave at 12:05, ten minutes earlier than usual, and stop for a few minutes at Emily Garden, the little community garden off Pacific Street. Watching plants grow is a gentle reminder that slow, quiet progress is still progress. It also gives you a moment that is just yours before the shift starts. You will still be at work before 12:24. On days when you are rushed or it is raining, just ride the usual way. The ride home at 21:00 is in the dark, so I left it alone.",
+  "considered": "I looked at Pacific Street Open Space with its benches. It is 24/7 and well lit (about 0.92), so it could work for the ride home. I dropped it because after a long shift a parent probably wants to get home, and I could not check a routed version. Riverside and Esplanade spots were too far for the 10-minute budget, and the Pacific Street Cafe closes at 18:00. I offered one suggestion rather than several weak ones.",
+  "stats": {
+    "steps": 6,
+    "tool_calls": 15,
+    "input_tokens": 101700,
+    "output_tokens": 5447,
+    "cost_usd": 0.1256,
+    "seconds": 55.2
+  },
+  "error": null
+}

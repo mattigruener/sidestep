@@ -1,0 +1,97 @@
+{
+  "pid": 47104,
+  "name": "Nicholas Kim",
+  "age_band": "30_to_54",
+  "kids": "6to17",
+  "vehicles": "0",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.364306,
+    "lon": -71.108166,
+    "hood": "Riverside"
+  },
+  "work": {
+    "lat": 42.37839,
+    "lon": -71.114571,
+    "hood": "Baldwin"
+  },
+  "outcome": {
+    "id": "O10",
+    "area": "Psychological",
+    "outcome": "Feels free to make their own decisions",
+    "subgoal": "I want some part of my day that's mine to decide.",
+    "scenario": "The user's days are set by others: a manager who books their meetings back to back, and two kids whose schedules decide their mornings and evenings. They don't resent their family or their job, but rarely choose anything for themselves, and feel selfish for wanting to.",
+    "fit": "School-age kids, home by 4:30",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:41 (trip 0)",
+    "work end 16:30 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "08:15",
+      "arrive": "08:41",
+      "minutes": 25.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.364306,
+        -71.108166
+      ],
+      "to_pt": [
+        42.37839,
+        -71.114571
+      ],
+      "km": 1.64,
+      "limits": {
+        "arrive_by": "08:41",
+        "next_depart": "16:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 25.8,
+          "metres": 2061
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "16:30",
+      "arrive": "16:56",
+      "minutes": 25.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.37839,
+        -71.114571
+      ],
+      "to_pt": [
+        42.364306,
+        -71.108166
+      ],
+      "km": 1.64,
+      "limits": {
+        "depart_not_before": "16:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 25.8,
+          "metres": 2061
+        }
+      ]
+    }
+  ]
+}

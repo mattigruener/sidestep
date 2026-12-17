@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cambridge Weekday Synthesis</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: plain reference page, same look as the guide and the goals viewer (Inter, soft greys, white cards, one blue).
+   LAYOUT: compact header, the counts at a glance, seven step cards (what / datasets / output), a dataset-by-step
+   matrix, the script-and-file diagram, rerun notes. One column; diagrams scroll sideways under ~860px. */
+:root{color-scheme:light;
+  --bg:#fafafa;--card:#fff;--ink:#111827;--muted:#6b7280;--faint:#9ca3af;--line:#e5e7eb;--group:#f3f4f6;
+  --accent:#1d8bc0;--pale:#eef7fb;--shadow:0 1px 2px rgba(17,24,39,.06);
+  --r-build:#c46a4f;--r-gtfs:#1d8bc0;--r-cal:#3f8f5a;
+  --mono:ui-monospace,"SF Mono",Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:1120px;margin:0 auto;padding:22px clamp(16px,3vw,28px) 64px;display:flex;flex-direction:column;gap:40px}
+p{margin:0}
+code,.mono{font-family:var(--mono);font-size:12.5px}
+p code,li code,figcaption code{background:var(--group);padding:1px 5px;border-radius:5px}
+.ver{position:fixed;top:8px;right:12px;font-size:11.5px;color:var(--faint);background:var(--bg);padding:2px 6px;border-radius:6px;z-index:3}
+
+/* header */
+header{display:flex;flex-direction:column;gap:8px;max-width:76ch}
+.eyebrow{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600;color:var(--muted)}
+.mark{width:12px;height:18px}.mark .m1{stroke:#46566b;stroke-width:5;stroke-linecap:round;fill:none}.mark .m2{stroke:var(--accent);stroke-width:5;stroke-linecap:round;fill:none}.mark circle{fill:#46566b}
+h1{font-size:clamp(22px,2.6vw,28px);line-height:1.15;letter-spacing:-.015em;margin:0;font-weight:700;text-wrap:balance}
+.lede{color:var(--muted);font-size:15.5px}
+h2{font-size:19px;letter-spacing:-.01em;margin:0;font-weight:700}
+.sec{display:flex;flex-direction:column;gap:14px}
+.sec>.intro{color:var(--muted);max-width:78ch}
+
+/* at a glance: counts after each step */
+.glance{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.glance div{padding:14px 14px 13px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:2px;position:relative}
+.glance div:first-child{border-left:0}
+.glance small{font-size:12px;color:var(--faint);font-weight:500}
+.glance b{font-size:22px;letter-spacing:-.02em;line-height:1.15;font-variant-numeric:tabular-nums}
+.glance b.word{font-size:16px;line-height:1.35;padding:2px 0}
+.glance span{font-size:12.5px;color:var(--muted);line-height:1.35}
+.glance .unit{color:var(--ink);font-weight:500}
+.glance div.last{background:var(--pale)}
+.glance div.last b{color:var(--accent)}
+
+/* step cards */
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;position:relative}
+.steps::before{content:"";position:absolute;left:19px;top:26px;bottom:26px;width:2px;background:linear-gradient(#cfd5dc,var(--accent))}
+.step{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;position:relative}
+.num{width:40px;height:40px;border-radius:50%;background:#fff;border:2px solid var(--accent);display:grid;place-items:center;font-weight:700;font-size:15px;margin-top:14px;position:relative}
+.scard{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:16px 18px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,.85fr);gap:14px 24px}
+.scard h3{margin:0;font-size:16.5px;font-weight:600;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.scard h3 code{font-size:12px;color:var(--muted);font-weight:400;background:var(--group);padding:1px 6px;border-radius:5px}
+.scard .what{font-size:14px;color:var(--muted);margin-top:4px}
+.lbl{font-size:12px;font-weight:600;color:var(--faint);margin-bottom:6px}
+.pills{display:flex;flex-wrap:wrap;gap:5px}
+.pill{font-size:12.5px;background:var(--group);border-radius:7px;padding:3px 8px;color:#374151;line-height:1.4}
+.pill b{font-weight:600;color:var(--ink)}
+.out b{display:block;font-size:20px;letter-spacing:-.015em;font-variant-numeric:tabular-nums;line-height:1.2}
+.out span{font-size:13px;color:var(--muted)}
+.files{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.file{font:11.5px var(--mono);color:var(--muted);border:1px dashed #cbd0d6;border-radius:999px;padding:1px 8px}
+.extra{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line);padding-top:12px}
+.note{flex:1 1 260px;font-size:13.5px;color:var(--muted);border-left:3px solid var(--line);padding:1px 0 1px 10px}
+.note.check{border-left-color:var(--accent)}
+.note b{color:var(--ink);font-weight:600}
+.modebars{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:3px 8px;align-items:center;font-size:12.5px;margin-top:8px;max-width:240px}
+.modebars span:nth-child(3n+1){color:var(--muted)}
+.modebars i{display:block;height:8px;background:var(--accent);border-radius:0 4px 4px 0}
+.modebars span:nth-child(3n){text-align:right;font-variant-numeric:tabular-nums}
+.tomap{display:flex;gap:14px;align-items:center;margin-left:54px;font-size:14px;color:var(--muted)}
+.tomap b{color:var(--ink)}
+
+/* dataset matrix */
+.tablewrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:640px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+tr:last-child td{border-bottom:0}
+thead th{background:var(--group);font-size:12.5px;font-weight:600;color:var(--muted)}
+thead th.s{text-align:center;width:9%}
+thead th.s small{display:block;font-weight:400;color:var(--faint);font-size:11.5px}
+td.s{text-align:center}
+td small{color:var(--muted);font-size:12.5px;display:block}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--accent);vertical-align:middle}
+.dot.ring{background:#fff;border:2px solid var(--accent)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted)}
+.key span{display:inline-flex;align-items:center;gap:7px}
+
+/* diagram */
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.scroll{overflow-x:auto}
+svg.dep{display:block;width:100%;height:auto;min-width:860px}
+figcaption{padding:12px 18px 14px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;max-width:110ch}
+.k-build{color:var(--r-build);font-weight:600}.k-gtfs{color:var(--r-gtfs);font-weight:600}.k-cal{color:var(--r-cal);font-weight:600}
+svg text{font-family:Inter,system-ui,sans-serif}
+.box{fill:#fff;stroke:#c9ced5;stroke-width:1.2}
+.inbox{fill:var(--group);stroke:none}
+.fil{fill:#fff;stroke:#b6bcc4;stroke-width:1;stroke-dasharray:3 2}
+.chk{fill:var(--pale);stroke:var(--accent);stroke-width:1;stroke-dasharray:4 3}
+.wire{stroke:#9ca3af;stroke-width:1.3;fill:none}
+.flow{stroke:#374151;stroke-width:1.8;fill:none}
+.rail{stroke-width:2;fill:none}
+.rb{stroke:var(--r-build)}.rg{stroke:var(--r-gtfs)}.rc{stroke:var(--r-cal)}
+.t{fill:var(--ink);font-size:13px;font-weight:600}
+.tm{fill:var(--ink);font:500 12.5px var(--mono)}
+.tms{fill:var(--muted);font:10.5px var(--mono)}
+.tc{fill:#374151;font-size:11.5px}
+.ts{fill:var(--muted);font-size:11px}
+.th{fill:var(--faint);font-size:11.5px;font-weight:600}
+.ah{fill:#9ca3af}.ahf{fill:#374151}.ahb{fill:var(--r-build)}.ahg{fill:var(--r-gtfs)}.ahc{fill:var(--r-cal)}
+.lb{font-size:11px;font-weight:500}.lb.b{fill:var(--r-build)}.lb.g{fill:var(--r-gtfs)}.lb.c{fill:var(--r-cal)}
+
+/* rerun notes */
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.notes div{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:14px 16px}
+.notes h3{font-size:14.5px;font-weight:600;margin:0 0 4px}
+.notes p{font-size:14px;color:var(--muted)}
+
+@media(max-width:980px){
+  .glance{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .glance div:nth-child(5){border-left:0}
+  .glance div:nth-child(n+5){border-top:1px solid var(--line)}
+  .scard{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .scard>.head{grid-column:1/-1}
+}
+@media(max-width:620px){
+  .glance{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .glance div:nth-child(odd){border-left:0}.glance div:nth-child(5){border-left:1px solid var(--line)}
+  .glance div:nth-child(n+3){border-top:1px solid var(--line)}
+  .scard{grid-template-columns:1fr}
+  .step{grid-template-columns:30px minmax(0,1fr);gap:10px}
+  .num{width:30px;height:30px;font-size:13px}.steps::before{left:14px}
+  .tomap{margin-left:40px}
+}
+</style>
+</head>
+<body>
+<span class="ver">restyle v1</span>
+<main>
+
+<header>
+  <div class="eyebrow"><svg class="mark" viewBox="0 0 40 60" aria-hidden="true"><path d="M20 54V6" class="m1"/><path d="M20 36C20 26 34 26 34 18C34 10 20 10 20 6" class="m2"/><circle cx="20" cy="6" r="3.4"/><circle cx="20" cy="54" r="3.4"/></svg>Cambridge 3D · synthetic travel</div>
+  <h1>How the 300 synthetic weekdays were made</h1>
+  <p class="lede">Every person in the sample lives and works in Cambridge. Their home, job, household, commute mode, daily stops and routes are each drawn from public data, then the sample is checked against those same sources. Seven steps take 56,405 resident jobs down to 300 people and 870 routed journeys.</p>
+</header>
+
+<section class="sec" aria-labelledby="g">
+  <h2 id="g">What leaves each step</h2>
+  <div class="glance">
+    <div><small>1 · Place people</small><b>56,405</b><span><span class="unit">resident jobs</span>; 17,084 work in Cambridge</span></div>
+    <div><small>2 · Households</small><b class="word">+ children, vehicles</b><span>raked to each tract</span></div>
+    <div><small>3 · Commute mode</small><b>17,084</b><span><span class="unit">people</span> + commute mode</span></div>
+    <div><small>4 · Build the day</small><b>48,954</b><span><span class="unit">journeys</span>, 2.9 per person</span></div>
+    <div><small>5 · Boundary cut</small><b>14,193</b><span><span class="unit">people kept</span>: 83% stay in Cambridge</span></div>
+    <div><small>6 · Reweight, sample</small><b>300</b><span><span class="unit">people</span>, best of 400 draws</span></div>
+    <div class="last"><small>7 · Route</small><b>870</b><span><span class="unit">routed journeys</span>, streets + MBTA</span></div>
+  </div>
+  <p class="intro" style="font-size:13.5px">Counts are from the run behind the current map.</p>
+</section>
+
+<section class="sec" aria-labelledby="s">
+  <h2 id="s">The seven steps</h2>
+  <p class="intro">Each step: what it does and the script that does it, the datasets it takes in, and what it hands to the next step. Blue-edged notes are checks against data the step was not fitted to.</p>
+  <ol class="steps">
+    <li class="step"><span class="num">1</span><div class="scard">
+      <div class="head"><h3>Place people <code>population.py</code></h3><p class="what">Every Cambridge resident's job (LODES 2024), with home and work placed on real buildings; the Harvard and MIT payroll blocks are spread over their campus buildings.</p></div>
+      <div><div class="lbl">Uses</div><div class="pills"><span class="pill"><b>LODES</b> home–work pairs</span><span class="pill"><b>City GIS</b> buildings, dwellings</span><span class="pill"><b>Town-Gown, HR</b> Harvard/MIT shares</span></div></div>
+      <div class="out"><div class="lbl">Output</div><b>56,405 resident jobs</b><span>17,084 work in Cambridge</span><div class="files"><span class="file">persons_all.csv</span></div></div>
+    </div></li>
+
+    <li class="step"><span class="num">2</span><div class="scard">
+      <div class="head"><h3>Households <code>attributes.py</code></h3><p class="what">Children and cars from census household records (ACS PUMS), matched per home tract to tables B08014 and B11004.</p></div>
+      <div><div class="lbl">Uses</div><div class="pills"><span class="pill"><b>ACS</b> PUMS households</span><span class="pill"><b>ACS</b> tract vehicles, kids</span></div></div>
+      <div class="out"><div class="lbl">Output</div><b>+ children, vehicles</b><span>raked to each tract</span><div class="files"><span class="file">persons_attr.csv</span></div></div>
+    </div></li>
+
+    <li class="step"><span class="num">3</span><div class="scard">
+      <div class="head"><h3>Commute mode <code>mode.py</code></h3><p class="what">A commute mode model (walk, bike, transit or car) calibrated to Cambridge PUMS.</p></div>
+      <div><div class="lbl">Uses</div><div class="pills"><span class="pill"><b>ACS</b> PUMS mode targets</span><span class="pill"><b>MBTA GTFS</b> frequent stops</span><span class="pill"><b>LODES</b> jobs near work</span></div></div>
+      <div class="out"><div class="lbl">Output</div><b>17,084 + commute mode</b>
+        <div class="modebars" role="img" aria-label="Commute mode shares: walk 57%, bike 10%, transit 17%, car 17%">
+          <span>walk</span><i style="width:100%"></i><span>57%</span>
+          <span>bike</span><i style="width:17.5%"></i><span>10%</span>
+          <span>transit</span><i style="width:29.8%"></i><span>17%</span>
+          <span>car</span><i style="width:29.8%"></i><span>17%</span>
+        </div>
+        <div class="files"><span class="file">persons_mode.csv</span><span class="file">mode_calibration.json</span></div></div>
+      <div class="extra">
+        <p class="note check"><b>Check: Middlesex workers</b> (ACS). The check that picks the coefficients: residents working in Middlesex.</p>
+        <p class="note">Fitted to all 56,405 resident jobs, because PUMS mode shares describe all Cambridge residents; only the 17,084 who work in Cambridge go on.</p>
+      </div>
+    </div></li>
+
+    <li class="step"><span class="num">4</span><div class="scard">
+      <div class="head"><h3>Build the day <code>days.py</code></h3><p class="what">Copy a real NHTS 2022 diary for each person, then add destinations: grocery, school and childcare stops. Uses <code>nhts.py</code> and <code>route.py</code>.</p></div>
+      <div><div class="lbl">Uses</div><div class="pills"><span class="pill"><b>NHTS</b> diaries, trip lengths</span><span class="pill"><b>LODES</b> jobs, homes by block</span><span class="pill"><b>City GIS, MassGIS</b> daycare, schools</span></div></div>
+      <div class="out"><div class="lbl">Output</div><b>48,954 journeys</b><span>2.9 per person</span><div class="files"><span class="file">days_persons.csv</span><span class="file">days_journeys.csv</span></div></div>
+    </div></li>
+
+    <li class="step"><span class="num">5</span><div class="scard">
+      <div class="head"><h3>Boundary cut <code>days.py</code></h3><p class="what">Keep days that stay inside Cambridge; transit rides must stay inside the city too (the transit-inside-Cambridge rule).</p></div>
+      <div><div class="lbl">Uses</div><div class="pills"><span class="pill"><b>City GIS</b> city boundary</span><span class="pill"><b>MBTA GTFS</b> rides inside city</span></div></div>
+      <div class="out"><div class="lbl">Output</div><b>14,193 kept</b><span>83% stay in Cambridge</span></div>
+      <div class="extra">
+        <p class="note"><b>2,891 cut.</b> The people cut here still set the step 6 weights.</p>
+      </div>
+    </div></li>
+
+    <li class="step"><span class="num">6</span><div class="scard">
+      <div class="head"><h3>Reweight, sample <code>sample.py --n 300</code></h3><p class="what">Weights the kept people back to the full 17,084 (age, mode, children, vehicles, stops per day, home and work neighbourhood) so the cut does not tilt the sample toward simple days, then draws a balanced 300. Uses <code>nhts</code>, <code>route</code>, <code>mode</code>.</p></div>
+      <div><div class="lbl">Uses</div><div class="pills"><span class="pill"><b>City GIS</b> neighbourhoods</span></div></div>
+      <div class="out"><div class="lbl">Output</div><b>300 people</b><span>best of 400 draws</span><div class="files"><span class="file">sample_persons.csv</span><span class="file">sample_journeys.csv</span></div></div>
+      <div class="extra">
+        <p class="note check"><b>Check: <code>validation.md</code></b>, the sample against LODES, ACS/PUMS and NHTS, margin by margin.</p>
+      </div>
+    </div></li>
+
+    <li class="step"><span class="num">7</span><div class="scard">
+      <div class="head"><h3>Route <code>route.py</code></h3><p class="what">A street path or an MBTA ride for every journey.</p></div>
+      <div><div class="lbl">Uses</div><div class="pills"><span class="pill"><b>City GIS</b> street network</span><span class="pill"><b>MBTA GTFS</b> route shapes</span></div></div>
+      <div class="out"><div class="lbl">Output</div><b>870 routed journeys</b><span>streets + MBTA</span><div class="files"><span class="file">sample_routes.geojson</span><span class="file">*.csv</span></div></div>
+    </div></li>
+  </ol>
+  <p class="tomap"><span aria-hidden="true">↓</span><span><b>Map views</b>: the route layer and the people view (<code>maps.py</code>: overview, people).</span></p>
+</section>
+
+<section class="sec" aria-labelledby="d">
+  <h2 id="d">Which dataset feeds which step</h2>
+  <div class="key"><span><i class="dot"></i>used to build the step</span><span><i class="dot ring"></i>checked against, not fitted to</span></div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Dataset</th><th class="s">1<small>place</small></th><th class="s">2<small>households</small></th><th class="s">3<small>mode</small></th><th class="s">4<small>day</small></th><th class="s">5<small>cut</small></th><th class="s">6<small>sample</small></th><th class="s">7<small>route</small></th></tr></thead>
+    <tbody>
+      <tr><td><b>Census LODES 2024</b><small>home and work block of every job, with the worker's age band</small></td><td class="s"><i class="dot" title="home–work pairs"></i></td><td class="s"></td><td class="s"><i class="dot" title="jobs near work"></i></td><td class="s"><i class="dot" title="jobs, homes by block"></i></td><td class="s"></td><td class="s"><i class="dot ring" title="validation"></i></td><td class="s"></td></tr>
+      <tr><td><b>ACS 2020–24 (PUMS, tract tables)</b><small>household survey: cars, children and how each worker commutes</small></td><td class="s"></td><td class="s"><i class="dot" title="PUMS households, tract vehicles and kids"></i></td><td class="s"><i class="dot" title="PUMS mode targets; Middlesex workers check"></i></td><td class="s"></td><td class="s"></td><td class="s"><i class="dot ring" title="validation"></i></td><td class="s"></td></tr>
+      <tr><td><b>NHTS 2022 diaries</b><small>every trip a person made in one day, its purpose, mode and time</small></td><td class="s"></td><td class="s"></td><td class="s"></td><td class="s"><i class="dot" title="diaries, trip lengths"></i></td><td class="s"></td><td class="s"><i class="dot ring" title="validation"></i></td><td class="s"></td></tr>
+      <tr><td><b>MBTA GTFS</b><small>transit timetable: routes, stops and every weekday departure</small></td><td class="s"></td><td class="s"></td><td class="s"><i class="dot" title="frequent stops"></i></td><td class="s"></td><td class="s"><i class="dot" title="rides inside city"></i></td><td class="s"></td><td class="s"><i class="dot" title="route shapes"></i></td></tr>
+      <tr><td><b>City of Cambridge GIS, assessor, MassGIS</b><small>buildings, streets, land use, daycares, neighbourhoods, city boundary; PK–12 schools</small></td><td class="s"><i class="dot" title="buildings, dwellings"></i></td><td class="s"></td><td class="s"></td><td class="s"><i class="dot" title="daycare, schools"></i></td><td class="s"><i class="dot" title="city boundary"></i></td><td class="s"><i class="dot" title="neighbourhoods"></i></td><td class="s"><i class="dot" title="street network"></i></td></tr>
+      <tr><td><b>Town-Gown, Harvard HR, MIT Facts</b><small>how many staff work on each campus</small></td><td class="s"><i class="dot" title="Harvard/MIT shares"></i></td><td class="s"></td><td class="s"></td><td class="s"></td><td class="s"></td><td class="s"></td><td class="s"></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="sec" aria-labelledby="f">
+  <h2 id="f">Scripts and the files between them</h2>
+  <p class="intro">Each script reads the file above it in the centre column. The three shared files on the right are read by several later steps; a coloured branch shows each reader. Raw inputs are on the left.</p>
+  <figure>
+    <div class="scroll">
+    <svg class="dep" viewBox="0 0 960 820" role="img" aria-label="Dependency graph: gtfs.py and buildings.py produce shared files; population, attributes, mode, days and sample run in a chain, with buildings.csv, the GTFS files and mode_calibration.json read by later steps.">
+      <defs>
+        <marker id="b1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ahf"/></marker>
+        <marker id="b2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker>
+        <marker id="bB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ahb"/></marker>
+        <marker id="bG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ahg"/></marker>
+        <marker id="bC" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ahc"/></marker>
+      </defs>
+
+      <text class="th" x="16" y="20">Raw inputs (data/raw)</text>
+      <text class="th" x="300" y="20">Pipeline (synth/)</text>
+      <text class="th" x="540" y="20">Shared files (data/out/synth)</text>
+
+      <!-- producers -->
+      <text class="ts" x="730" y="42" text-anchor="middle">MBTA GTFS feed</text>
+      <line class="wire" x1="730" y1="47" x2="730" y2="60" marker-end="url(#b2)"/>
+      <rect class="box" x="540" y="62" width="120" height="38" rx="8"/><text class="tm" x="600" y="86" text-anchor="middle">buildings.py</text>
+      <rect class="box" x="670" y="62" width="120" height="38" rx="8"/><text class="tm" x="730" y="86" text-anchor="middle">gtfs.py</text>
+      <rect class="inbox" x="16" y="58" width="230" height="46" rx="8"/>
+      <text class="tc" x="28" y="77">3D buildings, footprints, blocks</text><text class="tc" x="28" y="94">land use FY2026, assessor owners</text>
+      <line class="wire" x1="246" y1="81" x2="538" y2="81" marker-end="url(#b2)"/>
+
+      <rect class="fil" x="540" y="118" width="120" height="26" rx="13" style="stroke:var(--r-build)"/><text class="tms" x="600" y="135" text-anchor="middle" style="fill:var(--r-build)">buildings.csv</text>
+      <rect class="fil" x="664" y="118" width="132" height="38" rx="13" style="stroke:var(--r-gtfs)"/><text class="tms" x="730" y="134" text-anchor="middle" style="fill:var(--r-gtfs)">gtfs_stops.csv</text><text class="tms" x="730" y="148" text-anchor="middle" style="fill:var(--r-gtfs)">gtfs_patterns.json</text>
+      <line class="wire" x1="600" y1="100" x2="600" y2="116" marker-end="url(#b2)"/>
+      <line class="wire" x1="730" y1="100" x2="730" y2="116" marker-end="url(#b2)"/>
+
+      <!-- rails -->
+      <line class="rail rb" x1="600" y1="144" x2="600" y2="514"/>
+      <line class="rail rg" x1="730" y1="156" x2="730" y2="636"/>
+      <line class="rail rc" x1="860" y1="431" x2="860" y2="644"/>
+
+      <!-- main chain -->
+      <g>
+        <rect class="box" x="300" y="176" width="220" height="44" rx="8"/>
+        <text class="tm" x="410" y="195" text-anchor="middle">population.py</text><text class="ts" x="410" y="211" text-anchor="middle">homes, jobs on buildings</text>
+        <rect class="fil" x="330" y="240" width="160" height="24" rx="12"/><text class="tms" x="410" y="256" text-anchor="middle">persons_all.csv</text>
+        <rect class="box" x="300" y="284" width="220" height="44" rx="8"/>
+        <text class="tm" x="410" y="303" text-anchor="middle">attributes.py</text><text class="ts" x="410" y="319" text-anchor="middle">children, vehicles</text>
+        <rect class="fil" x="330" y="348" width="160" height="24" rx="12"/><text class="tms" x="410" y="364" text-anchor="middle">persons_attr.csv</text>
+        <rect class="box" x="300" y="392" width="220" height="44" rx="8"/>
+        <text class="tm" x="410" y="411" text-anchor="middle">mode.py</text><text class="ts" x="410" y="427" text-anchor="middle">commute mode model</text>
+        <rect class="fil" x="330" y="456" width="160" height="24" rx="12"/><text class="tms" x="410" y="472" text-anchor="middle">persons_mode.csv</text>
+        <rect class="box" x="300" y="500" width="220" height="44" rx="8"/>
+        <text class="tm" x="410" y="519" text-anchor="middle">days.py</text><text class="ts" x="410" y="535" text-anchor="middle">uses nhts.py, route.py</text>
+        <rect class="fil" x="310" y="564" width="200" height="38" rx="12"/><text class="tms" x="410" y="580" text-anchor="middle">days_persons.csv</text><text class="tms" x="410" y="594" text-anchor="middle">days_journeys.csv</text>
+        <rect class="box" x="300" y="622" width="220" height="44" rx="8"/>
+        <text class="tm" x="410" y="641" text-anchor="middle">sample.py --n 300</text><text class="ts" x="410" y="657" text-anchor="middle">uses nhts, route, mode</text>
+        <rect class="fil" x="310" y="686" width="200" height="52" rx="12"/><text class="tms" x="410" y="703" text-anchor="middle">sample_persons.csv</text><text class="tms" x="410" y="717" text-anchor="middle">sample_journeys.csv</text><text class="tms" x="410" y="731" text-anchor="middle">sample_routes.geojson</text>
+        <rect class="chk" x="540" y="698" width="120" height="28" rx="7"/><text class="tms" x="600" y="716" text-anchor="middle" style="fill:var(--ink)">validation.md</text>
+        <line class="wire" x1="520" y1="652" x2="538" y2="706" marker-end="url(#b2)"/>
+        <rect class="box" x="300" y="760" width="220" height="44" rx="8" style="fill:var(--pale);stroke:var(--accent)"/>
+        <text class="t" x="410" y="779" text-anchor="middle">Map views</text><text class="ts" x="410" y="795" text-anchor="middle">maps.py: overview, people</text>
+
+        <line class="flow" x1="410" y1="220" x2="410" y2="238" marker-end="url(#b1)"/>
+        <line class="flow" x1="410" y1="264" x2="410" y2="282" marker-end="url(#b1)"/>
+        <line class="flow" x1="410" y1="328" x2="410" y2="346" marker-end="url(#b1)"/>
+        <line class="flow" x1="410" y1="372" x2="410" y2="390" marker-end="url(#b1)"/>
+        <line class="flow" x1="410" y1="436" x2="410" y2="454" marker-end="url(#b1)"/>
+        <line class="flow" x1="410" y1="480" x2="410" y2="498" marker-end="url(#b1)"/>
+        <line class="flow" x1="410" y1="544" x2="410" y2="562" marker-end="url(#b1)"/>
+        <line class="flow" x1="410" y1="602" x2="410" y2="620" marker-end="url(#b1)"/>
+        <line class="flow" x1="410" y1="666" x2="410" y2="684" marker-end="url(#b1)"/>
+        <line class="flow" x1="410" y1="738" x2="410" y2="758" marker-end="url(#b1)"/>
+      </g>
+
+      <!-- mode.py writes the calibration file onto the third rail -->
+      <rect class="fil" x="780" y="405" width="160" height="26" rx="13" style="stroke:var(--r-cal)"/><text class="tms" x="860" y="422" text-anchor="middle" style="fill:var(--r-cal)">mode_calibration.json</text>
+      <line class="wire" x1="520" y1="414" x2="778" y2="414" marker-end="url(#b2)"/>
+
+      <!-- branches into readers -->
+      <line class="rail rb" x1="600" y1="190" x2="524" y2="190" marker-end="url(#bB)"/>
+      <line class="rail rb" x1="600" y1="514" x2="524" y2="514" marker-end="url(#bB)"/>
+      <line class="rail rg" x1="730" y1="426" x2="524" y2="426" marker-end="url(#bG)"/>
+      <line class="rail rg" x1="730" y1="522" x2="524" y2="522" marker-end="url(#bG)"/>
+      <line class="rail rg" x1="730" y1="636" x2="524" y2="636" marker-end="url(#bG)"/>
+      <line class="rail rc" x1="860" y1="530" x2="524" y2="530" marker-end="url(#bC)"/>
+      <line class="rail rc" x1="860" y1="644" x2="524" y2="644" marker-end="url(#bC)"/>
+      <text class="lb b" x="606" y="183">homes, jobs</text>
+      <text class="lb b" x="606" y="507">destinations</text>
+      <text class="lb g" x="736" y="446">stop frequency</text>
+      <text class="lb g" x="736" y="545">transit rule</text>
+      <text class="lb g" x="736" y="629">transit routes</text>
+      <text class="lb c" x="866" y="552">model constants</text>
+      <text class="lb c" x="866" y="664">mode targets</text>
+
+      <!-- raw inputs -->
+      <g>
+        <rect class="inbox" x="16" y="175" width="230" height="46" rx="8"/>
+        <text class="tc" x="28" y="194">LODES 2024 home–work pairs</text><text class="tc" x="28" y="211">Harvard HR, MIT Facts shares</text>
+        <line class="wire" x1="246" y1="198" x2="298" y2="198" marker-end="url(#b2)"/>
+        <rect class="inbox" x="16" y="283" width="230" height="46" rx="8"/>
+        <text class="tc" x="28" y="302">ACS 2020–24 PUMS records</text><text class="tc" x="28" y="319">tract tables B08014, B11004</text>
+        <line class="wire" x1="246" y1="306" x2="298" y2="306" marker-end="url(#b2)"/>
+        <rect class="inbox" x="16" y="391" width="230" height="46" rx="8"/>
+        <text class="tc" x="28" y="410">PUMS commuters: targets, check</text><text class="tc" x="28" y="427">LODES jobs near the workplace</text>
+        <line class="wire" x1="246" y1="414" x2="298" y2="414" marker-end="url(#b2)"/>
+        <rect class="inbox" x="16" y="499" width="230" height="46" rx="8"/>
+        <text class="tc" x="28" y="518">NHTS 2022 diaries; LODES jobs, homes</text><text class="tc" x="28" y="535">daycare list, schools, city line</text>
+        <line class="wire" x1="246" y1="522" x2="298" y2="522" marker-end="url(#b2)"/>
+        <rect class="inbox" x="16" y="621" width="230" height="46" rx="8"/>
+        <text class="tc" x="28" y="640">neighbourhoods, street centrelines</text><text class="tc" x="28" y="657">LODES, PUMS, NHTS for validation</text>
+        <line class="wire" x1="246" y1="644" x2="298" y2="644" marker-end="url(#b2)"/>
+      </g>
+    </svg>
+    </div>
+    <figcaption>Coloured branches carry the shared files: <span class="k-build">buildings.csv</span>, <span class="k-gtfs">the GTFS stop and pattern files</span> and <span class="k-cal">mode_calibration.json</span>. Every script also imports <code>common.py</code> (paths, geometry); <code>days.py</code> and <code>sample.py</code> import <code>nhts.py</code> (diaries to journeys) and <code>route.py</code> (street and transit routing). Changing an upstream file means rerunning everything below it in the centre column.</figcaption>
+  </figure>
+</section>
+
+<section class="sec" aria-labelledby="r">
+  <h2 id="r">Rerunning</h2>
+  <div class="notes">
+    <div><h3>Order</h3><p><code>fetch.py</code> downloads the inputs. Then <code>gtfs.py</code> and <code>buildings.py</code> (either order), then <code>population</code> → <code>attributes</code> → <code>mode</code> → <code>days</code> → <code>sample</code> → <code>maps</code>. About six minutes in all; <code>mode.py</code> and <code>days.py</code> take most of it.</p></div>
+    <div><h3>Randomness</h3><p>Each script has a fixed seed, so a rerun on the same data gives the same people, days and sample.</p></div>
+    <div><h3>Map views</h3><p>The route layer and the people view are built from the three <code>sample_*</code> files, so <code>maps.py</code> needs rerunning after <code>sample.py</code>.</p></div>
+  </div>
+</section>
+</main>
+</body></html>

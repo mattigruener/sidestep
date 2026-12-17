@@ -1,0 +1,385 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r4",
+      "depart": "21:00",
+      "arrive": "21:18",
+      "extra_min": 5.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Square",
+            "pt": [
+              42.3653,
+              -71.1037
+            ]
+          },
+          "match": "osm",
+          "off_m": 34,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.365509,
+          "lon": -71.104001,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 34,
+          "at_min": 1267.7,
+          "at": "21:08",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Cambridge Public Library, Central Square Branch",
+            "pt": [
+              42.3635,
+              -71.1068
+            ]
+          },
+          "match": "places",
+          "off_m": 1206,
+          "id": "p_6e2ac9367b",
+          "name": "Cambridge Public Library",
+          "category": "culture",
+          "subcategory": "library",
+          "lat": 42.373986,
+          "lon": -71.110467,
+          "hours": "Mo-Th 09:00-21:00; Fr,Sa 09:00-17:00; Su 13:00-17:00",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 1030,
+          "at_min": 1277.615245322529,
+          "at": "21:18",
+          "open": false
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 12.7,
+        "route": 17.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 21:00, arrive 21:18"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Cambridge Public Library is 1030 m from the route; Cambridge Public Library is closed at 21:18 (Mo-Th 09:00-21:00; Fr,Sa 09:00-17:00; Su 13:00-17:00)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.7,
+        "route": 17.8
+      },
+      "scores": {
+        "noise": {
+          "a": 0.156,
+          "b": 0.268,
+          "diff": 0.112,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.907,
+          "b": 0.983,
+          "diff": 0.076,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.238,
+          "b": 0.307,
+          "diff": 0.069,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.563,
+          "b": 0.487,
+          "diff": -0.076,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.21,
+          "b": 0.267,
+          "diff": 0.057,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.438,
+          "b": 0.569,
+          "diff": 0.131,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.622,
+          "diff": -0.07,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.013,
+          "b": 0.036,
+          "diff": 0.023,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.291,
+          "b": 0.41,
+          "diff": 0.119,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.495,
+          "b": 0.451,
+          "diff": -0.044,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.146,
+          "diff": -0.049,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.25,
+          "b": 0.229,
+          "diff": -0.021,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.733,
+          "b": 0.489,
+          "diff": -0.244,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "envi-19",
+        "gaps-time-02"
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "07:38",
+      "arrive": "08:10",
+      "extra_min": 4.6,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Square",
+            "pt": [
+              42.3653,
+              -71.1037
+            ]
+          },
+          "match": "osm",
+          "off_m": 34,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.365509,
+          "lon": -71.104001,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 9,
+          "at_min": 463.48121210735115,
+          "at": "07:43",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Inman Square",
+            "pt": [
+              42.3737,
+              -71.1005
+            ]
+          },
+          "match": "osm",
+          "off_m": 12,
+          "id": null,
+          "name": "Inman Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.37365,
+          "lon": -71.100632,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 12,
+          "at_min": 477.5,
+          "at": "07:58",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.7,
+        "route": 32.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.6 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:38, arrive 08:10"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Central Square: hours unknown; Inman Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.378,
+          "b": 0.072,
+          "diff": -0.306,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.355,
+          "b": 0.28,
+          "diff": -0.075,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.241,
+          "b": 0.455,
+          "diff": 0.214,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.373,
+          "b": 0.268,
+          "diff": -0.105,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.515,
+          "diff": -0.26,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.156,
+          "b": 0.113,
+          "diff": -0.043,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.593,
+          "b": 0.671,
+          "diff": 0.078,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.122,
+          "b": 0.029,
+          "diff": -0.093,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.46,
+          "b": 0.207,
+          "diff": -0.253,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.253,
+          "b": 0.231,
+          "diff": -0.022,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.319,
+          "b": 0.271,
+          "diff": -0.048,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.184,
+          "b": 0.081,
+          "diff": -0.103,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.18,
+          "b": 0.48,
+          "diff": 0.3,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "gaps-time-02",
+        "envi-20"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

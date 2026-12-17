@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Active frontage · data layer</title>
+<!-- layers-style:start, written by build_layout.py -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Shared look of the data-layer pages, written by build_layout.py: edit it there, not here.
+   Matches docs/guide and docs/outcomes/viewer.html: Inter, #fafafa ground, white cards, one blue. Light only. */
+:root{color-scheme:light;--bg:#fafafa;--panel:#fff;--fg:#111827;--ink:#111827;--body:#374151;--muted:#6b7280;--faint:#9ca3af;
+  --line:#e5e7eb;--band:#f3f4f6;--soft:#f3f4f6;--accent:#1d8bc0;--accent-ink:#0f6a96;--pale:#eef7fb;
+  --shadow:0 1px 2px rgba(17,24,39,.06);--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* top bar: breadcrumb and version stamp */
+.bar{position:sticky;top:0;z-index:5;background:var(--band);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:2px;
+  padding:8px clamp(12px,3vw,28px);font-size:13.5px;flex-wrap:wrap}
+.bar a{color:var(--muted);text-decoration:none;padding:3px 8px;border-radius:8px}.bar a:hover{background:#e7e9ec;color:var(--ink)}
+.bar .sep{color:var(--faint);padding:0 1px}.bar b{font-weight:600;padding:3px 8px}
+.bar .ver{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+main{max-width:1120px;margin:0 auto;padding:clamp(18px,3vw,32px) clamp(16px,3vw,28px) 72px}
+/* page header: meaning first, how to read the scale beside it */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px 32px;align-items:start}
+.eyebrow{margin:0 0 6px;font-size:13px;font-weight:500;color:var(--muted)}
+.eyebrow code{background:none;padding:0}
+h1{font-size:clamp(26px,3.2vw,34px);line-height:1.12;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+h1 small{font-size:15px;color:var(--muted);font-weight:400;letter-spacing:0}
+.lede{font-size:16.5px;line-height:1.6;color:var(--body);max-width:70ch;margin:0}
+.lede b{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:12.5px;color:var(--body)}
+.fact:first-child{background:var(--pale);border-color:#d3e9f4;color:var(--accent-ink);font-weight:500}
+.scale{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.scale h2{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 10px;letter-spacing:0}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;margin-bottom:6px}
+.ends span:last-child{text-align:right}.ends small{font-weight:500;color:var(--muted);font-size:12px}
+.ramp{height:12px;border-radius:4px}
+.ticks{position:relative;height:18px;margin-top:4px;font-size:12px;color:var(--muted)}
+.ticks span{position:absolute;top:0;white-space:nowrap;transform:translateX(-50%)}
+.ticks span.l{transform:none}.ticks span.r{transform:translateX(-100%)}
+.scale p{font-size:13.5px;line-height:1.5;margin:10px 0 0;color:var(--body)}
+.scale .when{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.when b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}
+  .scale{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 22px;align-items:start;padding:14px 16px}
+  .scale h2{grid-column:1/-1}.scale>p{grid-column:2;grid-row:2/4;margin:0}.scale>p.when{grid-row:4/6;align-self:end;border:0;padding:0;margin-top:8px}
+  .scale>.ends,.scale>.ramp,.scale>.ticks{grid-column:1}}
+@media(max-width:560px){.scale{display:block}.scale>p{margin:10px 0 0}.scale>p.when{border-top:1px solid var(--line);padding-top:10px}}
+/* common type */
+h2{font-size:20px;letter-spacing:-.01em;margin:40px 0 14px;font-weight:700;scroll-margin-top:64px}
+h3{font-size:15.5px;margin:26px 0 6px;color:var(--ink);font-weight:600}
+p{max-width:75ch}
+.muted{color:var(--muted)}
+.mono,code{font-family:var(--mono);font-size:.86em}
+code{background:var(--band);border-radius:5px;padding:1px 5px}
+pre code{background:none;padding:0}
+/* details tab */
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;font-size:13px}
+.toc a{color:var(--body);text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
+.toc a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:14px;margin:0 0 8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.cards .card{margin:0}
+.card h4{margin:0 0 3px;font-size:15.5px;font-weight:600;line-height:1.35}
+.card .who{font-size:12.5px;color:var(--muted);line-height:1.45}
+.card p{font-size:14px;margin:10px 0 0;color:var(--body)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:12px 0;box-shadow:var(--shadow)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;margin:12px 0}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--band);font-size:12.5px;color:var(--muted);font-weight:600}
+details.code{margin:10px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.code>summary{cursor:pointer;padding:9px 14px;color:var(--accent-ink);font-size:13.5px;font-weight:500}
+details.code>summary:hover{background:var(--pale)}
+details.code pre{margin:0;padding:12px 16px;overflow:auto;font:12.5px/1.55 var(--mono);background:#f9fafb;border-top:1px solid var(--line)}
+.caveat{background:#fdf6e7;border:1px solid #f1e0b5;border-left:4px solid #c98a12;border-radius:12px;padding:14px 18px;color:#3d3420;max-width:none}
+.caveat li{margin:4px 0}.caveat b{color:#5f4106}
+/* pipeline diagrams: drawn white-on-black, shown here as ink on a white card */
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;overflow-x:auto;box-shadow:var(--shadow)}
+.diagram svg{display:block;width:100%;height:auto;min-width:900px}
+.diagram svg>rect[fill="#000"]{fill:#fff}
+.diagram svg text{fill:#111827}
+.diagram svg .e,.diagram svg .h{fill:#6b7280}
+.diagram svg .box{fill:#fff;stroke:#4b5563}
+.diagram svg .ln,.diagram svg .bus{stroke:#4b5563}
+.diagram svg .dash,.diagram svg [stroke="#b5b5b5"]{stroke:#9ca3af}
+.diagram svg [fill="#fff"]{fill:#4b5563}
+.diagram svg a text{fill:#0f6a96}
+</style>
+<!-- layers-style:end -->
+</head>
+<body>
+<!-- layers-bar:start -->
+<header class="bar"><nav aria-label="Breadcrumb"><a href="../agent-architecture.html">Agent architecture</a><span class="sep">/</span><a href="index.html">Data layers</a><span class="sep">/</span><b>Active frontage</b></nav><span class="ver">restyle v1.1</span></header>
+<!-- layers-bar:end -->
+<main>
+<header class="hero"><div class="hero-main">
+<p class="eyebrow">Data layer · score id <code>frontage</code> · version 0.2</p>
+<h1>Active frontage</h1>
+<p class="lede">What you walk past: shopfronts, cafés and restaurants at one end, front gardens and house doors at the other. <b>1 = a continuous run of shops and restaurants with many places to stop</b>, <b>0 = no active frontage</b> (homes, parks, parking, blank walls). Neither end is better: the agent decides per person which one to seek.</p>
+<div class="facts"><span class="fact">static</span><span class="fact">1 = more shopfronts and food places</span><span class="fact">unit % of the edge that is shopfront</span><span class="fact">4 datasets used + 1 for checks</span></div>
+</div>
+<!-- layers-scale:start -->
+<aside class="scale" aria-label="How to read the score"><h2>How to read the score</h2><div class="ends"><span><small>0 ·</small> Calm</span><span>Lively <small>· 1</small></span></div><div class="ramp" style="background:linear-gradient(90deg,#2f6f73 0%,#7fa7a3 25%,#a78bb4 50%,#a8459c 75%,#6a1b78 100%)" role="img" aria-label="Map colours from Calm (0) to Lively (1)"></div><div class="ticks" aria-hidden="true"><span class="l" style="left:0%">Calm (homes)</span><span style="left:50%">Mixed</span><span class="r" style="left:100%">Shopfronts</span></div><p>Half the edge&#x27;s land use (shops and restaurants 1, homes 0.1, parking 0), half food places and shops within 40 m per 100 m of street (6 or more = full); each vacant storefront takes off 0.1</p><p class="when"><b>One value per segment</b>, the same all day.</p></aside>
+<!-- layers-scale:end -->
+</header>
+<!-- summary:start, written by build_summaries.py -->
+<style>
+/* Summary tab, written by build_summaries.py (the rest of the page look is in build_layout.py) */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:30px 0 0}
+.tabs button{font:inherit;font-size:14.5px;font-weight:600;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;margin-bottom:-1px;cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--accent)}
+.sum{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px 28px 20px;margin:20px 0;box-shadow:var(--shadow)}
+.sum .k{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .idea{font-size:17px;line-height:1.55;margin:0 0 18px;max-width:72ch;color:var(--ink)}
+.sum .step{display:grid;grid-template-columns:28px minmax(0,5fr) minmax(0,8fr);gap:8px 22px;padding:20px 0;border-top:1px solid var(--line)}
+.sum .num{width:28px;height:28px;border-radius:50%;background:var(--pale);color:var(--accent-ink);font-weight:700;font-size:13px;display:grid;place-items:center}
+.sum .step h3{margin:2px 0 4px;font-size:15.5px;color:var(--ink)}
+.sum .step p{margin:0;color:var(--body);font-size:14.5px}
+.sum .f{overflow-x:auto;overflow-y:hidden;background:#f9fafb;border:1px solid #eef0f2;border-radius:10px;padding:12px 16px}
+.sum math{font-size:1.1em;font-family:"STIX Two Math","Cambria Math","Latin Modern Math",math}.sum math[display=block]{font-size:1.2em;text-align:left;margin:4px 0;width:max-content}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sum .cases mtd{padding:.2em .9em .2em .2em}
+.sum .where{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.sum .nums{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:1px solid var(--line);padding-top:20px}
+.sum .nums>div{background:#f9fafb;border-radius:12px;padding:14px 16px}
+.sum .nums h3{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .nums table{font-size:13.5px;background:none;border:0;border-radius:0;margin:0}.sum .nums td{padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
+.sum .nums tr:last-child td{border-bottom:0}.sum .nums td:first-child{width:42%;color:var(--muted)}
+.sum .foot{font-size:12.5px;color:var(--muted);margin:16px 0 0;max-width:none}
+@media(max-width:820px){.sum .step{grid-template-columns:28px minmax(0,1fr)}.sum .step>div:last-child{grid-column:2}.sum .nums{grid-template-columns:minmax(0,1fr)}.sum{padding:18px 16px}}
+</style>
+<div class="tabs" role="tablist" aria-label="Page view"><button role="tab" id="tab-summary" aria-controls="summary" aria-selected="true">Summary</button><button role="tab" id="tab-details" aria-controls="details" aria-selected="false">Details and code</button></div>
+<section id="summary" role="tabpanel" aria-labelledby="tab-summary">
+<div class="sum">
+<p class="k">How the score is worked out</p>
+<p class="idea">Half the score is what the buildings beside you are used for, half is how many food places and shops there are. Empty storefronts take some off.</p>
+<div class="step"><div class="num" aria-hidden="true">1</div><div><h3><span class="sr">1. </span>The edge you walk past</h3><p>Every 5 m, look at the nearest parcel within 20 m and average its liveliness.</p></div><div><div class="f"><math display="block"><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>K</mi></mrow></mfrac><munderover><mo movablelimits="false">∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>K</mi></mrow></munderover><msub><mi>w</mi><mi>k</mi></msub></mrow></math></div><p class="where"><math><mrow><mi>w</mi></mrow></math> = 1 shops, restaurants, banks; 0.7 other mixed use; 0.4 hotel, gas, car sales; 0.2 offices, labs, institutions; 0.1 homes and parks; 0 parking, vacant, industrial or nothing there.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">2</div><div><h3><span class="sr">2. </span>Places to stop</h3><p>Food places and listed businesses within 40 m. The first few matter most.</p></div><div><div class="f"><math display="block"><mrow><mi>n</mi><mo>=</mo><mfrac><mrow><mn>100</mn><mspace width="0.17em"/><mi>N</mi></mrow><mrow><mi>ℓ</mi><mo>+</mo><mn>80</mn></mrow></mfrac></mrow></math><math display="block"><mrow><mi>P</mi><mo>=</mo><mo lspace="0" rspace="0" movablelimits="false">min</mo><mrow><mo stretchy="true">(</mo><mrow><mfrac><mrow><mo lspace="0" rspace="0" movablelimits="false">ln</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><mrow><mo lspace="0" rspace="0" movablelimits="false">ln</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mn>6</mn><mo stretchy="false">)</mo></mrow></mfrac><mo>,</mo><mn>1</mn></mrow><mo stretchy="true">)</mo></mrow></mrow></math></div><p class="where"><math><mrow><mi>N</mi></mrow></math> places; <math><mrow><mi>ℓ</mi></mrow></math> segment length in m; <math><mrow><mi>n</mi></mrow></math> places per 100 m of street.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">3</div><div><h3><span class="sr">3. </span>Score</h3><p>Average the two and take off 0.1 per empty storefront within 25 m, at most 0.3.</p></div><div><div class="f"><math display="block"><mrow><mi>v</mi><mo>=</mo><msubsup><mrow><mo stretchy="true">[</mo><mrow><mn>0.5</mn><mspace width="0.17em"/><mi>F</mi><mo>+</mo><mn>0.5</mn><mspace width="0.17em"/><mi>P</mi><mo>−</mo><mo lspace="0.17em" rspace="0" movablelimits="false">min</mo><mo stretchy="false">(</mo><mn>0.1</mn><mspace width="0.17em"/><mi>V</mi><mo>,</mo><mn>0.3</mn><mo stretchy="false">)</mo></mrow><mo stretchy="true">]</mo></mrow><mn>0</mn><mn>1</mn></msubsup></mrow></math></div><p class="where"><math><mrow><mi>V</mi></mrow></math> empty storefronts.</p></div></div>
+<div class="nums"><div><h3>Numbers we chose</h3><table><tr><td>Use weights w</td><td>1, 0.7, 0.4, 0.2, 0.1, 0</td></tr><tr><td>Split</td><td>half land use, half places</td></tr><tr><td>Full score for places</td><td>6 per 100 m</td></tr><tr><td>Empty storefront</td><td>−0.1 each, at most −0.3</td></tr></table></div><div><h3>What comes from data</h3><table><tr><td>Use of each parcel</td><td>city land use</td></tr><tr><td>Places</td><td>food permits since 2025 (861) and the business directory (68)</td></tr><tr><td>Empty storefronts</td><td>city list, March 2026 (103)</td></tr></table></div></div>
+<p class="foot"><math><mrow><msubsup><mrow><mo stretchy="true">[</mo><mrow><mi>x</mi></mrow><mo stretchy="true">]</mo></mrow><mn>0</mn><mn>1</mn></msubsup></mrow></math> means x limited to between 0 and 1. Checked: redoing the last step from the stored values gives the published score on all 20,720 segments (largest difference 0.01, from rounding). The earlier steps were copied from the code, not recomputed.</p>
+</div>
+</section>
+<!-- summary:end -->
+<section id="details" role="tabpanel" aria-labelledby="tab-details">
+<!-- layers-toc:start -->
+<nav class="toc" aria-label="On this tab"><a href="#d-how-it-is-made">How it is made</a><a href="#d-datasets">Datasets</a><a href="#d-the-model-step-by-step">The model, step by step</a><a href="#d-what-it-can-t-tell-you">What it can't tell you</a></nav>
+<!-- layers-toc:end -->
+
+<h2 id="d-how-it-is-made">How it is made</h2>
+<div class="diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1774 876" role="img">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#fff"/>
+    </marker>
+    <style>
+      text { font-family: 'Neue Haas Grotesk Display Pro', 'Neue Haas Grotesk Text Pro', 'Neue Haas Grotesk', 'Helvetica Neue', sans-serif; fill: #fff; }
+      .t { font-size: 22px; font-weight: 500; text-anchor: middle; dominant-baseline: middle; }
+      .s { font-size: 22px; font-weight: 500; dominant-baseline: middle; }
+      .d { font-size: 17px; font-weight: 300; text-anchor: middle; dominant-baseline: middle; }
+      .dl { font-size: 17px; font-weight: 300; dominant-baseline: middle; }
+      .e { font-size: 15px; font-weight: 400; fill: #b5b5b5; dominant-baseline: middle; }
+      .h { font-size: 15px; font-weight: 500; fill: #b5b5b5; letter-spacing: 1.5px; dominant-baseline: middle; }
+      .box { fill: #000; stroke: #fff; stroke-width: 1.6; }
+      .ln { fill: none; stroke: #fff; stroke-width: 1.6; }
+      .bus { fill: none; stroke: #fff; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#000"/>
+  <text class="h" x="510" y="50">STEPS</text>
+  <text class="h" x="40" y="316">DATASETS</text>
+  <text class="e" x="152" y="316">●  used in that step</text>
+  <path class="bus" d="M602.0,488.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M810.0,688.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1018.0,388.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1226.0,788.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M440,388.0 H1226.0"/>
+  <circle cx="602.0" cy="388.0" r="5" fill="#fff"/>
+  <circle cx="1018.0" cy="388.0" r="5" fill="#fff"/>
+  <circle cx="1226.0" cy="388.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,488.0 H602.0"/>
+  <circle cx="602.0" cy="488.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,588.0 H810.0"/>
+  <circle cx="810.0" cy="588.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,688.0 H810.0"/>
+  <circle cx="810.0" cy="688.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,788.0 H1226.0"/>
+  <circle cx="1226.0" cy="788.0" r="5" fill="#fff"/>
+  <path class="ln" d="M694,132 H716" marker-end="url(#a)"/>
+  <path class="ln" d="M902,132 H924" marker-end="url(#a)"/>
+  <path class="ln" d="M1110,132 H1132" marker-end="url(#a)"/>
+  <path class="ln" d="M1318,132 H1340" marker-end="url(#a)"/>
+  <path class="ln" d="M1526,132 H1548" marker-end="url(#a)"/>
+  <rect class="box" x="510" y="80" width="184" height="196"/>
+  <text class="e" x="521" y="98">1</text>
+  <text class="t" x="602.0" y="132">Edge use</text>
+  <text class="d" x="602.0" y="177">Every 5 m, nearest</text>
+  <text class="d" x="602.0" y="201">parcel within 20 m,</text>
+  <text class="d" x="602.0" y="225">weighted by its use</text>
+  <text class="e" x="602.0" y="256" text-anchor="middle">12,806 parcels</text>
+  <rect class="box" x="718" y="80" width="184" height="196"/>
+  <text class="e" x="729" y="98">2</text>
+  <text class="t" x="810.0" y="132">Open places</text>
+  <text class="d" x="810.0" y="177">Food permits issued</text>
+  <text class="d" x="810.0" y="201">since 2025, plus</text>
+  <text class="d" x="810.0" y="225">listed local shops</text>
+  <text class="e" x="810.0" y="256" text-anchor="middle">861 + 68 places</text>
+  <rect class="box" x="926" y="80" width="184" height="196"/>
+  <text class="e" x="937" y="98">3</text>
+  <text class="t" x="1018.0" y="132">Places nearby</text>
+  <text class="d" x="1018.0" y="177">Within 40 m, per</text>
+  <text class="d" x="1018.0" y="201">100 m of street; log</text>
+  <text class="d" x="1018.0" y="225">scale, full at 6</text>
+  <rect class="box" x="1134" y="80" width="184" height="196"/>
+  <text class="e" x="1145" y="98">4</text>
+  <text class="t" x="1226.0" y="132">Vacancy</text>
+  <text class="d" x="1226.0" y="177">Each empty shopfront</text>
+  <text class="d" x="1226.0" y="201">within 25 m takes</text>
+  <text class="d" x="1226.0" y="225">off 0.1 (max 0.3)</text>
+  <text class="e" x="1226.0" y="256" text-anchor="middle">103 storefronts</text>
+  <rect class="box" x="1342" y="80" width="184" height="196"/>
+  <text class="e" x="1353" y="98">5</text>
+  <text class="t" x="1434.0" y="132">Combine</text>
+  <text class="d" x="1434.0" y="177">½ × edge use</text>
+  <text class="d" x="1434.0" y="201">+ ½ × places</text>
+  <text class="d" x="1434.0" y="225">− vacancy, in 0–1</text>
+  <rect class="box" x="1550" y="80" width="184" height="196"/>
+  <text class="t" x="1642.0" y="132">Active frontage</text>
+  <text class="d" x="1642.0" y="177">Neutral: calm (0) to</text>
+  <text class="d" x="1642.0" y="201">lively (1); the agent</text>
+  <text class="d" x="1642.0" y="225">picks the end</text>
+  <rect class="box" x="40" y="346" width="400" height="84"/>
+  <text class="s" x="56" y="368">Walking segments</text>
+  <text class="e" x="424" y="369" text-anchor="end">City GIS + OSM</text>
+  <text class="dl" x="56" y="395">Sidewalks and paths cut</text>
+  <text class="dl" x="56" y="416">into ~50 m pieces</text>
+  <rect class="box" x="40" y="446" width="400" height="84"/>
+  <text class="s" x="56" y="468">Land use FY2027</text>
+  <text class="e" x="424" y="469" text-anchor="end">Cambridge CDD</text>
+  <text class="dl" x="56" y="495">Every parcel with the</text>
+  <text class="dl" x="56" y="516">assessor&#x27;s use code</text>
+  <rect class="box" x="40" y="546" width="400" height="84"/>
+  <text class="s" x="56" y="568">Food permits</text>
+  <text class="e" x="424" y="569" text-anchor="end">Inspectional Services</text>
+  <text class="dl" x="56" y="595">Every café, restaurant,</text>
+  <text class="dl" x="56" y="616">bakery and food shop</text>
+  <rect class="box" x="40" y="646" width="400" height="84"/>
+  <text class="s" x="56" y="668">Business directory</text>
+  <text class="e" x="424" y="669" text-anchor="end">Cambridge CDD</text>
+  <text class="dl" x="56" y="695">Self-listed local</text>
+  <text class="dl" x="56" y="716">businesses</text>
+  <rect class="box" x="40" y="746" width="400" height="84"/>
+  <text class="s" x="56" y="768">Vacant storefronts</text>
+  <text class="e" x="424" y="769" text-anchor="end">Cambridge CDD</text>
+  <text class="dl" x="56" y="795">Empty shopfronts,</text>
+  <text class="dl" x="56" y="816">March 2026</text>
+</svg>
+</div>
+
+<h2 id="d-datasets">Datasets</h2>
+<div class="cards">
+<div class="card"><h4>Walking segments: sidewalk centerlines and OpenStreetMap paths</h4><div class="who">City of Cambridge GIS (city) and OpenStreetMap contributors (crowdsourced, ODbL) · <span class="mono">sidewalk_centerlines + osm_paths</span></div>
+<p>Not a source of this layer's values but the thing it scores: every sidewalk in the city's sidewalk centerlines, plus park, riverside and shared-use paths from OpenStreetMap that the city layer lacks, cut into ~50 m segments by <code>scores/segments.py</code> (20,720 segments). Every layer is keyed by these segment ids.</p></div>
+<div class="card"><h4>Land Use (FY2027)</h4><div class="who">Cambridge Community Development Dept. · city · PDDL 1.0 · <span class="mono">land_use</span></div>
+<p>12,806 parcels with the assessor's use code. Each gets a weight for how active its street edge is (step 1). This is the half of the score that covers every kind of shop, but it can't see what's on the ground floor of an office or lab building.</p></div>
+<div class="card"><h4>Food Establishment Permits</h4><div class="who">Cambridge Inspectional Services · city · PDDL 1.0 · <span class="mono">food_establishments</span></div>
+<p>Every café, restaurant, bar, bakery and food shop with a permit, placed at its address. 7,131 permit rows, reduced to the latest permit per address and business name (1,623), then to those issued since 1 January 2025 (947), because permits are renewed yearly and older ones have closed or moved. Daycares, school and institutional cafeterias, wholesalers and names like SCHOOL, DAYCARE, NURSERY, ACADEMY or CHURCH are dropped, leaving 861 places.</p></div>
+<div class="card"><h4>Cambridge Business Diversity Directory</h4><div class="who">Cambridge Community Development Dept. · city · PDDL 1.0 · <span class="mono">business_diversity_directory</span></div>
+<p>Self-listed local businesses. Only brick-and-mortar ones with coordinates are kept, and restaurants, bars and cafés are left out because the permits already have them: 68 places (salons, gift shops, maker spaces...).</p></div>
+<div class="card"><h4>Retail Vacant Storefronts (current)</h4><div class="who">Cambridge Community Development Dept. · city · PDDL 1.0 · <span class="mono">vacant_storefronts</span></div>
+<p>103 empty shopfronts, a snapshot from March 2026, covering the city's survey districts. Each one counts against the segments within 25 m.</p></div>
+<div class="card"><h4>Commercial Districts</h4><div class="who">Cambridge Community Development Dept. · city · PDDL 1.0 · <span class="mono">commercial_districts</span></div>
+<p><b>Not used to make the score</b>, only to check it afterwards (see below). It is listed among the layer's datasets, which is why it is here, but it is not in the diagram.</p></div>
+</div>
+<p class="muted">The street centerlines (<span class="mono">street_centerlines</span>) are read too, but only to name streets in the build's report tables.</p>
+
+<h2 id="d-the-model-step-by-step">The model, step by step</h2>
+<h3>1 · What the edge is used for</h3>
+<p>Points are placed every <b>5 m</b> along the segment. At each one, the nearest parcel within <b>20 m</b> is the edge you walk past (sidewalks sit 0–10 m from the parcel line; 20 m allows for wide sidewalks and plazas without reaching across most streets). Its use gives a weight, ranked by how often the ground floor has a door the public uses. The <b>frontage index</b> is the mean weight along the segment. Because each sidewalk follows its own side's parcels, the two sides of a street can differ.</p>
+<table><tr><th>Use</th><th>Weight</th><th>Parcels</th><th>Share of sidewalk edge</th></tr><tr><td>Shops and restaurants (incl. homes with ground-floor commercial)</td><td>1</td><td>566</td><td>5.9%</td></tr><tr><td>Other mixed use</td><td>0.7</td><td>106</td><td>1.4%</td></tr><tr><td>Hotel, gas station, car sales</td><td>0.4</td><td>48</td><td>1.1%</td></tr><tr><td>Office, lab, college, school, government, health, religious</td><td>0.2</td><td>685</td><td>25.1%</td></tr><tr><td>Homes</td><td>0.1</td><td>10,799</td><td>43.2%</td></tr><tr><td>Parks</td><td>0.1</td><td>117</td><td>11.9%</td></tr><tr><td>Parking, vacant land, warehouses, rail, utilities</td><td>0</td><td>485</td><td>5.3%</td></tr><tr><td>No parcel within 20 m</td><td>0</td><td>–</td><td>6.0%</td></tr></table>
+<p class="muted"><code>raw</code> is the share of points facing a weight of 0.7 or more (shopfront or mixed use), in %.</p>
+<details class="code"><summary>Code: use weight of a parcel</summary><pre>def parcel_class(r) -&gt; tuple[str, float]:
+    &quot;&quot;&quot;(class name, weight) for one land-use parcel.&quot;&quot;&quot;
+    cat, gen, code = r.use_category or &quot;&quot;, r.general_use_category or &quot;&quot;, r.use_description or &quot;&quot;
+    if cat == &quot;Residential with Ground Floor Commercial&quot; or code in ACTIVE_CODES:
+        return &quot;shops and restaurants&quot;, 1.0
+    if gen == &quot;Mixed Use&quot; or &quot; with Commercial&quot; in cat or &quot; with Retail&quot; in cat or &quot;with Residential&quot; in cat:
+        return &quot;other mixed use&quot;, 0.7
+    if code in SOME_CODES:
+        return &quot;hotel, gas, car sales&quot;, 0.4
+    if gen in DEAD_GENERAL or code in DEAD_CODES:
+        return &quot;parking, vacant, industrial&quot;, 0.0
+    if gen == &quot;Residential&quot;:
+        return &quot;residential&quot;, 0.1
+    if gen == &quot;Open Space&quot;:
+        return &quot;parks&quot;, 0.1
+    return &quot;office, lab, institution&quot;, 0.2</pre></details>
+<h3>2 · Which places are open</h3>
+<p>The food permits are cut down to places still operating: the latest permit per address and name, issued since 2025, no daycares, cafeterias or wholesalers. The business directory adds brick-and-mortar shops that aren't restaurants.</p>
+<details class="code"><summary>Code: keeping the open, street-facing food places</summary><pre>f = f.sort_values(&quot;d&quot;).groupby([&quot;addr&quot;, &quot;name&quot;]).tail(1)
+n_unique = len(f)
+f = f[(f.d &gt;= SINCE) &amp; f.Latitude.notna()]
+n_recent = len(f)
+f = f[~f[&quot;Food establishment permit type&quot;].isin([&quot;Daycare&quot;, &quot;Institution/Cafeteria&quot;, &quot;Wholesale and/or Distribution&quot;])]
+f = f[~f.name.str.contains(NOT_STOREFRONT) &amp; ~f.DBA.fillna(&quot;&quot;).str.upper().str.contains(NOT_STOREFRONT)]</pre></details>
+<h3>3 · Places nearby</h3>
+<p>Places within <b>40 m</b> of the segment count; that reaches across the street, where shops are part of the experience, without counting the next block. The count is divided by the stretch the search covers (the segment plus 40 m at each end), per 100 m. A log scale makes the first café count most: <b>log(1 + n) ÷ log(1 + 6)</b>, capped at 1 at <b>6 or more places per 100 m</b>, roughly Mass Ave in Central Square.</p>
+<h3>4 · Vacancy</h3>
+<p>Each vacant storefront within <b>25 m</b> takes <b>0.1</b> off, at most <b>0.3</b>: an empty shopfront dulls a lively block but doesn't make it calm.</p>
+<h3>5 · Combine</h3>
+<p><b>v = 0.5 × frontage index + 0.5 × places index − vacancy</b>, clipped to 0–1. Equal halves because land use covers every type of shop but not what's inside, and the permits are specific but only cover food. The score is <b>informational</b>, like every layer: neither end is better in itself. Someone after coffee or "eyes on the street" wants the lively end; someone after a calm walk wants the other, and the agent picks per person.</p>
+<details class="code"><summary>Code: places index, vacancy and the final score</summary><pre># Density over the stretch of street the search reaches: the segment plus PLACE_R at each end.
+per100 = (n_food + n_dir) / (lens + 2 * PLACE_R) * 100
+places_ix = np.minimum(1, np.log1p(per100) / np.log1p(PLACES_SAT))
+vac_pen = np.minimum(VACANT_MAX, VACANT_HIT * n_vac)
+v = np.clip(W_FRONT * front + W_PLACES * places_ix - vac_pen, 0, 1)</pre></details>
+<h3>Check: the commercial districts agree</h3>
+<p>The city's commercial districts are not used, so they make a fair check. Inside Harvard Square, Inman Square, Lower Mass Ave and Porter Square the median segment scores 0.50–0.58; outside every district it is 0.05, and only 2% of segments there reach 0.5. Central, Kendall and East Cambridge sit at 0.18–0.19 because their outlines take in housing and office blocks, and Kendall's ground-floor cafés sit in buildings coded as offices.</p>
+<p class="muted">Overall (from <code>frontage_report.json</code>): median score 0.05; 62% of segments score under 0.1, 7.8% score 0.5 or more; 22% have any place within 40 m.</p>
+
+<h2 id="d-what-it-can-t-tell-you">What it can't tell you</h2>
+<div class="caveat"><ul style="margin:0;padding-left:18px"><li><b>Opening hours</b> are not in it: a street of shut cafés at 6 am scores the same as at noon.</li><li><b>Non-food shops</b> count only through land use and the small directory (OpenStreetMap shops failed to download).</li><li><b>Ground floors in office and lab buildings</b> (Kendall, parts of Central) are invisible to the land-use codes, so those streets read calmer than they are.</li><li>Food permits sit at the address point, which for a large building or mall can be 30 m or more from the sidewalk.</li><li>A run of non-food shops with no café nearby scores about 0.5, not 0.9, so values flicker along some retail streets. Parking lots and blank walls count as the calmest edge, though they aren't pleasant-calm.</li><li>Upper floors, street vendors, markets and events are not included, nor how many people are on the sidewalk. Vacancy is a March 2026 snapshot of the survey districts only.</li></ul></div>
+
+<p class="muted" style="margin-top:40px">Built by <code>scores/build_frontage.py</code> · output <code>data/out/scores/frontage.json</code></p>
+</section><!-- details:end -->
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button')),ids=['summary','details'];
+  function show(id,focus){ids.forEach(function(x,i){var on=x===id;document.getElementById(x).hidden=!on;
+    tabs[i].setAttribute('aria-selected',on);tabs[i].tabIndex=on?0:-1;if(on&&focus)tabs[i].focus()})}
+  function fromHash(){var h=location.hash.slice(1),el=h&&document.getElementById(h);
+    show(h==='tab=details'||el&&document.getElementById('details').contains(el)?'details':'summary');
+    if(el)el.scrollIntoView()}
+  tabs.forEach(function(b,i){b.onclick=function(){show(ids[i]);history.replaceState(null,'','#tab='+ids[i])};
+    b.onkeydown=function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){show(ids[1-i],true);history.replaceState(null,'','#tab='+ids[1-i])}}});
+  window.addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>
+</main>
+</body>
+</html>

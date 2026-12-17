@@ -1,0 +1,120 @@
+{
+  "status": "submitted",
+  "pid": 35701,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r9",
+      "depart": "09:25",
+      "stops": [
+        {
+          "place_id": "p_7f3d242377",
+          "minutes": 5
+        }
+      ],
+      "change": "Leave at 9:25 and take the busier Concord Ave and Walden St way to work. Stop for about 5 minutes at Nine Winters Bakery (292 Concord Ave) for a coffee or pastry, then walk the last stretch.",
+      "why": "You want some easy, unplanned company in your day. A small regular stop where staff and other regulars come to know your face is a low-pressure way to get that, and you don't have to reach out to anyone. This route has more people about (0.44 vs 0.40), more shopfronts (0.20 vs 0.09) and many more independent businesses (0.21 vs 0.01). It costs about 8 extra minutes, counting the 5-minute stop. That is 3.1 minutes of extra walking plus the stop, and you still arrive around 10:06, before the 10:13 start. The cafe Pebbles Studio is next door if you want a change.",
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: the surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief interactions with acquaintances and strangers, such as a barista, felt happier and more connected on that day."
+        },
+        {
+          "citation": "Epley & Schroeder (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "People expected brief conversations with strangers to be unpleasant, but found them more enjoyable than solitude."
+        }
+      ],
+      "scores": {
+        "people": [
+          0.404,
+          0.438
+        ],
+        "frontage": [
+          0.088,
+          0.204
+        ],
+        "local": [
+          0.005,
+          0.213
+        ]
+      },
+      "when": "Morning walk to work, leaving 9:25 am",
+      "caveats": "The scores are modelled. Nine Winters' hours come from city data, and I did not check them against anything else. The route is less green (0.46 vs 0.60 with the stop counted). Whether you get a chat depends on the day. If you are running late, skip the stop and you still arrive in time.",
+      "index": 0,
+      "arrive": "10:06",
+      "extra_min": 8.1,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_7f3d242377",
+          "name": "Nine Winters Bakery",
+          "category": "food",
+          "subcategory": "bakery",
+          "lat": 42.383731,
+          "lon": -71.134031,
+          "hours": "Mo off; Tu-Th 07:30-18:00; Fr 07:30-20:30; Sa 08:00-20:30; Su 08:00-18:00",
+          "hours_source": "city",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 584.9,
+          "at": "09:45",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "17:30",
+      "stops": [],
+      "change": "Walk to dinner by the slightly more lively route: it passes more shopfronts and local businesses and has more people about. It takes about the same time and you leave at 17:30 as usual.",
+      "why": "After work you walk to a meal out, and the walk can be part of the company. This route has more people on the street (0.60 vs 0.56) and more shopfronts (0.23 vs 0.20). It adds just 0.5 minutes, so you still arrive at 17:58. Seeing neighbours and open doors on the way helps you feel part of the neighbourhood before you sit down to eat alone.",
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: the surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "Brief everyday contacts add to a sense of belonging and wellbeing."
+        }
+      ],
+      "scores": {
+        "people": [
+          0.564,
+          0.599
+        ],
+        "frontage": [
+          0.2,
+          0.231
+        ],
+        "safety": [
+          0.672,
+          0.653
+        ]
+      },
+      "when": "Evening walk to dinner, 5:30 pm",
+      "caveats": "The gain is small and the scores are modelled. Traffic safety is slightly lower (0.65 vs 0.67) because the route is busier. It is still daylight at that hour (sunset is 18:37).",
+      "index": 1,
+      "arrive": "17:58",
+      "extra_min": 0.5,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Two small changes could add a little company to your day. On the way to work, leave at 9:25 and walk down Concord Ave and Walden St. Stop for five minutes at Nine Winters Bakery for a coffee, and you may start to be recognised there. On the way to dinner, take a slightly livelier route with more shops and people. It costs you about half a minute and you still arrive on time. Neither asks you to reach out to anyone, but both put you where small friendly moments can happen.",
+  "considered": "I tried a livelier, better-lit route home for the 20:30 walk in the dark (r6, r8). It added people and shopfronts but slightly lowered lighting and traffic safety, so I dropped it as not worth it for an evening walk alone. I also tried a more heavily weighted people-and-shopfront route to work without a stop (r5). It was less useful than the cafe stop. No cafes were found near home or work in the radius I searched. The Concord Ave cafes are on the walk itself.",
+  "stats": {
+    "steps": 8,
+    "tool_calls": 27,
+    "input_tokens": 154129,
+    "output_tokens": 8090,
+    "cost_usd": 0.1496,
+    "seconds": 65.3
+  },
+  "error": null
+}

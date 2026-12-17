@@ -1,0 +1,409 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r5",
+      "depart": "16:12",
+      "arrive": "16:29",
+      "extra_min": 8.8,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_e4c707aa6c",
+          "name": "Alewife Brook Reservation",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.39707,
+          "lon": -71.149402,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 6,
+          "at_min": 973.2796526128911,
+          "at": "16:13",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 8.3,
+        "route": 17.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:12, arrive 16:29"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.262,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "no walking",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.492,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.12,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.465,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.721,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.228,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.385,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.624,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.077,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.345,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.0,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.4,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.154,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.08,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        "spir-09",
+        "psyc-16",
+        "feat-04"
+      ]
+    },
+    {
+      "trip_seq": 3,
+      "route_id": "r15",
+      "depart": "18:00",
+      "arrive": "18:17",
+      "extra_min": 8.8,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_e4c707aa6c",
+          "name": "Alewife Brook Reservation",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.39707,
+          "lon": -71.149402,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 6,
+          "at_min": 1095.820348065598,
+          "at": "18:16",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 8.3,
+        "route": 17.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:17"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.262,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "no walking",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.492,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.12,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.465,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.721,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.228,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.385,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.624,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.077,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.345,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.0,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.4,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.154,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.08,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        "spir-09",
+        "feat-04",
+        "psyc-16"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

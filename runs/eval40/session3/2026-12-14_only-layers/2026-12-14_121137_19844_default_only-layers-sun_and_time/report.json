@@ -1,0 +1,197 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:05",
+      "arrive": "18:33",
+      "extra_min": 2.0,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_8f9253b8e8",
+          "name": "Otto",
+          "category": "food",
+          "subcategory": "fast_food",
+          "lat": 42.374141,
+          "lon": -71.119092,
+          "hours": "Mo-Su 10:30-24:00",
+          "hours_source": "osm",
+          "stop_min": 3.0,
+          "dist_m": 60,
+          "at_min": 1095.9491192805854,
+          "at": "18:16",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 25.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.0 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:05, arrive 18:33"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.14,
+          "diff": -0.075,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.343,
+          "b": 0.35,
+          "diff": 0.007,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.466,
+          "b": 0.335,
+          "diff": -0.131,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.31,
+          "b": 0.372,
+          "diff": 0.062,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.63,
+          "b": 0.604,
+          "diff": -0.026,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.109,
+          "b": 0.114,
+          "diff": 0.005,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.01,
+          "b": 0.005,
+          "diff": -0.005,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.747,
+          "b": 0.734,
+          "diff": -0.013,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.023,
+          "diff": 0.001,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.361,
+          "b": 0.269,
+          "diff": -0.092,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.228,
+          "b": 0.289,
+          "diff": 0.061,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.182,
+          "b": 0.283,
+          "diff": 0.101,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.13,
+          "b": 0.084,
+          "diff": -0.046,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.509,
+          "b": 0.315,
+          "diff": -0.194,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "Even brief everyday social interactions raised people's wellbeing and sense of belonging.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Holt-Lunstad, Smith & Layton (2010) Social relationships and mortality risk: a meta-analysis. PLoS Medicine",
+          "doi": "10.1371/journal.pmed.1000316",
+          "finding": "Stronger social relationships were linked to a substantially lower risk of early death.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1371/journal.pmed.1000316",
+            "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+            "year": 2010,
+            "authors": "Holt-Lunstad, Smith, Layton",
+            "journal": "PLoS Medicine"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

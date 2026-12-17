@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r8",
+      "depart": "12:08",
+      "arrive": "12:23",
+      "extra_min": 6.1,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_2431d1f6b2",
+          "name": "Bench, Dana Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.361554,
+          "lon": -71.107574,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 733.0,
+          "at": "12:13",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 8.5,
+        "route": 8.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.1 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:08, arrive 12:23"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Dana Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.357,
+          "b": 0.459,
+          "diff": 0.102,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.473,
+          "b": 0.846,
+          "diff": 0.373,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.079,
+          "b": 0.083,
+          "diff": 0.004,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.379,
+          "b": 0.665,
+          "diff": 0.286,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.857,
+          "b": 0.862,
+          "diff": 0.005,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.332,
+          "b": 0.286,
+          "diff": -0.046,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.451,
+          "b": 0.481,
+          "diff": 0.03,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.055,
+          "b": 0.11,
+          "diff": 0.055,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.686,
+          "b": 0.783,
+          "diff": 0.097,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.11,
+          "b": 0.135,
+          "diff": 0.025,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.145,
+          "b": 0.237,
+          "diff": 0.092,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.105,
+          "b": 0.545,
+          "diff": 0.44,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.038,
+          "b": 0.039,
+          "diff": 0.001,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination and its neural correlate compared with an urban walk.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Barton, Pretty (2010) What is the best dose of nature and green exercise for improving mental health? A multi-study analysis. Environmental Science & Technology",
+          "doi": "10.1021/es903183r",
+          "finding": "Short green-exercise sessions, even about 5 minutes, improved mood and self-esteem.",
+          "sweep": {
+            "paper": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "year": 2010,
+            "authors": "Barton, Pretty",
+            "journal": "Environmental Science &amp; Technology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

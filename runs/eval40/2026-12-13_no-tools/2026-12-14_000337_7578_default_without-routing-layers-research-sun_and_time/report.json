@@ -1,0 +1,207 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "17:00",
+      "arrive": "17:28",
+      "extra_min": 5.6,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank at Weeks Footbridge",
+            "pt": [
+              42.3708,
+              -71.115
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank at Weeks Footbridge",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3708,
+          "lon": -71.115,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 1034.6,
+          "at": "17:15",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 23.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.6 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:28"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank at Weeks Footbridge: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.157,
+          "b": 0.174,
+          "diff": 0.017,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.377,
+          "diff": -0.051,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.386,
+          "diff": 0.162,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.327,
+          "diff": -0.054,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.623,
+          "diff": -0.083,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.068,
+          "diff": -0.059,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.011,
+          "diff": -0.003,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.679,
+          "b": 0.738,
+          "diff": 0.059,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.029,
+          "b": 0.029,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.354,
+          "b": 0.334,
+          "diff": -0.02,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.327,
+          "diff": 0.174,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.211,
+          "b": 0.186,
+          "diff": -0.025,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.183,
+          "diff": 0.024,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.43,
+          "diff": 0.247,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Barton & Pretty (2010) What is the best dose of nature and green exercise for improving mental health? A multi-study analysis. Environmental Science & Technology",
+          "doi": "10.1021/es903183r",
+          "finding": "Short bouts of green exercise, even about 5 minutes, improved mood and self-esteem, and the effect was larger near water.",
+          "sweep": {
+            "paper": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "year": 2010,
+            "authors": "Barton, Pretty",
+            "journal": "Environmental Science &amp; Technology"
+          }
+        },
+        {
+          "citation": "Ulrich et al. (1991) Stress recovery during exposure to natural and urban environments. Journal of Environmental Psychology",
+          "doi": "10.1016/S0272-4944(05)80184-7",
+          "finding": "Recovery from stress was faster and fuller after viewing natural scenes than urban ones.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0272-4944(05)80184-7",
+            "title": "Stress recovery during exposure to natural and urban environments",
+            "year": 1991,
+            "authors": "Ulrich, Simons, Losito",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

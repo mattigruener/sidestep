@@ -1,0 +1,174 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "12:30",
+      "arrive": "13:14",
+      "extra_min": 8.9,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Public Library (Main Branch), 449 Broadway",
+            "pt": [
+              42.3727,
+              -71.1107
+            ]
+          },
+          "match": "places",
+          "off_m": 144,
+          "id": "p_6e2ac9367b",
+          "name": "Cambridge Public Library",
+          "category": "culture",
+          "subcategory": "library",
+          "lat": 42.373986,
+          "lon": -71.110467,
+          "hours": "Mo-Th 09:00-21:00; Fr,Sa 09:00-17:00; Su 13:00-17:00",
+          "hours_source": "osm",
+          "stop_min": 4.0,
+          "dist_m": 32,
+          "at_min": 758.5522013214387,
+          "at": "12:39",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 34.8,
+        "route": 39.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.9 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:30, arrive 13:14"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.093,
+          "b": 0.195,
+          "diff": 0.102,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.311,
+          "b": 0.322,
+          "diff": 0.011,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.403,
+          "b": 0.348,
+          "diff": -0.055,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.296,
+          "b": 0.375,
+          "diff": 0.079,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.609,
+          "b": 0.668,
+          "diff": 0.059,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.373,
+          "b": 0.293,
+          "diff": -0.08,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.638,
+          "b": 0.63,
+          "diff": -0.008,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.018,
+          "b": 0.036,
+          "diff": 0.018,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.351,
+          "b": 0.424,
+          "diff": 0.073,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.144,
+          "b": 0.135,
+          "diff": -0.009,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.138,
+          "b": 0.176,
+          "diff": 0.038,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.269,
+          "b": 0.232,
+          "diff": -0.037,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.377,
+          "b": 0.312,
+          "diff": -0.065,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "gaps-time-05",
+        "envi-19"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

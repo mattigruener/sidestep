@@ -1,0 +1,323 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "12:30",
+      "arrive": "13:13",
+      "extra_min": 8.3,
+      "stop_min": 8.0,
+      "places": [
+        {
+          "id": "p_64cdbe4500",
+          "name": "Valente Branch Library",
+          "category": "culture",
+          "subcategory": "library",
+          "lat": 42.372155,
+          "lon": -71.090247,
+          "hours": "Mo-We 10:00-20:00; Th,Fr 10:00-18:00; Sa 13:00-17:00",
+          "hours_source": "osm",
+          "stop_min": 8.0,
+          "dist_m": 0,
+          "at_min": 776.4,
+          "at": "12:56",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 34.8,
+        "route": 35.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.3 min incl. 8 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:30, arrive 13:13"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.093,
+          "b": 0.138,
+          "diff": 0.045,
+          "stop_min": 8.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.311,
+          "b": 0.299,
+          "diff": -0.012,
+          "stop_min": 8.0
+        },
+        "frontage": {
+          "a": 0.403,
+          "b": 0.374,
+          "diff": -0.029,
+          "stop_min": 8.0
+        },
+        "green": {
+          "a": 0.296,
+          "b": 0.284,
+          "diff": -0.012,
+          "stop_min": 8.0
+        },
+        "safety": {
+          "a": 0.609,
+          "b": 0.63,
+          "diff": 0.021,
+          "stop_min": 8.0
+        },
+        "sun": {
+          "a": 0.373,
+          "b": 0.349,
+          "diff": -0.024,
+          "stop_min": 8.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 8.0
+        },
+        "people": {
+          "a": 0.638,
+          "b": 0.628,
+          "diff": -0.01,
+          "stop_min": 8.0
+        },
+        "birdsong": {
+          "a": 0.018,
+          "b": 0.02,
+          "diff": 0.002,
+          "stop_min": 8.0
+        },
+        "air": {
+          "a": 0.351,
+          "b": 0.378,
+          "diff": 0.027,
+          "stop_min": 8.0
+        },
+        "history": {
+          "a": 0.144,
+          "b": 0.12,
+          "diff": -0.024,
+          "stop_min": 8.0
+        },
+        "dogs": {
+          "a": 0.138,
+          "b": 0.133,
+          "diff": -0.005,
+          "stop_min": 8.0
+        },
+        "culture": {
+          "a": 0.269,
+          "b": 0.319,
+          "diff": 0.05,
+          "stop_min": 8.0
+        },
+        "local": {
+          "a": 0.377,
+          "b": 0.348,
+          "diff": -0.029,
+          "stop_min": 8.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "green"
+      ],
+      "evidence": [
+        "gaps-time-05",
+        "soci-17"
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "09:40",
+      "arrive": "10:17",
+      "extra_min": 2.3,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_f77b442e4c",
+          "name": "Free Little Library",
+          "category": "culture",
+          "subcategory": "public_bookcase",
+          "lat": 42.375029,
+          "lon": -71.110092,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 85,
+          "at_min": 608.8596170701289,
+          "at": "10:09",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 34.8,
+        "route": 35.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.3 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:40, arrive 10:17"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Free Little Library: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.093,
+          "b": 0.095,
+          "diff": 0.002,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.311,
+          "b": 0.317,
+          "diff": 0.006,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.403,
+          "b": 0.397,
+          "diff": -0.006,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.296,
+          "b": 0.319,
+          "diff": 0.023,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.609,
+          "b": 0.622,
+          "diff": 0.013,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.373,
+          "b": 0.353,
+          "diff": -0.02,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.638,
+          "b": 0.641,
+          "diff": 0.003,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.018,
+          "b": 0.019,
+          "diff": 0.001,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.351,
+          "b": 0.352,
+          "diff": 0.001,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.144,
+          "b": 0.13,
+          "diff": -0.014,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.138,
+          "b": 0.139,
+          "diff": 0.001,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.269,
+          "b": 0.292,
+          "diff": 0.023,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.377,
+          "b": 0.37,
+          "diff": -0.007,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "green"
+      ],
+      "evidence": [
+        "soci-17",
+        "psyc-13"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

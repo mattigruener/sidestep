@@ -1,0 +1,343 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r8",
+      "depart": "23:00",
+      "arrive": "23:08",
+      "extra_min": 1.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_16b068ff63",
+          "name": "Charles Hotel Plaza",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.372212,
+          "lon": -71.122429,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1381.8,
+          "at": "23:02",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 6.4,
+        "route": 7.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+1.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 23:00, arrive 23:08"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 6.4,
+        "route": 7.6
+      },
+      "scores": {
+        "noise": {
+          "a": 0.368,
+          "b": 0.517,
+          "diff": 0.149,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.981,
+          "b": 0.898,
+          "diff": -0.083,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.543,
+          "b": 0.79,
+          "diff": 0.247,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.361,
+          "b": 0.25,
+          "diff": -0.111,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.444,
+          "b": 0.701,
+          "diff": 0.257,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.596,
+          "b": 0.815,
+          "diff": 0.219,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.157,
+          "b": 0.277,
+          "diff": 0.12,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.323,
+          "b": 0.253,
+          "diff": -0.07,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.012,
+          "diff": 0.002,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.557,
+          "b": 0.672,
+          "diff": 0.115,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.097,
+          "diff": -0.246,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.015,
+          "b": 0.033,
+          "diff": 0.018,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.24,
+          "b": 0.102,
+          "diff": -0.138,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.412,
+          "b": 0.153,
+          "diff": -0.259,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "lighting",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Chang, Aeschbach, Duffy, Czeisler (2015) Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS",
+          "doi": "10.1073/pnas.1418490112",
+          "finding": "Reading on a light-emitting screen before bed delayed sleep onset and circadian timing compared with reading a printed book.",
+          "sweep": {
+            "paper": "10.1073/pnas.1418490112",
+            "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1418490112",
+            "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+            "year": 2014,
+            "authors": "Chang, Aeschbach, Duffy",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Basner et al. (2014) Auditory and non-auditory effects of noise on health. The Lancet",
+          "doi": "10.1016/S0140-6736(13)61613-X",
+          "finding": "Environmental noise exposure disturbs sleep and raises stress responses, so quieter surroundings favour rest.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(13)61613-x",
+            "title": "Auditory and non-auditory effects of noise on health",
+            "year": 2014,
+            "authors": "Basner, Babisch, Davis",
+            "journal": "The Lancet"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "08:59",
+      "arrive": "09:13",
+      "extra_min": 0.3,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.7,
+        "route": 14.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 08:59, arrive 09:13"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.243,
+          "b": 0.365,
+          "diff": 0.122
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.522,
+          "b": 0.619,
+          "diff": 0.097
+        },
+        "frontage": {
+          "a": 0.317,
+          "b": 0.274,
+          "diff": -0.043
+        },
+        "green": {
+          "a": 0.385,
+          "b": 0.478,
+          "diff": 0.093
+        },
+        "safety": {
+          "a": 0.612,
+          "b": 0.773,
+          "diff": 0.161
+        },
+        "sun": {
+          "a": 0.088,
+          "b": 0.151,
+          "diff": 0.063
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.185,
+          "diff": 0.115
+        },
+        "people": {
+          "a": 0.818,
+          "b": 0.759,
+          "diff": -0.059
+        },
+        "birdsong": {
+          "a": 0.091,
+          "b": 0.112,
+          "diff": 0.021
+        },
+        "air": {
+          "a": 0.192,
+          "b": 0.319,
+          "diff": 0.127
+        },
+        "history": {
+          "a": 0.432,
+          "b": 0.362,
+          "diff": -0.07
+        },
+        "dogs": {
+          "a": 0.263,
+          "b": 0.235,
+          "diff": -0.028
+        },
+        "culture": {
+          "a": 0.191,
+          "b": 0.034,
+          "diff": -0.157
+        },
+        "local": {
+          "a": 0.317,
+          "b": 0.182,
+          "diff": -0.135
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise",
+        "sun"
+      ],
+      "evidence": [
+        {
+          "citation": "Wams, Woelders, Beersma, Daan, Hut et al. (2017) Linking light exposure and subsequent sleep: a field polysomnography study in humans. Sleep",
+          "doi": "10.1093/sleep/zsx165",
+          "finding": "People with more daytime light exposure fell asleep faster and had better sleep that night than those with less.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1093/sleep/zsx165",
+            "title": "Linking Light Exposure and Subsequent Sleep: A Field Polysomnography Study in Humans",
+            "year": 2017,
+            "authors": "Wams, Woelders, Marring",
+            "journal": "Sleep"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

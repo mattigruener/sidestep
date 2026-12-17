@@ -1,0 +1,216 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r6",
+      "depart": "18:30",
+      "arrive": "19:06",
+      "extra_min": 8.2,
+      "stop_min": 8.0,
+      "places": [
+        {
+          "given": {
+            "name": "CambridgeSide (Galleria), First St entrance",
+            "pt": [
+              42.3706,
+              -71.0766
+            ]
+          },
+          "match": "osm",
+          "off_m": 163,
+          "id": null,
+          "name": "Cambridgeside",
+          "category": null,
+          "subcategory": "shop=mall",
+          "lat": 42.3691439217115,
+          "lon": -71.07678736301507,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 8.0,
+          "dist_m": 19,
+          "at_min": 1132.4484021412716,
+          "at": "18:52",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 27.4,
+        "route": 27.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.2 min incl. 8 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:30, arrive 19:06"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Cambridgeside: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 27.4,
+        "route": 27.6
+      },
+      "scores": {
+        "noise": {
+          "a": 0.262,
+          "b": 0.253,
+          "diff": -0.009,
+          "stop_min": 8.0
+        },
+        "lighting": {
+          "a": 0.958,
+          "b": 0.921,
+          "diff": -0.037,
+          "stop_min": 8.0
+        },
+        "canopy": {
+          "a": 0.34,
+          "b": 0.331,
+          "diff": -0.009,
+          "stop_min": 8.0
+        },
+        "frontage": {
+          "a": 0.23,
+          "b": 0.263,
+          "diff": 0.033,
+          "stop_min": 8.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.334,
+          "diff": 0.012,
+          "stop_min": 8.0
+        },
+        "safety": {
+          "a": 0.798,
+          "b": 0.805,
+          "diff": 0.007,
+          "stop_min": 8.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.094,
+          "diff": -0.033,
+          "stop_min": 8.0
+        },
+        "water": {
+          "a": 0.04,
+          "b": 0.14,
+          "diff": 0.1,
+          "stop_min": 8.0
+        },
+        "people": {
+          "a": 0.684,
+          "b": 0.671,
+          "diff": -0.013,
+          "stop_min": 8.0
+        },
+        "birdsong": {
+          "a": 0.032,
+          "b": 0.031,
+          "diff": -0.001,
+          "stop_min": 8.0
+        },
+        "air": {
+          "a": 0.44,
+          "b": 0.427,
+          "diff": -0.013,
+          "stop_min": 8.0
+        },
+        "history": {
+          "a": 0.149,
+          "b": 0.128,
+          "diff": -0.021,
+          "stop_min": 8.0
+        },
+        "dogs": {
+          "a": 0.231,
+          "b": 0.246,
+          "diff": 0.015,
+          "stop_min": 8.0
+        },
+        "culture": {
+          "a": 0.046,
+          "b": 0.087,
+          "diff": 0.041,
+          "stop_min": 8.0
+        },
+        "local": {
+          "a": 0.21,
+          "b": 0.226,
+          "diff": 0.016,
+          "stop_min": 8.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Giurge, L. M., Whillans, A. V., & West, C. (2020) Why time poverty matters for individuals, organisations and nations. Nature Human Behaviour",
+          "doi": "10.1038/s41562-020-0920-z",
+          "finding": "Chronic time poverty (feeling there is too much to do and too little time) lowers well-being and productivity, so fitting tasks into existing trips matters.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1038/s41562-020-0920-z",
+            "title": "Why time poverty matters for individuals, organisations and nations",
+            "year": 2020,
+            "authors": "Giurge, Whillans, West",
+            "journal": "Nature Human Behaviour"
+          }
+        },
+        {
+          "citation": "Primerano, F., Taylor, M. A. P., Pitaksringkarn, L., & Tisato, P. (2008) Defining and understanding trip chaining behaviour. Transportation",
+          "doi": "10.1007/s11116-007-9137-5",
+          "finding": "Linking several errands into one trip is common, especially for people with childcare duties, and saves time compared with separate trips.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_other_paper",
+            "doi_points_to": {
+              "doi": "10.1007/s11116-007-9137-5",
+              "title": "Estimation of the determinants of bicycle mode share for the journey to work using census data",
+              "year": 2007,
+              "authors": "Parkin, Wardman, Page",
+              "journal": "Transportation"
+            },
+            "search": {
+              "verdict": "not_found",
+              "title_match": 1.0,
+              "closest": {
+                "doi": "10.1007/s11116-007-9134-8",
+                "title": "Defining and understanding trip chaining behaviour",
+                "year": 2007,
+                "authors": "Primerano, Taylor, Pitaksringkarn",
+                "journal": "Transportation"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.2,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

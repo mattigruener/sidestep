@@ -1,0 +1,185 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r6",
+      "depart": "20:30",
+      "arrive": "20:57",
+      "extra_min": 8.8,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_032f923be6",
+          "name": "MIT Coop",
+          "category": "culture",
+          "subcategory": "bookshop",
+          "lat": 42.363547,
+          "lon": -71.08686,
+          "hours": "Mo-Sa 10:00-21:00; Su 11:00-19:00",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1234.7,
+          "at": "20:35",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 18.5,
+        "route": 22.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 20:30, arrive 20:57"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: MIT Coop: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 18.5,
+        "route": 22.3
+      },
+      "scores": {
+        "noise": {
+          "a": 0.425,
+          "b": 0.395,
+          "diff": -0.03,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": 0.945,
+          "b": 0.978,
+          "diff": 0.033,
+          "stop_min": 5.0
+        },
+        "canopy": {
+          "a": 0.416,
+          "b": 0.484,
+          "diff": 0.068,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.305,
+          "b": 0.266,
+          "diff": -0.039,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.364,
+          "b": 0.397,
+          "diff": 0.033,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.81,
+          "b": 0.814,
+          "diff": 0.004,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.0,
+          "diff": -0.006,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.462,
+          "b": 0.533,
+          "diff": 0.071,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.051,
+          "b": 0.057,
+          "diff": 0.006,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.58,
+          "b": 0.592,
+          "diff": 0.012,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.295,
+          "b": 0.211,
+          "diff": -0.084,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.15,
+          "b": 0.127,
+          "diff": -0.023,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.148,
+          "diff": 0.09,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.369,
+          "b": 0.145,
+          "diff": -0.224,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "lighting",
+        "people",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Park, D.C., Lodi-Smith, J., Drew, L., Haber, S., Hebrank, A., Bischof, G.N., Aamodt, W. (2014) The impact of sustained engagement on cognitive function in older adults: The Synapse Project. Psychological Science 25(1), 103-112",
+          "doi": "10.1177/0956797613499592",
+          "finding": "Older adults who took up new, demanding activities (such as digital photography or quilting) for about three months showed better memory than those doing only social or low-demand activities.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797613499592",
+            "title": "The Impact of Sustained Engagement on Cognitive Function in Older Adults",
+            "year": 2013,
+            "authors": "Park, Lodi-Smith, Drew",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

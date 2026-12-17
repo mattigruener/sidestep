@@ -1,0 +1,198 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:37",
+      "arrive": "08:10",
+      "extra_min": 5.8,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge City Hall (1890 Romanesque Revival) and Historical Commission, Mass Ave",
+            "pt": [
+              42.3667,
+              -71.1063
+            ]
+          },
+          "match": "places",
+          "off_m": 57,
+          "id": "p_bef80864a8",
+          "name": "Cambridge City Hall",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.367046,
+          "lon": -71.105796,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 45,
+          "at_min": 461.843311759103,
+          "at": "07:42",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Central Square",
+            "pt": [
+              42.3654,
+              -71.1031
+            ]
+          },
+          "match": "osm",
+          "off_m": 59,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "railway=stop",
+          "lat": 42.364897,
+          "lon": -71.102891,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 38,
+          "at_min": 466.3779953492197,
+          "at": "07:48",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.7,
+        "route": 31.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.8 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:37, arrive 08:10"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Cambridge City Hall: hours assumed; Central Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.378,
+          "b": 0.349,
+          "diff": -0.029,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.355,
+          "b": 0.367,
+          "diff": 0.012,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.241,
+          "b": 0.289,
+          "diff": 0.048,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.373,
+          "b": 0.358,
+          "diff": -0.015,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.743,
+          "diff": -0.032,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.156,
+          "b": 0.151,
+          "diff": -0.005,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.593,
+          "b": 0.604,
+          "diff": 0.011,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.122,
+          "b": 0.108,
+          "diff": -0.014,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.46,
+          "b": 0.424,
+          "diff": -0.036,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.253,
+          "b": 0.287,
+          "diff": 0.034,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.319,
+          "b": 0.258,
+          "diff": -0.061,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.184,
+          "b": 0.152,
+          "diff": -0.032,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.18,
+          "b": 0.252,
+          "diff": 0.072,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "envi-20",
+        "gaps-time-02"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

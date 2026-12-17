@@ -1,0 +1,165 @@
+{
+  "pid": 34478,
+  "name": "Anthony Lee",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.363496,
+    "lon": -71.082386,
+    "hood": "East Cambridge"
+  },
+  "work": {
+    "lat": 42.362681,
+    "lon": -71.08528,
+    "hood": "Area 2/MIT"
+  },
+  "outcome": {
+    "id": "O15",
+    "area": "Psychological",
+    "outcome": "Feels confident in their own abilities",
+    "subgoal": "I want to feel less like I'm faking it at my new job.",
+    "scenario": "The user started a demanding job in Kendall a few months ago and lives around the corner. They spend evenings at a climbing gym, which is the only place they feel capable, and walk into the office every morning doubting themselves.",
+    "fit": "250 m to work at 09:00; evening activity until 22:00, then a late meal",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 09:05 (trip 0)",
+    "evening activity 18:20 (trip 1)",
+    "work end 18:10 (trip 1)",
+    "meal out 22:07 (trip 2)",
+    "end of the evening activity 22:00 (trip 2)",
+    "end of the meal 23:00 (trip 3)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "09:00",
+      "arrive": "09:05",
+      "minutes": 4.7,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.363496,
+        -71.082386
+      ],
+      "to_pt": [
+        42.362681,
+        -71.08528
+      ],
+      "km": 0.25,
+      "limits": {
+        "arrive_by": "09:05",
+        "next_depart": "18:10"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 4.7,
+          "metres": 379
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "recreation",
+      "purpose": "recreation",
+      "depart": "18:10",
+      "arrive": "18:20",
+      "minutes": 10.2,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.362681,
+        -71.08528
+      ],
+      "to_pt": [
+        42.363975,
+        -71.091929
+      ],
+      "km": 0.56,
+      "limits": {
+        "arrive_by": "18:20",
+        "depart_not_before": "18:10",
+        "next_depart": "22:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 10.2,
+          "metres": 816
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "recreation",
+      "to": "a meal",
+      "purpose": "meal",
+      "depart": "22:00",
+      "arrive": "22:07",
+      "minutes": 7.3,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.363975,
+        -71.091929
+      ],
+      "to_pt": [
+        42.366897,
+        -71.090692
+      ],
+      "km": 0.34,
+      "limits": {
+        "arrive_by": "22:07",
+        "depart_not_before": "22:00",
+        "next_depart": "23:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 7.3,
+          "metres": 585
+        }
+      ]
+    },
+    {
+      "seq": 3,
+      "from": "a meal out",
+      "to": "home",
+      "purpose": "home",
+      "depart": "23:00",
+      "arrive": "23:16",
+      "minutes": 15.5,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.366897,
+        -71.090692
+      ],
+      "to_pt": [
+        42.363496,
+        -71.082386
+      ],
+      "km": 0.78,
+      "limits": {
+        "depart_not_before": "23:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 15.5,
+          "metres": 1239
+        }
+      ]
+    }
+  ]
+}

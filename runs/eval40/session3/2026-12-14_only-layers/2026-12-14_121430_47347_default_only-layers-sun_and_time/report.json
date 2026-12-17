@@ -1,0 +1,341 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "06:38",
+      "arrive": "07:02",
+      "extra_min": 3.3,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 20.2,
+        "route": 23.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:38, arrive 07:02"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.636,
+          "b": 0.489,
+          "diff": -0.147
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.58,
+          "b": 0.439,
+          "diff": -0.141
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.209,
+          "diff": -0.015
+        },
+        "green": {
+          "a": 0.402,
+          "b": 0.375,
+          "diff": -0.027
+        },
+        "safety": {
+          "a": 0.834,
+          "b": 0.727,
+          "diff": -0.107
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.0,
+          "diff": -0.002
+        },
+        "people": {
+          "a": 0.565,
+          "b": 0.572,
+          "diff": 0.007
+        },
+        "birdsong": {
+          "a": 0.27,
+          "b": 0.215,
+          "diff": -0.055
+        },
+        "air": {
+          "a": 0.755,
+          "b": 0.588,
+          "diff": -0.167
+        },
+        "history": {
+          "a": 0.284,
+          "b": 0.317,
+          "diff": 0.033
+        },
+        "dogs": {
+          "a": 0.213,
+          "b": 0.255,
+          "diff": 0.042
+        },
+        "culture": {
+          "a": 0.155,
+          "b": 0.083,
+          "diff": -0.072
+        },
+        "local": {
+          "a": 0.134,
+          "b": 0.15,
+          "diff": 0.016
+        }
+      },
+      "cited_scores": [
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Golden R.N. et al. (2005) The efficacy of light therapy in the treatment of mood disorders: a review and meta-analysis of the evidence. American Journal of Psychiatry",
+          "doi": "10.1176/appi.ajp.162.4.656",
+          "finding": "Bright-light exposure, especially in the morning, had clear antidepressant effects in mood disorders.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1176/appi.ajp.162.4.656",
+            "title": "The Efficacy of Light Therapy in the Treatment of Mood Disorders: A Review and Meta-Analysis of the Evidence",
+            "year": 2005,
+            "authors": "Golden, Gaynes, Ekstrom",
+            "journal": "American Journal of Psychiatry"
+          }
+        },
+        {
+          "citation": "Bratman G.N. et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A walk in a green setting lowered rumination, unlike a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "16:45",
+      "arrive": "17:12",
+      "extra_min": 7.3,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_16606a2b89",
+          "name": "Bench, Flagstaff Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.376557,
+          "lon": -71.118971,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1015.2,
+          "at": "16:55",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 20.2,
+        "route": 22.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.3 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 17:12"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Flagstaff Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.487,
+          "b": 0.35,
+          "diff": -0.137,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.58,
+          "b": 0.414,
+          "diff": -0.166,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.193,
+          "diff": -0.031,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.402,
+          "b": 0.348,
+          "diff": -0.054,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.834,
+          "b": 0.746,
+          "diff": -0.088,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.08,
+          "b": 0.174,
+          "diff": 0.094,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.0,
+          "diff": -0.002,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.707,
+          "diff": 0.015,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.071,
+          "b": 0.051,
+          "diff": -0.02,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.63,
+          "b": 0.454,
+          "diff": -0.176,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.284,
+          "b": 0.314,
+          "diff": 0.03,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.246,
+          "diff": 0.037,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.155,
+          "b": 0.083,
+          "diff": -0.072,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.134,
+          "b": 0.128,
+          "diff": -0.006,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "sun"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman G.N. et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "Time in a green setting reduced rumination, a link to low mood.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

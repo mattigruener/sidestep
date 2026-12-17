@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dogs · data layer</title>
+<!-- layers-style:start, written by build_layout.py -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Shared look of the data-layer pages, written by build_layout.py: edit it there, not here.
+   Matches docs/guide and docs/outcomes/viewer.html: Inter, #fafafa ground, white cards, one blue. Light only. */
+:root{color-scheme:light;--bg:#fafafa;--panel:#fff;--fg:#111827;--ink:#111827;--body:#374151;--muted:#6b7280;--faint:#9ca3af;
+  --line:#e5e7eb;--band:#f3f4f6;--soft:#f3f4f6;--accent:#1d8bc0;--accent-ink:#0f6a96;--pale:#eef7fb;
+  --shadow:0 1px 2px rgba(17,24,39,.06);--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* top bar: breadcrumb and version stamp */
+.bar{position:sticky;top:0;z-index:5;background:var(--band);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:2px;
+  padding:8px clamp(12px,3vw,28px);font-size:13.5px;flex-wrap:wrap}
+.bar a{color:var(--muted);text-decoration:none;padding:3px 8px;border-radius:8px}.bar a:hover{background:#e7e9ec;color:var(--ink)}
+.bar .sep{color:var(--faint);padding:0 1px}.bar b{font-weight:600;padding:3px 8px}
+.bar .ver{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+main{max-width:1120px;margin:0 auto;padding:clamp(18px,3vw,32px) clamp(16px,3vw,28px) 72px}
+/* page header: meaning first, how to read the scale beside it */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px 32px;align-items:start}
+.eyebrow{margin:0 0 6px;font-size:13px;font-weight:500;color:var(--muted)}
+.eyebrow code{background:none;padding:0}
+h1{font-size:clamp(26px,3.2vw,34px);line-height:1.12;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+h1 small{font-size:15px;color:var(--muted);font-weight:400;letter-spacing:0}
+.lede{font-size:16.5px;line-height:1.6;color:var(--body);max-width:70ch;margin:0}
+.lede b{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:12.5px;color:var(--body)}
+.fact:first-child{background:var(--pale);border-color:#d3e9f4;color:var(--accent-ink);font-weight:500}
+.scale{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.scale h2{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 10px;letter-spacing:0}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;margin-bottom:6px}
+.ends span:last-child{text-align:right}.ends small{font-weight:500;color:var(--muted);font-size:12px}
+.ramp{height:12px;border-radius:4px}
+.ticks{position:relative;height:18px;margin-top:4px;font-size:12px;color:var(--muted)}
+.ticks span{position:absolute;top:0;white-space:nowrap;transform:translateX(-50%)}
+.ticks span.l{transform:none}.ticks span.r{transform:translateX(-100%)}
+.scale p{font-size:13.5px;line-height:1.5;margin:10px 0 0;color:var(--body)}
+.scale .when{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.when b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}
+  .scale{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 22px;align-items:start;padding:14px 16px}
+  .scale h2{grid-column:1/-1}.scale>p{grid-column:2;grid-row:2/4;margin:0}.scale>p.when{grid-row:4/6;align-self:end;border:0;padding:0;margin-top:8px}
+  .scale>.ends,.scale>.ramp,.scale>.ticks{grid-column:1}}
+@media(max-width:560px){.scale{display:block}.scale>p{margin:10px 0 0}.scale>p.when{border-top:1px solid var(--line);padding-top:10px}}
+/* common type */
+h2{font-size:20px;letter-spacing:-.01em;margin:40px 0 14px;font-weight:700;scroll-margin-top:64px}
+h3{font-size:15.5px;margin:26px 0 6px;color:var(--ink);font-weight:600}
+p{max-width:75ch}
+.muted{color:var(--muted)}
+.mono,code{font-family:var(--mono);font-size:.86em}
+code{background:var(--band);border-radius:5px;padding:1px 5px}
+pre code{background:none;padding:0}
+/* details tab */
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;font-size:13px}
+.toc a{color:var(--body);text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
+.toc a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:14px;margin:0 0 8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.cards .card{margin:0}
+.card h4{margin:0 0 3px;font-size:15.5px;font-weight:600;line-height:1.35}
+.card .who{font-size:12.5px;color:var(--muted);line-height:1.45}
+.card p{font-size:14px;margin:10px 0 0;color:var(--body)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:12px 0;box-shadow:var(--shadow)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;margin:12px 0}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--band);font-size:12.5px;color:var(--muted);font-weight:600}
+details.code{margin:10px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.code>summary{cursor:pointer;padding:9px 14px;color:var(--accent-ink);font-size:13.5px;font-weight:500}
+details.code>summary:hover{background:var(--pale)}
+details.code pre{margin:0;padding:12px 16px;overflow:auto;font:12.5px/1.55 var(--mono);background:#f9fafb;border-top:1px solid var(--line)}
+.caveat{background:#fdf6e7;border:1px solid #f1e0b5;border-left:4px solid #c98a12;border-radius:12px;padding:14px 18px;color:#3d3420;max-width:none}
+.caveat li{margin:4px 0}.caveat b{color:#5f4106}
+/* pipeline diagrams: drawn white-on-black, shown here as ink on a white card */
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;overflow-x:auto;box-shadow:var(--shadow)}
+.diagram svg{display:block;width:100%;height:auto;min-width:900px}
+.diagram svg>rect[fill="#000"]{fill:#fff}
+.diagram svg text{fill:#111827}
+.diagram svg .e,.diagram svg .h{fill:#6b7280}
+.diagram svg .box{fill:#fff;stroke:#4b5563}
+.diagram svg .ln,.diagram svg .bus{stroke:#4b5563}
+.diagram svg .dash,.diagram svg [stroke="#b5b5b5"]{stroke:#9ca3af}
+.diagram svg [fill="#fff"]{fill:#4b5563}
+.diagram svg a text{fill:#0f6a96}
+</style>
+<!-- layers-style:end -->
+</head>
+<body>
+<!-- layers-bar:start -->
+<header class="bar"><nav aria-label="Breadcrumb"><a href="../agent-architecture.html">Agent architecture</a><span class="sep">/</span><a href="index.html">Data layers</a><span class="sep">/</span><b>Dogs</b></nav><span class="ver">restyle v1.1</span></header>
+<!-- layers-bar:end -->
+<main>
+<header class="hero"><div class="hero-main">
+<p class="eyebrow">Data layer · score id <code>dogs</code> · version 0.1</p>
+<h1>Dogs</h1>
+<p class="lede">The chance of meeting at least one dog in 5 minutes of walking on a segment, for each of six periods of the day. It is a <b>model built on assumptions</b>, not a count of dogs seen. It is <b>informational</b>, like every layer: dog lovers want more, people afraid of dogs want fewer, so the agent picks the direction per person.</p>
+<div class="facts"><span class="fact">changes by time of day (6 periods)</span><span class="fact">1 = more dogs about</span><span class="fact">v = a chance from 0 to 1</span><span class="fact">5 datasets</span><span class="fact">v = P(at least one dog in 400 m)</span></div>
+</div>
+<!-- layers-scale:start -->
+<aside class="scale" aria-label="How to read the score"><h2>How to read the score</h2><div class="ends"><span><small>0 ·</small> Few dogs</span><span>Many dogs <small>· 1</small></span></div><div class="ramp" style="background:linear-gradient(90deg,#f2efe9 0%,#e8cfa6 25%,#d9a35f 50%,#b9722f 75%,#7f4514 100%)" role="img" aria-label="Map colours from Few dogs (0) to Many dogs (1)"></div><div class="ticks" aria-hidden="true"><span class="l" style="left:0%">0%</span><span style="left:25%">25%</span><span style="left:50%">50%</span><span style="left:75%">75%</span></div><p>v = chance of meeting at least one dog in 5 minutes (400 m) of walking</p><p class="when"><b>Six values a day</b>, one per weekday period: early morning 5–7 · morning peak 7–10 · midday 10–16 · evening peak 16–19 · evening 19–22 · night 22–5.</p></aside>
+<!-- layers-scale:end -->
+</header>
+<!-- summary:start, written by build_summaries.py -->
+<style>
+/* Summary tab, written by build_summaries.py (the rest of the page look is in build_layout.py) */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:30px 0 0}
+.tabs button{font:inherit;font-size:14.5px;font-weight:600;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;margin-bottom:-1px;cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--accent)}
+.sum{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px 28px 20px;margin:20px 0;box-shadow:var(--shadow)}
+.sum .k{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .idea{font-size:17px;line-height:1.55;margin:0 0 18px;max-width:72ch;color:var(--ink)}
+.sum .step{display:grid;grid-template-columns:28px minmax(0,5fr) minmax(0,8fr);gap:8px 22px;padding:20px 0;border-top:1px solid var(--line)}
+.sum .num{width:28px;height:28px;border-radius:50%;background:var(--pale);color:var(--accent-ink);font-weight:700;font-size:13px;display:grid;place-items:center}
+.sum .step h3{margin:2px 0 4px;font-size:15.5px;color:var(--ink)}
+.sum .step p{margin:0;color:var(--body);font-size:14.5px}
+.sum .f{overflow-x:auto;overflow-y:hidden;background:#f9fafb;border:1px solid #eef0f2;border-radius:10px;padding:12px 16px}
+.sum math{font-size:1.1em;font-family:"STIX Two Math","Cambria Math","Latin Modern Math",math}.sum math[display=block]{font-size:1.2em;text-align:left;margin:4px 0;width:max-content}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sum .cases mtd{padding:.2em .9em .2em .2em}
+.sum .where{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.sum .nums{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:1px solid var(--line);padding-top:20px}
+.sum .nums>div{background:#f9fafb;border-radius:12px;padding:14px 16px}
+.sum .nums h3{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .nums table{font-size:13.5px;background:none;border:0;border-radius:0;margin:0}.sum .nums td{padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
+.sum .nums tr:last-child td{border-bottom:0}.sum .nums td:first-child{width:42%;color:var(--muted)}
+.sum .foot{font-size:12.5px;color:var(--muted);margin:16px 0 0;max-width:none}
+@media(max-width:820px){.sum .step{grid-template-columns:28px minmax(0,1fr)}.sum .step>div:last-child{grid-column:2}.sum .nums{grid-template-columns:minmax(0,1fr)}.sum{padding:18px 16px}}
+</style>
+<div class="tabs" role="tablist" aria-label="Page view"><button role="tab" id="tab-summary" aria-controls="summary" aria-selected="true">Summary</button><button role="tab" id="tab-details" aria-controls="details" aria-selected="false">Details and code</button></div>
+<section id="summary" role="tabpanel" aria-labelledby="tab-summary">
+<div class="sum">
+<p class="k">How the score is worked out</p>
+<p class="idea">Take the licensed dogs in each neighborhood, walk them around it, favouring parks, and work out the chance of meeting at least one in 5 minutes.</p>
+<div class="step"><div class="num" aria-hidden="true">1</div><div><h3><span class="sr">1. </span>Dog passes per day</h3><p>Share the neighborhood's dog walking out over its segments.</p></div><div><div class="f"><math display="block"><mrow><mi>R</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mspace width="0.17em"/><mi>D</mi><mo>×</mo><mn>2500</mn><mo>×</mo><mi>w</mi></mrow><mrow><munder><mo movablelimits="false">∑</mo><mi>i</mi></munder><msub><mi>ℓ</mi><mi>i</mi></msub><mspace width="0.17em"/><msub><mi>w</mi><mi>i</mi></msub></mrow></mfrac></mrow></math></div><p class="where"><math><mrow><mi>D</mi></mrow></math> licensed dogs in the neighborhood (doubled: half are assumed unlicensed); 2,500 m walked per dog per day; <math><mrow><msub><mi>ℓ</mi><mi>i</mi></msub></mrow></math>, <math><mrow><msub><mi>w</mi><mi>i</mi></msub></mrow></math> length and weight of each segment <math><mrow><mi>i</mi></mrow></math> in the neighborhood. <math><mrow><mi>w</mi></mrow></math> = 3 in or beside a park, 5 near a dog park, otherwise 1; halved beside a major road.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">2</div><div><h3><span class="sr">2. </span>Dogs you expect to meet</h3><p>Dogs on the street per metre, times the 400 m you cover in 5 minutes.</p></div><div><div class="f"><math display="block"><mrow><msub><mi>μ</mi><mi>p</mi></msub><mo>=</mo><mfrac><mrow><mi>R</mi><mspace width="0.17em"/><msub><mi>q</mi><mi>p</mi></msub></mrow><mrow><mo stretchy="false">|</mo><mi>p</mi><mo stretchy="false">|</mo></mrow></mfrac><mo>×</mo><mfrac><mrow><mn>400</mn></mrow><mrow><mn>3000</mn></mrow></mfrac></mrow></math></div><p class="where"><math><mrow><msub><mi>q</mi><mi>p</mi></msub></mrow></math> share of the day's walking in period <math><mrow><mi>p</mi></mrow></math>: 0.15, 0.25, 0.20, 0.22, 0.15, 0.03; <math><mrow><mo stretchy="false">|</mo><mi>p</mi><mo stretchy="false">|</mo></mrow></math> its hours; 3,000 m/h the speed of a dog walk.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">3</div><div><h3><span class="sr">3. </span>Score</h3><p>The chance of meeting at least one, if dogs turn up at random.</p></div><div><div class="f"><math display="block"><mrow><msub><mi>v</mi><mi>p</mi></msub><mo>=</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><msub><mi>μ</mi><mi>p</mi></msub></mrow></msup></mrow></math></div></div></div>
+<div class="nums"><div><h3>Numbers we chose</h3><table><tr><td>Licensed share</td><td>half of all dogs</td></tr><tr><td>Walking</td><td>2.5 km per dog per day at 3 km/h</td></tr><tr><td>Weights</td><td>park 3, dog park 5, major road × 0.5</td></tr><tr><td>Share per period</td><td>all six values</td></tr></table></div><div><h3>What comes from data</h3><table><tr><td>Dogs per neighborhood</td><td>active city licences (4,266)</td></tr><tr><td>Parks and dog parks</td><td>city open space and OpenStreetMap; only 2 dog parks are mapped</td></tr></table></div></div>
+<p class="foot">Checked: redoing the last step from the stored values gives the published score on all 20,720 segments (largest difference 0.00, from rounding). The earlier steps were copied from the code, not recomputed.</p>
+</div>
+</section>
+<!-- summary:end -->
+<section id="details" role="tabpanel" aria-labelledby="tab-details">
+<!-- layers-toc:start -->
+<nav class="toc" aria-label="On this tab"><a href="#d-how-it-is-made">How it is made</a><a href="#d-datasets">Datasets</a><a href="#d-the-model-step-by-step">The model, step by step</a><a href="#d-what-it-can-t-tell-you">What it can't tell you</a></nav>
+<!-- layers-toc:end -->
+
+<h2 id="d-how-it-is-made">How it is made</h2>
+<div class="diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2002 900" role="img">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#fff"/>
+    </marker>
+    <style>
+      text { font-family: 'Neue Haas Grotesk Display Pro', 'Neue Haas Grotesk Text Pro', 'Neue Haas Grotesk', 'Helvetica Neue', sans-serif; fill: #fff; }
+      .t { font-size: 22px; font-weight: 500; text-anchor: middle; dominant-baseline: middle; }
+      .s { font-size: 22px; font-weight: 500; dominant-baseline: middle; }
+      .d { font-size: 17px; font-weight: 300; text-anchor: middle; dominant-baseline: middle; }
+      .dl { font-size: 17px; font-weight: 300; dominant-baseline: middle; }
+      .e { font-size: 15px; font-weight: 400; fill: #b5b5b5; dominant-baseline: middle; }
+      .h { font-size: 15px; font-weight: 500; fill: #b5b5b5; letter-spacing: 1.5px; dominant-baseline: middle; }
+      .box { fill: #000; stroke: #fff; stroke-width: 1.6; }
+      .ln { fill: none; stroke: #fff; stroke-width: 1.6; }
+      .bus { fill: none; stroke: #fff; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#000"/>
+  <text class="h" x="530" y="50">STEPS</text>
+  <text class="h" x="40" y="346">DATASETS</text>
+  <text class="e" x="152" y="346">●  used in that step</text>
+  <path class="bus" d="M622.0,418.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M830.0,818.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1038.0,818.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M460,418.0 H622.0"/>
+  <circle cx="622.0" cy="418.0" r="5" fill="#fff"/>
+  <path class="bus" d="M460,518.0 H830.0"/>
+  <circle cx="830.0" cy="518.0" r="5" fill="#fff"/>
+  <path class="bus" d="M460,618.0 H1038.0"/>
+  <circle cx="1038.0" cy="618.0" r="5" fill="#fff"/>
+  <path class="bus" d="M460,718.0 H1038.0"/>
+  <circle cx="1038.0" cy="718.0" r="5" fill="#fff"/>
+  <path class="bus" d="M460,818.0 H1038.0"/>
+  <circle cx="830.0" cy="818.0" r="5" fill="#fff"/>
+  <circle cx="1038.0" cy="818.0" r="5" fill="#fff"/>
+  <path class="ln" d="M714,132 H736" marker-end="url(#a)"/>
+  <path class="ln" d="M922,132 H944" marker-end="url(#a)"/>
+  <path class="ln" d="M1130,132 H1152" marker-end="url(#a)"/>
+  <path class="ln" d="M1338,132 H1360" marker-end="url(#a)"/>
+  <path class="ln" d="M1546,132 H1568" marker-end="url(#a)"/>
+  <path class="ln" d="M1754,132 H1776" marker-end="url(#a)"/>
+  <rect class="box" x="530" y="80" width="184" height="196"/>
+  <text class="e" x="541" y="98">1</text>
+  <text class="t" x="622.0" y="132">Dogs per area</text>
+  <text class="d" x="622.0" y="177">Active licences</text>
+  <text class="d" x="622.0" y="201">÷ 0.5 (half of</text>
+  <text class="d" x="622.0" y="225">dogs are licensed)</text>
+  <text class="e" x="622.0" y="256" text-anchor="middle">8,532 dogs assumed</text>
+  <rect class="box" x="738" y="80" width="184" height="196"/>
+  <text class="e" x="749" y="98">2</text>
+  <text class="t" x="830.0" y="132">Area of path</text>
+  <text class="d" x="830.0" y="177">Each segment joins</text>
+  <text class="d" x="830.0" y="201">the neighborhood</text>
+  <text class="d" x="830.0" y="225">its midpoint is in</text>
+  <text class="e" x="830.0" y="256" text-anchor="middle">13 neighborhoods</text>
+  <rect class="box" x="946" y="80" width="184" height="196"/>
+  <text class="e" x="957" y="98">3</text>
+  <text class="t" x="1038.0" y="132">Weight paths</text>
+  <text class="d" x="1038.0" y="177">Park ×3, near dog</text>
+  <text class="d" x="1038.0" y="201">park ×5, beside a</text>
+  <text class="d" x="1038.0" y="225">major road ×0.5</text>
+  <rect class="box" x="1154" y="80" width="184" height="196"/>
+  <text class="e" x="1165" y="98">4</text>
+  <text class="t" x="1246.0" y="132">Share walking</text>
+  <text class="d" x="1246.0" y="177">2.5 km per dog a day,</text>
+  <text class="d" x="1246.0" y="201">over the area&#x27;s</text>
+  <text class="d" x="1246.0" y="225">weighted metres</text>
+  <rect class="box" x="1362" y="80" width="184" height="196"/>
+  <text class="e" x="1373" y="98">5</text>
+  <text class="t" x="1454.0" y="132">Time of day</text>
+  <text class="d" x="1454.0" y="177">Share of the day&#x27;s</text>
+  <text class="d" x="1454.0" y="201">walking per period,</text>
+  <text class="d" x="1454.0" y="225">peaks around work</text>
+  <text class="e" x="1454.0" y="256" text-anchor="middle">6 periods</text>
+  <rect class="box" x="1570" y="80" width="184" height="196"/>
+  <text class="e" x="1581" y="98">6</text>
+  <text class="t" x="1662.0" y="132">Meet a dog</text>
+  <text class="d" x="1662.0" y="177">Dogs met in 400 m;</text>
+  <text class="d" x="1662.0" y="201">v = chance of</text>
+  <text class="d" x="1662.0" y="225">at least one</text>
+  <rect class="box" x="1778" y="80" width="184" height="196" stroke-width="3"/>
+  <text class="t" x="1870.0" y="132">Dogs</text>
+  <text class="d" x="1870.0" y="177">Chance of a dog</text>
+  <text class="d" x="1870.0" y="201">in 5 minutes,</text>
+  <text class="d" x="1870.0" y="225">per period</text>
+  <text class="e" x="1870.0" y="256" text-anchor="middle">20,720 segments</text>
+  <rect class="box" x="40" y="376" width="420" height="84"/>
+  <text class="s" x="56" y="398">Dogs of Cambridge</text>
+  <text class="e" x="444" y="399" text-anchor="end">City Clerk</text>
+  <text class="dl" x="56" y="425">Dog licences; home masked to one</text>
+  <text class="dl" x="56" y="446">point per neighborhood</text>
+  <rect class="box" x="40" y="476" width="420" height="84"/>
+  <text class="s" x="56" y="498">Neighborhoods</text>
+  <text class="e" x="444" y="499" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="525">Outlines of the 13 neighborhoods</text>
+  <rect class="box" x="40" y="576" width="420" height="84"/>
+  <text class="s" x="56" y="598">Agent&#x27;s places</text>
+  <text class="e" x="444" y="599" text-anchor="end">built from OSM + city</text>
+  <text class="dl" x="56" y="625">Park, nature and waterfront outlines,</text>
+  <text class="dl" x="56" y="646">and the 2 mapped dog parks</text>
+  <rect class="box" x="40" y="676" width="420" height="84"/>
+  <text class="s" x="56" y="698">Major Roads</text>
+  <text class="e" x="444" y="699" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="725">Centerlines of the major roads</text>
+  <rect class="box" x="40" y="776" width="420" height="84"/>
+  <text class="s" x="56" y="798">Walking segments</text>
+  <text class="e" x="444" y="799" text-anchor="end">this project</text>
+  <text class="dl" x="56" y="825">~50 m pieces of every sidewalk and path</text>
+  <text class="dl" x="56" y="846">(city sidewalks + OSM paths)</text>
+</svg>
+</div>
+
+<h2 id="d-datasets">Datasets</h2>
+<div class="cards">
+<div class="card"><h4>Dogs of Cambridge (licensed dogs, masked location)</h4><div class="who">City Clerk / City of Cambridge · city · Cambridge Open Data</div><p>About 28,000 dog licence records with name, breed, birth year, neighborhood and an "Is Active" flag. <b>Used for:</b> the number of dogs per neighborhood: 4,266 active licences. The home location is masked: every active dog in a neighborhood has the same point (checked: one coordinate per neighborhood), so the layer only knows how many dogs each neighborhood has, never which street they live on. Active licences with no neighborhood (6) are not counted.</p></div>
+<div class="card"><h4>CDD Neighborhoods</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0</div><p>Outlines of Cambridge's 13 planning neighborhoods. <b>Used for:</b> deciding which neighborhood's dogs walk on each segment (by the segment's midpoint). The 1,088 segments just outside Cambridge take the nearest neighborhood.</p></div>
+<div class="card"><h4>Agent's places (parks, nature, waterfront, dog parks)</h4><div class="who">Built by this project (<code>agent/citydb/places.py</code>) from OpenStreetMap (© OpenStreetMap contributors, ODbL) and the city's Open Space, Wetlands and Docks layers</div><p>The area outlines from <code>data/out/places/areas.geojson</code>: parks and plazas (city Open Space and OSM), woods, wetlands and nature reserves (OSM and the city's Wetlands layer), and river, pond and dock edges. Cemeteries and playgrounds are left out (dogs are mostly not allowed). Only <b>2 dog parks</b> are mapped (both from OSM); the city's other off-leash areas exist only as a map image, with no data layer. <b>Used for:</b> the park and dog-park weights. The places' own sources are listed in <code>agent/citydb/README.md</code>.</p></div>
+<div class="card"><h4>Major Roads</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0</div><p>Centerlines of roads, with a flag for major roads. <b>Used for:</b> the major-road weight (segments whose midpoint is within 15 m of a major road's centerline).</p></div>
+<div class="card"><h4>Walking segments</h4><div class="who">Built by this project (<code>scores/segments.py</code>) from the city's Sidewalk Centerlines and OpenStreetMap paths</div><p>The city's sidewalks and crosswalks, plus OpenStreetMap paths the city layer lacks (park and river paths, pedestrian streets), cut into pieces of about 50 m. Every layer gives one value per piece (20,720 of them). This layer measures distances from each piece.</p></div>
+</div>
+
+<h2 id="d-the-model-step-by-step">The model, step by step</h2>
+<div class="caveat" style="margin-bottom:16px"><b>Assumptions to check.</b> Every number marked <i>assumption</i>
+below is a guess written at the top of <code>scores/build_dogs.py</code>; none of them comes from data. They decide both how
+many dogs there are and which streets they walk on.</div>
+<ol>
+<li><b>Dogs per neighborhood.</b> Count active licences per neighborhood and divide by 0.5, assuming only half of dogs
+are licensed (4,266 licences become 8,532 dogs).</li>
+<li><b>Which neighborhood a segment belongs to.</b> The one its midpoint is in (or the nearest, just outside Cambridge).</li>
+<li><b>Weight the paths.</b> Dogs are not walked evenly. Each segment gets a weight: ×3 in or within 20 m of a park, plaza,
+nature area or waterfront; ×5 within 150 m of a dog park (replaces the park weight if larger); then ×0.5 if beside a
+major road. Combinations occur: a park path by a major road is ×1.5, a dog-park path by one ×2.5.</li>
+<li><b>Share out the walking.</b> Each dog is walked 2.5 km a day. A neighborhood's total dog-metres are shared out over
+its segments in proportion to <i>length × weight</i>, so parks gain what ordinary streets and major roads lose and, inside
+Cambridge, the neighborhood total stays the same. Segments just outside Cambridge get the nearest neighborhood's rate on top. Result: dog passes per metre of path per day.</li>
+<li><b>Time of day.</b> Split the day's passes over six periods with an assumed curve, then divide by the hours in each period.</li>
+<li><b>Meeting a dog.</b> Passes per hour ÷ walking speed of a dog (3 km/h) gives dogs on the path per metre. A walker meets
+about that density × the distance walked (half of the dogs come towards you at about twice the speed, which roughly
+cancels). Over 5 minutes, 400 m at 4.8 km/h: <code>raw</code> = expected dogs met, and
+<code>v = 1 − e<sup>−raw</sup></code>, the chance of meeting at least one.</li>
+</ol>
+<table>
+<tr><th>Constant</th><th>Value</th><th>Status</th><th>Meaning</th></tr>
+<tr><td><code>LICENSED</code></td><td>0.5</td><td><b>assumption</b></td><td>Share of dogs that are licensed; doubles the dog count.</td></tr>
+<tr><td><code>WALK_M</code></td><td>2,500 m</td><td><b>assumption</b></td><td>Walking per dog per day: two walks of about 25 minutes.</td></tr>
+<tr><td><code>DOG_SPEED</code></td><td>3,000 m/h</td><td>assumption (not flagged in the code)</td><td>Speed of a dog walk; slower walks mean more dogs on the street at once.</td></tr>
+<tr><td><code>PARK_W</code> / <code>PARK_D</code></td><td>×3 / 20 m</td><td><b>assumption</b></td><td>Paths in or within 20 m of a park, plaza, nature area or waterfront.</td></tr>
+<tr><td><code>DOG_PARK_W</code> / <code>DOG_PARK_D</code></td><td>×5 / 150 m</td><td><b>assumption</b></td><td>Paths within 150 m of a dog park (only 2 mapped).</td></tr>
+<tr><td><code>MAJOR_W</code> / <code>MAJOR_D</code></td><td>×0.5 / 15 m</td><td><b>assumption</b></td><td>Paths within 15 m of a major road's centerline.</td></tr>
+<tr><td><code>SHARE</code></td><td>see below</td><td><b>assumption</b></td><td>Part of the day's dog walking in each period.</td></tr>
+<tr><td><code>L_WALK</code></td><td>400 m</td><td>definition</td><td>5 minutes of walking at 4.8 km/h.</td></tr>
+</table>
+<h3>Assumed walking by time of day (SHARE)</h3>
+<table>
+<tr><th>Period</th><th>Hours</th><th>Share of the day</th><th>Per hour</th></tr>
+<tr><td>Early morning</td><td>5–7</td><td>15%</td><td>7.5%</td></tr>
+<tr><td>Morning peak</td><td>7–10</td><td>25%</td><td>8.3%</td></tr>
+<tr><td>Midday</td><td>10–16</td><td>20%</td><td>3.3%</td></tr>
+<tr><td>Evening peak</td><td>16–19</td><td>22%</td><td>7.3%</td></tr>
+<tr><td>Evening</td><td>19–22</td><td>15%</td><td>5.0%</td></tr>
+<tr><td>Night</td><td>22–5</td><td>3%</td><td>0.4%</td></tr>
+</table>
+<h3>Worked example: North Cambridge, morning peak, an ordinary street</h3>
+<p>686 licences ÷ 0.5 = 1,372 dogs × 2,500 m = 3.43 million dog-metres a day, over about 59 km of path ≈ 58 passes per metre
+a day. Morning peak: 58 × 8.3% ≈ 4.8 passes an hour; ÷ 3,000 m/h ≈ 0.0016 dogs per metre; × 400 m ≈ 0.65 dogs met;
+chance of at least one = 1 − e<sup>−0.65</sup> ≈ 48%. Park paths are higher and major roads lower than this even spread.</p>
+<h3>By neighborhood, if dogs were spread evenly (from <code>dogs_report.json</code>)</h3>
+<table><tr><th>Neighborhood</th><th>Active licences</th><th>Path length</th><th>Early morning</th><th>Morning peak</th><th>Midday</th><th>Evening peak</th><th>Evening</th><th>Night</th></tr><tr><td>North Cambridge</td><td>686</td><td>59 km</td><td>44%</td><td>48%</td><td>23%</td><td>43%</td><td>32%</td><td>3%</td></tr><tr><td>Neighborhood Nine</td><td>655</td><td>58 km</td><td>43%</td><td>46%</td><td>22%</td><td>42%</td><td>31%</td><td>3%</td></tr><tr><td>Strawberry Hill</td><td>151</td><td>18 km</td><td>34%</td><td>37%</td><td>17%</td><td>33%</td><td>24%</td><td>2%</td></tr><tr><td>Cambridgeport</td><td>445</td><td>55 km</td><td>33%</td><td>36%</td><td>16%</td><td>33%</td><td>24%</td><td>2%</td></tr><tr><td>East Cambridge</td><td>470</td><td>63 km</td><td>31%</td><td>34%</td><td>15%</td><td>31%</td><td>22%</td><td>2%</td></tr><tr><td>West Cambridge</td><td>639</td><td>86 km</td><td>31%</td><td>34%</td><td>15%</td><td>30%</td><td>22%</td><td>2%</td></tr><tr><td>Mid-Cambridge</td><td>367</td><td>51 km</td><td>30%</td><td>33%</td><td>15%</td><td>30%</td><td>21%</td><td>2%</td></tr><tr><td>Cambridge Highlands</td><td>129</td><td>19 km</td><td>29%</td><td>32%</td><td>14%</td><td>28%</td><td>20%</td><td>2%</td></tr><tr><td>Wellington-Harrington</td><td>178</td><td>26 km</td><td>29%</td><td>32%</td><td>14%</td><td>28%</td><td>20%</td><td>2%</td></tr><tr><td>Baldwin</td><td>160</td><td>31 km</td><td>23%</td><td>25%</td><td>11%</td><td>22%</td><td>16%</td><td>1%</td></tr><tr><td>Riverside</td><td>193</td><td>42 km</td><td>21%</td><td>23%</td><td>10%</td><td>20%</td><td>14%</td><td>1%</td></tr><tr><td>The Port</td><td>153</td><td>36 km</td><td>19%</td><td>21%</td><td>9%</td><td>19%</td><td>13%</td><td>1%</td></tr><tr><td>Area 2/MIT</td><td>40</td><td>39 km</td><td>5%</td><td>6%</td><td>2%</td><td>5%</td><td>3%</td><td>0%</td></tr></table>
+<p class="muted">"Path length" is the length of walking segments in the neighborhood (in kilometres). Segments by weight: ×0.5: 778, ×1: 14,324, ×1.5: 962, ×2.5: 14, ×3: 4,463, ×5: 179.</p>
+<details class="code"><summary>Code: dogs per neighborhood to the chance of meeting one</summary><pre>dogs = pd.read_csv(need(RAW / &quot;dogs_of_cambridge.csv&quot;, &quot;Fetch dogs_of_cambridge.&quot;))
+active = dogs[dogs[&quot;Is Active&quot;] == True].Neighborhood.value_counts()   # noqa: E712
+n_dogs = np.array([active.get(n, 0) for n in names]) / LICENSED
+hood_m = np.bincount(hood[inside], weights=seg_len[inside], minlength=len(names))
+hood_wm = np.bincount(hood[inside], weights=(seg_len * weight)[inside], minlength=len(names))
+passes_day = n_dogs * WALK_M / hood_m                     # per neighborhood, if spread evenly (report)
+seg_passes = n_dogs[hood] * WALK_M * weight / hood_wm[hood]   # dog passes per metre per day, per segment
+
+per_hour = np.array([SHARE[p[&quot;id&quot;]] / len(period_hours(p)) for p in PERIODS])
+raw = seg_passes[:, None] * per_hour[None, :] / DOG_SPEED * L_WALK   # expected dogs met in 5 min
+v = 1 - np.exp(-raw)</pre></details>
+<details class="code"><summary>Code: segment weights (parks, dog parks, major roads)</summary><pre>near = lambda geoms, d: np.isin(np.arange(len(mid)), shapely.STRtree(geoms).query(mid, predicate=&quot;dwithin&quot;, distance=d)[0])
+w = np.where(near(parks, PARK_D), PARK_W, 1.0)
+if dog_parks:
+    w = np.where(near(dog_parks, DOG_PARK_D), np.maximum(w, DOG_PARK_W), w)
+return np.where(near(roads, MAJOR_D), w * MAJOR_W, w)</pre></details>
+
+<h2 id="d-what-it-can-t-tell-you">What it can't tell you</h2>
+<div class="caveat"><ul><li><b>Most of this layer is assumption.</b> Licensed share, metres walked, dog speed, the time-of-day curve and all three street weights are guesses. Change one and every value moves.</li><li>Dogs are known per neighborhood only (homes are masked), so within a neighborhood a quiet side street next to many dog owners scores the same as one with none. The neighborhood boundary is a hard edge.</li><li>Only 2 dog parks are mapped (OSM); the city's other off-leash areas have no data layer, so their surroundings are under-weighted.</li><li>Plazas count as parks (×3), though dog walking there may be lower.</li><li>Segments just outside Cambridge take the nearest neighborhood's rate but are not part of its total, so they add walking rather than share it.</li><li>The same curve is used on every day of the week, and dogs belonging to people in Somerville, Boston or Arlington are not counted.</li></ul></div>
+
+<p class="muted" style="margin-top:40px">Built by <code>scores/build_dogs.py</code> · output <code>data/out/scores/dogs.json</code></p>
+</section><!-- details:end -->
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button')),ids=['summary','details'];
+  function show(id,focus){ids.forEach(function(x,i){var on=x===id;document.getElementById(x).hidden=!on;
+    tabs[i].setAttribute('aria-selected',on);tabs[i].tabIndex=on?0:-1;if(on&&focus)tabs[i].focus()})}
+  function fromHash(){var h=location.hash.slice(1),el=h&&document.getElementById(h);
+    show(h==='tab=details'||el&&document.getElementById('details').contains(el)?'details':'summary');
+    if(el)el.scrollIntoView()}
+  tabs.forEach(function(b,i){b.onclick=function(){show(ids[i]);history.replaceState(null,'','#tab='+ids[i])};
+    b.onkeydown=function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){show(ids[1-i],true);history.replaceState(null,'','#tab='+ids[1-i])}}});
+  window.addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>
+</main>
+</body>
+</html>

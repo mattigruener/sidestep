@@ -1,0 +1,220 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:45",
+      "arrive": "19:09",
+      "extra_min": 11.6,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Square Branch Library (Pearl St)",
+            "pt": [
+              42.3638,
+              -71.1035
+            ]
+          },
+          "match": "places",
+          "off_m": 31,
+          "id": "p_0b2aead49b",
+          "name": "Cambridge Library Central Square Branch",
+          "category": "culture",
+          "subcategory": "library",
+          "lat": 42.363946,
+          "lon": -71.103824,
+          "hours": "Mo,We,Fr 10:00-18:00; Tu,Th 10:00-21:00; Sep-Jun: Sa 10:00-14:00",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 31,
+          "at_min": 1128.3,
+          "at": "18:48",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 18.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+11.6 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:45, arrive 19:09"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Cambridge Library Central Square Branch: hours osm)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.1,
+        "route": 18.7
+      },
+      "scores": {
+        "noise": {
+          "a": 0.42,
+          "b": 0.197,
+          "diff": -0.223,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": 0.975,
+          "b": 0.954,
+          "diff": -0.021,
+          "stop_min": 5.0
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.308,
+          "diff": -0.129,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.446,
+          "diff": 0.301,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.281,
+          "diff": -0.118,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.533,
+          "diff": -0.237,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.104,
+          "b": 0.039,
+          "diff": -0.065,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.57,
+          "b": 0.67,
+          "diff": 0.1,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.06,
+          "b": 0.019,
+          "diff": -0.041,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.57,
+          "b": 0.341,
+          "diff": -0.229,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.36,
+          "diff": -0.045,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.166,
+          "b": 0.2,
+          "diff": 0.034,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.346,
+          "diff": 0.206,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.379,
+          "diff": 0.165,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Francis, J., Giles-Corti, B., Wood, L., Knuiman, M. (2012) Creating sense of community: The role of public space. Journal of Environmental Psychology",
+          "doi": "10.1016/j.jenvp.2012.01.002",
+          "finding": "Local public spaces that people use and visit are associated with a stronger sense of community.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_other_paper",
+            "doi_points_to": {
+              "doi": "10.1016/j.jenvp.2012.01.002",
+              "title": "Sensory displeasure reduces complex cognitive performance in the heat",
+              "year": 2012,
+              "authors": "Gaoua, Grantham, Racinais",
+              "journal": "Journal of Environmental Psychology"
+            },
+            "search": {
+              "verdict": "found",
+              "title_match": 1.0,
+              "match": {
+                "doi": "10.1016/j.jenvp.2012.07.002",
+                "title": "Creating sense of community: The role of public space",
+                "year": 2012,
+                "authors": "Francis, Giles-Corti, Wood",
+                "journal": "Journal of Environmental Psychology"
+              }
+            }
+          }
+        },
+        {
+          "citation": "Sandstrom, G. M., Dunn, E. W. (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "More brief interactions with acquaintances and familiar faces are linked to greater feelings of belonging and happiness.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

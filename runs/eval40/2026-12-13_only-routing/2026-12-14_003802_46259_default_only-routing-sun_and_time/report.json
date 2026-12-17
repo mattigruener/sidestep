@@ -1,0 +1,390 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r8",
+      "depart": "07:50",
+      "arrive": "08:10",
+      "extra_min": 8.4,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Square, Mass Ave (a local café there)",
+            "pt": [
+              42.3654,
+              -71.1037
+            ]
+          },
+          "match": "osm",
+          "off_m": 28,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.365509,
+          "lon": -71.104001,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 5.0,
+          "dist_m": 9,
+          "at_min": 481.915202906949,
+          "at": "08:02",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 15.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.4 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:50, arrive 08:10"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Central Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.423,
+          "b": 0.04,
+          "diff": -0.383,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.266,
+          "diff": -0.171,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.508,
+          "diff": 0.363,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.262,
+          "diff": -0.137,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.462,
+          "diff": -0.308,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.117,
+          "b": 0.163,
+          "diff": 0.046,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.532,
+          "b": 0.773,
+          "diff": 0.241,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.122,
+          "b": 0.016,
+          "diff": -0.106,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.516,
+          "b": 0.134,
+          "diff": -0.382,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.369,
+          "diff": -0.036,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.186,
+          "b": 0.198,
+          "diff": 0.012,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.066,
+          "diff": -0.074,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.576,
+          "diff": 0.362,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more interactions with weak ties, such as a barista, felt a greater sense of belonging and happiness.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley & Schroeder (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "People expected talking to strangers to be unpleasant, but it was more pleasant than commuting alone.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r11",
+      "depart": "18:45",
+      "arrive": "19:05",
+      "extra_min": 7.5,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Square, Mass Ave",
+            "pt": [
+              42.3654,
+              -71.1031
+            ]
+          },
+          "match": "osm",
+          "off_m": 59,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "railway=stop",
+          "lat": 42.364897,
+          "lon": -71.102891,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 5.0,
+          "dist_m": 24,
+          "at_min": 1126.7998775428823,
+          "at": "18:47",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 14.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.5 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:45, arrive 19:05"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Central Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.1,
+        "route": 14.6
+      },
+      "scores": {
+        "noise": {
+          "a": 0.42,
+          "b": 0.1,
+          "diff": -0.32,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": 0.975,
+          "b": 0.987,
+          "diff": 0.012,
+          "stop_min": 5.0
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.322,
+          "diff": -0.115,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.494,
+          "diff": 0.349,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.274,
+          "diff": -0.125,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.456,
+          "diff": -0.314,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.104,
+          "b": 0.073,
+          "diff": -0.031,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.57,
+          "b": 0.763,
+          "diff": 0.193,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.06,
+          "b": 0.011,
+          "diff": -0.049,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.57,
+          "b": 0.265,
+          "diff": -0.305,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.404,
+          "diff": -0.001,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.166,
+          "b": 0.13,
+          "diff": -0.036,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.103,
+          "diff": -0.037,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.474,
+          "diff": 0.26,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "More weak-tie interactions were linked to a stronger sense of belonging.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

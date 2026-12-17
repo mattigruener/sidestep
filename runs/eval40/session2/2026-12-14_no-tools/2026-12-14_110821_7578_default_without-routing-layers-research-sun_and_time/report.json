@@ -1,0 +1,207 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "17:00",
+      "arrive": "17:30",
+      "extra_min": 8.4,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank near Weeks Footbridge",
+            "pt": [
+              42.3702,
+              -71.1148
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank near Weeks Footbridge",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3702,
+          "lon": -71.1148,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 1036.5,
+          "at": "17:16",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 26.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.4 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:30"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank near Weeks Footbridge: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.157,
+          "b": 0.195,
+          "diff": 0.038,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.396,
+          "diff": -0.032,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.247,
+          "diff": 0.023,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.343,
+          "diff": -0.038,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.633,
+          "diff": -0.073,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.087,
+          "diff": -0.04,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.107,
+          "diff": 0.093,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.679,
+          "b": 0.684,
+          "diff": 0.005,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.029,
+          "b": 0.035,
+          "diff": 0.006,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.354,
+          "b": 0.309,
+          "diff": -0.045,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.242,
+          "diff": 0.089,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.211,
+          "b": 0.196,
+          "diff": -0.015,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.097,
+          "diff": -0.062,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.198,
+          "diff": 0.015,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Ulrich, R.S., Simons, R.F., Losito, B.D., Fiorito, E., Miles, M.A., Zelson, M. (1991) Stress recovery during exposure to natural and urban environments. Journal of Environmental Psychology",
+          "doi": "10.1016/S0272-4944(05)80184-7",
+          "finding": "People recovered faster from stress after viewing natural scenes than urban ones.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0272-4944(05)80184-7",
+            "title": "Stress recovery during exposure to natural and urban environments",
+            "year": 1991,
+            "authors": "Ulrich, Simons, Losito",
+            "journal": "Journal of Environmental Psychology"
+          }
+        },
+        {
+          "citation": "Bratman, G.N., Hamilton, J.P., Hahn, K.S., Daily, G.C., Gross, J.J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in nature reduced rumination compared with a walk in an urban setting.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

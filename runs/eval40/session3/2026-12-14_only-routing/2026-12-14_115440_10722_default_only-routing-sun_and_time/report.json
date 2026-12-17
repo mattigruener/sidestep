@@ -1,0 +1,225 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r15",
+      "depart": "13:45",
+      "arrive": "14:26",
+      "extra_min": 9.3,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Kresge Oval lawn beside the MIT Chapel",
+            "pt": [
+              42.3592,
+              -71.0947
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Kresge Oval lawn beside the MIT Chapel",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3592,
+          "lon": -71.0947,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 841.9,
+          "at": "14:02",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 31.8,
+        "route": 38.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.3 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 13:45, arrive 14:26"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Kresge Oval lawn beside the MIT Chapel: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.144,
+          "b": 0.188,
+          "diff": 0.044,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.247,
+          "b": 0.282,
+          "diff": 0.035,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.51,
+          "b": 0.449,
+          "diff": -0.061,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.223,
+          "b": 0.201,
+          "diff": -0.022,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.584,
+          "b": 0.559,
+          "diff": -0.025,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.405,
+          "b": 0.271,
+          "diff": -0.134,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.005,
+          "diff": -0.001,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.791,
+          "b": 0.785,
+          "diff": -0.006,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.013,
+          "b": 0.018,
+          "diff": 0.005,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.332,
+          "b": 0.325,
+          "diff": -0.007,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.271,
+          "b": 0.185,
+          "diff": -0.086,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.062,
+          "b": 0.038,
+          "diff": -0.024,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.211,
+          "b": 0.152,
+          "diff": -0.059,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.522,
+          "b": 0.45,
+          "diff": -0.072,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, while a walk along a busy road did not.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Berman, Jonides, Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Walking in or viewing nature improved attention and mood more than an urban walk.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Kaplan (1995) The restorative benefits of nature: toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Restful, green settings that gently hold attention let a tired mind recover.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

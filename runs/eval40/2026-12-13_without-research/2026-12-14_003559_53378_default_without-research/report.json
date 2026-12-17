@@ -1,0 +1,197 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "09:36",
+      "arrive": "09:58",
+      "extra_min": 3.0,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_e1b5f23192",
+          "name": "Little free library, Henri A. Termeer Square",
+          "category": "culture",
+          "subcategory": "public_bookcase",
+          "lat": 42.365271,
+          "lon": -71.082776,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 588.1,
+          "at": "09:48",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 18.9,
+        "route": 18.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.0 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:36, arrive 09:58"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Little free library, Henri A. Termeer Square: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.343,
+          "b": 0.333,
+          "diff": -0.01,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.41,
+          "b": 0.387,
+          "diff": -0.023,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.327,
+          "b": 0.327,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.36,
+          "b": 0.336,
+          "diff": -0.024,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.794,
+          "b": 0.788,
+          "diff": -0.006,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.132,
+          "diff": -0.01,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.006,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.59,
+          "b": 0.597,
+          "diff": 0.007,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.089,
+          "b": 0.082,
+          "diff": -0.007,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.441,
+          "b": 0.435,
+          "diff": -0.006,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.286,
+          "b": 0.247,
+          "diff": -0.039,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.226,
+          "diff": -0.003,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.071,
+          "b": 0.098,
+          "diff": 0.027,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.344,
+          "b": 0.331,
+          "diff": -0.013,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "history",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Park, D. C., Lodi-Smith, J., Drew, L., et al. (2014) The impact of sustained engagement on cognitive function in older adults: The Synapse Project. Psychological Science",
+          "doi": "10.1177/0956797613499592",
+          "finding": "Older adults who took up new, demanding activities such as digital photography or quilting showed improved memory compared with those who did only social or low-demand activities.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797613499592",
+            "title": "The Impact of Sustained Engagement on Cognitive Function in Older Adults",
+            "year": 2013,
+            "authors": "Park, Lodi-Smith, Drew",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Levy, B. R., Slade, M. D., Kunkel, S. R., Kasl, S. V. (2002) Longevity increased by positive self-perceptions of aging. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.83.2.261",
+          "finding": "Older people with more positive views of ageing lived about 7.5 years longer, which supports working against the worry of being too old to start something.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.83.2.261",
+            "title": "Longevity increased by positive self-perceptions of aging.",
+            "year": 2002,
+            "authors": "Levy, Slade, Kunkel",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "07:50",
+      "arrive": "08:10",
+      "extra_min": 8.1,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_17720fc926",
+          "name": "Pepita Coffee",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.367872,
+          "lon": -71.098031,
+          "hours": "Mo-Fr 07:00-18:00; Sa,Su 08:00-17:00",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 476.6,
+          "at": "07:57",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 15.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.1 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:50, arrive 08:10"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Pepita Coffee: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.423,
+          "b": 0.314,
+          "diff": -0.109,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.305,
+          "diff": -0.132,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.326,
+          "diff": 0.181,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.318,
+          "diff": -0.081,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.723,
+          "diff": -0.047,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.117,
+          "b": 0.175,
+          "diff": 0.058,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.532,
+          "b": 0.544,
+          "diff": 0.012,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.122,
+          "b": 0.088,
+          "diff": -0.034,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.516,
+          "b": 0.422,
+          "diff": -0.094,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.368,
+          "diff": -0.037,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.186,
+          "b": 0.188,
+          "diff": 0.002,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.099,
+          "diff": -0.041,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.473,
+          "diff": 0.259,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "people"
+      ],
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "18:45",
+      "arrive": "19:03",
+      "extra_min": 5.8,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_a509b7f28e",
+          "name": "Caphe Collective",
+          "category": "food",
+          "subcategory": "restaurant",
+          "lat": 42.364635,
+          "lon": -71.102114,
+          "hours": "Mo-Su 07:00-23:00",
+          "hours_source": "city",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1125.7,
+          "at": "18:46",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 12.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.8 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:45, arrive 19:03"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.1,
+        "route": 12.9
+      },
+      "scores": {
+        "noise": {
+          "a": 0.42,
+          "b": 0.355,
+          "diff": -0.065,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": 0.975,
+          "b": 0.983,
+          "diff": 0.008,
+          "stop_min": 5.0
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.39,
+          "diff": -0.047,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.36,
+          "diff": 0.215,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.347,
+          "diff": -0.052,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.62,
+          "diff": -0.15,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.104,
+          "b": 0.057,
+          "diff": -0.047,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.57,
+          "b": 0.65,
+          "diff": 0.08,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.06,
+          "b": 0.046,
+          "diff": -0.014,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.57,
+          "b": 0.487,
+          "diff": -0.083,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.524,
+          "diff": 0.119,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.166,
+          "b": 0.161,
+          "diff": -0.005,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.142,
+          "diff": 0.002,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.48,
+          "diff": 0.266,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "lighting",
+        "local"
+      ],
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

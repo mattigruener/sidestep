@@ -1,0 +1,428 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r10",
+      "depart": "07:00",
+      "arrive": "07:30",
+      "extra_min": 7.5,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Stata Center (MIT)",
+            "pt": [
+              42.3619,
+              -71.0902
+            ]
+          },
+          "match": "osm",
+          "off_m": 0,
+          "id": null,
+          "name": "32 Stata Center",
+          "category": null,
+          "subcategory": "building=university",
+          "lat": 42.3619,
+          "lon": -71.0902,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 6,
+          "at_min": 431.1550235882051,
+          "at": "07:11",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Main Street at Kendall Square",
+            "pt": [
+              42.3625,
+              -71.0862
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Main Street at Kendall Square",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3625,
+          "lon": -71.0862,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 435.7,
+          "at": "07:18",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 28.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.5 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:00, arrive 07:30"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: 32 Stata Center: hours unknown; Main Street at Kendall Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.211,
+          "b": 0.312,
+          "diff": 0.101,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.416,
+          "diff": -0.064,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.257,
+          "diff": 0.068,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.34,
+          "diff": -0.059,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.754,
+          "diff": 0.028,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.165,
+          "b": 0.131,
+          "diff": -0.034,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.005,
+          "diff": 0.003,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.681,
+          "b": 0.749,
+          "diff": 0.068,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.058,
+          "b": 0.073,
+          "diff": 0.015,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.325,
+          "b": 0.4,
+          "diff": 0.075,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.026,
+          "diff": -0.044,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.236,
+          "b": 0.144,
+          "diff": -0.092,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.135,
+          "diff": 0.106,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.214,
+          "diff": 0.089,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Killingsworth & Gilbert (2010) A wandering mind is an unhappy mind. Science",
+          "doi": "10.1126/science.1192439",
+          "finding": "People report being less happy when their mind wanders away from what they are doing, so attention to the present is linked to better mood.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1126/science.1192439",
+            "title": "A Wandering Mind Is an Unhappy Mind",
+            "year": 2010,
+            "authors": "Killingsworth, Gilbert",
+            "journal": "Science"
+          }
+        },
+        {
+          "citation": "Ward, Duke, Gneezy & Bos (2017) Brain Drain: The Mere Presence of One's Own Smartphone Reduces Available Cognitive Capacity. Journal of the Association for Consumer Research",
+          "doi": "10.1086/691462",
+          "finding": "Having a smartphone nearby reduced available cognitive capacity, even when it was not in use.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1086/691462",
+            "title": "Brain Drain: The Mere Presence of One’s Own Smartphone Reduces Available Cognitive Capacity",
+            "year": 2017,
+            "authors": "Ward, Duke, Gneezy",
+            "journal": "Journal of the Association for Consumer Research"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r9",
+      "depart": "16:10",
+      "arrive": "16:40",
+      "extra_min": 7.5,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Main Street at Kendall Square",
+            "pt": [
+              42.3625,
+              -71.0862
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Main Street at Kendall Square",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3625,
+          "lon": -71.0862,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 982.5,
+          "at": "16:22",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Stata Center (MIT)",
+            "pt": [
+              42.3619,
+              -71.0902
+            ]
+          },
+          "match": "osm",
+          "off_m": 0,
+          "id": null,
+          "name": "32 Stata Center",
+          "category": null,
+          "subcategory": "building=university",
+          "lat": 42.3619,
+          "lon": -71.0902,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 6,
+          "at_min": 987.0449769432287,
+          "at": "16:27",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 28.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.5 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:40"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Main Street at Kendall Square: hours unknown; 32 Stata Center: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.314,
+          "diff": 0.099,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.416,
+          "diff": -0.064,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.257,
+          "diff": 0.068,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.34,
+          "diff": -0.059,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.754,
+          "diff": 0.028,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.101,
+          "b": 0.106,
+          "diff": 0.005,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.005,
+          "diff": 0.003,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.696,
+          "b": 0.747,
+          "diff": 0.051,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.03,
+          "b": 0.035,
+          "diff": 0.005,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.387,
+          "b": 0.459,
+          "diff": 0.072,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.026,
+          "diff": -0.044,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.212,
+          "b": 0.128,
+          "diff": -0.084,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.135,
+          "diff": 0.106,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.214,
+          "diff": 0.089,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Berman, Jonides & Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "A walk through a more restorative setting improved directed attention more than a walk along a busy street.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

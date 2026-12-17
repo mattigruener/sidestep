@@ -1,0 +1,139 @@
+{
+  "status": "submitted",
+  "pid": 39848,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "mode": "bike",
+      "via": [
+        [
+          42.376965,
+          -71.120887
+        ],
+        [
+          42.394067,
+          -71.133953
+        ]
+      ],
+      "depart": "19:30",
+      "stops": [
+        {
+          "place_id": "p_d6c8623887",
+          "minutes": 4
+        }
+      ],
+      "change": "After drop-off, ride up through Cambridge Common and stop for 4 minutes on a bench there. Put the phone away, then ride on home along your usual North Cambridge streets.",
+      "why": "The ride home is Erin's only stretch with no work and no kids, and the evening has been getting eaten by work. A short, planned stop with nothing to do puts a clear break between the two halves of the day. The Common is a big lit green space (lighting about 0.89, green 0.48 and canopy 0.53 nearby, against 0.33 and 0.37 on the usual route). It is also much quieter than the main road: noise score about 0.39 around the Common vs 0.17 on the usual route. Estimated cost: 4 min on the bench, 1 min to lock up and about 1-2 min of extra riding, so roughly 6-7 min against the 10 min budget. The 19:30 departure doesn't change.",
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, while a walk along a busy road did not."
+        },
+        {
+          "citation": "Sonnentag & Fritz (2007) The Recovery Experience Questionnaire: development and validation of a measure for assessing recuperation and unwinding from work. Journal of Occupational Health Psychology",
+          "doi": "10.1037/1076-8998.12.3.204",
+          "finding": "Psychological detachment from work during non-work time is linked to better well-being."
+        }
+      ],
+      "scores": {
+        "green": [
+          0.331,
+          0.478
+        ],
+        "noise": [
+          0.172,
+          0.385
+        ],
+        "canopy": [
+          0.372,
+          0.534
+        ]
+      },
+      "when": "Trip home after the 19:30 drop-off (dark by then), every week",
+      "caveats": "Scores for the new route are area means around the Common, not a measured route. The system routes the shortest path through the points, so the exact streets may differ. Bench hours are assumed 24/7 and it will be dark (sunset 18:37). The Common is lit but quiet at night, so skip the stop if it doesn't feel right. The map knows no bike lanes or one-way streets, so this is not a claim about cycling safety. The bike stays with her the whole day and ends at home, so nothing is left overnight. Short evidence mostly comes from longer nature exposure, so a 4-minute pause is a smaller dose than studied.  Four minutes of break might not feel like much.",
+      "index": 0,
+      "route_id": "r4",
+      "arrive": "19:58",
+      "extra_min": 5.2,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_d6c8623887",
+          "name": "Bench, Cambridge Common",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.376965,
+          "lon": -71.120887,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 1182.7,
+          "at": "19:43",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3"
+    },
+    {
+      "trip_seq": 0,
+      "mode": "bike",
+      "via": [
+        [
+          42.3688,
+          -71.1173
+        ],
+        [
+          42.358626,
+          -71.087691
+        ],
+        [
+          42.362681,
+          -71.08528
+        ]
+      ],
+      "depart": "07:22",
+      "stops": [],
+      "change": "Leave 8 minutes earlier and ride down to the Charles at Riverbend Park near Harvard. Follow the river path east past the MIT Sailing Pavilion, then cut up to work from the water.",
+      "why": "The morning ride is when the day's work hasn't started yet. Riding beside open water, instead of Mass Ave traffic (water score 0.0 on the usual route), gives a calm, restful start before the 07:57 start time. Blue-space views are linked to more restorative experiences, and the river side has less traffic noise. I estimate about +1 km (+3-4 min of riding), so leaving at 07:22 keeps the 07:57 arrival with spare time, inside the 10-minute budget. It is in daylight (sunrise 06:35).",
+      "evidence": [
+        {
+          "citation": "White, Smith, Humphryes, Pahl, Snelling, Depledge (2010) Blue space: The importance of water for preference, affect, and restorativeness ratings of natural and built scenes. Journal of Environmental Psychology",
+          "doi": "10.1016/j.jenvp.2010.04.004",
+          "finding": "Scenes with water were rated more restorative and preferred over similar scenes without water."
+        }
+      ],
+      "scores": {
+        "water": [
+          0.0,
+          0.14
+        ]
+      },
+      "when": "Morning ride to work, leaving 07:22 instead of 07:30",
+      "caveats": "I could not time the route, so the extra distance is my estimate; the system will measure it. The water score for the new route is an area value near the river, not measured. Riverside paths can be busy with other cyclists and runners. Map knows nothing about bike lanes or cycling stress, so this is not a safety claim. The riverside path may also be affected by Memorial Drive crossings. The bike ends at work so the evening ride home from work is possible as usual.",
+      "index": 1,
+      "route_id": "r5",
+      "arrive": "07:57",
+      "extra_min": 7.8,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Erin, here are two small changes to try. On the way home after drop-off, ride up through Cambridge Common and sit on a bench for four minutes with nothing to do. In the morning, leave a bit earlier and ride along the Charles for a calm start before work. Both fit your fixed times, and they give you a little stretch that isn't work or parenting. Try the Common pause first. It needs no change to your 19:30 departure.",
+  "considered": "I looked at the pickup trip (19:15 to 19:24) but it is too tight to add anything. I also looked at Vellucci Plaza and Joan Lorentz Park as stops but they are further off the route. I checked the plaza benches but they gave a smaller gain than the Common. I did not suggest walking or transit because the bike ride is already her exercise and fits her day.",
+  "stats": {
+    "steps": 6,
+    "tool_calls": 19,
+    "input_tokens": 125269,
+    "output_tokens": 10637,
+    "cost_usd": 0.1969,
+    "seconds": 87.1
+  },
+  "error": null
+}

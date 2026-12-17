@@ -1,0 +1,134 @@
+{
+  "status": "submitted",
+  "pid": 52828,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "07:07",
+      "stops": [
+        {
+          "name": "Main Street, Kendall Square (east of Kendall/MIT station)",
+          "pt": [
+            42.3627,
+            -71.0845
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave at 07:07 and walk down toward Main Street in Kendall Square, then up to work. Phone in your pocket until you reach Main Street. On that stretch pick one building and notice its details: materials, windows, rooflines.",
+      "why": "You want to notice good things around you, and your commute feels like dead time. This route is only 2.2 minutes longer than your usual one (24.9 min vs 22.7). It passes through Kendall's mix of old brick, labs and new architecture, so there is plenty to look at. Leaving at 07:07 still gets you to work by 07:32, before the 07:33 start. The phone-away stretch gives the walk one clear job.",
+      "evidence": [
+        {
+          "citation": "Nisbet, E. K. & Zelenski, J. M. (2011) Underestimating Nearby Nature: Affective Forecasting Errors Obscure the Happy Path to Sustainability. Psychological Science",
+          "doi": "10.1177/0956797611418527",
+          "finding": "People underestimate how much happier they feel when walking through nearby, ordinary surroundings, so these walks are worth the attention."
+        }
+      ],
+      "when": "Morning walk to work, leaving 07:07",
+      "caveats": "Routing is modelled shortest path via a point. I can't verify what you'll find attractive along it, or the street conditions. Leaving 3 minutes earlier is needed to keep the 07:33 start.",
+      "index": 0,
+      "arrive": "07:32",
+      "extra_min": 2.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Main Street, Kendall Square (east of Kendall/MIT station)",
+            "pt": [
+              42.3627,
+              -71.0845
+            ]
+          },
+          "match": "osm",
+          "off_m": 10,
+          "id": null,
+          "name": "Main Street",
+          "category": null,
+          "subcategory": "highway=primary",
+          "lat": 42.362626672750636,
+          "lon": -71.0844360336761,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 9,
+          "at_min": 441.7,
+          "at": "07:22",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "16:10",
+      "stops": [
+        {
+          "name": "Main Street, Kendall Square (east of Kendall/MIT station)",
+          "pt": [
+            42.3627,
+            -71.0845
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "After work, walk home via Main Street in Kendall Square instead of the direct way. Look up and pick a favourite building or detail to describe to someone later.",
+      "why": "The route costs 2.2 extra minutes (24.9 vs 22.7). It is in afternoon daylight (sunset 18:37). The evening walk is a low-pressure time to practise noticing, and you can compare what you see with the morning.",
+      "evidence": [
+        {
+          "citation": "Kaplan, S. (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Settings that gently hold attention (soft fascination) help restore directed attention and mental well-being."
+        }
+      ],
+      "when": "Walk home after work, 16:10",
+      "caveats": "The route is a modelled path through one waypoint. What is actually visually interesting is not measured here. It is a small change, so it may feel familiar after a few weeks, and you can vary the waypoint.",
+      "index": 1,
+      "arrive": "16:35",
+      "extra_min": 2.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Main Street, Kendall Square (east of Kendall/MIT station)",
+            "pt": [
+              42.3627,
+              -71.0845
+            ]
+          },
+          "match": "osm",
+          "off_m": 10,
+          "id": null,
+          "name": "Main Street",
+          "category": null,
+          "subcategory": "highway=primary",
+          "lat": 42.362626672750636,
+          "lon": -71.0844360336761,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 9,
+          "at_min": 980.2,
+          "at": "16:20",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Try a small twist on your walks. Walk to work through Kendall Square on Main Street, leaving at 07:07, and keep the phone in your pocket along that stretch. Pick one building and notice what it's made of and how it's shaped. After work, take the same Main Street way home. Each walk is only about two minutes longer, and you'll still be at your desk before 07:33. Treat it as a small game: by the end of the week, see if you can describe a few buildings on your route.",
+  "considered": "Longer loops: Memorial Drive/MIT (+15 to +19 min) and a northern loop (+14.7 min). They were over the 10-minute budget. I picked the shorter Kendall Square via route (+2.2 min), which fits the budget and the fixed 07:33 start. I did not add a timed stop because I couldn't confirm a specific place to stop.",
+  "stats": {
+    "steps": 5,
+    "tool_calls": 9,
+    "input_tokens": 33280,
+    "output_tokens": 3936,
+    "cost_usd": 0.0497,
+    "seconds": 36.9
+  },
+  "error": null
+}

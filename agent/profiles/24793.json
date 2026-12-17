@@ -1,0 +1,248 @@
+{
+  "pid": 24793,
+  "name": "Ryan Zhang",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.381616,
+    "lon": -71.124209,
+    "hood": "Neighborhood Nine"
+  },
+  "work": {
+    "lat": 42.378079,
+    "lon": -71.119008,
+    "hood": "Baldwin"
+  },
+  "outcome": {
+    "id": "O19",
+    "area": "Social",
+    "outcome": "Feels accepted by the people around them",
+    "subgoal": "I want to feel like I fit in where I am.",
+    "scenario": "The user is one of the few older students in a master's programme and feels out of step with classmates in their twenties. They want to belong, but tend to keep to themselves rather than risk feeling out of place.",
+    "fit": "30–54 and heading to Harvard: fits a mature student",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:12 (trip 0)",
+    "work end 16:35 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:00",
+      "arrive": "07:12",
+      "minutes": 12.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.381616,
+        -71.124209
+      ],
+      "to_pt": [
+        42.378079,
+        -71.119008
+      ],
+      "km": 0.58,
+      "limits": {
+        "arrive_by": "07:12",
+        "next_depart": "16:35"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 12.1,
+          "metres": 968
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "16:35",
+      "arrive": "16:47",
+      "minutes": 12.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.378079,
+        -71.119008
+      ],
+      "to_pt": [
+        42.381616,
+        -71.124209
+      ],
+      "km": 0.58,
+      "limits": {
+        "depart_not_before": "16:35",
+        "next_depart": "17:15"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 12.1,
+          "metres": 968
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "home",
+      "to": "shopping",
+      "purpose": "shop",
+      "depart": "17:15",
+      "arrive": "17:24",
+      "minutes": 9.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.381616,
+        -71.124209
+      ],
+      "to_pt": [
+        42.385359,
+        -71.119609
+      ],
+      "km": 0.56,
+      "limits": {
+        "next_depart": "17:29"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 9.1,
+          "metres": 730
+        }
+      ]
+    },
+    {
+      "seq": 3,
+      "from": "shopping",
+      "to": "shopping",
+      "purpose": "shop",
+      "depart": "17:29",
+      "arrive": "17:31",
+      "minutes": 2.3,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.385359,
+        -71.119609
+      ],
+      "to_pt": [
+        42.384155,
+        -71.119461
+      ],
+      "km": 0.13,
+      "limits": {
+        "next_depart": "17:36"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 2.3,
+          "metres": 186
+        }
+      ]
+    },
+    {
+      "seq": 4,
+      "from": "shopping",
+      "to": "home",
+      "purpose": "home",
+      "depart": "17:36",
+      "arrive": "17:46",
+      "minutes": 9.9,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.384155,
+        -71.119461
+      ],
+      "to_pt": [
+        42.381616,
+        -71.124209
+      ],
+      "km": 0.48,
+      "limits": {
+        "next_depart": "17:51"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 9.9,
+          "metres": 795
+        }
+      ]
+    },
+    {
+      "seq": 5,
+      "from": "home",
+      "to": "shopping",
+      "purpose": "shop",
+      "depart": "17:51",
+      "arrive": "18:00",
+      "minutes": 9.2,
+      "mode": "car",
+      "how": "car",
+      "from_pt": [
+        42.381616,
+        -71.124209
+      ],
+      "to_pt": [
+        42.388902,
+        -71.118901
+      ],
+      "km": 0.92,
+      "limits": {
+        "next_depart": "18:05"
+      },
+      "legs": [
+        {
+          "mode": "car",
+          "minutes": 5.0,
+          "metres": 1233
+        }
+      ],
+      "note": "recorded as a car trip; the agent may suggest walking or transit instead, but not a different bike or car route"
+    },
+    {
+      "seq": 6,
+      "from": "shopping",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:05",
+      "arrive": "18:14",
+      "minutes": 9.3,
+      "mode": "car",
+      "how": "car",
+      "from_pt": [
+        42.388902,
+        -71.118901
+      ],
+      "to_pt": [
+        42.381616,
+        -71.124209
+      ],
+      "km": 0.92,
+      "limits": {},
+      "legs": [
+        {
+          "mode": "car",
+          "minutes": 4.0,
+          "metres": 1351
+        }
+      ],
+      "note": "recorded as a car trip; the agent may suggest walking or transit instead, but not a different bike or car route"
+    }
+  ]
+}

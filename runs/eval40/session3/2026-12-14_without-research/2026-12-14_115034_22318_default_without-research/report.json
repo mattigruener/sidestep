@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r9",
+      "depart": "16:35",
+      "arrive": "17:09",
+      "extra_min": 7.1,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1010.2,
+          "at": "16:50",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.8,
+        "route": 28.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.1 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:35, arrive 17:09"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.283,
+          "b": 0.344,
+          "diff": 0.061,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.401,
+          "b": 0.49,
+          "diff": 0.089,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.366,
+          "b": 0.165,
+          "diff": -0.201,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.316,
+          "b": 0.47,
+          "diff": 0.154,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.664,
+          "b": 0.75,
+          "diff": 0.086,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.032,
+          "b": 0.097,
+          "diff": 0.065,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.612,
+          "b": 0.585,
+          "diff": -0.027,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.047,
+          "b": 0.059,
+          "diff": 0.012,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.489,
+          "b": 0.533,
+          "diff": 0.044,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.222,
+          "b": 0.156,
+          "diff": -0.066,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.281,
+          "b": 0.301,
+          "diff": 0.02,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.159,
+          "diff": 0.008,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.337,
+          "b": 0.101,
+          "diff": -0.236,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise",
+        "people",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination more than a walk in an urban setting.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Kaplan (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Green settings help people recover from mental fatigue by effortlessly holding their attention.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "status": "submitted",
+  "pid": 24233,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r13",
+      "depart": "18:10",
+      "stops": [
+        {
+          "place_id": "p_cd510c171c",
+          "minutes": 5
+        }
+      ],
+      "change": "Leave work at 18:10 and walk to the Broad Canal walkway by the office. Sit or stand there for about 5 minutes with your phone away, then walk on to Kendall and take the Red Line to Harvard. Walk home from there; this skips the bus 77.",
+      "why": "You come away from the commute feeling behind. A few minutes by water and trees is the kind of short green-and-blue dose linked to better self-esteem (d=0.46) and mood, and the effect is largest for short bouts. Water adds more. Counting the 5 minutes at the canal, the route's water score rises from 0.07 to 0.30 and green from 0.30 to 0.34. Canopy is about the same (0.29 vs 0.30). The trip takes about 4.6 minutes longer than your usual one, inside your 10-minute budget. It is daylight; sunset is 18:37. This is a break you can repeat every week.",
+      "evidence": [
+        "psyc-06",
+        "feat-05",
+        "feat-00"
+      ],
+      "scores": {
+        "water": [
+          0.07,
+          0.299
+        ],
+        "green": [
+          0.303,
+          0.336
+        ],
+        "canopy": [
+          0.297,
+          0.286
+        ]
+      },
+      "when": "After work, leaving 18:10",
+      "caveats": "Scores are modelled. The canal is a small, partly private walkway, so it is not a big park. The data says nothing about how busy it is. The canal is open 24/7 by assumed rule hours. A phone-free pause is the point, but the data cannot check that. The study evidence is general nature exposure, not specific to people who compare themselves with others.",
+      "index": 0,
+      "arrive": "18:36",
+      "extra_min": 4.6,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_cd510c171c",
+          "name": "Broad Canal Walkway",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.362672,
+          "lon": -71.081838,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 5.0,
+          "dist_m": 47,
+          "at_min": 1091.7279098117078,
+          "at": "18:12",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "07:33",
+      "stops": [
+        {
+          "place_id": "p_cd510c171c",
+          "minutes": 5
+        }
+      ],
+      "change": "Leave at 07:33 and take bus 74 from Waterhouse St to Harvard, then the Red Line to Kendall/MIT. Walk to the Broad Canal walkway next to the office and take 5 minutes there before work. You still arrive well before 08:10.",
+      "why": "The start of the day is when the comparing happens. A short stop by water before you sit down at your desk is a quick, low-cost dose of the nature contact linked to better self-esteem and mood. The water score rises from 0.05 to 0.35 with the stop. It costs about 6 minutes (1 for the bus option and 5 at the canal) against a 10-minute budget. Arrival is around 08:01, so the 08:10 start is safe.",
+      "evidence": [
+        "psyc-06",
+        "feat-05"
+      ],
+      "scores": {
+        "water": [
+          0.053,
+          0.345
+        ],
+        "green": [
+          0.393,
+          0.26
+        ],
+        "canopy": [
+          0.318,
+          0.253
+        ]
+      },
+      "when": "Morning commute, leaving 07:33",
+      "caveats": "Green and canopy are lower than your usual route, because the bus walk is less leafy. This trade favours water over greenery. Bus 74 times come from the timetable, and the wait at Harvard is only about 0.1 minutes, so a late bus could cost you a train. Scores are modelled.",
+      "index": 1,
+      "arrive": "08:01",
+      "extra_min": 6.0,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_cd510c171c",
+          "name": "Broad Canal Walkway",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.362672,
+          "lon": -71.081838,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 5.0,
+          "dist_m": 47,
+          "at_min": 473.86774673212807,
+          "at": "07:54",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Try giving yourself a short pause by the water at both ends of your day. After work, leave at 18:10, spend about five minutes at the Broad Canal walkway next to the office, and then go home as usual. That is a few minutes of water and trees, and it gives you a break from your phone. In the morning you can do the same by leaving at 07:33 and stopping at the canal before you go in. It costs 5–6 minutes extra and you'll still be in comfortably before 08:10.",
+  "considered": "I tried leaving the train at Central and walking the rest, but it added 18–22 minutes, which is over budget. Boarding at Porter added 8 minutes and had less green and water, though a bit more culture. A greener walk to Cambridge Common did not work because the trip has to end at work. Walking home from Kendall instead of taking bus 77 is the same as the fast subway route, so I used it only as the base for the evening canal stop.",
+  "stats": {
+    "steps": 9,
+    "tool_calls": 26,
+    "input_tokens": 199528,
+    "output_tokens": 11158,
+    "cost_usd": 0.1976,
+    "seconds": 88.7
+  },
+  "error": null
+}

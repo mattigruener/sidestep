@@ -1,0 +1,129 @@
+{
+  "status": "submitted",
+  "pid": 17452,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "16:30",
+      "stops": [
+        {
+          "place_id": "p_5c6066e3f8",
+          "minutes": 3
+        }
+      ],
+      "change": "Walk home by the Fresh Pond edge: go via the pond entrance on the Fresh Pond Reservation path (the one by Concord Ave). Stop for about 3 minutes at the water and look at how wide the view is, then carry on home.",
+      "why": "Her outcome is to feel awe again on a route that has gone invisible. The awe-walk trial found that a short weekly walk, done while looking for vastness and novelty, raised awe and cut daily distress. This version costs 5.1 min of walking plus 3 min at the water, so 8.1 min against a 10 min budget. Compared with her usual way, green goes 0.49 to 0.62, water 0.17 to 0.30, canopy 0.51 to 0.61 and birdsong 0.04 to 0.10. It is also much quieter (0.06 to 0.24, higher is quieter). I chose higher for all of these because the evidence favours green, water, canopy, birdsong and quiet for awe. It is light at 16:30 and the pond is open dawn to dusk, so the walk stays in daylight.",
+      "evidence": [
+        "spir-00",
+        "feat-18",
+        "spir-02",
+        "feat-09"
+      ],
+      "scores": {
+        "green": [
+          0.493,
+          0.618
+        ],
+        "water": [
+          0.173,
+          0.301
+        ],
+        "canopy": [
+          0.507,
+          0.614
+        ],
+        "birdsong": [
+          0.038,
+          0.098
+        ],
+        "noise": [
+          0.058,
+          0.236
+        ]
+      },
+      "when": "After work, leaving 16:30 (about 26 min plus the pause, home by about 17:00)",
+      "caveats": "Scores are modelled, not measured. The awe-walk evidence comes from a small trial of adults aged 60-90, and the awe is meant to come from her paying attention, not from the route alone. Opening hours are rule-based (dawn-dusk). Leave the pause out if you are running late.",
+      "index": 0,
+      "arrive": "16:59",
+      "extra_min": 8.1,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_5c6066e3f8",
+          "name": "Fresh Pond",
+          "category": "waterfront",
+          "subcategory": "water_edge",
+          "lat": 42.384173,
+          "lon": -71.14891,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1000.5,
+          "at": "16:40",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r8",
+      "depart": "06:55",
+      "stops": [],
+      "change": "Leave 5 minutes earlier, at 06:55, and go via the Fresh Pond Reservation entrance on the way to work. Walk the pond-side path instead of the usual streets, and look up at the tall trees and across the water as you pass.",
+      "why": "The same six-year routine makes the trip invisible, and a new, greener, waterside path breaks that pattern. The detour adds 5.1 min, so leaving at 06:55 still gets her to work by 07:21. Green goes 0.49 to 0.62, water 0.17 to 0.30, canopy 0.51 to 0.61, birdsong 0.07 to 0.19 and quietness 0.06 to 0.23. Early morning has the most birdsong, and tall trees and water are the sights linked to awe. It is daylight, since sunrise is 06:35.",
+      "evidence": [
+        "spir-00",
+        "feat-18",
+        "spir-02",
+        "feat-09"
+      ],
+      "scores": {
+        "green": [
+          0.493,
+          0.618
+        ],
+        "water": [
+          0.173,
+          0.301
+        ],
+        "canopy": [
+          0.507,
+          0.614
+        ],
+        "birdsong": [
+          0.074,
+          0.193
+        ],
+        "noise": [
+          0.055,
+          0.232
+        ]
+      },
+      "when": "Morning, leaving 06:55 (arrive 07:21)",
+      "caveats": "Modelled scores. Birdsong is modelled for May-June, so late September will be quieter. Arrival at 07:21 leaves no spare time, so leave on time.",
+      "index": 1,
+      "arrive": "07:21",
+      "extra_min": 5.1,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Your usual walk has probably faded into the background after six years. Try going by Fresh Pond for a change. In the morning, leave at 06:55 and cut through the pond entrance. On the way home, take the same path and stop for a few minutes at the water. Look for the wide view and the tall trees, because noticing those is what brings the awe back. The route is greener, quieter and has more water along it, and it costs you about 5 extra minutes each way, plus a short pause on the way home.",
+  "considered": "I tried a plain green-and-water preference route (almost no change from the usual route) and a route via the CCC Overlook (7.6 extra min, little gain). I also tried a pond-edge walk home via Black's Nook and Fresh Pond (9.9 extra min), but it scored worse than the simpler Fresh Pond entrance route. I chose the Fresh Pond entrance route because it was the biggest gain for the least time.",
+  "stats": {
+    "steps": 9,
+    "tool_calls": 23,
+    "input_tokens": 219147,
+    "output_tokens": 5935,
+    "cost_usd": 0.1414,
+    "seconds": 53.7
+  },
+  "error": null
+}

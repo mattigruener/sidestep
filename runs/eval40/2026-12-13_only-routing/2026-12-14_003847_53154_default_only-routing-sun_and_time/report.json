@@ -1,0 +1,232 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "05:40",
+      "arrive": "06:09",
+      "extra_min": 3.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Square (Mass Ave)",
+            "pt": [
+              42.3733,
+              -71.1189
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_9e9c2c6c63",
+          "name": "Harvard Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.3735,
+          "lon": -71.118981,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 17,
+          "at_min": 356.84032661874284,
+          "at": "05:57",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Central Square (Mass Ave)",
+            "pt": [
+              42.3652,
+              -71.1033
+            ]
+          },
+          "match": "osm",
+          "off_m": 48,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "railway=stop",
+          "lat": 42.364897,
+          "lon": -71.102891,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 37,
+          "at_min": 364.1002331838701,
+          "at": "06:04",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 25.5,
+        "route": 28.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 05:40, arrive 06:09"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Central Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 23.5,
+        "route": 26.7
+      },
+      "scores": {
+        "noise": {
+          "a": 0.325,
+          "b": 0.322,
+          "diff": -0.003,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.954,
+          "b": 0.977,
+          "diff": 0.023,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.506,
+          "b": 0.413,
+          "diff": -0.093,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.177,
+          "b": 0.339,
+          "diff": 0.162,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.429,
+          "b": 0.366,
+          "diff": -0.063,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.729,
+          "b": 0.618,
+          "diff": -0.111,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.062,
+          "diff": 0.062,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.354,
+          "b": 0.426,
+          "diff": 0.072,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.25,
+          "b": 0.199,
+          "diff": -0.051,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.577,
+          "b": 0.49,
+          "diff": -0.087,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.296,
+          "b": 0.292,
+          "diff": -0.004,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.277,
+          "b": 0.185,
+          "diff": -0.092,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.141,
+          "b": 0.128,
+          "diff": -0.013,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.107,
+          "b": 0.375,
+          "diff": 0.268,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Fotios, S., Unwin, J., Farrall, S. (2015) Road lighting and pedestrian reassurance after dark: A review. Lighting Research & Technology",
+          "doi": "10.1177/1477153514524587",
+          "finding": "Better street lighting is linked to higher pedestrian reassurance after dark, though the effect depends on the setting.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/1477153514524587",
+            "title": "Road lighting and pedestrian reassurance after dark: A review",
+            "year": 2014,
+            "authors": "Fotios, Unwin, Farrall",
+            "journal": "Lighting Research &amp; Technology"
+          }
+        },
+        {
+          "citation": "Welsh, B.C., Farrington, D.P. (2008) Effects of improved street lighting on crime. Campbell Systematic Reviews",
+          "doi": "10.4073/csr.2008.13",
+          "finding": "Improved street lighting was associated with reduced crime in the studies reviewed.",
+          "sweep": {
+            "paper": "10.4073/csr.2008.13",
+            "title": "Effects of Improved Street Lighting on Crime",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.4073/csr.2008.13",
+            "title": "Effects of Improved Street Lighting on Crime",
+            "year": 2008,
+            "authors": "Welsh, Farrington",
+            "journal": "Campbell Systematic Reviews: Better Evidence for a Better World"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.6,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

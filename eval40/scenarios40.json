@@ -1,0 +1,405 @@
+{
+ "_note": "First match pass, 3 Dec 2026: one scenario per person. Scenarios are as drafted; 'edits' lists what must change to fit the person. Source of truth: the 'Personal Outcomes & Scenarios' doc.",
+ "people": {
+  "4561": {
+   "name": "Julie Sanchez",
+   "area": "Physical",
+   "outcome": "Isn't held back by physical pain",
+   "source": "Q3",
+   "subgoal": "I want my back to stop deciding what I can do.",
+   "scenario": "The user has had lower-back pain since a long stretch of working from home, and standing for 25 minutes on a crowded Red Line train leaves them stiff all morning. Their physiotherapist told them to walk more, but on bad days they're wary of anything that might make it worse.",
+   "fit": "Starts the day with a health visit, then shopping, before work at 10:45: fits regular physio",
+   "edits": "Standing on the Red Line → walking; the physio visits are already in the diary"
+  },
+  "23327": {
+   "name": "Christina Santos",
+   "area": "Physical",
+   "outcome": "Has enough energy for everyday life",
+   "source": "Q17",
+   "subgoal": "I want to stop running out of steam by mid-afternoon.",
+   "scenario": "The user rides the Red Line both ways and sits at a desk in between, and by 3 p.m. most days they feel drained and reach for coffee or something sweet. They know moving more would help, but feel they have neither the time nor the energy to add exercise to an already full day.",
+   "fit": "Longest Red Line commute in the set, a ten-hour day",
+   "edits": ""
+  },
+  "40925": {
+   "name": "John Reyes",
+   "area": "Physical",
+   "outcome": "Gets around independently",
+   "source": "WHOQOL-100 facet, replaces Q29",
+   "subgoal": "I want to get myself where I need to go without asking for a lift.",
+   "scenario": "The user is in their late sixties, gave up driving last year after eye surgery, and now takes the bus to a part-time job at a library. They're proud of managing on their own, but lose confidence when a stop is closed or a connection is missed, and have started asking their daughter for rides.",
+   "fit": "55+ with no car in the household",
+   "edits": "Work is a 2-minute walk: move the bus trips to the rest of the week (errands, appointments)"
+  },
+  "33470": {
+   "name": "Alexander Zhang",
+   "area": "Physical",
+   "outcome": "Sleeps well and feels rested",
+   "source": "Q31",
+   "subgoal": "I want to fall asleep without lying awake for an hour.",
+   "scenario": "The user works late shifts at a restaurant in Harvard Square and gets home wired, often lying awake until 3 a.m. scrolling their phone. They know they need to wind down, but the time after work feels like the only time that's theirs, and they don't want to give any of it up.",
+   "fit": "Out in the evening and home at 11 pm after a late meal",
+   "edits": "Late restaurant shifts → late evenings out after a day job near Harvard"
+  },
+  "21019": {
+   "name": "Rahul Byrne",
+   "area": "Physical",
+   "outcome": "Manages daily activities with ease",
+   "source": "Q32",
+   "subgoal": "I want to get through my to-do list without feeling like I'm drowning.",
+   "scenario": "The user is a single parent who drops their child at daycare in Inman Square before taking the bus to work, and fits shopping and errands into the trip home. Most days they feel rushed and behind, and can't see where any slack could come from.",
+   "fit": "Daycare drop-off and pick-up on foot either side of work",
+   "edits": "Inman Square → East Cambridge; walks rather than takes the bus"
+  },
+  "18564": {
+   "name": "Justin Medeiros",
+   "area": "Psychological",
+   "outcome": "Enjoys their daily life",
+   "source": "Q5",
+   "subgoal": "I want my weekdays to have something in them I look forward to.",
+   "scenario": "The user, a lab technician in Kendall, says their workdays have become commute, bench, commute, dinner, sleep. They don't dislike their job, but can't remember the last weekday they actually enjoyed, and are too tired in the evenings to plan anything.",
+   "fit": "A regular day near Kendall; a lab technician fits",
+   "edits": ""
+  },
+  "15250": {
+   "name": "Michael Ryan",
+   "area": "Psychological",
+   "outcome": "Feels happy and content",
+   "source": "Added: WHOQOL-100 facet",
+   "subgoal": "I want to feel more settled and content day to day.",
+   "scenario": "The user has a stable job, a good apartment in Somerville and friends nearby, yet feels a low, restless dissatisfaction they can't put their finger on. They keep thinking a big change, a new job or a new city, would fix it, but would rather not upend a life that works on paper.",
+   "fit": "Settled life on paper: short walk to Harvard, young family",
+   "edits": "Somerville → West Cambridge; add a young child"
+  },
+  "33176": {
+   "name": "Chloe Young",
+   "area": "Psychological",
+   "outcome": "Can concentrate and think clearly",
+   "source": "Q13",
+   "subgoal": "I want to get to work with a clear head.",
+   "scenario": "The user spends the bus ride to work answering messages and arrives already scattered, then struggles to settle into focused work until late morning. They are behind on a deadline this month and feel guilty about any minute not spent working.",
+   "fit": "Takes the bus to work near MIT",
+   "edits": ""
+  },
+  "43800": {
+   "name": "Christopher Baker",
+   "area": "Psychological",
+   "outcome": "Makes decisions with ease",
+   "source": "Added: WHOQOL-100 facet",
+   "subgoal": "I want to stop going round in circles on decisions.",
+   "scenario": "The user, a PhD student, has spent weeks unable to choose between two thesis directions and replays the options on every bus ride. They want to decide, but each time they sit down to think it through they end up more stuck and anxious.",
+   "fit": "Student-like hours and a half-hour ride to think on",
+   "edits": "Bus → Red Line"
+  },
+  "47104": {
+   "name": "Nicholas Kim",
+   "area": "Psychological",
+   "outcome": "Feels free to make their own decisions",
+   "source": "Q16",
+   "subgoal": "I want some part of my day that's mine to decide.",
+   "scenario": "The user's days are set by others: a manager who books their meetings back to back, and two kids whose schedules decide their mornings and evenings. They don't resent their family or their job, but rarely choose anything for themselves, and feel selfish for wanting to.",
+   "fit": "School-age kids, home by 4:30",
+   "edits": ""
+  },
+  "51399": {
+   "name": "Jonathan Rodriguez",
+   "area": "Psychological",
+   "outcome": "Feels in control of their future",
+   "source": "Q22",
+   "subgoal": "I want to feel I'm steering my life, not just reacting to it.",
+   "scenario": "The user's contract at a biotech startup ends in four months and they don't know if it will be renewed. They want to plan ahead, but the uncertainty has them putting off every decision until they know more.",
+   "fit": "Works in the Kendall area, where startup contracts are common",
+   "edits": ""
+  },
+  "32932": {
+   "name": "Kenneth Li",
+   "area": "Psychological",
+   "outcome": "Feels satisfied with what they have achieved",
+   "source": "Q23",
+   "subgoal": "I want to feel proud of what I've already done.",
+   "scenario": "The user is in their fifties and has worked at the same Cambridge hospital for twenty years. Watching younger colleagues move up, they've started to feel their career amounted to little, even though patients and coworkers often thank them, praise they tend to brush off.",
+   "fit": "55+, long-settled near Harvard",
+   "edits": "Hospital → a workplace near Harvard Square"
+  },
+  "53378": {
+   "name": "Maria Park",
+   "area": "Psychological",
+   "outcome": "Has opportunities to keep achieving",
+   "source": "Added: WHOQOL-OLD item 12",
+   "subgoal": "I want to feel there's still something new for me to work towards.",
+   "scenario": "The user retired from teaching last year and volunteers two mornings a week at a school in North Cambridge, but feels their best work is behind them. They'd like a new challenge, but worry they're too old to start something and don't know where they'd begin.",
+   "fit": "55+ and still working",
+   "edits": "Retired teacher → late in their career; dinner out after work replaces the volunteering"
+  },
+  "24233": {
+   "name": "Sophia Costa",
+   "area": "Psychological",
+   "outcome": "Feels good about themselves",
+   "source": "Q34",
+   "subgoal": "I want to like myself a bit more.",
+   "scenario": "The user, a recent graduate in their first job, spends the commute comparing themselves with friends' posts and comes away feeling behind. They know the comparison is unfair but can't seem to stop, and feel worse about themselves by the time they reach the office.",
+   "fit": "Young, early in a career, phone time on the Red Line",
+   "edits": ""
+  },
+  "44228": {
+   "name": "Maya Russo",
+   "area": "Psychological",
+   "outcome": "Feels confident in their own abilities",
+   "source": "Added: WHOQOL-100 facet",
+   "subgoal": "I want to trust that I can handle new things.",
+   "scenario": "The user moved from abroad six months ago for a job in Kendall and still feels unsure of the city, the accents and the unwritten rules at work. They are capable, but have started avoiding anything unfamiliar, which only makes the unfamiliar feel bigger.",
+   "fit": "Young, works near Kendall",
+   "edits": ""
+  },
+  "47347": {
+   "name": "Elizabeth Jackson",
+   "area": "Psychological",
+   "outcome": "Rarely feels low, anxious or down",
+   "source": "Q43",
+   "subgoal": "I want fewer days where I feel flat and heavy.",
+   "scenario": "Since the clocks went back, the user leaves home and returns in the dark, and has noticed their mood sinking most weekdays. They've heard that daylight and being outside help, but by the weekend they have little motivation to do anything about it.",
+   "fit": "Leaves at 6:45 and heads home at 4:45: in winter, both near dark",
+   "edits": ""
+  },
+  "15513": {
+   "name": "Rahul Thomas",
+   "area": "Psychological",
+   "outcome": "Worries less about everyday things",
+   "source": "Added: WHOQOL-100 facet",
+   "subgoal": "I want my head to quiet down on the way to work.",
+   "scenario": "The user spends the Red Line ride rehearsing everything that might go wrong that day: a meeting, a bill, a child's cough. They know most of it never happens, but the worry starts before they leave home and they don't know how to switch it off.",
+   "fit": "Red Line ride, school-age kids to worry about",
+   "edits": ""
+  },
+  "19844": {
+   "name": "Kayla Wang",
+   "area": "Social",
+   "outcome": "Feels close to the people in their life",
+   "source": "WHOQOL-100 facet, replaces Q35",
+   "subgoal": "I want to actually see my friends, not just text them.",
+   "scenario": "The user has good friends spread across Cambridge and Somerville but, between work and a long commute, sees them only every month or two. They miss them, yet weeknight plans keep falling through because everyone is tired, and arranging anything feels like one more task.",
+   "fit": "Eleven-hour day across two modes leaves little time for friends",
+   "edits": ""
+  },
+  "24793": {
+   "name": "Ryan Zhang",
+   "area": "Social",
+   "outcome": "Feels accepted by the people around them",
+   "source": "Q24",
+   "subgoal": "I want to feel like I fit in where I am.",
+   "scenario": "The user is one of the few older students in a master's programme and feels out of step with classmates in their twenties. They want to belong, but tend to keep to themselves rather than risk feeling out of place.",
+   "fit": "30–54 and heading to Harvard: fits a mature student",
+   "edits": ""
+  },
+  "46259": {
+   "name": "Sophia Mensah",
+   "area": "Social",
+   "outcome": "Feels part of their community",
+   "source": "Added: WHOQOL-HIV facet",
+   "subgoal": "I want to feel like I belong in my neighbourhood.",
+   "scenario": "The user moved to Cambridgeport for a new job eight months ago and, apart from colleagues, still doesn't really know anyone nearby. They would like to feel at home there but find it awkward to turn up alone to groups or events where everyone else seems to know each other.",
+   "fit": "Young, no car, lives and works in the same neighbourhood",
+   "edits": "Cambridgeport → The Port"
+  },
+  "12961": {
+   "name": "Kayla Murphy",
+   "area": "Social",
+   "outcome": "Feels good about how they spend their time",
+   "source": "Q41",
+   "subgoal": "I want to end the day feeling it was well spent.",
+   "scenario": "The user loses most evenings to their phone and TV, then goes to bed annoyed at themselves. There are things they say they'd love to do, like drawing and reading, but by the time they get home they have no energy to start.",
+   "fit": "Works mornings only; afternoons are open",
+   "edits": "Evenings → afternoons"
+  },
+  "46352": {
+   "name": "Ronald Tran",
+   "area": "Social",
+   "outcome": "Has enough to do each day",
+   "source": "Added: WHOQOL-OLD item 14",
+   "subgoal": "I want my days to feel full in a good way.",
+   "scenario": "The user went part-time after a health scare and now works three short days a week at a bookshop near Porter Square. They value the rest, but find the long afternoons empty and drifting, and aren't sure what would fill them without wearing them out.",
+   "fit": "55+, short day, home by 3:30",
+   "edits": "Bookshop near Porter → a job in Neighborhood Nine; the health scare is optional"
+  },
+  "36443": {
+   "name": "Kayla Thompson",
+   "area": "Social",
+   "outcome": "Is satisfied with how active they are",
+   "source": "Added: WHOQOL-OLD item 17",
+   "subgoal": "I want to move more without making it a whole project.",
+   "scenario": "The user's fitness tracker shows they barely reach 3,000 steps on workdays, most of them between the bus stop and their desk. They've joined a gym twice and given up both times, and are wary of another plan that won't last.",
+   "fit": "A 3-minute walk to work: almost no movement in the day",
+   "edits": "\"Between the bus stop and their desk\" → a three-minute walk"
+  },
+  "41341": {
+   "name": "Christian Flores",
+   "area": "Social",
+   "outcome": "Takes part in community activities",
+   "source": "Added: WHOQOL-OLD item 18",
+   "subgoal": "I want to be part of what's going on around me.",
+   "scenario": "The user sees flyers for neighbourhood clean-ups, talks and farmers' markets but never quite goes, because they hear about things too late or they clash with work. They'd like to be more involved in local life but don't want another fixed commitment.",
+   "fit": "Young, long workday that clashes with local events",
+   "edits": ""
+  },
+  "35701": {
+   "name": "Margaret Kim",
+   "area": "Social",
+   "outcome": "Feels a sense of companionship",
+   "source": "Q6",
+   "subgoal": "I want to feel less alone in my day.",
+   "scenario": "The user lost their partner two years ago and lives alone in North Cambridge; apart from a part-time job, their days are mostly quiet. Friends check in, but they miss the easy, unplanned company of someone to share small moments with, and feel shy about reaching out.",
+   "fit": "55+, eats dinner out after work before heading home",
+   "edits": "North Cambridge → Cambridge Highlands; part-time job → full day"
+  },
+  "53154": {
+   "name": "Matthew Huang",
+   "area": "Environmental",
+   "outcome": "Feels safe in their daily commute",
+   "source": "Q14",
+   "subgoal": "I want to stop feeling on edge on my way home.",
+   "scenario": "The user finishes work at a hospital after 11 p.m. and walks from Central Square to their apartment, past stretches that feel deserted and badly lit. They don't want to pay for a ride every night, but the last part of the walk leaves them tense and checking over their shoulder.",
+   "fit": "Rides at 5:45 am, in the dark much of the year",
+   "edits": "Late walk home from a hospital → a pre-dawn bike ride to an early shift"
+  },
+  "17172": {
+   "name": "Ashley Mensah",
+   "area": "Environmental",
+   "outcome": "Spends their day in healthy, pleasant surroundings",
+   "source": "Q15",
+   "subgoal": "I want to breathe cleaner air in my day.",
+   "scenario": "The user has mild asthma, lives and works near heavy traffic, and coughs more on days when the fumes are bad. They can't move home or job, but would like to spend less of their day breathing exhaust.",
+   "fit": "Lives near some of Cambridge's busiest roads and rides the bus along them",
+   "edits": ""
+  },
+  "28356": {
+   "name": "Kelly Cruz",
+   "area": "Environmental",
+   "outcome": "Finds their surroundings pleasant to be in",
+   "source": "Added: WHOQOL-100 facet",
+   "subgoal": "I want my everyday surroundings to lift me, not wear me down.",
+   "scenario": "The user spends most of the day in a windowless lab and their lunch break in a food court, and realises they can go a whole weekday without seeing a tree. They'd like more pleasant places in their day, but their break is short and they don't want to waste it searching.",
+   "fit": "Ten-hour day near Harvard with almost no time outside",
+   "edits": ""
+  },
+  "835": {
+   "name": "Matthew Brown",
+   "area": "Environmental",
+   "outcome": "Has chances to learn new things",
+   "source": "Q20",
+   "subgoal": "I want to keep learning things outside of work.",
+   "scenario": "The user used to read widely and take evening classes, but since starting a demanding job has felt stuck outside their narrow field. They're curious about the history and people of the city they've lived in for three years, but have no time for a course.",
+   "fit": "Already keeps an evening slot for recreation",
+   "edits": ""
+  },
+  "22318": {
+   "name": "Kimberly Lopez",
+   "area": "Environmental",
+   "outcome": "Has time and chances for leisure",
+   "source": "Q21",
+   "subgoal": "I want some time in my week that's just for fun.",
+   "scenario": "Between a full-time job and caring for an elderly parent, the user hasn't had a free afternoon in months. They feel guilty taking time for themselves and assume leisure must wait until things calm down, which never seems to happen.",
+   "fit": "Three shopping runs after work: fits caring for a parent",
+   "edits": ""
+  },
+  "30036": {
+   "name": "Richard Flores",
+   "area": "Environmental",
+   "outcome": "Can get around easily and pleasantly",
+   "source": "Q40",
+   "subgoal": "I want my walk to work to be something I enjoy, not just get through.",
+   "scenario": "The user walks twenty minutes to work along wide, loud roads past parking lots and construction, and arrives irritable. They chose to walk for the exercise and want to keep doing it, but the walk has become a chore.",
+   "fit": "One of the longest walks in the set",
+   "edits": "Twenty minutes → thirty-five"
+  },
+  "7488": {
+   "name": "Laura Brown",
+   "area": "Spiritual",
+   "outcome": "Feels their life is meaningful",
+   "source": "Q12",
+   "subgoal": "I want to feel my days add up to something.",
+   "scenario": "The user does well-paid work in software but increasingly asks what it's all for, and feels a hollowness on the way home. They aren't ready to change careers, but would like to find more meaning in the life they already have.",
+   "fit": "Mid-career at MIT, comfortable household (two cars)",
+   "edits": "Software work is optional"
+  },
+  "35845": {
+   "name": "David Brown",
+   "area": "Spiritual",
+   "outcome": "Feels their life has a purpose",
+   "source": "Q10",
+   "subgoal": "I want a reason to get up that's bigger than my to-do list.",
+   "scenario": "Since their children left home, the user has felt adrift: the routines that gave their days a purpose are gone. They still work, but feel nothing is pulling them forward, and aren't sure what they would even want to commit to.",
+   "fit": "55+, no children at home",
+   "edits": ""
+  },
+  "17452": {
+   "name": "Allison Kaur",
+   "area": "Spiritual",
+   "outcome": "Experiences awe in their surroundings",
+   "source": "Q25",
+   "subgoal": "I want to feel moved by something in my everyday life again.",
+   "scenario": "The user has taken the same way between home and work for six years and no longer notices anything along it; their weekdays have started to blur together. They miss the wonder they used to feel travelling or outdoors, but doubt their own familiar city has anything left to surprise them.",
+   "fit": "The same short walk every day",
+   "edits": ""
+  },
+  "52828": {
+   "name": "Nicholas Scott",
+   "area": "Spiritual",
+   "outcome": "Notices and appreciates beauty around them",
+   "source": "Added: WHOQOL-SRPB facet",
+   "subgoal": "I want to notice the good things around me.",
+   "scenario": "The user walks to work with headphones in and eyes on their phone, and realises they couldn't describe a single building on the way. They'd like to be more present, but the commute feels like dead time to fill.",
+   "fit": "A daily walk long enough to fill with a phone",
+   "edits": ""
+  },
+  "10722": {
+   "name": "Monica O'Brien",
+   "area": "Spiritual",
+   "outcome": "Feels at peace",
+   "source": "Q27",
+   "subgoal": "I want to feel calm inside, not just get through the day.",
+   "scenario": "The user, a nurse, ends long shifts with their mind still racing through the day's patients, and carries that noise home to their family. They want to arrive home settled, but the trip is short and there seems to be no time to decompress.",
+   "fit": "5:45 am to 1:45 pm looks like a shift",
+   "edits": "\"The trip is short\" → a half-hour walk that doesn't settle them; family → partner"
+  },
+  "7578": {
+   "name": "Justin Martinez",
+   "area": "Spiritual",
+   "outcome": "Can stay calm when things are hard",
+   "source": "Added: WHOQOL-SRPB facet",
+   "subgoal": "I want to stay steady when things pile up.",
+   "scenario": "The user is going through a divorce while keeping up a demanding job, and small setbacks, a delayed train or a curt email, now tip them into panic or anger. They want to handle stress better but feel they have no reserves left to work on it.",
+   "fit": "Young child plus a full-time job",
+   "edits": "Delayed train → a flat tyre or close pass"
+  },
+  "8454": {
+   "name": "Julia Wang",
+   "area": "Spiritual",
+   "outcome": "Feels hopeful about their life",
+   "source": "Q28",
+   "subgoal": "I want to feel things can get better.",
+   "scenario": "The user was laid off in the spring and has since taken a lower-paid job out of necessity. They're grateful to be working, but feel their life has stalled and find it hard to believe things will improve.",
+   "fit": "Young parent on an afternoon-to-night shift",
+   "edits": ""
+  },
+  "12136": {
+   "name": "Andrew Goldberg",
+   "area": "Spiritual",
+   "outcome": "Feels optimistic about what's ahead",
+   "source": "Added: WHOQOL-SRPB facet",
+   "subgoal": "I want to look forward to things again.",
+   "scenario": "In their first winter in Boston after moving from California, the user sees the dark, cold months stretching ahead and has started dreading each week. They'd like things to look forward to, but feel the season simply has to be endured.",
+   "fit": "Young; fits someone new to the city",
+   "edits": ""
+  },
+  "39848": {
+   "name": "Erin Harris",
+   "area": "Spiritual",
+   "outcome": "Feels their life is in balance",
+   "source": "Added: WHOQOL-SRPB facet",
+   "subgoal": "I want work to stop taking up all of me.",
+   "scenario": "The user's job has gradually spread into evenings and weekends, and the commute is the only time they aren't working or parenting. They want a better balance but feel they can't cut back on either side.",
+   "fit": "Twelve-hour day ending with a drop-off on the way home",
+   "edits": ""
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+  "pid": 15250,
+  "name": "Michael Ryan",
+  "age_band": "30_to_54",
+  "kids": "under6",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.373649,
+    "lon": -71.125663,
+    "hood": "West Cambridge"
+  },
+  "work": {
+    "lat": 42.37817,
+    "lon": -71.115485,
+    "hood": "Baldwin"
+  },
+  "outcome": {
+    "id": "O07",
+    "area": "Psychological",
+    "outcome": "Feels happy and content",
+    "subgoal": "I want to feel more settled and content day to day.",
+    "scenario": "The user has a stable job, a good apartment in Somerville and friends nearby, yet feels a low, restless dissatisfaction they can't put their finger on. They keep thinking a big change, a new job or a new city, would fix it, but would rather not upend a life that works on paper.",
+    "fit": "Settled life on paper: short walk to Harvard, young family",
+    "edits": "Somerville → West Cambridge; add a young child"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 06:16 (trip 0)",
+    "work end 16:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "06:00",
+      "arrive": "06:16",
+      "minutes": 15.6,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.373649,
+        -71.125663
+      ],
+      "to_pt": [
+        42.37817,
+        -71.115485
+      ],
+      "km": 0.97,
+      "limits": {
+        "arrive_by": "06:16",
+        "next_depart": "16:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 15.6,
+          "metres": 1249
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "16:00",
+      "arrive": "16:16",
+      "minutes": 15.6,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.37817,
+        -71.115485
+      ],
+      "to_pt": [
+        42.373649,
+        -71.125663
+      ],
+      "km": 0.97,
+      "limits": {
+        "depart_not_before": "16:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 15.6,
+          "metres": 1249
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:10",
+      "arrive": "17:00",
+      "extra_min": 23.4,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_9371bad3fb",
+          "name": "Bench, Briggs Field",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.355471,
+          "lon": -71.100394,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 992.2,
+          "at": "16:32",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 46.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+23.4 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 17:00"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Briggs Field: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "6 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.187,
+          "b": 0.312,
+          "diff": 0.125,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.306,
+          "diff": 0.043,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.153,
+          "diff": -0.009,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.294,
+          "diff": 0.044,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.816,
+          "diff": 0.124,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.211,
+          "b": 0.408,
+          "diff": 0.197,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.048,
+          "diff": 0.048,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.64,
+          "diff": -0.059,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.014,
+          "b": 0.037,
+          "diff": 0.023,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.454,
+          "b": 0.444,
+          "diff": -0.01,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.046,
+          "diff": 0.021,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.192,
+          "b": 0.125,
+          "diff": -0.067,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.07,
+          "diff": 0.012,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.023,
+          "diff": -0.026,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "water"
+      ],
+      "evidence": [
+        "feat-06",
+        "psyc-07",
+        "feat-05",
+        "feat-00",
+        "feat-11",
+        "psyc-14"
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:00",
+      "arrive": "07:33",
+      "extra_min": 6.3,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_9e1f861478",
+          "name": "Flour Bakery + Cafe",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.361035,
+          "lon": -71.096684,
+          "hours": "Sa,Su 08:00-18:00; Mo-Fr 07:00-19:00",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 435.6,
+          "at": "07:16",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 27.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.3 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:00, arrive 07:33"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.182,
+          "b": 0.154,
+          "diff": -0.028,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.214,
+          "diff": -0.049,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.239,
+          "diff": 0.077,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.196,
+          "diff": -0.054,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.59,
+          "diff": -0.102,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.185,
+          "b": 0.224,
+          "diff": 0.039,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.72,
+          "b": 0.725,
+          "diff": 0.005,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.026,
+          "b": 0.022,
+          "diff": -0.004,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.394,
+          "b": 0.339,
+          "diff": -0.055,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.019,
+          "diff": -0.006,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.214,
+          "b": 0.207,
+          "diff": -0.007,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.046,
+          "diff": -0.012,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.25,
+          "diff": 0.201,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local"
+      ],
+      "evidence": [
+        "feat-16",
+        "feat-17",
+        "psyc-14"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

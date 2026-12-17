@@ -1,0 +1,216 @@
+{
+  "pid": 43800,
+  "name": "Christopher Baker",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "transit",
+  "home": {
+    "lat": 42.395481,
+    "lon": -71.147144,
+    "hood": "North Cambridge"
+  },
+  "work": {
+    "lat": 42.362855,
+    "lon": -71.096297,
+    "hood": "The Port"
+  },
+  "outcome": {
+    "id": "O09",
+    "area": "Psychological",
+    "outcome": "Makes decisions with ease",
+    "subgoal": "I want to stop going round in circles on decisions.",
+    "scenario": "The user, a PhD student, has spent weeks unable to choose between two thesis directions and replays the options on every bus ride. They want to decide, but each time they sit down to think it through they end up more stuck and anxious.",
+    "fit": "Student-like hours and a half-hour ride to think on",
+    "edits": "Bus → Red Line"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:26 (trip 0)",
+    "work end 15:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:40",
+      "depart_planned": "07:30",
+      "arrive": "08:26",
+      "minutes": 45.9,
+      "mode": "transit",
+      "how": "walk > bus 83 > walk > subway Red Line > walk",
+      "from_pt": [
+        42.395481,
+        -71.147144
+      ],
+      "to_pt": [
+        42.362855,
+        -71.096297
+      ],
+      "km": 5.52,
+      "limits": {
+        "arrive_by": "08:26",
+        "next_depart": "15:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 13.1,
+          "metres": 1048
+        },
+        {
+          "mode": "bus",
+          "route": "83",
+          "minutes": 6.0,
+          "metres": 1826,
+          "wait_min": 6.9,
+          "board": "Rindge Ave @ Russell Field",
+          "alight": "Somerville Ave @ Massachusetts Ave"
+        },
+        {
+          "mode": "walk",
+          "minutes": 0.6,
+          "metres": 45
+        },
+        {
+          "mode": "subway",
+          "route": "Red Line",
+          "minutes": 7.0,
+          "metres": 3255,
+          "wait_min": 1.4,
+          "board": "Porter",
+          "alight": "Central"
+        },
+        {
+          "mode": "walk",
+          "minutes": 10.9,
+          "metres": 874
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "15:10",
+      "depart_planned": "15:00",
+      "arrive": "16:07",
+      "minutes": 57.1,
+      "mode": "transit",
+      "how": "walk > subway Red Line > walk > bus 83 > walk",
+      "from_pt": [
+        42.362855,
+        -71.096297
+      ],
+      "to_pt": [
+        42.395481,
+        -71.147144
+      ],
+      "km": 5.52,
+      "limits": {
+        "depart_not_before": "15:00",
+        "next_depart": "16:12"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 10.6,
+          "metres": 851
+        },
+        {
+          "mode": "subway",
+          "route": "Red Line",
+          "minutes": 7.0,
+          "metres": 3253,
+          "wait_min": 4.4,
+          "board": "Central",
+          "alight": "Porter"
+        },
+        {
+          "mode": "walk",
+          "minutes": 0.7,
+          "metres": 55
+        },
+        {
+          "mode": "bus",
+          "route": "83",
+          "minutes": 14.0,
+          "metres": 1963,
+          "wait_min": 7.3,
+          "board": "Somerville Ave @ White St (Porter Sq)",
+          "alight": "Rindge Ave @ Russell Field"
+        },
+        {
+          "mode": "walk",
+          "minutes": 13.1,
+          "metres": 1048
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "home",
+      "to": "shopping",
+      "purpose": "shop",
+      "depart": "16:12",
+      "arrive": "16:20",
+      "minutes": 8.3,
+      "mode": "car",
+      "how": "car",
+      "from_pt": [
+        42.395481,
+        -71.147144
+      ],
+      "to_pt": [
+        42.39031,
+        -71.143107
+      ],
+      "km": 0.66,
+      "limits": {
+        "next_depart": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "car",
+          "minutes": 3.3,
+          "metres": 1372
+        }
+      ],
+      "note": "recorded as a car trip; the agent may suggest walking or transit instead, but not a different bike or car route"
+    },
+    {
+      "seq": 3,
+      "from": "shopping",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:00",
+      "arrive": "18:08",
+      "minutes": 8.3,
+      "mode": "car",
+      "how": "car",
+      "from_pt": [
+        42.39031,
+        -71.143107
+      ],
+      "to_pt": [
+        42.395481,
+        -71.147144
+      ],
+      "km": 0.66,
+      "limits": {},
+      "legs": [
+        {
+          "mode": "car",
+          "minutes": 3.3,
+          "metres": 1629
+        }
+      ],
+      "note": "recorded as a car trip; the agent may suggest walking or transit instead, but not a different bike or car route"
+    }
+  ]
+}

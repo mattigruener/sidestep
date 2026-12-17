@@ -1,0 +1,176 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "13:45",
+      "arrive": "14:29",
+      "extra_min": 12.5,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank at Memorial Drive (near MIT Killian Court)",
+            "pt": [
+              42.3578,
+              -71.0875
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank at Memorial Drive (near MIT Killian Court)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3578,
+          "lon": -71.0875,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 836.6,
+          "at": "13:57",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 31.8,
+        "route": 42.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+12.5 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 13:45, arrive 14:29"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank at Memorial Drive (near MIT Killian Court): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.144,
+          "b": 0.081,
+          "diff": -0.063,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.247,
+          "b": 0.378,
+          "diff": 0.131,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.51,
+          "b": 0.355,
+          "diff": -0.155,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.223,
+          "b": 0.316,
+          "diff": 0.093,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.584,
+          "b": 0.481,
+          "diff": -0.103,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.405,
+          "b": 0.476,
+          "diff": 0.071,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.327,
+          "diff": 0.321,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.791,
+          "b": 0.723,
+          "diff": -0.068,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.013,
+          "b": 0.009,
+          "diff": -0.004,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.332,
+          "b": 0.176,
+          "diff": -0.156,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.271,
+          "b": 0.21,
+          "diff": -0.061,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.062,
+          "b": 0.038,
+          "diff": -0.024,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.211,
+          "b": 0.164,
+          "diff": -0.047,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.522,
+          "b": 0.344,
+          "diff": -0.178,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-06",
+        "feat-00",
+        "spir-10",
+        "spir-04"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "07:50",
+      "arrive": "08:10",
+      "extra_min": 7.5,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_a509b7f28e",
+          "name": "Caphe Collective",
+          "category": "food",
+          "subcategory": "restaurant",
+          "lat": 42.364635,
+          "lon": -71.102114,
+          "hours": "Mo-Su 07:00-23:00",
+          "hours_source": "city",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 483.9,
+          "at": "08:04",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 14.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.5 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:50, arrive 08:10"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.423,
+          "b": 0.38,
+          "diff": -0.043,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.394,
+          "diff": -0.043,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.347,
+          "diff": 0.202,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.402,
+          "diff": 0.003,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.648,
+          "diff": -0.122,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.117,
+          "b": 0.173,
+          "diff": 0.056,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.532,
+          "b": 0.612,
+          "diff": 0.08,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.122,
+          "b": 0.106,
+          "diff": -0.016,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.516,
+          "b": 0.415,
+          "diff": -0.101,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.465,
+          "diff": 0.06,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.186,
+          "b": 0.21,
+          "diff": 0.024,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.278,
+          "diff": 0.138,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.43,
+          "diff": 0.216,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M., & Dunn, E. W. (2014) Social Interactions and Well-Being: The Surprising Power of Weak Ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief interactions with weak ties (such as a barista) on a given day reported greater belonging and happiness.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "18:45",
+      "arrive": "19:08",
+      "extra_min": 10.9,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_dc233348aa",
+          "name": "Christina's Homemade Ice Cream",
+          "category": "food",
+          "subcategory": "ice_cream",
+          "lat": 42.373528,
+          "lon": -71.098405,
+          "hours": "Su-Th 11:30-21:30; Fr,Sa 11:30-22:30",
+          "hours_source": "osm",
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "at_min": 1140.5,
+          "at": "19:00",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 19.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+10.9 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:45, arrive 19:08"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.1,
+        "route": 19.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.42,
+          "b": 0.258,
+          "diff": -0.162,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": 0.975,
+          "b": 0.987,
+          "diff": 0.012,
+          "stop_min": 4.0
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.319,
+          "diff": -0.118,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.408,
+          "diff": 0.263,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.302,
+          "diff": -0.097,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.555,
+          "diff": -0.215,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.104,
+          "b": 0.109,
+          "diff": 0.005,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.57,
+          "b": 0.612,
+          "diff": 0.042,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.06,
+          "b": 0.038,
+          "diff": -0.022,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.57,
+          "b": 0.424,
+          "diff": -0.146,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.287,
+          "diff": -0.118,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.166,
+          "b": 0.175,
+          "diff": 0.009,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.092,
+          "diff": -0.048,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.498,
+          "diff": 0.284,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "lighting",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M., & Dunn, E. W. (2014) Social Interactions and Well-Being: The Surprising Power of Weak Ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "Everyday weak-tie interactions are linked with a greater feeling of belonging.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

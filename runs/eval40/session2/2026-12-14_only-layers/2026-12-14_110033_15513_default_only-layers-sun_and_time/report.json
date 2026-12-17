@@ -1,0 +1,53 @@
+{
+  "suggestions": [],
+  "failed": [
+    {
+      "index": 0,
+      "trip_seq": 0,
+      "kind": "same_as_usual",
+      "reason": "r3 takes the same streets and rides as the usual route r1",
+      "suggestion": {
+        "trip_seq": 0,
+        "mode": "transit",
+        "via": [],
+        "depart": "08:13",
+        "stops": [
+          {
+            "place_id": "p_354c4561b5",
+            "minutes": 5
+          }
+        ],
+        "change": "Instead of the 15-minute walk to Central and the Red Line, catch the bus (the 64, if it is running) from River St opp Blackstone St to Kendall, getting off at Main St @ Hayward St. Then sit for 5 minutes on a bench in the little garden by Point Park before walking the last bit to work.",
+        "why": "Your worry starts at home and runs through the ride. The Red Line leg is only 2 minutes, so the other 19 minutes are the part to change. A bus gives you a seat above ground with a window. It also swaps the long, loud walk to Central (quietness 0.27, where 1 is quiet) for a short walk to the stop. The 5-minute bench stop beside your office is a planned pause. During it you can write the day's worries down as a short list and leave them on the bench, or just watch the park. That gives the worrying an end point instead of letting it run on into the meeting. Leaving 10 minutes earlier (08:13) uses the budget: the bus wait and the 5-minute stop are the extra time, and you still arrive before 08:44.",
+        "evidence": [
+          {
+            "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+            "doi": "10.1073/pnas.1510459112",
+            "finding": "A walk in a natural setting reduced self-reported rumination and its neural correlate, compared with a walk along a busy road."
+          },
+          {
+            "citation": "Berman, Jonides & Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "finding": "Short exposure to natural settings improved attention and mental restoration compared with urban settings."
+          },
+          {
+            "citation": "Killingsworth & Gilbert (2010) A wandering mind is an unhappy mind. Science",
+            "doi": "10.1126/science.1192439",
+            "finding": "People are less happy when their minds wander to unpleasant or worrying topics, so a pause that anchors attention in the present helps."
+          }
+        ],
+        "scores": [],
+        "when": "Morning commute, leave home 08:13 (instead of 08:23)",
+        "caveats": "I could not route or time this here. I am assuming a bus from River St opp Blackstone St reaches Kendall; if no bus runs at that time, keep the Red Line and still take the 5-minute bench stop. Bus waits are uncertain, so the 10 minutes of extra margin could be used up. The park next to Kendall is mostly paved and not especially green or quiet (modelled canopy about 0.3, little water view), so the benefit is mostly the pause itself, not nature. Bench and park hours are assumed (dawn to dusk, sunrise 06:35). The research is on general adult samples, not on commuters who worry."
+      }
+    }
+  ],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

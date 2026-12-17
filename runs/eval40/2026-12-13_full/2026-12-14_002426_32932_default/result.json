@@ -1,0 +1,125 @@
+{
+  "status": "submitted",
+  "pid": 32932,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "08:13",
+      "stops": [],
+      "change": "Leave at 08:13 and take the leafier way to work. It follows the street tree canopy and small green spaces instead of the shortest line. It is about 20 m longer.",
+      "why": "You want to feel proud of what you've already done. The evidence ties tree canopy and green space to better mood, and nature walking to less rumination. A short green walk before a shift is a gentle moment to take stock. The leafy route has canopy 0.77 against 0.68 on your usual way and green 0.58 against 0.50. It costs about 0.2 extra minutes, and leaving at 08:13 keeps your 08:28 start safe.",
+      "evidence": [
+        "spir-09",
+        "gaps-psych-04"
+      ],
+      "scores": {
+        "canopy": [
+          0.678,
+          0.771
+        ],
+        "green": [
+          0.504,
+          0.577
+        ]
+      },
+      "when": "Morning walk to work, leaving 08:13",
+      "caveats": "Scores are modelled, and canopy is leaf-on. The evidence on green and self-esteem is indirect and mixed: one study found no gain over urban exercise in children. The gain is small because the routes are close in length.",
+      "index": 0,
+      "arrive": "08:26",
+      "extra_min": 0.2,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "17:00",
+      "stops": [
+        {
+          "place_id": "p_2297d1e205",
+          "minutes": 1
+        },
+        {
+          "place_id": "p_7d5ee77fe2",
+          "minutes": 3
+        }
+      ],
+      "change": "After work, leave at 17:00 and walk down Irving Street past the e.e. cummings marker, pausing about a minute. Then continue to Alden Park and sit for about 3 minutes before heading home.",
+      "why": "The point of this stop is to let you register what you've built over twenty years. Walking past historic houses and big trees can give a small sense of awe and perspective. In one study, awe was linked to greater life satisfaction. A few quiet minutes in a green park is also a chance to name one thing you did well today that someone thanked you for. The route adds 3.5 min of walking plus 4 min of stops, about 7.5 min in all and inside your 10-minute budget. Canopy rises from 0.68 to 0.71 and history from 0.31 to 0.40, counting the stops.",
+      "evidence": [
+        "gaps-psych-01",
+        "spir-09",
+        "gaps-psych-04"
+      ],
+      "scores": {
+        "canopy": [
+          0.678,
+          0.712
+        ],
+        "green": [
+          0.504,
+          0.525
+        ],
+        "history": [
+          0.308,
+          0.404
+        ]
+      },
+      "when": "Walk home after work, leaving 17:00",
+      "caveats": "Opening hours are assumed or rule-based. Alden Park is dawn-dusk, which is fine before the 18:37 sunset. The awe evidence is weak and comes from lab studies, not city walks. The reflection prompt is my suggestion, not something the data tests.",
+      "index": 1,
+      "arrive": "17:21",
+      "extra_min": 7.5,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_2297d1e205",
+          "name": "e.e. cummings",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.378373,
+          "lon": -71.110731,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 1.0,
+          "dist_m": 0,
+          "at_min": 1021.4,
+          "at": "17:01",
+          "open": true
+        },
+        {
+          "id": "p_7d5ee77fe2",
+          "name": "Alden Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.382753,
+          "lon": -71.116412,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1032.8,
+          "at": "17:14",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Two small tweaks for your Wednesday. In the morning, leave at 08:13 and take the leafier streets. It's practically the same length, and you get a few minutes of trees before work. On the way home, walk up Irving Street past the old houses and the e.e. cummings marker, then sit for a few minutes in Alden Park. Use that pause to think of one thing you did well this week that someone thanked you for, and let it land instead of brushing it off. Altogether it adds about 7 minutes to the evening walk.",
+  "considered": "I tried a stronger canopy-and-green route home through Sacramento Field. It added 6.7 min plus the stop and gave only a small canopy gain, so I dropped it. I also looked at the benches on Museum Street and the Gorham Street garden, which are near the route but add less for this goal. There is no water nearby to use. Transit was irrelevant for a 13-minute walk.",
+  "stats": {
+    "steps": 8,
+    "tool_calls": 22,
+    "input_tokens": 153848,
+    "output_tokens": 5087,
+    "cost_usd": 0.1314,
+    "seconds": 48.9
+  },
+  "error": null
+}

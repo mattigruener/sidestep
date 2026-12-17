@@ -1,0 +1,332 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:45",
+      "arrive": "16:58",
+      "extra_min": 9.5,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_7567542b70",
+          "name": "Bench, Richard McKinnon State Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.369344,
+          "lon": -71.07095,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 1010.0,
+          "at": "16:50",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 3.0,
+        "route": 10.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.5 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 16:58"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Richard McKinnon State Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.432,
+          "b": 0.207,
+          "diff": -0.225,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.498,
+          "b": 0.416,
+          "diff": -0.082,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.057,
+          "b": 0.1,
+          "diff": 0.043,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.404,
+          "b": 0.443,
+          "diff": 0.039,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.884,
+          "b": 0.788,
+          "diff": -0.096,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.002,
+          "b": 0.159,
+          "diff": 0.157,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.549,
+          "diff": 0.535,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.562,
+          "b": 0.521,
+          "diff": -0.041,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.066,
+          "b": 0.05,
+          "diff": -0.016,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.422,
+          "b": 0.291,
+          "diff": -0.131,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.641,
+          "b": 0.415,
+          "diff": -0.226,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Bravata et al. (2007) Using pedometers to increase physical activity and improve health: a systematic review. JAMA",
+          "doi": "10.1001/jama.298.19.2296",
+          "finding": "Pedometer users raised their activity by about 2,000 steps a day, and small step goals were enough to do it.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1001/jama.298.19.2296",
+            "title": "Using Pedometers to Increase Physical Activity and Improve Health",
+            "year": 2007,
+            "authors": "Bravata, Smith-Spangler, Sundaram",
+            "journal": "JAMA"
+          }
+        },
+        {
+          "citation": "Paluch et al. (2022) Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. Lancet Public Health",
+          "doi": "10.1016/S2468-2667(21)00302-9",
+          "finding": "Risk of death kept falling as daily steps rose, with no sign of a cut-off, so a few hundred extra steps still count.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s2468-2667(21)00302-9",
+            "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
+            "year": 2022,
+            "authors": "Paluch, Bajpai, Bassett",
+            "journal": "The Lancet Public Health"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "06:36",
+      "arrive": "06:50",
+      "extra_min": 10.7,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 3.0,
+        "route": 13.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+10.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 06:50, after the fixed 06:48: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.593,
+          "b": 0.709,
+          "diff": 0.116
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.498,
+          "b": 0.512,
+          "diff": 0.014
+        },
+        "frontage": {
+          "a": 0.057,
+          "b": 0.034,
+          "diff": -0.023
+        },
+        "green": {
+          "a": 0.404,
+          "b": 0.465,
+          "diff": 0.061
+        },
+        "safety": {
+          "a": 0.884,
+          "b": 0.902,
+          "diff": 0.018
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.005,
+          "diff": -0.009
+        },
+        "people": {
+          "a": 0.431,
+          "b": 0.508,
+          "diff": 0.077
+        },
+        "birdsong": {
+          "a": 0.266,
+          "b": 0.331,
+          "diff": 0.065
+        },
+        "air": {
+          "a": 0.563,
+          "b": 0.563,
+          "diff": 0.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "dogs": {
+          "a": 0.649,
+          "b": 0.605,
+          "diff": -0.044
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.08,
+          "diff": 0.08
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        }
+      },
+      "cited_scores": [
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Tudor-Locke & Bassett (2004) How many steps/day are enough? Preliminary pedometer indices for public health. Sports Medicine",
+          "doi": "10.2165/00007256-200434010-00001",
+          "finding": "Under 5,000 steps a day is a sedentary level, and small additions move people toward more active categories.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.2165/00007256-200434010-00001",
+            "title": "How Many Steps/Day Are Enough?",
+            "year": 2004,
+            "authors": "Tudor-Locke, Bassett",
+            "journal": "Sports Medicine"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.2,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

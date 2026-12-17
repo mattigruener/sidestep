@@ -1,0 +1,390 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r11",
+      "depart": "15:00",
+      "arrive": "16:01",
+      "extra_min": 4.1,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 57.1,
+        "route": 61.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:00, arrive 16:01"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.277,
+          "b": 0.388,
+          "diff": 0.111
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.368,
+          "b": 0.515,
+          "diff": 0.147
+        },
+        "frontage": {
+          "a": 0.314,
+          "b": 0.271,
+          "diff": -0.043
+        },
+        "green": {
+          "a": 0.349,
+          "b": 0.518,
+          "diff": 0.169
+        },
+        "safety": {
+          "a": 0.69,
+          "b": 0.748,
+          "diff": 0.058
+        },
+        "sun": {
+          "a": 0.298,
+          "b": 0.354,
+          "diff": 0.056
+        },
+        "water": {
+          "a": 0.363,
+          "b": 0.279,
+          "diff": -0.084
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.588,
+          "diff": -0.111
+        },
+        "birdsong": {
+          "a": 0.061,
+          "b": 0.083,
+          "diff": 0.022
+        },
+        "air": {
+          "a": 0.39,
+          "b": 0.484,
+          "diff": 0.094
+        },
+        "history": {
+          "a": 0.191,
+          "b": 0.143,
+          "diff": -0.048
+        },
+        "dogs": {
+          "a": 0.352,
+          "b": 0.243,
+          "diff": -0.109
+        },
+        "culture": {
+          "a": 0.228,
+          "b": 0.133,
+          "diff": -0.095
+        },
+        "local": {
+          "a": 0.365,
+          "b": 0.233,
+          "diff": -0.132
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, unlike a walk along a busy urban road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Oppezzo & Schwartz (2014) Give your ideas some legs: The positive effect of walking on creative thinking. Journal of Experimental Psychology: Learning, Memory, and Cognition",
+          "doi": "10.1037/a0036577",
+          "finding": "Walking increased creative idea generation compared with sitting.",
+          "sweep": {
+            "paper": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "year": 2014,
+            "authors": "Oppezzo, Schwartz",
+            "journal": "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 2,
+      "route_id": "r28",
+      "depart": "16:12",
+      "arrive": "16:29",
+      "extra_min": 8.8,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_22a43eb5ab",
+          "name": "Park, Alewife Brook Parkway",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.394157,
+          "lon": -71.142172,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 980.2,
+          "at": "16:20",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 8.3,
+        "route": 17.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:12, arrive 16:29"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.359,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "no walking",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.489,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.153,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.426,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.751,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.218,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.351,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.62,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.084,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.437,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.0,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.421,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.099,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.128,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Oppezzo & Schwartz (2014) Give your ideas some legs: The positive effect of walking on creative thinking. Journal of Experimental Psychology: Learning, Memory, and Cognition",
+          "doi": "10.1037/a0036577",
+          "finding": "Walking increased creative idea generation compared with sitting.",
+          "sweep": {
+            "paper": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "year": 2014,
+            "authors": "Oppezzo, Schwartz",
+            "journal": "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

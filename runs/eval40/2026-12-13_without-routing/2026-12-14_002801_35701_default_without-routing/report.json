@@ -1,0 +1,170 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "09:28",
+      "arrive": "10:06",
+      "extra_min": 5.2,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_50b12121e4",
+          "name": "kismet coffee",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.381121,
+          "lon": -71.138538,
+          "hours": "Mo-Su 07:00-22:00",
+          "hours_source": "city",
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "at_min": 588.9,
+          "at": "09:49",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 33.1,
+        "route": 34.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.2 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:28, arrive 10:06"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.257,
+          "b": 0.26,
+          "diff": 0.003,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.736,
+          "b": 0.655,
+          "diff": -0.081,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.088,
+          "b": 0.197,
+          "diff": 0.109,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.602,
+          "b": 0.541,
+          "diff": -0.061,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.765,
+          "b": 0.77,
+          "diff": 0.005,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.174,
+          "b": 0.186,
+          "diff": 0.012,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.188,
+          "b": 0.164,
+          "diff": -0.024,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.404,
+          "b": 0.416,
+          "diff": 0.012,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.169,
+          "b": 0.163,
+          "diff": -0.006,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.43,
+          "b": 0.457,
+          "diff": 0.027,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.18,
+          "b": 0.102,
+          "diff": -0.078,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.32,
+          "b": 0.312,
+          "diff": -0.008,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.024,
+          "diff": 0.024,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.005,
+          "b": 0.167,
+          "diff": 0.162,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local"
+      ],
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03",
+        "feat-17"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

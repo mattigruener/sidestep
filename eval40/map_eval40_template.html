@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sidestep Evaluation 40</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* One light look on the light-grey basemap. Map fills the window.
+   Top-left: zoom, (i), layers. Top-right: "All routes" button, which opens the panel (list or a person's card).
+   Bottom-left: collapsible key. Spacing on an 8px grid; tap targets at least 36px. */
+:root{
+  --bg:#f4f6f8; --panel:#ffffff; --fg:#17202b; --muted:#5b6675; --line:#dde2e8; --soft:#eef1f4; --accent:#1f5f8b;
+  --walk:#4b5563; --bike:#16a34a; --red:#DA291C; --bus:#F2B705; --car:#8a5a2b;
+  --display:"Schibsted Grotesk","Inter",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --r:10px; --gap:8px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--fg);font:13px/1.45 var(--body)}
+#m{position:absolute;inset:0}
+.leaflet-layer.bw{filter:grayscale(1)}
+button{font:inherit;color:inherit}
+button:focus-visible,select:focus-visible,[role=button]:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.float{position:absolute;z-index:1000;background:var(--panel);border-radius:var(--r);box-shadow:0 2px 12px #0002}
+
+/* top-left tools, beside Leaflet's zoom */
+.tool{position:absolute;top:10px;z-index:1000;width:34px;height:34px;padding:0;border-radius:6px;border:2px solid #0003;background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;background-clip:padding-box}
+.tool:hover{background:#f4f4f4}
+.tool[aria-expanded="true"]{background:var(--fg);color:#fff;border-color:var(--fg)}
+#infoBtn{left:54px;font:600 16px/1 var(--display)}
+#layersBtn{left:96px}
+#info{top:54px;left:54px;width:min(340px,calc(100% - 64px));padding:16px;max-height:calc(100% - 220px);overflow:auto}
+#info h2{font:700 16px/1.25 var(--display);margin:0 0 8px}
+#info p{margin:0 0 8px;color:var(--muted)} #info p:last-child{margin:0} #info b{color:var(--fg)}
+#layers{top:54px;left:96px;padding:8px;display:flex;flex-direction:column;min-width:200px}
+#layers .lh{font-size:11.5px;font-weight:600;color:var(--muted);padding:4px 8px 6px}
+#layers label{display:flex;align-items:center;gap:10px;padding:8px;border-radius:6px;cursor:pointer;min-height:36px}
+#layers label:hover{background:var(--soft)}
+#layers input{width:16px;height:16px;margin:0;accent-color:var(--fg)}
+
+/* top-right */
+#allBtn{position:absolute;top:10px;right:10px;z-index:1000;height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--fg);font-weight:600;box-shadow:0 2px 12px #0002;cursor:pointer;display:flex;align-items:center;gap:8px}
+#allBtn:hover{background:var(--soft)}
+#allBtn .ct{font:500 11.5px var(--mono);color:var(--muted);background:var(--soft);border-radius:999px;padding:2px 7px}
+#panel{top:10px;right:10px;width:380px;max-height:calc(100% - 20px);display:flex;flex-direction:column;overflow:hidden}
+.phead{display:flex;align-items:center;gap:var(--gap);padding:12px 12px 12px 16px;border-bottom:1px solid var(--line);flex:none}
+.phead h1{font:700 17px/1.2 var(--display);margin:0;flex:1}
+.phead .back{border:0;background:none;color:var(--accent);font-weight:500;padding:8px 4px;cursor:pointer;min-height:36px;margin-right:auto}
+.ibtn{width:36px;height:36px;flex:none;border-radius:8px;border:1px solid var(--line);background:var(--panel);cursor:pointer;color:var(--muted);display:flex;align-items:center;justify-content:center;position:relative;font-size:18px;line-height:1}
+.ibtn:hover{background:var(--soft);color:var(--fg)}
+.ibtn[aria-expanded="true"]{background:var(--fg);color:#fff;border-color:var(--fg)}
+.ibtn .dot{position:absolute;top:-5px;right:-5px;min-width:17px;height:17px;border-radius:9px;background:var(--accent);color:#fff;font:600 10px/17px var(--body);padding:0 4px}
+.pbody{overflow:auto;padding:16px;min-height:0;flex:1}
+
+/* list controls */
+.filters{display:flex;flex-direction:column;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line);background:var(--soft);flex:none}
+.crow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.clabel{font-size:11.5px;font-weight:600;color:var(--muted);width:56px;flex:none}
+.chip{height:30px;padding:0 11px;border-radius:999px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-size:12.5px}
+.chip:hover{border-color:#b8c0ca}
+.chip[aria-pressed="true"]{background:var(--fg);color:#fff;border-color:var(--fg)}
+select{height:32px;border-radius:8px;border:1px solid var(--line);background:var(--panel);padding:0 8px;font:13px var(--body);color:var(--fg);min-width:0;flex:1}
+.clear{border:0;background:none;color:var(--accent);cursor:pointer;padding:4px 0;font-size:12px;align-self:flex-start}
+.sortbar{display:flex;align-items:center;gap:8px;padding:10px 16px;border-bottom:1px solid var(--line);flex:none}
+.sortbar .count{font-size:12px;color:var(--muted);margin-right:auto;white-space:nowrap}
+.sortbar select{flex:0 1 150px}
+.dir{height:32px;border-radius:8px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-size:12px;padding:0 10px;white-space:nowrap}
+.dir:hover{background:var(--soft)}
+.plist{list-style:none;margin:0;padding:0;overflow:auto;min-height:0;flex:1}
+.pick{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 16px;cursor:pointer;min-height:56px}
+.pick:hover{background:var(--soft)}
+.pick .n{font-weight:600;font-size:13.5px}
+.pick .sub{grid-column:1/-1;color:var(--muted);font-size:12px}
+.pick .gl{grid-column:1/-1;font-size:12px;display:flex;gap:6px;align-items:baseline;min-width:0}
+.pick .gl .ga{font-size:10.5px;font-weight:600;padding:2px 6px;border-radius:4px;background:var(--soft);color:var(--fg);flex:none}
+.pick .gl .go{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+li.ghead{position:sticky;top:0;z-index:1;background:var(--panel);font:600 11.5px var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);padding:12px 16px 6px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
+.empty{padding:32px 16px;text-align:center;color:var(--muted)}
+
+/* person card */
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.name{font:700 20px/1.2 var(--display);margin:0}
+.pid{font:11px var(--mono);color:var(--muted)}
+.mode{font:600 11.5px/1 var(--body);padding:5px 9px;border-radius:999px;white-space:nowrap;border:1.5px solid currentColor}
+.mode.walk{color:var(--walk)} .mode.bike{color:var(--bike)} .mode.transit{color:var(--red)} .mode.car{color:var(--car)}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.fact{font-size:12px;padding:4px 9px;border-radius:6px;background:var(--soft)}
+.fact.garea{border:1.5px dashed var(--fg);color:var(--fg);padding:2.5px 7.5px}
+.places{display:grid;grid-template-columns:72px 1fr;gap:6px 12px;margin:0 0 16px}
+.places dt{color:var(--muted);font-size:12px;padding-top:1px}
+.places dd{margin:0}
+.emp{font-size:12px;color:var(--muted)}
+.places dd.goal-sub{font-style:italic}
+.scen{border-top:1px solid var(--line);padding:12px 0 14px}
+.scen h3{font:600 14px var(--body);margin:0 0 8px}
+.scen p{margin:0 0 8px}
+.scen .match summary{cursor:pointer;font-size:12px;color:var(--accent);font-weight:500;list-style:none;padding:2px 0}
+.scen .match summary::-webkit-details-marker{display:none}
+.scen .match summary::before{content:"▸ "} .scen .match[open] summary::before{content:"▾ "}
+.scen .match summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.scen .match[open] summary{margin-bottom:6px}
+.scen .gnote{margin:0 0 4px;font-size:12px;color:var(--muted)} .scen .gnote b{color:var(--fg);font-weight:600}
+.dayhead{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line);padding:12px 0 10px}
+.dayhead h3{font:600 14px var(--body);margin:0;margin-right:auto}
+.play{height:32px;padding:0 12px 0 10px;border-radius:999px;border:1px solid var(--fg);background:var(--fg);color:#fff;cursor:pointer;display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600}
+.play:hover{opacity:.9}
+.showall{height:32px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-size:12px;color:var(--accent)}
+.showall:hover{background:var(--soft)}
+.showall:disabled{color:var(--muted);cursor:default;background:var(--panel)}
+ol.day{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.trip{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:12px;border-radius:var(--r);border:1px solid var(--line);cursor:pointer;background:var(--panel)}
+.trip:hover{background:var(--soft)}
+.trip[aria-pressed="true"],.trip.now{border-color:var(--fg);box-shadow:inset 0 0 0 1px var(--fg)}
+.trip.dim{opacity:.55}
+.num{width:26px;height:26px;border-radius:50%;background:var(--fg);color:#fff;font:600 12px/26px var(--body);text-align:center}
+.when{font:500 13px var(--mono);font-variant-numeric:tabular-nums}
+.what{font-size:13.5px;margin-top:2px}
+.what .arrow{color:var(--muted);margin:0 6px}
+.times{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:12px;color:var(--muted);margin-top:6px;font-variant-numeric:tabular-nums}
+.times b{color:var(--fg);font-weight:600}
+.src{font-size:10.5px;padding:2px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted)}
+.src.g{border-color:#1a73e8;color:#1a73e8}
+.src.o{border-color:#1b7f4b;color:#1b7f4b}
+.legs{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center}
+.leg{font:500 11.5px/1 var(--body);padding:5px 8px;border-radius:5px;background:var(--soft);white-space:nowrap}
+.leg.red{background:var(--red);color:#fff} .leg.bus{background:var(--bus);color:#1a1a1a} .leg.bike{background:#dcfce7;color:#14532d} .leg.car{background:#f1e4d6;color:#5a3a19}
+.chev{color:var(--muted);font-size:11px}
+.ride{flex-basis:100%;font-size:12px;color:var(--muted)}
+.note{font-size:12px;color:#9a3412;margin-top:6px}
+.tip{font-size:12px;color:var(--muted);margin:12px 0 0}
+
+/* key */
+#key{left:10px;bottom:22px;padding:12px 26px 12px 12px;display:flex;flex-direction:column;gap:8px;font-size:12px;max-width:calc(100% - 40px)}
+#key .row{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+#key .item{display:inline-flex;align-items:center;gap:6px}
+#key .sep{height:1px;background:var(--line)}
+#key .ver{font:10.5px var(--mono);color:var(--muted)}
+#keyHide{position:absolute;right:-14px;top:50%;transform:translateY(-50%);width:28px;height:44px;border-radius:8px;border:1px solid var(--line);background:var(--panel);box-shadow:0 1px 6px #0002;cursor:pointer;font-size:16px;color:var(--muted)}
+#keyHide:hover{color:var(--fg);background:var(--soft)}
+#keyBtn{position:absolute;left:10px;bottom:22px;z-index:1000;height:36px;padding:0 12px;border-radius:8px;border:0;background:var(--panel);box-shadow:0 2px 12px #0002;cursor:pointer;font-weight:600;display:flex;align-items:center;gap:8px}
+#keyBtn:hover{background:var(--soft)}
+#key .sc{display:flex;flex-direction:column;gap:4px;min-width:220px}
+#key .sc .st{font-weight:600}
+#key .sc .grad{height:8px;border-radius:4px}
+#key .sc .ends{display:flex;justify-content:space-between;color:var(--muted);font-size:11.5px}
+#key .sc .ticks{position:relative;height:16px;font-size:11.5px}
+#key .sc .ticks span{position:absolute;top:0;white-space:nowrap}
+
+/* road scores, in the layers box */
+#layers .sbox{border-top:1px solid var(--line);margin-top:6px;padding:8px 8px 4px;display:flex;flex-direction:column;gap:8px}
+#layers select{font:inherit;height:34px;border:1px solid var(--line);border-radius:6px;padding:0 8px;background:#fff}
+#layers .pers{display:flex;flex-wrap:wrap;gap:4px;max-width:260px}
+#layers .pers button{height:28px;padding:0 9px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:12px}
+#layers .pers button[aria-pressed="true"]{background:var(--fg);color:#fff;border-color:var(--fg)}
+#layers .cav{font-size:11.5px;color:var(--muted);max-width:260px;margin:0}
+
+/* map markers */
+.pin{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid #fff;box-shadow:0 1px 4px #0006}
+.pin svg{width:15px;height:15px}
+.kpin{width:18px;height:18px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 0 0 1px #0002}
+.kpin svg{width:11px;height:11px}
+.arw{width:14px;height:14px;display:flex;align-items:center;justify-content:center;pointer-events:none}
+
+@media (max-width:720px){
+  #panel{top:auto;bottom:0;right:0;left:0;width:auto;max-height:62%;border-radius:12px 12px 0 0}
+  #key,#keyBtn{display:none}
+}
+@media (prefers-reduced-motion:reduce){.chip,.trip{transition:none}}
+</style></head>
+<body>
+<div id="m"></div>
+
+<button id="infoBtn" class="tool" type="button" aria-expanded="false" aria-controls="info" title="About this map" aria-label="About this map">i</button>
+<button id="layersBtn" class="tool" type="button" aria-expanded="false" aria-controls="layers" title="Map layers" aria-label="Map layers">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5z"/><path d="m2 13 10 5 10-5"/></svg></button>
+<div id="info" class="float" hidden>
+  <h2>The evaluation 40</h2>
+  <p>40 synthetic Cambridge residents who live and work in Cambridge and walk, bike or take transit to work. They are matched to the 248 non-drivers on age, kids, mode, cars, neighbourhoods, extra stops and departure time, and no travel diary is used more than twice.</p>
+  <div class="ours-only">
+  <p><b>Schedule times</b> (for example 7:30am–8:01am) are when the person leaves and arrives. Walking and transit trips are timed by our own router (below); a transit rider may leave up to 10 minutes after the planned time to catch a quicker ride, as R5 allowed. Bike and car trips keep the synthetic day's times.</p>
+  <p><b>Routes.</b> Walking and transit trips use our own router, the one the detour agent uses. Its walks run on the same sidewalk and path network as the road scores, so the routine and any suggestion can be scored metre by metre and compared on equal terms. It keeps the eval40 trip's lines where it can; it finds a ride for Christopher Baker, where R5 found none, and takes Christina Santos's morning trip by bus 77 to Porter rather than from Davis. Its times are within about a minute of R5's. Bike trips use our router too, and car trips use R5. Each trip is labelled with its source; the earlier R5 and Google map is built with <code>build_map40.py --r5</code>.</p>
+  </div>
+  <div class="r5-only">
+  <p><b>Schedule times</b> (for example 7:30am–8:01am) are the itinerary: when the person leaves and arrives in their synthetic day. They match Google's travel times to within about 7 minutes.</p>
+  <p><b>Routing minutes</b> come from the router that drew each line. Walking, bike and transit trips use our own router; car trips use R5. Each trip is labelled with its source.</p>
+  </div>
+  <p><span class="ours-only">Our walks are drawn along the sidewalks they use; R5 walks are</span><span class="r5-only">Walks are</span> redrawn along the city's street centre lines: straight from the door to the nearest street, along the streets, and straight to the stop or door. Where a person walks, bikes or drives the same street twice, it is drawn once. A Red Line or bus ride is drawn once only when both rides use the same two stops; otherwise the rides sit side by side. Arrows sit on the right-hand side of the direction of travel, so a trip out and the trip back show on opposite sides. In a person's card, click a trip to show it alone, "Show all trips" to see the whole day, or Play to watch the day in order.</p>
+  <p>Each card also shows the person's <b>goal</b> from the first match pass, in their own words, its area, and the <b>scenario</b> behind it with the WHOQOL-Combi outcome it serves ("System goal"). Scenarios are still the general drafts; "To fit this person" lists what has to change to match their profile.</p>
+  <p>Names are illustrative. Route ends were trimmed to the actual home and workplace.</p>
+</div>
+<div id="layers" class="float" hidden>
+  <div class="lh">Show on the map</div>
+  <label><input type="checkbox" id="lyrRed"><svg width="26" height="8" aria-hidden="true"><line x1="1" y1="4" x2="25" y2="4" stroke="#DA291C" stroke-width="5" stroke-opacity=".45"/></svg>Red Line</label>
+  <label><input type="checkbox" id="lyrBus"><svg width="26" height="8" aria-hidden="true"><line x1="1" y1="4" x2="25" y2="4" stroke="#b08400" stroke-width="2.5" stroke-opacity=".6"/></svg>Bus routes</label>
+  <div class="sbox" id="scoreBox" hidden>
+    <div class="lh" style="padding:0">Road scores</div>
+    <select id="scoreSel" aria-label="Road score"><option value="">None</option></select>
+    <div class="pers" id="scorePers" role="group" aria-label="Time of day" hidden></div>
+    <p class="cav" id="scoreCav"></p>
+  </div>
+</div>
+
+<button id="allBtn" type="button" aria-controls="panel" aria-expanded="false">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>All routes <span class="ct">40</span></button>
+<aside id="panel" class="float" aria-label="People" hidden></aside>
+
+<div id="key" class="float" aria-label="Key">
+  <div class="row" id="keyPlaces"></div>
+  <div class="sep"></div>
+  <div class="row">
+    <span class="item"><svg width="30" height="6" aria-hidden="true"><line x1="1" y1="3" x2="29" y2="3" stroke="#4b5563" stroke-width="3" stroke-dasharray="5 4"/></svg>Walk</span>
+    <span class="item"><svg width="30" height="6" aria-hidden="true"><line x1="1" y1="3" x2="29" y2="3" stroke="#16a34a" stroke-width="3" stroke-dasharray="5 4"/></svg>Bike</span>
+    <span class="item"><svg width="30" height="6" aria-hidden="true"><line x1="1" y1="3" x2="29" y2="3" stroke="#DA291C" stroke-width="3"/></svg>Red Line</span>
+    <span class="item"><svg width="30" height="6" aria-hidden="true"><line x1="1" y1="3" x2="29" y2="3" stroke="#F2B705" stroke-width="3"/></svg>Bus</span>
+    <span class="item"><svg width="30" height="6" aria-hidden="true"><line x1="1" y1="3" x2="29" y2="3" stroke="#8a5a2b" stroke-width="3"/></svg>Car</span>
+  </div>
+  <div class="sc" id="scoreKey" hidden></div>
+  <div class="ver">__VERSION__</div>
+  <button id="keyHide" type="button" aria-label="Hide the key" title="Hide the key">‹</button>
+</div>
+<button id="keyBtn" type="button" aria-label="Show the key" hidden>Key <span aria-hidden="true">›</span></button>
+
+<script>
+const PEOPLE=/*PEOPLE*/;
+const OURS=/*OURS*/;
+document.querySelectorAll(OURS?'.r5-only':'.ours-only').forEach(e=>e.remove());
+const CITY=/*CITY*/;
+const TRANSIT=/*TRANSIT*/;
+const COLOUR_AREA=/*COLOUR_AREA*/;
+const SCORES=/*SCORES*/;
+const AGE={"29_or_younger":"Under 30","30_to_54":"30–54","55_or_older":"55+"};
+const AGES=Object.keys(AGE);
+const KIDS={"none":"No kids","under6":"Youngest under 6","6to17":"Youngest 6–17"};
+const VEH={"0":"No car at home","1":"1 car at home","2+":"2+ cars at home"};
+const MODE={walk:"Walks",bike:"Bikes",transit:"Transit",car:"Drives"};
+const MODES=["walk","bike","transit"];
+const GOAL_AREAS=["Physical","Psychological","Social","Environmental","Spiritual"];
+const gArea=p=>p.goal?GOAL_AREAS.indexOf(p.goal.area):99;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const $=id=>document.getElementById(id);
+const reduceMotion=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)').matches:false;
+
+/* ---------- place icons ---------- */
+const S='fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"';
+const GLYPH={
+  home:`<path d="M3 11.5 12 4l9 7.5" ${S}/><path d="M5.5 10v9.5h4.5v-5.5h4v5.5h4.5V10" ${S}/>`,
+  work:`<rect x="3.5" y="7.5" width="17" height="12" rx="1.5" ${S}/><path d="M9 7.5V5.5h6v2M3.5 12.5h17" ${S}/>`,
+  meal:`<path d="M7 3v7a2 2 0 0 0 2 2v9M11 3v7a2 2 0 0 1-2 2M9 3v6M17 3c-2 2.5-2 7 0 9v9" ${S}/>`,
+  shop:`<path d="M5 8h14l-1.2 12H6.2z" ${S}/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" ${S}/>`,
+  recreation:`<path d="M12 3 6.5 11h3L6 16h12l-3.5-5h3z" ${S}/><path d="M12 16v5" ${S}/>`,
+  exercise:`<path d="M3.5 9.5v5M6.5 7.5v9M17.5 7.5v9M20.5 9.5v5M6.5 12h11" ${S}/>`,
+  drop_off:`<circle cx="12" cy="6" r="2.5" ${S}/><path d="M8.5 21l1.5-7h4l1.5 7M7.5 11h9" ${S}/>`,
+  health:`<path d="M12 5v14M5 12h14" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>`,
+  visit:`<circle cx="8.5" cy="8" r="2.5" ${S}/><circle cx="15.5" cy="8" r="2.5" ${S}/><path d="M3.5 19a5 5 0 0 1 10 0M10.5 19a5 5 0 0 1 10 0" ${S}/>`,
+  community:`<path d="M12 20s-7.5-4.6-7.5-10A4 4 0 0 1 12 7.6 4 4 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z" ${S}/>`,
+  other:`<circle cx="12" cy="12" r="3.5" fill="#fff"/>`,
+};
+const PLACE={home:["Home","#2563eb"],work:["Work","#7c3aed"],work_related:["Work errand","#7c3aed","work"],meal:["Meal","#ea580c"],shop:["Shopping","#db2777"],
+  recreation:["Recreation","#15803d"],exercise:["Exercise","#0d9488"],drop_off:["Drop-off / pick-up","#a16207"],health:["Health","#dc2626"],
+  visit:["Visit","#0891b2"],community:["Community","#be185d"],care:["Caregiving","#be185d","community"],volunteer:["Volunteering","#be185d","community"],
+  errand:["Errand","#64748b","other"],other:["Other","#64748b"]};
+const place=k=>PLACE[k]||PLACE.other;
+const svgOf=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${GLYPH[place(k)[2]||k]||GLYPH.other}</svg>`;
+const pinIcon=k=>L.divIcon({className:'',iconSize:[26,26],iconAnchor:[13,13],html:`<div class="pin" style="background:${place(k)[1]}">${svgOf(k)}</div>`});
+(function key(){
+  const present=new Set(['home','work']); PEOPLE.forEach(p=>p.trips.forEach(t=>present.add(t.toKey)));
+  const order=Object.keys(PLACE).filter(k=>present.has(k));
+  $('keyPlaces').innerHTML=order.map(k=>`<span class="item"><span class="kpin" style="background:${place(k)[1]}">${svgOf(k)}</span>${place(k)[0]}</span>`).join('');
+})();
+$('keyHide').onclick=()=>{$('key').hidden=true; $('keyBtn').hidden=false; $('keyBtn').focus();};
+$('keyBtn').onclick=()=>{$('key').hidden=false; $('keyBtn').hidden=true; $('keyHide').focus();};
+
+/* ---------- map ---------- */
+const m=L.map('m',{zoomControl:true});
+/* Basemap: a full-colour copy clipped to Cambridge and the Charles, and a greyscale copy clipped to
+   everything else, so the detail is the same on both sides of the line. Clip paths are in layer
+   pixels, so they are redrawn when the zoom changes (not when panning). */
+const BASE='https://server.arcgisonline.com/ArcGIS/rest/services/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}';
+const STREET='https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}';
+const bwLayers=[L.tileLayer(BASE,{attribution:'Tiles &copy; Esri',maxZoom:16,className:'bw'}),L.tileLayer(STREET,{opacity:.35,maxZoom:19,className:'bw'})];
+const colourLayers=[L.tileLayer(BASE,{maxZoom:16}),L.tileLayer(STREET,{opacity:.35,maxZoom:19})];
+bwLayers.concat(colourLayers).forEach(l=>l.addTo(m));
+function setClips(toPoint){
+  const rings=COLOUR_AREA.map(r=>'M'+r.map(q=>{const p=toPoint(q);return p.x.toFixed(1)+' '+p.y.toFixed(1);}).join('L')+'Z').join('');
+  const inside=`path('${rings}')`, outside=`path(evenodd,'M-9999999 -9999999H9999999V9999999H-9999999Z${rings}')`;
+  colourLayers.forEach(l=>{const c=l.getContainer(); if(c){c.style.clipPath=inside; c.style.webkitClipPath=inside;}});
+  bwLayers.forEach(l=>{const c=l.getContainer(); if(c){c.style.clipPath=outside; c.style.webkitClipPath=outside;}});
+}
+m.on('viewreset zoomend load',()=>setClips(q=>m.latLngToLayerPoint(q)));
+m.on('zoomanim',e=>{ if(m._latLngToNewLayerPoint) setClips(q=>m._latLngToNewLayerPoint(L.latLng(q),e.zoom,e.center)); });
+const city=L.geoJSON({type:'FeatureCollection',features:CITY.map(g=>({type:'Feature',geometry:g}))},{style:{color:'#555',weight:1.5,fill:false,dashArray:'4 4'},interactive:false}).addTo(m);
+m.fitBounds(city.getBounds());
+['info','layers','panel','key','allBtn','infoBtn','layersBtn','keyBtn'].forEach(id=>{L.DomEvent.disableClickPropagation($(id));L.DomEvent.disableScrollPropagation($(id));});
+
+/* transit layers: off by default, drawn under the routes */
+m.createPane('network'); m.getPane('network').style.zIndex=350;
+const redLayer=L.layerGroup(TRANSIT.red.map(r=>L.polyline(r,{pane:'network',color:'#DA291C',weight:5,opacity:.4,interactive:false})));
+const busLayer=L.layerGroup(TRANSIT.bus.map(b=>L.polyline(b.pts,{pane:'network',color:'#b08400',weight:2,opacity:.55})
+  .bindTooltip('Bus '+b.name+(b.shared?' · other routes share parts of this street':''),{sticky:true})));
+$('lyrRed').checked=false; $('lyrBus').checked=false;
+$('lyrRed').onchange=e=>e.target.checked?redLayer.addTo(m):m.removeLayer(redLayer);
+$('lyrBus').onchange=e=>e.target.checked?busLayer.addTo(m):m.removeLayer(busLayer);
+
+/* ---------- road scores (data/out/scores, packed by scores/map_payload.py) ----------
+   Off by default. One canvas-drawn line per ~50 m sidewalk segment, coloured by the chosen score;
+   time-of-day scores get a period switch. Hover a segment for its value. */
+const score={id:'',period:2,layer:null,lines:null};
+if(SCORES&&SCORES.scores.length){
+  $('scoreBox').hidden=false;
+  SCORES.scores.forEach(s=>$('scoreSel').insertAdjacentHTML('beforeend',`<option value="${esc(s.id)}">${esc(s.label)}</option>`));
+  $('scorePers').innerHTML=SCORES.periods.map((p,i)=>`<button type="button" data-i="${i}" title="${p.hours[0]}:00–${p.hours[1]}:00">${esc(p.label)}</button>`).join('');
+  $('scoreSel').onchange=e=>showScore(e.target.value);
+  $('scorePers').onclick=e=>{const b=e.target.closest('button'); if(b){score.period=+b.dataset.i; showScore(score.id);}};
+}
+m.createPane('scores'); m.getPane('scores').style.zIndex=340;
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+function rampColour(ramp,v){
+  const x=Math.max(0,Math.min(1,v))*(ramp.length-1), i=Math.min(ramp.length-2,Math.floor(x)), t=x-i;
+  const a=hex(ramp[i]), b=hex(ramp[i+1]);
+  return 'rgb('+a.map((c,k)=>Math.round(c+(b[k]-c)*t)).join(',')+')';
+}
+function segLines(){
+  if(score.lines) return score.lines;
+  const rend=L.canvas({pane:'scores',padding:.5,tolerance:4});
+  score.lines=SCORES.segs.map((f,i)=>{
+    let la=f[0],lo=f[1]; const pts=[[la/1e5,lo/1e5]];
+    for(let k=2;k<f.length;k+=2){la+=f[k];lo+=f[k+1];pts.push([la/1e5,lo/1e5]);}
+    return L.polyline(pts,{renderer:rend,pane:'scores',weight:3,opacity:.85,lineCap:'round'})
+      .bindTooltip(()=>scoreTip(i),{sticky:true});
+  });
+  score.layer=L.layerGroup(score.lines);
+  return score.lines;
+}
+const curMeta=()=>SCORES.scores.find(s=>s.id===score.id);
+function valAt(i){
+  const s=curMeta(), d=SCORES.values[s.id], v=d.v[i], r=d.raw[i], tod=s.kind==='time_of_day';
+  return {v:v==null?null:(tod?v[score.period]:v)/100, raw:r==null?null:(tod?r[score.period]:r)};
+}
+function scoreTip(i){
+  const s=curMeta(), x=valAt(i);
+  if(x.v==null) return `<b>${esc(s.label)}</b><br>${x.raw==null?'No data':'Unknown: the data probably misses lights here'}`;
+  const when=s.kind==='time_of_day'?' · '+esc(SCORES.periods[score.period].label):(s.applies==='dark'?' · after sunset':'');
+  return `<b>${esc(s.label)}</b>${when}<br>${x.raw} ${esc(s.unit.split(',')[0])} · score ${x.v.toFixed(2)}`;
+}
+function showScore(id){
+  score.id=id; $('scoreSel').value=id;
+  const s=id&&curMeta();
+  $('scorePers').hidden=!(s&&s.kind==='time_of_day');
+  [...$('scorePers').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===score.period)));
+  $('scoreCav').textContent=s?s.caveat:'';
+  if(!s){ if(score.layer) m.removeLayer(score.layer); $('scoreKey').hidden=true; return; }
+  segLines().forEach((l,i)=>{const x=valAt(i); l.setStyle(x.v==null?{color:'#999',opacity:.3}:{color:rampColour(s.ramp,x.v),opacity:.85});});
+  if(!m.hasLayer(score.layer)) score.layer.addTo(m);
+  const when=s.kind==='time_of_day'?` · ${esc(SCORES.periods[score.period].label)}, weekday`:(s.applies==='dark'?' · counts after sunset':'');
+  const ticks=(s.ticks||[]).map(t=>`<span style="left:${t[0]*100}%;transform:translateX(-${t[0]*100}%)">${esc(t[1])}</span>`).join('');
+  $('scoreKey').innerHTML=`<div class="sep"></div><span class="st">${esc(s.label)}${when}</span>
+    <div class="grad" style="background:linear-gradient(90deg,${s.ramp.join(',')})"></div>
+    <div class="ticks">${ticks}</div><div class="ends"><span>${esc(s.ends[0])}</span><span>${esc(s.ends[1])}</span></div>${s.neutral?'<div class="ends"><span>Neither end is better: it depends on the person</span></div>':''}`;
+  $('scoreKey').hidden=false;
+}
+
+/* (i) and layers: opening one closes the other */
+function setOpen(btn,box,open){$(box).hidden=!open; $(btn).setAttribute('aria-expanded',String(open));}
+$('infoBtn').onclick=()=>{const open=$('info').hidden; setOpen('infoBtn','info',open); setOpen('layersBtn','layers',false);};
+$('layersBtn').onclick=()=>{const open=$('layers').hidden; setOpen('layersBtn','layers',open); setOpen('infoBtn','info',false);};
+
+/* ---------- route drawing ---------- */
+const KX=111320*Math.cos(42.375*Math.PI/180), KY=110540;
+const W=3, OFFSET_PX=3.5;
+const COLOR={walk:'#4b5563',bike:'#16a34a',car:'#8a5a2b',bus:'#F2B705',subway:'#DA291C'};
+const styleKey=l=>l.m+'|'+(l.line||'');
+function lineOpts(l){
+  const o={weight:W,lineCap:'butt',lineJoin:'round',color:COLOR[l.m]||'#DA291C'};
+  if(l.m==='walk'||l.m==='bike') o.dashArray='5 4';
+  return o;
+}
+const arrowColor=l=>l.m==='bus'?'#b08400':(COLOR[l.m]||'#DA291C');
+/* arrow drawn `shift` px to the right of the centre line (rides: beside their line; walks: on their sidewalk line) */
+function arrowIcon(deg,color,shift){
+  return L.divIcon({className:'',iconSize:[14,14],iconAnchor:[7,7],
+    html:`<div class="arw" style="transform:rotate(${deg}deg) translateX(${shift}px)"><svg width="10" height="10" viewBox="0 0 14 14"><path d="M7 1 12.5 12 7 9.2 1.5 12Z" fill="${color}" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></div>`});
+}
+const xy=q=>[q[1]*KX,q[0]*KY];
+const lenOf=p=>{let t=0; for(let i=0;i<p.length-1;i++) t+=Math.hypot((p[i+1][1]-p[i][1])*KX,(p[i+1][0]-p[i][0])*KY); return t;};
+function pointAt(p,at){
+  let acc=0;
+  for(let i=0;i<p.length-1;i++){
+    const dx=(p[i+1][1]-p[i][1])*KX, dy=(p[i+1][0]-p[i][0])*KY, d=Math.hypot(dx,dy);
+    if(acc+d>=at||i===p.length-2){const t=d?Math.max(0,Math.min(1,(at-acc)/d)):0; return {i,ll:[p[i][0]+(p[i+1][0]-p[i][0])*t,p[i][1]+(p[i+1][1]-p[i][1])*t],deg:Math.atan2(dx,dy)*180/Math.PI};}
+    acc+=d;
+  }
+  return {i:0,ll:p[p.length-1],deg:0};
+}
+/* the first `at` metres of a line */
+function partial(p,at){ if(at<=0) return [p[0]]; const q=pointAt(p,at); return p.slice(0,q.i+1).concat([q.ll]); }
+/* points every ~8 m along a line, so overlap can be judged point by point */
+function densify(p,step=8){
+  const out=[];
+  for(let i=0;i<p.length-1;i++){
+    const d=Math.hypot((p[i+1][1]-p[i][1])*KX,(p[i+1][0]-p[i][0])*KY), n=Math.max(1,Math.floor(d/step));
+    for(let k=0;k<n;k++) out.push([p[i][0]+(p[i+1][0]-p[i][0])*k/n, p[i][1]+(p[i+1][1]-p[i][1])*k/n]);
+  }
+  out.push(p[p.length-1]); return out;
+}
+/* fewer arrows: none on legs under 250 m, one per ~700 m, at most 3; placed on the line as drawn */
+function arrows(l){
+  const P=l._dense||l.pts, O=l._off||P.map(()=>0), total=lenOf(P); if(total<250) return [];
+  const n=Math.min(3,Math.max(1,Math.round(total/700))), out=[];
+  let acc=0, i=0;
+  for(let k=0;k<n;k++){
+    const at=total*(k+0.5)/n;
+    while(i<P.length-2){ const d=Math.hypot((P[i+1][1]-P[i][1])*KX,(P[i+1][0]-P[i][0])*KY); if(acc+d>=at) break; acc+=d; i++; }
+    const dx=(P[i+1][1]-P[i][1])*KX, dy=(P[i+1][0]-P[i][0])*KY;
+    out.push(L.marker(P[i],{icon:arrowIcon(Math.atan2(dx,dy)*180/Math.PI,arrowColor(l),(O[i]||0)+8),interactive:false,keyboard:false}));
+  }
+  return out;
+}
+/* shift a line to the right of its direction by px[i] screen pixels at each point, at the current zoom */
+function offsetLatLngs(pts,px){
+  if(!px||pts.length<2) return pts;
+  const P=pts.map(q=>m.latLngToLayerPoint(q));
+  return P.map((p,i)=>{
+    const o=Array.isArray(px)?px[i]:px; if(!o) return m.layerPointToLatLng(p);
+    let nx=0,ny=0;
+    for(const [a,b] of [[P[i-1],p],[p,P[i+1]]]){ if(!a||!b) continue; const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy); if(d){nx+=-dy/d;ny+=dx/d;} }
+    const d=Math.hypot(nx,ny)||1;
+    return m.layerPointToLatLng(L.point(p.x+nx/d*o,p.y+ny/d*o));
+  });
+}
+
+/* ---------- how each leg is drawn ----------
+   Every leg follows the street centre line (walks were redrawn on the city's street lines when the
+   map was built). Where a person covers the same street twice in the same way, it is drawn once: walks,
+   bikes and drives whenever they share a street; a Red Line or bus ride only between the same two stops.
+   Where two different kinds of travel share a street they sit side by side, each to the right of its
+   own direction, easing back to the centre at stops and doors. */
+const WALK_PX=5, WALK_SIMPLIFY_M=10, LONG_M=35;
+function simplifyM(pts,tol){
+  if(pts.length<3) return pts.slice();
+  const [ax,ay]=xy(pts[0]), [bx,by]=xy(pts[pts.length-1]), L2=Math.hypot(bx-ax,by-ay)||1e-9;
+  let far=0, idx=0;
+  for(let i=1;i<pts.length-1;i++){ const [px,py]=xy(pts[i]); const d=Math.abs((bx-ax)*(ay-py)-(ax-px)*(by-ay))/L2; if(d>far){far=d;idx=i;} }
+  if(far<=tol) return [pts[0],pts[pts.length-1]];
+  return simplifyM(pts.slice(0,idx+1),tol).slice(0,-1).concat(simplifyM(pts.slice(idx),tol));
+}
+/* side of the street per segment: +1 right of travel, -1 left, 0 centre (short pieces: crossings, paths to doors) */
+function walkSides(pts){
+  const seg=[]; for(let i=0;i<pts.length-1;i++){const [x1,y1]=xy(pts[i]),[x2,y2]=xy(pts[i+1]); seg.push({dx:x2-x1,dy:y2-y1,len:Math.hypot(x2-x1,y2-y1)});}
+  const turn=(a,b)=>Math.atan2(a.dx*b.dy-a.dy*b.dx, a.dx*b.dx+a.dy*b.dy); // + = left turn
+  const side=seg.map(()=>0), decided=seg.map(()=>false);
+  for(let i=seg.length-1;i>=0;i--){
+    if(seg[i].len<LONG_M) continue;
+    let tot=0, k=i+1;
+    for(;k<seg.length;k++){ tot+=turn(seg[k-1],seg[k]); if(seg[k].len>=LONG_M) break; }
+    if(Math.abs(tot)>0.45){ side[i]=tot>0?-1:1; decided[i]=true; }          // turning: walk on that side
+    else if(k<seg.length&&decided[k]){ side[i]=side[k]; decided[i]=true; }   // straight on: same side as the next street
+  }
+  // a street with no turn after it keeps the side of the street before it; otherwise the right
+  let last=0; for(let i=0;i<seg.length;i++){ if(seg[i].len<LONG_M) continue; if(!decided[i]&&last) side[i]=last; if(side[i]) last=side[i]; }
+  for(let i=0;i<seg.length;i++) if(seg[i].len>=LONG_M&&!side[i]) side[i]=1;
+  return side;
+}
+/* densify a line, carrying a per-segment value onto every point */
+function densifyWith(pts,vals,step=8){
+  const P=[], V=[];
+  for(let i=0;i<pts.length-1;i++){
+    const d=Math.hypot((pts[i+1][1]-pts[i][1])*KX,(pts[i+1][0]-pts[i][0])*KY), n=Math.max(1,Math.floor(d/step));
+    for(let k=0;k<n;k++){ P.push([pts[i][0]+(pts[i+1][0]-pts[i][0])*k/n, pts[i][1]+(pts[i+1][1]-pts[i][1])*k/n]); V.push(vals[i]); }
+  }
+  P.push(pts[pts.length-1]); V.push(vals[vals.length-1]); return [P,V];
+}
+function buildRuns(p){
+  const legs=[];
+  p.trips.forEach(t=>t.legs.forEach(l=>{
+    if(l.pts.length<2) return;
+    const dense=densify(l.pts); legs.push({n:t.n,l,key:styleKey(l),walk:false,dense,sd:dense.map(()=>0)});
+  }));
+  const STOP_M=60, dist=(a,b)=>Math.hypot((a[1]-b[1])*KX,(a[0]-b[0])*KY);
+  function sameRoute(a,b){
+    if(a.key!==b.key) return false;
+    if(a.l.m!=='subway'&&a.l.m!=='bus') return true;
+    const [a0,a1]=[a.l.pts[0],a.l.pts[a.l.pts.length-1]], [b0,b1]=[b.l.pts[0],b.l.pts[b.l.pts.length-1]];
+    return (dist(a0,b0)<=STOP_M&&dist(a1,b1)<=STOP_M)||(dist(a0,b1)<=STOP_M&&dist(a1,b0)<=STOP_M);
+  }
+  const CELL=16, grid=new Map();
+  legs.forEach((g,gi)=>g.dense.forEach((q,pi)=>{const [x,y]=xy(q), k=Math.floor(x/CELL)+','+Math.floor(y/CELL); if(!grid.has(k)) grid.set(k,[]); grid.get(k).push([x,y,gi,pi]);}));
+  /* same: earlier legs drawn along the same path (walks: also the same sidewalk); diff: another kind of ride alongside */
+  function near(q,gi,pi){
+    const g=legs[gi], [x,y]=xy(q), cx=Math.floor(x/CELL), cy=Math.floor(y/CELL); let same=null, diff=false;
+    for(let i=-1;i<=1;i++) for(let j=-1;j<=1;j++) for(const [px,py,o,opi] of grid.get((cx+i)+','+(cy+j))||[]){
+      if(o===gi) continue; const h=legs[o], d=Math.hypot(px-x,py-y);
+      if(sameRoute(h,g)){
+        if(o<gi&&d<=10){
+          if(g.walk){ // same sidewalk only: the two walks' sides, as positions on the map, must agree
+            const sgn=v=>v>0?1:v<0?-1:0, dirOf=(L_,k)=>{const a=L_.dense[Math.max(0,k-1)], b=L_.dense[Math.min(L_.dense.length-1,k+1)]; return [(b[1]-a[1])*KX,(b[0]-a[0])*KY];};
+            const [ux,uy]=dirOf(g,pi), [vx,vy]=dirOf(h,opi), parallel=Math.sign(ux*vx+uy*vy)||1;
+            if(sgn(g.sd[pi])!==sgn(h.sd[opi])*parallel) continue;
+          }
+          (same=same||new Set()).add(h.n);
+        }
+      } else if(d<=15) diff=true;
+    }
+    return {same,diff};
+  }
+  const runs=[];
+  legs.forEach((g,gi)=>{
+    const info=g.dense.map((q,pi)=>near(q,gi,pi));
+    let off;
+    if(g.walk) off=g.sd.map(v=>v*WALK_PX);
+    else {
+      /* rides side by side: fill short breaks (under ~60 m), ease in and out over ~40 m, back to the centre at both ends */
+      let side=info.map(x=>x.diff?1:0);
+      const GAPPTS=7, EASE=5, n=side.length;
+      for(let i=0;i<n;i++) if(!side[i]){ let a=i; while(a<n&&!side[a]) a++; if(i>0&&a<n&&a-i<=GAPPTS) for(let k=i;k<a;k++) side[k]=1; i=a; }
+      side=side.map((_,i)=>{let t=0,c=0; for(let k=Math.max(0,i-EASE);k<=Math.min(n-1,i+EASE);k++){t+=side[k];c++;} return t/c;});
+      off=side.map((v,i)=>v*Math.min(1,i/EASE,(n-1-i)/EASE)*OFFSET_PX);
+    }
+    g.l._dense=g.dense; g.l._off=off;        // kept for playback, which draws the same lines
+    let cur=null;
+    g.dense.forEach((q,i)=>{
+      const covered=!!info[i].same;
+      if(!cur||cur.covered!==covered){
+        const start=cur?[cur.pts[cur.pts.length-1]]:[], startOff=cur?[cur.off[cur.off.length-1]]:[];
+        if(cur){ cur.pts.push(q); cur.off.push(off[i]); }
+        cur={n:g.n,l:g.l,covered,coveredBy:new Set(),pts:start,off:startOff};
+        runs.push(cur);
+      }
+      if(info[i].same) info[i].same.forEach(k=>cur.coveredBy.add(k));
+      cur.pts.push(q); cur.off.push(off[i]);
+    });
+  });
+  runs.forEach(r=>r.offset=r.off.some(v=>Math.abs(v)>0.05)?r.off:0);
+  return runs.filter(r=>r.pts.length>1);
+}
+
+/* ---------- homes of all 40: blue dots ---------- */
+const route=L.layerGroup().addTo(m), homes=L.layerGroup().addTo(m);
+const DOT={radius:5,color:'#fff',weight:1.5,fillColor:'#2563eb',fillOpacity:.9,opacity:1};
+const homeMarks={};
+PEOPLE.forEach(p=>{
+  homeMarks[p.id]=L.circleMarker(p.home,DOT).bindTooltip(p.name,{direction:'top',offset:[0,-6]})
+    .on('click',e=>{L.DomEvent.stopPropagation(e);select(p.id);}).addTo(homes);
+});
+
+/* ---------- state ---------- */
+let view=null, current=null, focused=null, filtersOpen=false;
+const F={mode:new Set(),age:new Set(),hood:"",sort:"name",asc:true};
+const stopsOf=p=>p.trips.filter(t=>!['home','work'].includes(t.toKey)).length;
+const activeFilters=()=>F.mode.size+F.age.size+(F.hood?1:0);
+
+function openPanel(html){ $('panel').innerHTML=html; $('panel').hidden=false; $('allBtn').hidden=true; $('allBtn').setAttribute('aria-expanded','true'); }
+function closePanel(){
+  stopPlay();
+  $('panel').hidden=true; $('panel').innerHTML=''; $('allBtn').hidden=false; $('allBtn').setAttribute('aria-expanded','false');
+  view=null; clearPerson(); $('allBtn').focus();
+}
+function clearPerson(){
+  stopPlay();
+  current=null; focused=null; route.clearLayers(); RUNS=[]; MARKS=[]; ARROWS=[]; STOPDOTS=[];
+  Object.values(homeMarks).forEach(h=>h.setStyle(DOT));
+}
+$('allBtn').onclick=()=>showList();
+m.on('click',()=>{ if(view) closePanel(); });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&view) closePanel(); });
+
+/* ---------- list ---------- */
+function listItems(){
+  const dir=F.asc?1:-1;
+  const key={name:p=>p.name, age:p=>AGES.indexOf(p.age), mode:p=>MODES.indexOf(p.mode), stops:p=>stopsOf(p), goal:p=>gArea(p)}[F.sort];
+  return PEOPLE.filter(p=>(!F.mode.size||F.mode.has(p.mode))&&(!F.age.size||F.age.has(p.age))&&(!F.hood||p.homeHood===F.hood))
+    .sort((a,b)=>{const x=key(a),y=key(b); if(x!==y) return (x<y?-1:1)*dir;
+      if(F.sort==='goal'&&a.goal&&b.goal&&a.goal.outcome!==b.goal.outcome) return a.goal.outcome.localeCompare(b.goal.outcome);
+      return a.name.localeCompare(b.name);});
+}
+const dirLabel=()=>({name:F.asc?'A → Z':'Z → A',age:F.asc?'Youngest first':'Oldest first',mode:F.asc?'Walk → Transit':'Transit → Walk',stops:F.asc?'Fewest first':'Most first',goal:F.asc?'Physical → Spiritual':'Spiritual → Physical'}[F.sort]);
+function renderRows(){
+  const items=listItems();
+  let lastArea=null;
+  $('rows').innerHTML=items.length?items.map(p=>{const s=stopsOf(p);
+    const area=p.goal?p.goal.area:'No goal yet';
+    const head=F.sort==='goal'&&area!==lastArea?`<li class="ghead" aria-hidden="true"><span>${esc(area)}</span><span>${items.filter(q=>(q.goal?q.goal.area:'No goal yet')===area).length}</span></li>`:'';
+    lastArea=area;
+    return `${head}<li><button class="pick" type="button" data-id="${p.id}"><span class="n">${esc(p.name)}</span><span class="mode ${p.mode}">${MODE[p.mode]}</span>
+      <span class="sub">${AGE[p.age]} · lives in ${esc(p.homeHood)} · works in ${esc(p.workHood)} · ${s?s+' other stop'+(s>1?'s':''):'no other stops'}</span>
+      ${p.goal?`<span class="gl"><span class="ga">${esc(p.goal.area)}</span><span class="go">${esc(p.goal.outcome)}</span></span>`:''}</button></li>`;}).join('')
+    :`<li class="empty">No one matches these filters.</li>`;
+  $('count').textContent=`${items.length} of ${PEOPLE.length}`;
+  $('dir').textContent=dirLabel();
+  const n=activeFilters(); $('fdot').hidden=!n; $('fdot').textContent=n;
+  document.querySelectorAll('.pick').forEach(b=>b.onclick=()=>select(+b.dataset.id));
+}
+function showList(){
+  if(current!==null) clearPerson();
+  view='list';
+  const hoods=[...new Set(PEOPLE.map(p=>p.homeHood))].sort();
+  const chips=(group,keys,labels,set)=>keys.map(k=>`<button class="chip" type="button" data-g="${group}" data-k="${k}" aria-pressed="${set.has(k)}">${labels[k]}</button>`).join('');
+  openPanel(`<div class="phead"><h1>All routes</h1>
+      <button class="ibtn" type="button" id="ftoggle" aria-expanded="${filtersOpen}" aria-controls="filters" aria-label="Filters" title="Filters">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="dot" id="fdot" hidden></span></button>
+      <button class="ibtn" type="button" id="close" aria-label="Close" title="Close">×</button></div>
+    <div class="filters" id="filters" ${filtersOpen?'':'hidden'}>
+      <div class="crow"><span class="clabel">Mode</span>${chips('mode',MODES,{walk:'Walk',bike:'Bike',transit:'Transit'},F.mode)}</div>
+      <div class="crow"><span class="clabel">Age</span>${chips('age',AGES,AGE,F.age)}</div>
+      <div class="crow"><span class="clabel">Lives in</span><select id="hood" aria-label="Home neighbourhood"><option value="">Any neighbourhood</option>${hoods.map(h=>`<option ${h===F.hood?'selected':''}>${esc(h)}</option>`).join('')}</select></div>
+      <button class="clear" type="button" id="clearF">Clear filters</button>
+    </div>
+    <div class="sortbar"><span class="count" id="count"></span>
+      <select id="sort" aria-label="Sort by">${[['name','Name'],['goal','Goal area'],['age','Age'],['mode','Transport mode'],['stops','Number of stops']].map(([v,t])=>`<option value="${v}" ${v===F.sort?'selected':''}>Sort: ${t}</option>`).join('')}</select>
+      <button class="dir" type="button" id="dir" aria-label="Reverse the sort order"></button></div>
+    <ul class="plist" id="rows"></ul>`);
+  $('close').onclick=closePanel;
+  $('ftoggle').onclick=()=>{filtersOpen=!filtersOpen; $('filters').hidden=!filtersOpen; $('ftoggle').setAttribute('aria-expanded',String(filtersOpen));};
+  document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{const set=F[c.dataset.g]; set.has(c.dataset.k)?set.delete(c.dataset.k):set.add(c.dataset.k); c.setAttribute('aria-pressed',String(set.has(c.dataset.k))); renderRows();});
+  $('hood').onchange=e=>{F.hood=e.target.value; renderRows();};
+  $('sort').onchange=e=>{F.sort=e.target.value; F.asc=true; renderRows();};
+  $('dir').onclick=()=>{F.asc=!F.asc; renderRows();};
+  $('clearF').onclick=()=>{F.mode.clear();F.age.clear();F.hood=""; showList();};
+  renderRows();
+  m.fitBounds(city.getBounds());
+}
+
+/* ---------- person ---------- */
+function legLabel(l){
+  if(l.m==='walk') return ['Walk',''];
+  if(l.m==='bike') return ['Bike','bike'];
+  if(l.m==='car') return ['Drive','car'];
+  if(l.m==='bus') return ['Bus '+l.line,'bus'];
+  return [l.line||'Subway','red'];
+}
+function legsHtml(t){
+  const chips=t.legs.map(l=>{const [txt,cls]=legLabel(l); const w=(l.m==='subway'||l.m==='bus')&&l.wait?` · wait ${l.wait}`:'';
+    return `<span class="leg ${cls}">${esc(txt)} ${l.min} min${w}</span>`;}).join('<span class="chev">›</span>');
+  const rides=t.legs.filter(l=>l.board).map(l=>`<div class="ride">${esc(legLabel(l)[0])}: ${esc(l.board)} → ${esc(l.alight)}${l.nstops?` · ${l.nstops} stop${l.nstops>1?'s':''}`:''}</div>`).join('');
+  return chips+rides;
+}
+const PLAY_ICON='<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.5v9l8-4.5z" fill="currentColor"/></svg>';
+const PAUSE_ICON='<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.5h2.5v9H2.5zM7 1.5h2.5v9H7z" fill="currentColor"/></svg>';
+function card(p){
+  const s=stopsOf(p);
+  return `<div class="phead"><button class="back" type="button" id="back">← All routes</button><button class="ibtn" type="button" id="close" aria-label="Close" title="Close">×</button></div>
+  <div class="pbody">
+    <div class="top"><div><h2 class="name">${esc(p.name)}</h2><span class="pid">person ${p.id}</span></div><span class="mode ${p.mode}">${MODE[p.mode]}</span></div>
+    <div class="facts"><span class="fact">${AGE[p.age]}</span><span class="fact">${KIDS[p.kids]}</span><span class="fact">${VEH[p.veh]}</span>${p.goal?`<span class="fact garea" title="Goal area">${esc(p.goal.area)}</span>`:''}</div>
+    <dl class="places">
+      <dt>Lives</dt><dd>${esc(p.homeHood)}</dd>
+      <dt>Works</dt><dd>${esc(p.workHood)}${p.employer?` <span class="emp">· ${p.employer}</span>`:''}</dd>
+      <dt>Commute</dt><dd>${p.km} km straight line${s?` <span class="emp">· ${s} other stop${s>1?'s':''}</span>`:''}</dd>
+      ${p.goal?`<dt>Goal</dt><dd class="goal-sub">“${esc(p.goal.subgoal)}”</dd>`:''}
+    </dl>
+    ${p.goal?`<section class="scen"><h3>Scenario</h3>
+      <p>${esc(p.goal.scenario)}</p>
+      <details class="match"><summary>Match details</summary>
+        <p class="gnote"><b>System goal:</b> ${esc(p.goal.outcome)}</p>
+        <p class="gnote"><b>Why matched:</b> ${esc(p.goal.fit)}</p>
+        <p class="gnote"><b>To fit this person:</b> ${p.goal.edits?esc(p.goal.edits):'fits as written'}</p>
+      </details>
+    </section>`:''}
+    <div class="dayhead"><h3>Their weekday</h3>
+      <button class="play" type="button" id="play" aria-label="Play the day">${PLAY_ICON}<span>Play</span></button>
+      <button class="showall" type="button" id="showall" disabled>Show all trips</button></div>
+    <ol class="day">${p.trips.map(t=>`
+      <li class="trip" tabindex="0" role="button" aria-pressed="false" data-n="${t.n}">
+        <span class="num">${t.n}</span>
+        <div>
+          <div class="when">${t.dep} – ${t.arr}</div>
+          <div class="what">${esc(t.from)}<span class="arrow">→</span><b>${esc(t.to)}</b></div>
+          <div class="times"><span>Schedule <b>${t.itMin} min</b></span>${t.routeMin!=null?`<span>Routing <b>${t.routeMin} min</b></span>`:''}<span class="src ${t.router==='Google'?'g':t.router==='Ours'?'o':''}">${t.router==='Google'?'Google route':t.router==='Ours'?'Our route':'R5 route'}</span></div>
+          <div class="legs">${legsHtml(t)}</div>
+          ${t.noTransit?`<div class="note">The router found no transit option inside Cambridge, so this trip is drawn as a walk.</div>`:''}
+        </div>
+      </li>`).join('')}</ol>
+    <p class="tip">Click a trip to show it on its own. Play starts from the selected trip.</p>
+  </div>`;
+}
+/* ---------- draw one person ---------- */
+let RUNS=[], MARKS=[], ARROWS=[], STOPDOTS=[];   // ARROWS / STOPDOTS: {n, mk}; MARKS: {mk, trips:Set}
+let VS={kind:'all',n:null,done:new Set()};
+m.on('zoomend',()=>RUNS.forEach(r=>{ if(r.offset) r.line.setLatLngs(offsetLatLngs(r.pts,r.offset)); }));
+
+function draw(p){
+  route.clearLayers(); RUNS=[]; MARKS=[]; ARROWS=[]; STOPDOTS=[];
+  const b=L.latLngBounds([p.home,p.work]);
+  RUNS=buildRuns(p);
+  RUNS.forEach(r=>{ r.line=L.polyline(r.offset?offsetLatLngs(r.pts,r.offset):r.pts,lineOpts(r.l)).addTo(route); r.pts.forEach(q=>b.extend(q)); });
+  p.trips.forEach(t=>t.legs.forEach(l=>{
+    if(l.pts.length<2) return;
+    arrows(l).forEach(a=>{a.addTo(route); ARROWS.push({n:t.n,mk:a});});
+    if(l.m==='subway'||l.m==='bus'){
+      const c=l.m==='bus'?'#F2B705':'#DA291C', name=legLabel(l)[0];
+      [[l.pts[0],'Board',l.board],[l.pts[l.pts.length-1],'Get off',l.alight]].forEach(([q,verb,stop])=>{
+        const dot=L.circleMarker(q,{radius:4.5,color:'#fff',weight:1.5,fillColor:c,fillOpacity:1,pane:'markerPane'})
+          .bindTooltip(`${verb} ${name}${stop?' at '+esc(stop):''}`,{direction:'top',offset:[0,-6]}).addTo(route);
+        STOPDOTS.push({n:t.n,mk:dot});
+      });
+    }
+  }));
+  // place icons: each belongs to the trips that arrive at or leave from it
+  const touch=key=>new Set(p.trips.filter((t,i)=>t.toKey===key||(i===0?key==='home':p.trips[i-1].toKey===key)).map(t=>t.n));
+  p.trips.forEach((t,i)=>{ if(!['home','work'].includes(t.toKey)){
+    const mk=L.marker(t.dest,{icon:pinIcon(t.toKey),zIndexOffset:500}).bindTooltip(`${place(t.toKey)[0]} · arrive ${t.arr} (trip ${t.n})`,{direction:'top',offset:[0,-12]}).addTo(route);
+    MARKS.push({mk,trips:new Set([t.n].concat(p.trips[i+1]?[p.trips[i+1].n]:[]))}); }});
+  MARKS.push({mk:L.marker(p.work,{icon:pinIcon('work'),zIndexOffset:600}).bindTooltip('Work',{direction:'top',offset:[0,-12]}).addTo(route),trips:touch('work')});
+  MARKS.push({mk:L.marker(p.home,{icon:pinIcon('home'),zIndexOffset:700}).bindTooltip('Home',{direction:'top',offset:[0,-12]}).addTo(route),trips:touch('home')});
+  VS={kind:'all',n:null,done:new Set()}; refresh();
+  m.fitBounds(b.pad(0.2),{maxZoom:16,paddingBottomRight:window.innerWidth>720?[390,0]:[0,0]});
+}
+
+/* opacity of every piece, from the view state: the whole day, one trip, or playback */
+function refresh(){
+  const {kind,n,done}=VS;
+  const hidByCover=(r,shown)=>r.covered&&[...r.coveredBy].some(c=>shown(c));
+  RUNS.forEach(r=>{
+    let o;
+    if(kind==='all') o=r.covered?0:1;
+    else if(kind==='focus') o=r.n===n?1:(r.covered?0:.15);
+    else o=done.has(r.n)?(hidByCover(r,c=>done.has(c))?0:.55):0;
+    r.line.setStyle({opacity:o});
+  });
+  const seen=k=>kind==='all'?1:kind==='focus'?(k===n?1:0):(done.has(k)?.55:k===n?1:0);
+  ARROWS.forEach(a=>a.mk.setOpacity(kind==='play'&&a.n===n?0:seen(a.n)));
+  STOPDOTS.forEach(d=>{const o=seen(d.n); d.mk.setStyle({opacity:o,fillOpacity:o});});
+  MARKS.forEach(x=>x.mk.setOpacity(kind==='all'||x.trips.has(n)?1:.35));
+  document.querySelectorAll('.trip').forEach(el=>{const k=+el.dataset.n;
+    el.setAttribute('aria-pressed',String(kind==='focus'&&k===n));
+    el.classList.toggle('now',kind==='play'&&k===n);
+    el.classList.toggle('dim',kind!=='all'&&k!==n);});
+  if($('showall')) $('showall').disabled=kind==='all';
+}
+function focusTrip(n){
+  stopPlay(false);
+  VS=(n===null||(VS.kind==='focus'&&VS.n===n))?{kind:'all',n:null,done:new Set()}:{kind:'focus',n,done:new Set()};
+  refresh();
+}
+
+/* ---------- play the day: the line unfolds under a moving dot, trip by trip ---------- */
+let anim=null;
+const GAP=500;  // pause between trips, ms
+function setPlayButton(playing){
+  const b=$('play'); if(!b) return;
+  b.innerHTML=(playing?PAUSE_ICON:PLAY_ICON)+`<span>${playing?'Pause':'Play'}</span>`;
+  b.setAttribute('aria-label',playing?'Pause':'Play the day');
+}
+function scrollToTrip(n){ document.querySelectorAll('.trip').forEach(el=>{ if(+el.dataset.n===n&&el.scrollIntoView) el.scrollIntoView({block:'nearest',behavior:reduceMotion?'auto':'smooth'}); }); }
+function beginTrip(i){
+  const tr=anim.trips[i];
+  for(let k=0;k<i;k++) VS.done.add(anim.trips[k].n);
+  anim.ti=i; anim.temp.clearLayers();
+  tr.lines=tr.legs.map(x=>L.polyline([x.P[0]],lineOpts(x.l)).addTo(anim.temp));
+  VS={kind:'play',n:tr.n,done:VS.done}; refresh(); scrollToTrip(tr.n);
+}
+function frame(ts){
+  if(!anim||anim.paused) return;
+  if(anim.last==null) anim.last=ts;
+  anim.elapsed+=ts-anim.last; anim.last=ts;
+  let t=anim.elapsed, i=0;
+  while(i<anim.trips.length && t>anim.trips[i].dur+GAP){t-=anim.trips[i].dur+GAP;i++;}
+  if(i>=anim.trips.length){ stopPlay(true); return; }
+  if(anim.ti!==i) beginTrip(i);
+  const tr=anim.trips[i];
+  let at=Math.min(1,t/tr.dur)*tr.len;
+  tr.legs.forEach((x,k)=>{
+    const here=Math.max(0,Math.min(x.len,at));
+    let j=0; while(j<x.cum.length-1&&x.cum[j+1]<=here) j++;
+    const t=j<x.cum.length-1?(here-x.cum[j])/((x.cum[j+1]-x.cum[j])||1):0;
+    const pts=x.P.slice(0,j+1), offs=x.O.slice(0,j+1);
+    if(j<x.P.length-1){ pts.push([x.P[j][0]+(x.P[j+1][0]-x.P[j][0])*t, x.P[j][1]+(x.P[j+1][1]-x.P[j][1])*t]); offs.push(x.O[j]+(x.O[j+1]-x.O[j])*t); }
+    const drawn=pts.length>1?offsetLatLngs(pts,offs):pts;
+    tr.lines[k].setLatLngs(drawn);
+    if(at>0&&at<=x.len){ anim.mover.setLatLng(drawn[drawn.length-1]); anim.mover.setStyle({fillColor:arrowColor(x.l)}); }
+    at-=x.len;
+  });
+  anim.raf=requestAnimationFrame(frame);
+}
+function startPlay(){
+  const p=PEOPLE.find(x=>x.id===current); if(!p) return;
+  if(!anim){
+    const trips=p.trips.map(t=>{
+      const legs=t.legs.filter(l=>l.pts.length>1).map(l=>{const P=l._dense||l.pts, O=l._off||P.map(()=>0), cum=[0];
+        for(let i=1;i<P.length;i++) cum.push(cum[i-1]+Math.hypot((P[i][1]-P[i-1][1])*KX,(P[i][0]-P[i-1][0])*KY));
+        return {l,P,O,cum,len:cum[cum.length-1]};});
+      const len=legs.reduce((a,x)=>a+x.len,0);
+      return {n:t.n,legs,len,dur:Math.min(6000,Math.max(1400,len*1.4))};});
+    /* start from the trip selected in the card (trip 1 or none: the beginning); earlier trips count as done */
+    const from=VS.kind==='focus'?Math.max(0,trips.findIndex(x=>x.n===VS.n)):0;
+    const done=new Set(trips.slice(0,from).map(x=>x.n));
+    VS={kind:'play',n:null,done};
+    anim={trips,ti:-1,elapsed:trips.slice(0,from).reduce((a,x)=>a+x.dur+GAP,0)+1,last:null,paused:false,temp:L.layerGroup().addTo(route),
+          mover:L.circleMarker(p.home,{radius:7,color:'#fff',weight:2.5,fillColor:'#17202b',fillOpacity:1,interactive:false,pane:'markerPane'}).addTo(route)};
+    refresh();
+  }
+  anim.paused=false; anim.last=null; setPlayButton(true);
+  if($('showall')) $('showall').disabled=false;
+  anim.raf=requestAnimationFrame(frame);
+}
+function pausePlay(){ if(!anim) return; anim.paused=true; cancelAnimationFrame(anim.raf); setPlayButton(false); }
+/* stop playback; reset=true goes back to the whole day */
+function stopPlay(reset=true){
+  if(!anim) return;
+  cancelAnimationFrame(anim.raf);
+  try{ route.removeLayer(anim.mover); route.removeLayer(anim.temp); }catch(e){}
+  anim=null; setPlayButton(false);
+  if(reset){ VS={kind:'all',n:null,done:new Set()}; refresh(); }
+}
+
+function select(id){
+  const p=PEOPLE.find(x=>x.id===id);
+  clearPerson(); current=id; view='card';
+  Object.entries(homeMarks).forEach(([k,h])=>h.setStyle(+k===id?{opacity:0,fillOpacity:0}:{...DOT,fillOpacity:.35,opacity:.5}));
+  openPanel(card(p));
+  $('back').onclick=showList;
+  $('close').onclick=closePanel;
+  $('showall').onclick=()=>{ stopPlay(false); VS={kind:'all',n:null,done:new Set()}; refresh(); };
+  $('play').onclick=()=>{ if(anim&&!anim.paused) pausePlay(); else startPlay(); };
+  document.querySelectorAll('.trip').forEach(el=>{
+    el.onclick=()=>focusTrip(+el.dataset.n);
+    el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();focusTrip(+el.dataset.n);}};
+  });
+  draw(p);
+}
+
+</script>
+</body></html>

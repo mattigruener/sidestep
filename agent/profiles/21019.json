@@ -1,0 +1,166 @@
+{
+  "pid": 21019,
+  "name": "Rahul Byrne",
+  "age_band": "30_to_54",
+  "kids": "under6",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.370745,
+    "lon": -71.075002,
+    "hood": "East Cambridge"
+  },
+  "work": {
+    "lat": 42.364494,
+    "lon": -71.091096,
+    "hood": "The Port"
+  },
+  "outcome": {
+    "id": "O05",
+    "area": "Physical",
+    "outcome": "Manages daily activities with ease",
+    "subgoal": "I want to get through my to-do list without feeling like I'm drowning.",
+    "scenario": "The user is a single parent who drops their child at daycare in Inman Square before taking the bus to work, and fits shopping and errands into the trip home. Most days they feel rushed and behind, and can't see where any slack could come from.",
+    "fit": "Daycare drop-off and pick-up on foot either side of work",
+    "edits": "Inman Square → East Cambridge; walks rather than takes the bus"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "drop-off 08:40 (trip 0)",
+    "work start 09:05 (trip 1)",
+    "drop-off 08:48 (trip 1)",
+    "drop-off 18:16 (trip 2)",
+    "work end 18:10 (trip 2)",
+    "drop-off 18:30 (trip 3)",
+    "daycare drop-off and pick-up times"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "drop-off",
+      "purpose": "drop_off",
+      "depart": "08:30",
+      "arrive": "08:40",
+      "minutes": 10.5,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.370745,
+        -71.075002
+      ],
+      "to_pt": [
+        42.371756,
+        -71.084247
+      ],
+      "km": 0.77,
+      "limits": {
+        "arrive_by": "08:40",
+        "next_depart": "08:48"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 10.5,
+          "metres": 843
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "drop-off",
+      "to": "work",
+      "purpose": "work",
+      "depart": "08:48",
+      "arrive": "09:05",
+      "minutes": 16.6,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.371756,
+        -71.084247
+      ],
+      "to_pt": [
+        42.364494,
+        -71.091096
+      ],
+      "km": 0.98,
+      "limits": {
+        "arrive_by": "09:05",
+        "depart_not_before": "08:48",
+        "next_depart": "18:10"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 16.6,
+          "metres": 1325
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "work",
+      "to": "drop-off",
+      "purpose": "drop_off",
+      "depart": "18:10",
+      "arrive": "18:16",
+      "minutes": 6.2,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.364494,
+        -71.091096
+      ],
+      "to_pt": [
+        42.361632,
+        -71.090963
+      ],
+      "km": 0.32,
+      "limits": {
+        "arrive_by": "18:16",
+        "depart_not_before": "18:10",
+        "next_depart": "18:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 6.2,
+          "metres": 494
+        }
+      ]
+    },
+    {
+      "seq": 3,
+      "from": "drop-off",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:30",
+      "arrive": "18:57",
+      "minutes": 27.4,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.361632,
+        -71.090963
+      ],
+      "to_pt": [
+        42.370745,
+        -71.075002
+      ],
+      "km": 1.66,
+      "limits": {
+        "depart_not_before": "18:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 27.4,
+          "metres": 2189
+        }
+      ]
+    }
+  ]
+}

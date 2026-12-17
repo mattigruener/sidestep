@@ -1,0 +1,128 @@
+{
+  "status": "submitted",
+  "pid": 23327,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r10",
+      "depart": "07:54",
+      "stops": [
+        {
+          "name": "Harvard Square (bus 77 stop, start of the walk)",
+          "pt": [
+            42.3736,
+            -71.119
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave at 7:54 and stay on the 77 bus to Harvard Square. Skip the Red Line and walk the last 19 minutes down Mass Ave to work.",
+      "why": "Your 3 p.m. slump is the problem, and you feel you have no time to add exercise. This swaps the Porter-to-Central train ride for a brisk walk of about 19 minutes, which is a dose the research links to higher energy for around two hours. It also puts you outdoors in morning light. It costs 7.7 extra minutes and still gets you in at 8:37, ahead of the 8:42 start.",
+      "evidence": [
+        "phys-00",
+        "feat-20",
+        "phys-05"
+      ],
+      "when": "Morning commute, leave 7:54 am",
+      "caveats": "The walk takes the shortest path. I did not route it through Harvard Yard or the Common, so it may not be especially green. The energy evidence is a small 1987 study of 18 people. You need to leave 12 minutes earlier than usual. Bus timing is from the timetable and real buses may run late, so you have 5 minutes of slack.",
+      "index": 0,
+      "arrive": "08:37",
+      "extra_min": 7.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Square (bus 77 stop, start of the walk)",
+            "pt": [
+              42.3736,
+              -71.119
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_9e9c2c6c63",
+          "name": "Harvard Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.3735,
+          "lon": -71.118981,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 10,
+          "at_min": 498.3792357677016,
+          "at": "08:18",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "18:10",
+      "stops": [
+        {
+          "name": "Harvard Square (bus 77 stop)",
+          "pt": [
+            42.3736,
+            -71.119
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave at 6:10 pm and walk from work to Harvard Square, about 19 minutes. Take the 77 bus home from there instead of the train.",
+      "why": "This adds a second brisk walk of about 19 minutes at the end of a ten-hour desk day. Short walking bouts after sitting are linked to more energy and less fatigue. It costs 6 extra minutes, well inside your 10-minute budget, and you are not leaving before 6:00.",
+      "evidence": [
+        "phys-00"
+      ],
+      "when": "Evening commute, leave 6:10 pm",
+      "caveats": "Sunset is 6:37, so the walk is in daylight but you reach home just after dark. Evidence for the 3 p.m. slump is indirect. The bus wait is about 2 minutes, but timings may vary. If you only want one change, make the morning one.",
+      "index": 1,
+      "arrive": "18:47",
+      "extra_min": 6.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Square (bus 77 stop)",
+            "pt": [
+              42.3736,
+              -71.119
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_9e9c2c6c63",
+          "name": "Harvard Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.3735,
+          "lon": -71.118981,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 10,
+          "at_min": 1108.8776346248837,
+          "at": "18:29",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Christina, here is a small change that needs no gym time. In the morning, leave at 7:54 and stay on the 77 bus to Harvard Square. Then walk the last 19 minutes to work instead of taking the train. It's brisk movement in morning light, and it should still get you in by 8:37, about 5 minutes before your start. Walks like this tend to lift energy for a couple of hours. They may also help the 3 p.m. slump, though that part is my guess. On the way home you can reverse it on days you feel up to it. Leave at 6:10, walk to Harvard, and catch the 77 home. That adds about 6 minutes.",
+  "considered": "I tried a full walk home (about 60 minutes, 29 extra) and a full walk to work (23 extra). Both are over budget. I tried the 83 bus to Porter, which is faster but adds no walking. I also tried the 74 and 96 buses home, which add 20 or more minutes. A walk through a park or the river was possible, but I had no road-score data to pick a greener route. I chose the Harvard walk because it adds walking within budget and keeps the fixed times.",
+  "stats": {
+    "steps": 4,
+    "tool_calls": 8,
+    "input_tokens": 39287,
+    "output_tokens": 3527,
+    "cost_usd": 0.0743,
+    "seconds": 33.0
+  },
+  "error": null
+}

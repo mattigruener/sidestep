@@ -1,0 +1,337 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:10",
+      "arrive": "16:39",
+      "extra_min": 6.1,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Broad Canal Walk",
+            "pt": [
+              42.3628,
+              -71.0815
+            ]
+          },
+          "match": "osm",
+          "off_m": 188,
+          "id": null,
+          "name": "Broad Canal Walk",
+          "category": null,
+          "subcategory": "highway=footway",
+          "lat": 42.362637,
+          "lon": -71.079226,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 974.5874459346669,
+          "at": "16:15",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 26.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.1 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:39"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Broad Canal Walk: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.285,
+          "diff": 0.07,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.35,
+          "diff": -0.13,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.213,
+          "diff": 0.024,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.324,
+          "diff": -0.075,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.764,
+          "diff": 0.038,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.101,
+          "b": 0.085,
+          "diff": -0.016,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.3,
+          "diff": 0.298,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.696,
+          "b": 0.762,
+          "diff": 0.066,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.03,
+          "b": 0.032,
+          "diff": 0.002,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.387,
+          "b": 0.361,
+          "diff": -0.026,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.055,
+          "diff": -0.015,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.212,
+          "b": 0.229,
+          "diff": 0.017,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.101,
+          "diff": 0.072,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.145,
+          "diff": 0.02,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-00",
+        "feat-18",
+        "spir-11"
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:02",
+      "arrive": "07:29",
+      "extra_min": 4.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Hockfield Court / Kendall Square",
+            "pt": [
+              42.3622,
+              -71.0885
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Hockfield Court / Kendall Square",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3622,
+          "lon": -71.0885,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 433.1,
+          "at": "07:13",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 27.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:02, arrive 07:29"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Hockfield Court / Kendall Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.211,
+          "b": 0.278,
+          "diff": 0.067,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.428,
+          "diff": -0.052,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.288,
+          "diff": 0.099,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.366,
+          "diff": -0.033,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.73,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.165,
+          "b": 0.166,
+          "diff": 0.001,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.006,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.681,
+          "b": 0.742,
+          "diff": 0.061,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.058,
+          "b": 0.07,
+          "diff": 0.012,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.325,
+          "b": 0.376,
+          "diff": 0.051,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.026,
+          "diff": -0.044,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.236,
+          "b": 0.16,
+          "diff": -0.076,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.114,
+          "diff": 0.085,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.237,
+          "diff": 0.112,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-11",
+        "feat-25",
+        "feat-24"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sidestep: findings from the eval40 runs</title>
+<style>
+:root{--ink:#111827;--mute:#6b7280;--line:#e5e7eb;--card:#fff;--bg:#fafafa;--blue:#257de0;--green:#0f9d74;--orange:#f47230}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:980px;margin:0 auto;padding:30px 24px 90px}h1{font-size:27px;letter-spacing:-.02em;margin:0 0 6px}h2{font-size:20px;letter-spacing:-.01em;margin:46px 0 4px;padding-top:16px;border-top:1px solid var(--line)}
+.lead{color:var(--mute);margin:0 0 16px;max-width:820px}.sub{color:var(--mute);margin:0 0 16px}
+nav{position:sticky;top:0;background:var(--bg);padding:9px 0;border-bottom:1px solid var(--line);z-index:5;font-size:13.5px}nav a{color:var(--blue);text-decoration:none;margin-right:18px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 14px;box-shadow:0 1px 2px rgba(17,24,39,.05)}
+.f h3{font-size:16.5px;margin:0 0 6px;letter-spacing:-.005em;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.f p{margin:0 0 8px}.f p:last-child{margin-bottom:0}
+.tag{font-size:11.5px;font-weight:600;border-radius:999px;padding:1px 9px;white-space:nowrap}.solid{background:#dcf2e3;color:#155f2f}.likely{background:#e3eefc;color:#1b4f9c}.tent{background:#fdf0d5;color:#8a5a00}.design{background:#f3f4f6;color:#4b5563}
+.num{color:var(--mute);font-size:13.5px}.num b{color:var(--ink);font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;font-size:13px;margin:8px 0 4px}th{text-align:left;color:var(--mute);font-weight:600;padding:4px 14px 4px 0;border-bottom:1px solid var(--line)}td{padding:4px 14px 4px 0;border-bottom:1px solid #f1f2f4;font-variant-numeric:tabular-nums}
+.key{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 6px}@media(max-width:800px){.key{grid-template-columns:1fr 1fr}}
+.tile{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}.tile b{display:block;font-size:26px;letter-spacing:-.02em;line-height:1.1}.tile span{color:var(--mute);font-size:12.5px}
+.more{font-size:13px}.more a{color:var(--blue);text-decoration:none}ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}
+.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:12.5px;color:var(--mute);margin:4px 0 0}
+#ver{position:fixed;right:12px;bottom:10px;font:11px ui-monospace,Menlo,monospace;color:var(--mute);background:#fff;border:1px solid var(--line);border-radius:6px;padding:2px 7px}
+</style></head><body><main>
+<h1>Findings</h1>
+<p class="lead">What the evaluation runs show about Sidestep, stated simply. Every number comes from the saved runs: 40 synthetic Cambridge commuters, 8 setups of the agent (the full agent, and seven with tool groups switched off), each run three times. <span id="src"></span></p>
+<div class="legend"><span><span class="tag solid">Solid</span> large, repeats in every session, tested or far beyond chance</span><span><span class="tag likely">Likely</span> consistent direction, not individually proven</span><span><span class="tag tent">Tentative</span> thin data or a rough method</span><span><span class="tag design">By design</span> true because of how the system is built</span></div>
+<div class="key" id="tiles"></div>
+<nav><a href="#system">The system</a><a href="#routes">The routes</a><a href="#ablation">Ablations</a><a href="#batches">Across the three sessions</a><a href="#research">Research and citations</a><a href="#limits">What we cannot claim</a></nav>
+<div id="body"></div>
+</main><div id="ver">findings __VERSION__</div>
+<script>
+const D = __DATA__, F = D.facts, O = D.order, L = D.label, $ = id => document.getElementById(id);
+const pc = a => Math.round(100 * a[0] / a[1]) + '%', three = (s, k) => ['1', '2', '3'].map(x => pc(F.sessions[s][x][k])).join(' / ');
+const sum = (s, k) => F.summary[s][k], C = s => Object.fromEntries(D.common.setups[s].map(r => [r.score, r])), z = r => (r.mean / r.sd), sg = v => (v > 0 ? '+' : '') + v.toFixed(2);
+const A = D.asked, ash = (s, k) => Math.round(100 * (A[s].asked[k] || 0) / A[s].requests) + '%';
+const rng = v => Math.round(100 * Math.min(...v)) + '–' + Math.round(100 * Math.max(...v)) + '%';
+const pairs = (s, k) => Object.values(F.pairs[s]).map(p => Array.isArray(p[k]) ? p[k][0] / p[k][1] : p[k]);
+const cf = C('full'), T = D.trade, U = D.uniq, WITH = ['full', 'without-layers', 'without-routing', 'only-research'], MEM = ['without-research', 'only-routing', 'only-layers', 'no-tools'], ROUT = ['full', 'without-research', 'without-layers', 'only-routing'], NOR = ['without-routing', 'only-layers', 'only-research', 'no-tools'];
+const topOf = o => Object.entries(o).sort((a, b) => b[1] - a[1]);
+const lostAll = topOf(T.all.lost), realPair = T.all.pairs.find(p => p[0][0] !== '(');
+const chart = (h, t) => `<p class="more"><a href="eval40_extra_charts.html#${h}" target="_blank">${t} ↗</a></p>`;
+const card = (tag, cls, title, html) => `<div class="f"><h3>${title} <span class="tag ${cls}">${tag}</span></h3>${html}</div>`;
+const tbl = (head, rows) => '<table><tr>' + head.map(h => `<th>${h}</th>`).join('') + '</tr>' + rows.map(r => '<tr>' + r.map(c => `<td>${c}</td>`).join('') + '</tr>').join('') + '</table>';
+$('src').textContent = 'Source: ' + D.source + '.';
+$('tiles').innerHTML = [[F.runs, 'runs: 40 people × 8 setups × 3 sessions'], ['$' + F.cost_total, 'total model cost of all of them'], ['100%', 'of full-agent suggestions within the time budget, in all three sessions'], [sg(z(cf.water)), 'spreads: how far the full agent moves "water", its strongest score']].map(t => `<div class="tile"><b>${t[0]}</b><span>${t[1]}</span></div>`).join('');
+
+let h = '';
+h += `<h2 id="system">The system</h2><p class="sub">What each group of tools is for, as shown by what breaks without it.</p>`;
+h += card('Solid', 'solid', 'The routing tools are what make suggestions keep to the rules',
+  `<p>Nothing forces the agent to respect the time budget: it submits once and is only measured afterwards. Yet every setup that can make and time routes stayed within budget every time, and every setup that cannot broke it on roughly a quarter to a third of suggestions.</p>` +
+  tbl(['Setup', 'Within budget (sessions 1 / 2 / 3)', 'Fixed times kept', 'Worst overrun'], O.map(s => [L[s], three(s, 'budget'), three(s, 'fixed'), sum(s, 'extra min over budget, worst') + ' min'])) +
+  `<p class="num">Compared person by person, the full agent beats each no-routing setup by 23 to 35 points (p ≈ 0.0002).</p>`);
+h += card('By design', 'design', 'The street-data tools are what keep places real',
+  `<p>With the layers on, the answer format only accepts stops from our own list of places, so every stop exists (${sum('full', 'stops in our places')} for the full agent). Without them the agent names places from memory: fewer than half are in our data (${sum('without-layers', 'stops in our places')} without layers), ${sum('without-layers', 'stops not found by name').split('/')[0]} could not be found by name at all, and it drifts to famous spots (${sum('only-research', 'stops at well-known places')} stops at well-known places with only research, against ${sum('full', 'stops at well-known places')} for the full agent).</p>`);
+h += card('Solid', 'solid', 'Street scores without routing produce made-up numbers',
+  `<p>When the agent can see the scores but cannot make a route, it still quotes before-and-after score numbers. They are mostly wrong: ${sum('without-routing', 'cited numbers matching measured (±0.02)')} and ${sum('only-layers', 'cited numbers matching measured (±0.02)')} matched what we measured, against ${sum('full', 'cited numbers matching measured (±0.02)')} for the full agent. Quoted numbers are only trustworthy when the agent measured an actual route.</p>`);
+h += card('Likely', 'likely', 'The full agent does more per run, for about four times the cost of no tools',
+  `<p>It makes ${F.sessions.full['1'].per_run}–${F.sessions.full['2'].per_run} suggestions per run in every session; every other setup makes fewer (${Math.min(...O.slice(1).flatMap(s => ['1', '2', '3'].map(x => F.sessions[s][x].per_run)))}–${Math.max(...O.slice(1).flatMap(s => ['1', '2', '3'].map(x => F.sessions[s][x].per_run)))}). A full run costs about ${sum('full', 'cost per run, median')} and ${sum('full', 'tool calls, median')} tool calls; a no-tools run ${sum('no-tools', 'cost per run, median')}. Dropping research saves nothing (${sum('without-research', 'cost per run, median')}).</p>`);
+
+h += `<h2 id="routes">The routes</h2><p class="sub">What actually changes about people's trips. "Spreads" put all scores on one scale: +1.0 is as big as the usual difference between two everyday trips.</p>`;
+h += card('Solid', 'solid', 'Suggested routes are greener, leafier and closer to water. They are not reliably quieter',
+  `<p>Counting every score that matters to a person's goal, the full agent moves three clearly: water (${sg(z(cf.water))} spreads, ${cf.water.people} people), green (${sg(z(cf.green))}, ${cf.green.people} people) and tree canopy (${sg(z(cf.canopy))}, ${cf.canopy.people} people). Noise barely moves (${sg(z(cf.noise))}, ${cf.noise.people} people, and its range includes zero), and air not at all (${sg(z(cf.air))}).</p>` + chart('common', 'Chart: every score on a common footing'));
+h += card('Likely', 'likely', 'Mostly, you get what you ask for. Water is the bargain and noise the exception',
+  `<p>The router is fixed: the same request always returns the same route. What varies is what the agent asks it to favour. Green is named in ${ash('full', 'green')} of the full agent's route requests and canopy in ${ash('full', 'canopy')}, and those scores rise: that shows the system working as built more than it shows green is special. Water is named in only ${ash('full', 'water')} and moves the most, so a short detour to the river buys a lot. Noise is named in ${ash('full', 'noise')}, third most, and hardly moves: asking is not enough.</p>` + chart('asked', 'Chart: asked for versus achieved'));
+h += card('Tentative', 'tent', 'Where the agent tried for green it took nearly all there was; for quiet it took little',
+  `<p>For plain walking suggestions we compared the gain with the best any single preference route could reach inside the time budget. Green: ${Math.round(100 * cf.green.head_share)}% of the reachable gain (${cf.green.head_n} suggestions). Canopy: ${Math.round(100 * cf.canopy.head_share)}%. Noise: ${Math.round(100 * cf.noise.head_share)}% (${cf.noise.head_n}). Air: ${Math.round(100 * cf.air.head_share)}% of a small amount. This rests on few suggestions and on a slightly different copy of the walking network, so it is an indication only.</p>`);
+h += card('Solid', 'solid', 'About half of all suggestions give something up, most often traffic safety',
+  `<p>${T.all.n} of ${T.all.measured} measured suggestions (${Math.round(100 * T.all.n / T.all.measured)}%) made at least one score that matters to the person worse. The full agent does this least: ${Math.round(100 * T.full.n / T.full.measured)}%. Given up most often: ${lostAll.slice(0, 3).map(x => `${x[0]} (${x[1]})`).join(', ')}. The most common real trade is ${realPair[0]} gained and ${realPair[1]} given up (${realPair[2]} times). These are measured after the run; they do not show the agent weighed the two.</p>` + chart('trade', 'Charts: trade-offs'));
+
+h += `<h2 id="ablation">Ablations</h2><p class="sub">What happens when a group of tools is switched off.</p>`;
+h += card('Solid', 'solid', 'Without the street data, routes get louder and stop getting greener',
+  `<p>Mean noise change (+ is quieter): full agent ${sum('full', 'noise change, mean (+ = quieter)')}, without layers ${sum('without-layers', 'noise change, mean (+ = quieter)')}, only routing ${sum('only-routing', 'noise change, mean (+ = quieter)')}. Mean green change: ${sum('full', 'green change, mean')} against ${sum('without-layers', 'green change, mean')}. Without scores to steer by, the agent's routes head for places it knows, along busier streets.</p>`);
+h += card('Likely', 'likely', 'The tool groups pay off together more than alone',
+  `<p>The full agent was best or tied on nearly every measure in every session. Any one group alone fixes one thing and leaves the rest: routing alone keeps the budget but cites from memory and names unreal places; layers alone give real places but break the budget and invent score numbers; research alone gives fitting citations and nothing else.</p>` +
+  tbl(['Setup', 'Within budget', 'Stops in our places', 'Quoted numbers match', 'Citations fit the goal'], O.map(s => [L[s], three(s, 'budget'), sum(s, 'stops in our places'), sum(s, 'cited numbers matching measured (±0.02)'), sum(s, "citations fitting the person's outcome").split(' (of')[0]])) +
+  `<p class="num">Budget column: sessions 1 / 2 / 3. The other columns pool the three sessions.</p>`);
+h += card('Likely', 'likely', 'The research tools change what the agent asks the router for',
+  `<p>With research, the full agent asks for tree canopy in ${ash('full', 'canopy')} of route requests and water in ${ash('full', 'water')}. Without research it asks for canopy in ${ash('without-research', 'canopy')} and water in ${ash('without-research', 'water')}, and turns to noise (${ash('without-research', 'noise')} against ${ash('full', 'noise')}) and people (${ash('without-research', 'people')} against ${ash('full', 'people')}). Green stays on top either way (${ash('full', 'green')} and ${ash('without-research', 'green')}).</p>`);
+h += card('Tentative', 'tent', 'Fewer added minutes in the dark with the full agent',
+  `<p>Total minutes of walking added in darkness, pooled over the three sessions: full agent ${sum('full', 'dark minutes added, total')}, without routing ${sum('without-routing', 'dark minutes added, total')}, only research ${sum('only-research', 'dark minutes added, total')}, no tools ${sum('no-tools', 'dark minutes added, total')}. A consistent gradient, not tested.</p>`);
+
+h += `<h2 id="batches">Across the three sessions</h2><p class="sub">The same 960 runs were not repeated by copying: each setup was run again from scratch twice. This is how much moves by chance alone.</p>`;
+h += card('Solid', 'solid', 'Rule-keeping does not move between sessions; route choices do',
+  `<p>Within-budget for the full agent was ${three('full', 'budget')}. But the suggestions themselves vary: between two full-agent sessions, the same trips were changed for ${rng(pairs('full', 'same_trips'))} of people, routes for the same trip shared ${rng(pairs('full', 'streets_median'))} of their streets, and the same stop was reused in ${rng(pairs('full', 'stops_shared'))} of cases.</p>` +
+  tbl(['Setup', 'Same trips changed', 'Shared streets (same trip)', 'A stop in common'], O.map(s => [L[s], rng(pairs(s, 'same_trips')), rng(pairs(s, 'streets_median')), rng(pairs(s, 'stops_shared'))])) +
+  `<p class="num">Range over the three pairs of sessions. Setups that can make routes with the router repeat them most; setups that describe a route in words repeat least.</p>`);
+h += card('Solid', 'solid', 'Most of the variation is between people, not between runs',
+  `<p>On whether the person's primary score moved the right way, ${F.sessions.full ? '' : ''}the full agent gave the same answer in all three sessions for 34 of 40 people (right every time for 21, never for 13) and varied for 6. Who the person is and where their trips go matters more than the luck of the run.</p>`);
+h += card('Likely', 'likely', 'Three sessions show a result repeats; the 40 people are what make it significant',
+  `<p>Even when a setup is below the full agent in all three sessions, that alone happens by luck one time in ten. The tests behind the "Solid" tags compare the 40 people one by one. Run-to-run noise is about ±5 points on score measures and close to zero on rule-keeping.</p>`);
+
+h += `<h2 id="research">Research and citations</h2>`;
+h += card('Solid', 'solid', 'With the research tools the agent cites recent, fitting papers; from memory it cites the famous classics',
+  tbl(['', 'With research tools', 'From memory'], [['Citations that fit the person\'s goal', WITH.map(s => sum(s, "citations fitting the person's outcome").match(/\((\d+%)\)/)[1]).join(', '), MEM.map(s => sum(s, "citations fitting the person's outcome").match(/\((\d+%)\)/)[1]).join(', ')],
+    ['Median publication year', WITH.map(s => sum(s, 'cited papers: median year')).join(', '), MEM.map(s => sum(s, 'cited papers: median year')).join(', ')],
+    ['Median times the paper is cited by others', WITH.map(s => sum(s, 'cited papers: median Crossref citations')).join(', '), MEM.map(s => sum(s, 'cited papers: median Crossref citations')).join(', ')],
+    ['Share of citations going to the top 3 papers', WITH.map(s => sum(s, 'share of citations to the top 3 papers')).join(', '), MEM.map(s => sum(s, 'share of citations to the top 3 papers')).join(', ')]]) +
+  `<p>With the tools on, the agent cannot cite from memory at all: the answer only accepts ids from our collection. From-memory citations were mostly real papers (only a handful of identifiers failed to resolve), but only about half were relevant to the goal.</p>`);
+h += card('Solid', 'solid', 'Research makes citations repeatable',
+  `<p>Of the papers a setup cited, the share that came back in all three sessions: ${WITH.map(s => Math.round(100 * U[s].in3 / U[s].distinct) + '%').join(', ')} with the research tools; ${MEM.map(s => Math.round(100 * U[s].in3 / U[s].distinct) + '%').join(', ')} from memory. Runs citing a paper no other run of that setup cited: ${WITH.map(s => U[s].solo3_runs).join(', ')} of 120 with research; ${MEM.map(s => U[s].solo3_runs).join(', ')} of 120 from memory.</p>` + chart('papers', 'Charts: papers'));
+h += card('Solid', 'solid', 'Our collection and the model\'s memory barely overlap',
+  `<p>Of ${D.uniq.full ? '' : ''}the 239 distinct papers cited anywhere, 74 are in our collection and were never recalled from memory, 143 came only from memory, and 22 appeared both ways. The collection is doing work the model would not do alone.</p>`);
+
+h += `<h2 id="limits">What we cannot claim</h2>`;
+h += `<div class="f"><ul>
+<li><b>The people are synthetic.</b> Forty modelled commuters, not real ones; no one walked these routes or said how they felt.</li>
+<li><b>Scores are modelled, and "better" means the score moved.</b> Nothing here shows a person's wellbeing improved.</li>
+<li><b>The "primary score" measure is lopsided.</b> ${D.primary.people[0][1]} of ${D.primary.total - D.primary.none} people are judged on ${D.primary.people[0][0]}, and five scores rest on one or two people each. We do not use it as a headline.</li>
+<li><b>Green's lead is partly the agent's habit.</b> The tool descriptions use green as their example almost everywhere, and green is named in ${ash('full', 'green')} of route requests. We have not tested whether changing the examples changes this.</li>
+<li><b>Trade-offs are measured, not deliberate.</b> We know a score got worse; we do not know the agent noticed.</li>
+<li><b>The "reachable gain" figures are rough</b> (few suggestions, preference routes only, a slightly different walking network).</li>
+<li><b>Some results are true by construction.</b> Real places with layers on, and collection-only citations with research on, follow from the answer format. Budget-keeping does not, which is why it is the strongest behavioural result.</li>
+<li><b>One model, one city, one weekday.</b> Three sessions give a noise bar, not a guarantee the pattern holds elsewhere.</li>
+</ul></div>`;
+$('body').innerHTML = h; window.__ready = true;
+</script></body></html>

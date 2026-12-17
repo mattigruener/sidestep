@@ -1,0 +1,97 @@
+{
+  "pid": 33168,
+  "name": "Emma Jones",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.37256,
+    "lon": -71.105682,
+    "hood": "Mid-Cambridge"
+  },
+  "work": {
+    "lat": 42.364532,
+    "lon": -71.09204,
+    "hood": "The Port"
+  },
+  "outcome": {
+    "id": "O16",
+    "area": "Psychological",
+    "outcome": "Rarely feels low, anxious or down",
+    "subgoal": "I want to stop sinking by the end of the work day.",
+    "scenario": "The user works in a windowless lab from 7 to 6 and often walks home feeling flat and heavy. They've noticed they feel better on days they get outside in daylight, but rarely manage it.",
+    "fit": "Walks 1.4 km each way, 07:00 to 18:00 indoors",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:23 (trip 0)",
+    "work end 18:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:00",
+      "arrive": "07:23",
+      "minutes": 22.9,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.37256,
+        -71.105682
+      ],
+      "to_pt": [
+        42.364532,
+        -71.09204
+      ],
+      "km": 1.43,
+      "limits": {
+        "arrive_by": "07:23",
+        "next_depart": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 22.9,
+          "metres": 1828
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:00",
+      "arrive": "18:23",
+      "minutes": 22.9,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.364532,
+        -71.09204
+      ],
+      "to_pt": [
+        42.37256,
+        -71.105682
+      ],
+      "km": 1.43,
+      "limits": {
+        "depart_not_before": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 22.9,
+          "metres": 1828
+        }
+      ]
+    }
+  ]
+}

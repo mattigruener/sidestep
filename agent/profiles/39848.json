@@ -1,0 +1,138 @@
+{
+  "pid": 39848,
+  "name": "Erin Harris",
+  "age_band": "30_to_54",
+  "kids": "6to17",
+  "vehicles": "2+",
+  "usual_mode": "bike",
+  "home": {
+    "lat": 42.394067,
+    "lon": -71.133953,
+    "hood": "North Cambridge"
+  },
+  "work": {
+    "lat": 42.362681,
+    "lon": -71.08528,
+    "hood": "Area 2/MIT"
+  },
+  "outcome": {
+    "id": "O41",
+    "area": "Spiritual",
+    "outcome": "Feels their life is in balance",
+    "subgoal": "I want work to stop taking up all of me.",
+    "scenario": "The user's job has gradually spread into evenings and weekends, and the commute is the only time they aren't working or parenting. They want a better balance but feel they can't cut back on either side.",
+    "fit": "Twelve-hour day ending with a drop-off on the way home",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:57 (trip 0)",
+    "drop-off 19:24 (trip 1)",
+    "work end 19:15 (trip 1)",
+    "drop-off 19:30 (trip 2)",
+    "drop-off on the way home"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:30",
+      "arrive": "07:57",
+      "minutes": 27.2,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.394067,
+        -71.133953
+      ],
+      "to_pt": [
+        42.362681,
+        -71.08528
+      ],
+      "km": 5.3,
+      "limits": {
+        "arrive_by": "07:57",
+        "next_depart": "19:15"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 25.2,
+          "metres": 5881,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "drop-off",
+      "purpose": "drop_off",
+      "depart": "19:15",
+      "arrive": "19:24",
+      "minutes": 9.1,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.362681,
+        -71.08528
+      ],
+      "to_pt": [
+        42.363363,
+        -71.101244
+      ],
+      "km": 1.31,
+      "limits": {
+        "arrive_by": "19:24",
+        "depart_not_before": "19:15",
+        "next_depart": "19:30"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 7.1,
+          "metres": 1664,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    },
+    {
+      "seq": 2,
+      "from": "drop-off",
+      "to": "home",
+      "purpose": "home",
+      "depart": "19:30",
+      "arrive": "19:53",
+      "minutes": 23.0,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.363363,
+        -71.101244
+      ],
+      "to_pt": [
+        42.394067,
+        -71.133953
+      ],
+      "km": 4.33,
+      "limits": {
+        "depart_not_before": "19:30"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 21.0,
+          "metres": 4900,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    }
+  ]
+}

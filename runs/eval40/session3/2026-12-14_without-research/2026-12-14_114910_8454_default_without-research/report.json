@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "12:06",
+      "arrive": "12:22",
+      "extra_min": 8.0,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_d8a1fcca4b",
+          "name": "Dock, Magazine Beach",
+          "category": "waterfront",
+          "subcategory": "dock",
+          "lat": 42.353871,
+          "lon": -71.112739,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 730.8,
+          "at": "12:11",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 8.5,
+        "route": 12.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.0 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:06, arrive 12:22"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.357,
+          "b": 0.149,
+          "diff": -0.208,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.473,
+          "b": 0.363,
+          "diff": -0.11,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.079,
+          "b": 0.082,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.379,
+          "b": 0.535,
+          "diff": 0.156,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.857,
+          "b": 0.813,
+          "diff": -0.044,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.332,
+          "b": 0.587,
+          "diff": 0.255,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.377,
+          "diff": 0.377,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.451,
+          "b": 0.473,
+          "diff": 0.022,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.055,
+          "b": 0.035,
+          "diff": -0.02,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.686,
+          "b": 0.279,
+          "diff": -0.407,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.11,
+          "b": 0.022,
+          "diff": -0.088,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.145,
+          "b": 0.161,
+          "diff": 0.016,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.105,
+          "b": 0.047,
+          "diff": -0.058,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.038,
+          "b": 0.0,
+          "diff": -0.038,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Barton J., Pretty J. (2010) What is the best dose of nature and green exercise for improving mental health? A multi-study analysis. Environmental Science & Technology",
+          "doi": "10.1021/es903183r",
+          "finding": "Even short bouts of green exercise improved mood and self-esteem, with the largest gain in the first minutes.",
+          "sweep": {
+            "paper": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "year": 2010,
+            "authors": "Barton, Pretty",
+            "journal": "Environmental Science &amp; Technology"
+          }
+        },
+        {
+          "citation": "Bratman G.N., Hamilton J.P., Hahn K.S., Daily G.C., Gross J.J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A walk in nature reduced rumination compared with a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

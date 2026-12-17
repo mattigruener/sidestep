@@ -1,0 +1,129 @@
+{
+  "status": "submitted",
+  "pid": 15250,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.3769,
+          -71.1228
+        ],
+        [
+          42.3773,
+          -71.126
+        ]
+      ],
+      "depart": "16:00",
+      "stops": [
+        {
+          "name": "Cambridge Common (bench near the paths)",
+          "pt": [
+            42.3769,
+            -71.1228
+          ],
+          "minutes": 4
+        },
+        {
+          "name": "Longfellow House gardens, Brattle St",
+          "pt": [
+            42.3773,
+            -71.126
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave work at 4:00 and walk home through Cambridge Common. Sit on a bench for about 4 minutes, then go along Brattle Street past the Longfellow House garden and on to your door.",
+      "why": "You have a good life on paper but feel a restless dissatisfaction. A small daily ritual of noticing what is already good may help more than a big change. This is the end-of-work walk, with no fixed arrival time, so it is a good moment to shift from work to home. The route goes through green, quiet, historic places that are close to home. About 4 minutes of sitting plus about 1 extra minute of walking comes to roughly 5 extra minutes, inside the 10-minute budget. Try to notice three things you like about the place. It is the same every week and needs no planning.",
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, compared with a walk along a busy urban road."
+        },
+        {
+          "citation": "Berman, Jonides, Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Walking in a park, or looking at nature pictures, improved attention and mood more than walking on city streets."
+        },
+        {
+          "citation": "Jose, Lim, Bryant (2012) Does savoring increase happiness? A daily diary study. The Journal of Positive Psychology",
+          "finding": "Daily savoring of pleasant experiences was linked to higher happiness."
+        }
+      ],
+      "when": "",
+      "caveats": "The evidence comes from longer nature walks, and a 4-minute stop is a much smaller dose. Effects on general contentment are modest and not guaranteed. The Common and the Longfellow garden are open public spaces, but weather and your energy after an early start may limit the bench stop. The coordinates are approximate. Parents of under-6s may be short of time, so skip the sit if you need to.  Sunset is about 6 pm, so the walk is in daylight.  The 6:00 morning walk was left alone because it is dark and the arrival time is fixed.  ```",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "16:29",
+      "extra_min": 13.4,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common (bench near the paths)",
+            "pt": [
+              42.3769,
+              -71.1228
+            ]
+          },
+          "match": "places",
+          "off_m": 36,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "at_min": 970.3534974651586,
+          "at": "16:10",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Longfellow House gardens, Brattle St",
+            "pt": [
+              42.3773,
+              -71.126
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Longfellow House gardens, Brattle St",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3773,
+          "lon": -71.126,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 977.5,
+          "at": "16:22",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Michael, on your walk home at 4:00, try cutting through Cambridge Common and sitting on a bench for a few minutes. Then walk along Brattle Street past the Longfellow House garden. It adds about 5 minutes. The green, quiet stretch gives your mind a break from work. Use the few minutes to notice what you already like about your neighbourhood and your life. Small repeated habits like this may help you feel more settled, without a big change. Skip the sit on days when you're pressed for time.",
+  "considered": "I looked at the 6:00 morning walk to work. It is still dark at that hour in late September and the 6:16 arrival is fixed, so a detour would need an earlier start. I left it alone. For the way home I considered Harvard Yard and the river path. Both would stretch the 10-minute budget, so I chose the Common and Brattle Street, which lie almost on your direct route.",
+  "stats": {
+    "steps": 2,
+    "tool_calls": 2,
+    "input_tokens": 8905,
+    "output_tokens": 2566,
+    "cost_usd": 0.0288,
+    "seconds": 23.6
+  },
+  "error": null
+}

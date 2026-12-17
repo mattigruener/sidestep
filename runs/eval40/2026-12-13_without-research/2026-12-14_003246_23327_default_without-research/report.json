@@ -1,0 +1,315 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r18",
+      "depart": "07:51",
+      "arrive": "08:32",
+      "extra_min": 6.0,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 35.5,
+        "route": 41.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:51, arrive 08:32"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.198,
+          "b": 0.121,
+          "diff": -0.077
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.31,
+          "b": 0.252,
+          "diff": -0.058
+        },
+        "frontage": {
+          "a": 0.313,
+          "b": 0.457,
+          "diff": 0.144
+        },
+        "green": {
+          "a": 0.285,
+          "b": 0.264,
+          "diff": -0.021
+        },
+        "safety": {
+          "a": 0.707,
+          "b": 0.604,
+          "diff": -0.103
+        },
+        "sun": {
+          "a": 0.217,
+          "b": 0.208,
+          "diff": -0.009
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.666,
+          "b": 0.634,
+          "diff": -0.032
+        },
+        "birdsong": {
+          "a": 0.069,
+          "b": 0.044,
+          "diff": -0.025
+        },
+        "air": {
+          "a": 0.263,
+          "b": 0.195,
+          "diff": -0.068
+        },
+        "history": {
+          "a": 0.316,
+          "b": 0.229,
+          "diff": -0.087
+        },
+        "dogs": {
+          "a": 0.303,
+          "b": 0.254,
+          "diff": -0.049
+        },
+        "culture": {
+          "a": 0.137,
+          "b": 0.125,
+          "diff": -0.012
+        },
+        "local": {
+          "a": 0.423,
+          "b": 0.627,
+          "diff": 0.204
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Puetz, T. W., O'Connor, P. J., & Dishman, R. K. (2006) Effects of chronic exercise on feelings of energy and fatigue: a quantitative synthesis. Psychological Bulletin",
+          "doi": "10.1037/0033-2909.132.6.866",
+          "finding": "Regular exercise, including low-intensity activity, reliably increased feelings of energy and reduced fatigue in people who were not exercising before.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-2909.132.6.866",
+            "title": "Effects of chronic exercise on feelings of energy and fatigue: A quantitative synthesis.",
+            "year": 2006,
+            "authors": "Puetz, O'Connor, Dishman",
+            "journal": "Psychological Bulletin"
+          }
+        },
+        {
+          "citation": "Thayer, R. E. (1987) Energy, tiredness, and tension effects of a sugar snack versus moderate exercise. Journal of Personality and Social Psychology",
+          "finding": "A brisk 10-minute walk raised energy for longer than a sugar snack, which was followed by more tiredness.",
+          "sweep": {
+            "paper": "10.1037/0022-3514.52.1.119",
+            "title": "Energy, tiredness, and tension effects of a sugar snack versus moderate exercise.",
+            "by": "title"
+          },
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1037/0022-3514.52.1.119",
+              "title": "Energy, tiredness, and tension effects of a sugar snack versus moderate exercise.",
+              "year": 1987,
+              "authors": "Thayer",
+              "journal": "Journal of Personality and Social Psychology"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r11",
+      "depart": "18:10",
+      "arrive": "18:47",
+      "extra_min": 6.0,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 31.0,
+        "route": 37.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:10, arrive 18:47"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 4.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.22,
+          "b": 0.241,
+          "diff": 0.021
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": {
+            "mean": 0.948,
+            "unknown_share": 0.0
+          }
+        },
+        "canopy": {
+          "a": 0.342,
+          "b": 0.435,
+          "diff": 0.093
+        },
+        "frontage": {
+          "a": 0.248,
+          "b": 0.205,
+          "diff": -0.043
+        },
+        "green": {
+          "a": 0.284,
+          "b": 0.35,
+          "diff": 0.066
+        },
+        "safety": {
+          "a": 0.717,
+          "b": 0.681,
+          "diff": -0.036
+        },
+        "sun": {
+          "a": 0.117,
+          "b": 0.096,
+          "diff": -0.021
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.659,
+          "b": 0.668,
+          "diff": 0.009
+        },
+        "birdsong": {
+          "a": 0.04,
+          "b": 0.042,
+          "diff": 0.002
+        },
+        "air": {
+          "a": 0.351,
+          "b": 0.488,
+          "diff": 0.137
+        },
+        "history": {
+          "a": 0.362,
+          "b": 0.366,
+          "diff": 0.004
+        },
+        "dogs": {
+          "a": 0.295,
+          "b": 0.29,
+          "diff": -0.005
+        },
+        "culture": {
+          "a": 0.113,
+          "b": 0.143,
+          "diff": 0.03
+        },
+        "local": {
+          "a": 0.287,
+          "b": 0.249,
+          "diff": -0.038
+        }
+      },
+      "cited_scores": [
+        "air",
+        "canopy",
+        "green",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Puetz, T. W., O'Connor, P. J., & Dishman, R. K. (2006) Effects of chronic exercise on feelings of energy and fatigue: a quantitative synthesis. Psychological Bulletin",
+          "doi": "10.1037/0033-2909.132.6.866",
+          "finding": "Regular exercise increases feelings of energy and reduces fatigue.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-2909.132.6.866",
+            "title": "Effects of chronic exercise on feelings of energy and fatigue: A quantitative synthesis.",
+            "year": 2006,
+            "authors": "Puetz, O'Connor, Dishman",
+            "journal": "Psychological Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

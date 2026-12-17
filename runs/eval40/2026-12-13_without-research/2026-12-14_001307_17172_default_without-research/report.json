@@ -1,0 +1,308 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r29",
+      "depart": "09:02",
+      "arrive": "09:30",
+      "extra_min": 6.0,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 22.0,
+        "route": 28.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:02, arrive 09:30"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.101,
+          "b": 0.141,
+          "diff": 0.04
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.246,
+          "b": 0.368,
+          "diff": 0.122
+        },
+        "frontage": {
+          "a": 0.607,
+          "b": 0.42,
+          "diff": -0.187
+        },
+        "green": {
+          "a": 0.224,
+          "b": 0.311,
+          "diff": 0.087
+        },
+        "safety": {
+          "a": 0.45,
+          "b": 0.575,
+          "diff": 0.125
+        },
+        "sun": {
+          "a": 0.215,
+          "b": 0.136,
+          "diff": -0.079
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.787,
+          "b": 0.652,
+          "diff": -0.135
+        },
+        "birdsong": {
+          "a": 0.031,
+          "b": 0.047,
+          "diff": 0.016
+        },
+        "air": {
+          "a": 0.173,
+          "b": 0.261,
+          "diff": 0.088
+        },
+        "history": {
+          "a": 0.494,
+          "b": 0.337,
+          "diff": -0.157
+        },
+        "dogs": {
+          "a": 0.263,
+          "b": 0.247,
+          "diff": -0.016
+        },
+        "culture": {
+          "a": 0.116,
+          "b": 0.062,
+          "diff": -0.054
+        },
+        "local": {
+          "a": 0.775,
+          "b": 0.455,
+          "diff": -0.32
+        }
+      },
+      "cited_scores": [
+        "air",
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        {
+          "citation": "Karner, Eisinger & Niemeier (2010) Near-roadway air quality: synthesizing the findings from real-world data. Environmental Science & Technology",
+          "doi": "10.1021/es100008x",
+          "finding": "Traffic pollutants fall steeply with distance from busy roads, so choosing a street one block away can lower exposure.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1021/es100008x",
+            "title": "Near-Roadway Air Quality: Synthesizing the Findings from Real-World Data",
+            "year": 2010,
+            "authors": "Karner, Eisinger, Niemeier",
+            "journal": "Environmental Science &amp; Technology"
+          }
+        },
+        {
+          "citation": "Cepeda et al. (2017) Levels of ambient air pollution according to mode of transport: a systematic review. Lancet Public Health",
+          "doi": "10.1016/S2468-2667(16)30021-4",
+          "finding": "Pollutant levels differ by how and where people travel, and walking on quieter streets generally means lower exposure than travelling alongside heavy traffic.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s2468-2667(16)30021-4",
+            "title": "Levels of ambient air pollution according to mode of transport: a systematic review",
+            "year": 2017,
+            "authors": "Cepeda, Schoufour, Freak-Poli",
+            "journal": "The Lancet Public Health"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r9",
+      "depart": "19:30",
+      "arrive": "20:05",
+      "extra_min": 8.1,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 27.1,
+        "route": 35.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:30, arrive 20:05"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 10.1,
+        "route": 29.5
+      },
+      "scores": {
+        "noise": {
+          "a": 0.171,
+          "b": 0.216,
+          "diff": 0.045
+        },
+        "lighting": {
+          "a": 0.994,
+          "b": 0.995,
+          "diff": 0.001
+        },
+        "canopy": {
+          "a": 0.2,
+          "b": 0.342,
+          "diff": 0.142
+        },
+        "frontage": {
+          "a": 0.611,
+          "b": 0.425,
+          "diff": -0.186
+        },
+        "green": {
+          "a": 0.201,
+          "b": 0.308,
+          "diff": 0.107
+        },
+        "safety": {
+          "a": 0.429,
+          "b": 0.62,
+          "diff": 0.191
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.536,
+          "diff": -0.135
+        },
+        "birdsong": {
+          "a": 0.021,
+          "b": 0.036,
+          "diff": 0.015
+        },
+        "air": {
+          "a": 0.329,
+          "b": 0.429,
+          "diff": 0.1
+        },
+        "history": {
+          "a": 0.438,
+          "b": 0.429,
+          "diff": -0.009
+        },
+        "dogs": {
+          "a": 0.169,
+          "b": 0.171,
+          "diff": 0.002
+        },
+        "culture": {
+          "a": 0.108,
+          "b": 0.095,
+          "diff": -0.013
+        },
+        "local": {
+          "a": 0.672,
+          "b": 0.495,
+          "diff": -0.177
+        }
+      },
+      "cited_scores": [
+        "air",
+        "green",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Karner, Eisinger & Niemeier (2010) Near-roadway air quality: synthesizing the findings from real-world data. Environmental Science & Technology",
+          "doi": "10.1021/es100008x",
+          "finding": "Near-road pollutant concentrations drop quickly with distance from major roads.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1021/es100008x",
+            "title": "Near-Roadway Air Quality: Synthesizing the Findings from Real-World Data",
+            "year": 2010,
+            "authors": "Karner, Eisinger, Niemeier",
+            "journal": "Environmental Science &amp; Technology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

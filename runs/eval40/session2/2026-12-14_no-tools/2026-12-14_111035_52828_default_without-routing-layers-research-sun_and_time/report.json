@@ -1,0 +1,400 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "07:02",
+      "arrive": "07:33",
+      "extra_min": 8.0,
+      "stop_min": 1.0,
+      "places": [
+        {
+          "given": {
+            "name": "Stata Center, Vassar St (MIT)",
+            "pt": [
+              42.3619,
+              -71.09
+            ]
+          },
+          "match": "osm",
+          "off_m": 0,
+          "id": null,
+          "name": "32 Stata Center",
+          "category": null,
+          "subcategory": "building=university",
+          "lat": 42.3619,
+          "lon": -71.09,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 1.0,
+          "dist_m": 4,
+          "at_min": 432.3,
+          "at": "07:12",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Kendall Square",
+            "pt": [
+              42.3629,
+              -71.0862
+            ]
+          },
+          "match": "places",
+          "off_m": 1,
+          "id": "p_00b9f5e530",
+          "name": "Kendall Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.362691,
+          "lon": -71.085905,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 7,
+          "at_min": 439.1,
+          "at": "07:20",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 29.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.0 min incl. 1 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:02, arrive 07:33"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: 32 Stata Center: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.211,
+          "b": 0.315,
+          "diff": 0.104,
+          "stop_min": 1.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.417,
+          "diff": -0.063,
+          "stop_min": 1.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.251,
+          "diff": 0.062,
+          "stop_min": 1.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.324,
+          "diff": -0.075,
+          "stop_min": 1.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.754,
+          "diff": 0.028,
+          "stop_min": 1.0
+        },
+        "sun": {
+          "a": 0.165,
+          "b": 0.098,
+          "diff": -0.067,
+          "stop_min": 1.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.006,
+          "diff": 0.004,
+          "stop_min": 1.0
+        },
+        "people": {
+          "a": 0.681,
+          "b": 0.749,
+          "diff": 0.068,
+          "stop_min": 1.0
+        },
+        "birdsong": {
+          "a": 0.058,
+          "b": 0.076,
+          "diff": 0.018,
+          "stop_min": 1.0
+        },
+        "air": {
+          "a": 0.325,
+          "b": 0.397,
+          "diff": 0.072,
+          "stop_min": 1.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.006,
+          "diff": -0.064,
+          "stop_min": 1.0
+        },
+        "dogs": {
+          "a": 0.236,
+          "b": 0.136,
+          "diff": -0.1,
+          "stop_min": 1.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.115,
+          "diff": 0.086,
+          "stop_min": 1.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.201,
+          "diff": 0.076,
+          "stop_min": 1.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Nisbet, E. K. & Zelenski, J. M. (2011) Underestimating nearby nature: Affective forecasting errors obscure the happy path to sustainability. Psychological Science",
+          "doi": "10.1177/0956797611418527",
+          "finding": "People underestimate how much happier a short walk through interesting surroundings makes them, and so skip it.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797611418527",
+            "title": "Underestimating Nearby Nature",
+            "year": 2011,
+            "authors": "Nisbet, Zelenski",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Kaplan, S. (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology 15(3)",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Effortless attention to interesting surroundings restores mental energy and presence.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "16:10",
+      "arrive": "16:39",
+      "extra_min": 6.6,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Kendall/MIT station plaza",
+            "pt": [
+              42.3629,
+              -71.0862
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Kendall/MIT station plaza",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3629,
+          "lon": -71.0862,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 982.6,
+          "at": "16:23",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 27.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.6 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:39"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Kendall/MIT station plaza: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.275,
+          "diff": 0.06,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.381,
+          "diff": -0.099,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.272,
+          "diff": 0.083,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.303,
+          "diff": -0.096,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.752,
+          "diff": 0.026,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.101,
+          "b": 0.056,
+          "diff": -0.045,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.006,
+          "diff": 0.004,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.696,
+          "b": 0.758,
+          "diff": 0.062,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.03,
+          "b": 0.032,
+          "diff": 0.002,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.387,
+          "b": 0.413,
+          "diff": 0.026,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.011,
+          "diff": -0.059,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.212,
+          "b": 0.135,
+          "diff": -0.077,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.07,
+          "diff": 0.041,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.144,
+          "diff": 0.019,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Nisbet, E. K. & Zelenski, J. M. (2011) Underestimating nearby nature: Affective forecasting errors obscure the happy path to sustainability. Psychological Science",
+          "doi": "10.1177/0956797611418527",
+          "finding": "Short walks through pleasant surroundings lift mood more than people expect.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797611418527",
+            "title": "Underestimating Nearby Nature",
+            "year": 2011,
+            "authors": "Nisbet, Zelenski",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

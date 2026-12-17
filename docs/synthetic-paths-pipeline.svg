@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2190" height="1180" viewBox="0 0 2190 1180">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#fff"/>
+    </marker>
+    <style>
+      text { font-family: 'Neue Haas Grotesk Display Pro', sans-serif; fill: #fff; }
+      .t { font-size: 22px; font-weight: 500; text-anchor: middle; dominant-baseline: middle; }
+      .s { font-size: 22px; font-weight: 500; dominant-baseline: middle; }
+      .d { font-size: 17px; font-weight: 300; text-anchor: middle; dominant-baseline: middle; }
+      .dl { font-size: 17px; font-weight: 300; dominant-baseline: middle; }
+      .e { font-size: 15px; font-weight: 400; fill: #b5b5b5; dominant-baseline: middle; }
+      .h { font-size: 15px; font-weight: 500; fill: #b5b5b5; letter-spacing: 1.5px; dominant-baseline: middle; }
+      .box { fill: #000; stroke: #fff; stroke-width: 1.6; }
+      .ln { fill: none; stroke: #fff; stroke-width: 1.6; }
+      .bus { fill: none; stroke: #fff; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#000"/>
+  <text class="h" x="510" y="50">STEPS</text>
+  <text class="h" x="40" y="316">DATASETS</text>
+  <text class="e" x="152" y="316">●  used in that step</text>
+  <path class="bus" d="M602.0,688.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M810.0,788.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1018.0,888.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1226.0,1088.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1434.0,688.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1642.0,988.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1850.0,888.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M440,388.0 H602.0"/>
+  <circle cx="602.0" cy="388.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,488.0 H602.0"/>
+  <circle cx="602.0" cy="488.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,588.0 H1642.0"/>
+  <circle cx="602.0" cy="588.0" r="5" fill="#fff"/>
+  <circle cx="1018.0" cy="588.0" r="5" fill="#fff"/>
+  <circle cx="1226.0" cy="588.0" r="5" fill="#fff"/>
+  <circle cx="1642.0" cy="588.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,688.0 H1850.0"/>
+  <circle cx="602.0" cy="688.0" r="5" fill="#fff"/>
+  <circle cx="1226.0" cy="688.0" r="5" fill="#fff"/>
+  <circle cx="1434.0" cy="688.0" r="5" fill="#fff"/>
+  <circle cx="1642.0" cy="688.0" r="5" fill="#fff"/>
+  <circle cx="1850.0" cy="688.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,788.0 H1642.0"/>
+  <circle cx="810.0" cy="788.0" r="5" fill="#fff"/>
+  <circle cx="1018.0" cy="788.0" r="5" fill="#fff"/>
+  <circle cx="1642.0" cy="788.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,888.0 H1850.0"/>
+  <circle cx="1018.0" cy="888.0" r="5" fill="#fff"/>
+  <circle cx="1226.0" cy="888.0" r="5" fill="#fff"/>
+  <circle cx="1850.0" cy="888.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,988.0 H1642.0"/>
+  <circle cx="1226.0" cy="988.0" r="5" fill="#fff"/>
+  <circle cx="1642.0" cy="988.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,1088.0 H1226.0"/>
+  <circle cx="1226.0" cy="1088.0" r="5" fill="#fff"/>
+  <path class="ln" d="M694,132 H716" marker-end="url(#a)"/>
+  <path class="ln" d="M902,132 H924" marker-end="url(#a)"/>
+  <path class="ln" d="M1110,132 H1132" marker-end="url(#a)"/>
+  <path class="ln" d="M1318,132 H1340" marker-end="url(#a)"/>
+  <path class="ln" d="M1526,132 H1548" marker-end="url(#a)"/>
+  <path class="ln" d="M1734,132 H1756" marker-end="url(#a)"/>
+  <path class="ln" d="M1942,132 H1964" marker-end="url(#a)"/>
+  <rect class="box" x="510" y="80" width="184" height="196"/>
+  <text class="e" x="521" y="98">1</text>
+  <text class="t" x="602.0" y="132">Place people</text>
+  <text class="d" x="602.0" y="177">Every resident&#x27;s job,</text>
+  <text class="d" x="602.0" y="201">home &amp; work on</text>
+  <text class="d" x="602.0" y="225">real buildings</text>
+  <text class="e" x="602.0" y="256" text-anchor="middle">17,084 people</text>
+  <rect class="box" x="718" y="80" width="184" height="196"/>
+  <text class="e" x="729" y="98">2</text>
+  <text class="t" x="810.0" y="132">Households</text>
+  <text class="d" x="810.0" y="177">Children &amp; cars</text>
+  <text class="d" x="810.0" y="201">from census records,</text>
+  <text class="d" x="810.0" y="225">matched per tract</text>
+  <rect class="box" x="926" y="80" width="184" height="196"/>
+  <text class="e" x="937" y="98">3</text>
+  <text class="t" x="1018.0" y="132">Commute mode</text>
+  <text class="d" x="1018.0" y="177">Walk, bike, transit</text>
+  <text class="d" x="1018.0" y="201">or car, calibrated</text>
+  <text class="d" x="1018.0" y="225">to Cambridge</text>
+  <rect class="box" x="1134" y="80" width="184" height="196"/>
+  <text class="e" x="1145" y="98">4</text>
+  <text class="t" x="1226.0" y="132">Build the day</text>
+  <text class="d" x="1226.0" y="177">Copy a real diary,</text>
+  <text class="d" x="1226.0" y="201">add grocery, school</text>
+  <text class="d" x="1226.0" y="225">&amp; childcare stops</text>
+  <text class="e" x="1226.0" y="256" text-anchor="middle">48,954 journeys</text>
+  <rect class="box" x="1342" y="80" width="184" height="196"/>
+  <text class="e" x="1353" y="98">5</text>
+  <text class="t" x="1434.0" y="132">Boundary cut</text>
+  <text class="d" x="1434.0" y="177">Keep days that</text>
+  <text class="d" x="1434.0" y="201">stay inside</text>
+  <text class="d" x="1434.0" y="225">Cambridge</text>
+  <text class="e" x="1434.0" y="256" text-anchor="middle">14,193 kept</text>
+  <rect class="box" x="1550" y="80" width="184" height="196"/>
+  <text class="e" x="1561" y="98">6</text>
+  <text class="t" x="1642.0" y="132">Sample</text>
+  <text class="d" x="1642.0" y="177">Reweight to match</text>
+  <text class="d" x="1642.0" y="201">every dataset,</text>
+  <text class="d" x="1642.0" y="225">draw 300 people</text>
+  <text class="e" x="1642.0" y="256" text-anchor="middle">300 people</text>
+  <rect class="box" x="1758" y="80" width="184" height="196"/>
+  <text class="e" x="1769" y="98">7</text>
+  <text class="t" x="1850.0" y="132">Route</text>
+  <text class="d" x="1850.0" y="177">Street path or</text>
+  <text class="d" x="1850.0" y="201">MBTA ride for</text>
+  <text class="d" x="1850.0" y="225">every journey</text>
+  <text class="e" x="1850.0" y="256" text-anchor="middle">870 journeys</text>
+  <rect class="box" x="1966" y="80" width="184" height="196" stroke-width="3"/>
+  <text class="t" x="2058.0" y="132">Synthetic paths</text>
+  <text class="d" x="2058.0" y="177">300 weekdays,</text>
+  <text class="d" x="2058.0" y="201">routed trip</text>
+  <text class="d" x="2058.0" y="225">by trip</text>
+  <rect class="box" x="40" y="346" width="400" height="84"/>
+  <text class="s" x="56" y="368">Harvard &amp; MIT</text>
+  <text class="e" x="424" y="369" text-anchor="end">Assessor, HR, Town-Gown</text>
+  <text class="dl" x="56" y="395">Parcels each one owns and how many</text>
+  <text class="dl" x="56" y="416">staff work on campus</text>
+  <rect class="box" x="40" y="446" width="400" height="84"/>
+  <text class="s" x="56" y="468">3D model</text>
+  <text class="e" x="424" y="469" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="495">Every building&#x27;s height and storeys,</text>
+  <text class="dl" x="56" y="516">giving its floor area</text>
+  <rect class="box" x="40" y="546" width="400" height="84"/>
+  <text class="s" x="56" y="568">LODES 2024</text>
+  <text class="e" x="424" y="569" text-anchor="end">US Census</text>
+  <text class="dl" x="56" y="595">Home and work block of every job,</text>
+  <text class="dl" x="56" y="616">with the worker&#x27;s age band</text>
+  <rect class="box" x="40" y="646" width="400" height="84"/>
+  <text class="s" x="56" y="668">City GIS</text>
+  <text class="e" x="424" y="669" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="695">Streets, buildings, land use, daycares,</text>
+  <text class="dl" x="56" y="716">neighbourhoods, city boundary</text>
+  <rect class="box" x="40" y="746" width="400" height="84"/>
+  <text class="s" x="56" y="768">ACS 2020–24</text>
+  <text class="e" x="424" y="769" text-anchor="end">US Census</text>
+  <text class="dl" x="56" y="795">Household survey: cars, children and</text>
+  <text class="dl" x="56" y="816">how each worker commutes</text>
+  <rect class="box" x="40" y="846" width="400" height="84"/>
+  <text class="s" x="56" y="868">MBTA GTFS</text>
+  <text class="e" x="424" y="869" text-anchor="end">MBTA, Fall 2026</text>
+  <text class="dl" x="56" y="895">Transit timetable: routes, stops and</text>
+  <text class="dl" x="56" y="916">every weekday departure</text>
+  <rect class="box" x="40" y="946" width="400" height="84"/>
+  <text class="s" x="56" y="968">NHTS 2022</text>
+  <text class="e" x="424" y="969" text-anchor="end">US DOT</text>
+  <text class="dl" x="56" y="995">Travel diaries: every trip a person made</text>
+  <text class="dl" x="56" y="1016">in one day, its purpose, mode and time</text>
+  <rect class="box" x="40" y="1046" width="400" height="84"/>
+  <text class="s" x="56" y="1068">Schools</text>
+  <text class="e" x="424" y="1069" text-anchor="end">MassGIS</text>
+  <text class="dl" x="56" y="1095">Public and private PK–12 school</text>
+  <text class="dl" x="56" y="1116">locations around Boston</text>
+</svg>

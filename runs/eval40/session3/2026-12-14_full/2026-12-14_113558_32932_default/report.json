@@ -1,0 +1,309 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "08:13",
+      "arrive": "08:26",
+      "extra_min": 0.2,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.3,
+        "route": 13.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 08:13, arrive 08:26"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.564,
+          "b": 0.529,
+          "diff": -0.035
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.678,
+          "b": 0.771,
+          "diff": 0.093
+        },
+        "frontage": {
+          "a": 0.094,
+          "b": 0.072,
+          "diff": -0.022
+        },
+        "green": {
+          "a": 0.504,
+          "b": 0.577,
+          "diff": 0.073
+        },
+        "safety": {
+          "a": 0.902,
+          "b": 0.895,
+          "diff": -0.007
+        },
+        "sun": {
+          "a": 0.188,
+          "b": 0.197,
+          "diff": 0.009
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.511,
+          "b": 0.502,
+          "diff": -0.009
+        },
+        "birdsong": {
+          "a": 0.233,
+          "b": 0.251,
+          "diff": 0.018
+        },
+        "air": {
+          "a": 0.814,
+          "b": 0.815,
+          "diff": 0.001
+        },
+        "history": {
+          "a": 0.308,
+          "b": 0.316,
+          "diff": 0.008
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.234,
+          "diff": 0.008
+        },
+        "culture": {
+          "a": 0.087,
+          "b": 0.03,
+          "diff": -0.057
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        "gaps-psych-04",
+        "gaps-psych-01"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "17:00",
+      "arrive": "17:15",
+      "extra_min": 1.5,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_d702254f02",
+          "name": "William James",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.378163,
+          "lon": -71.110904,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1022.0,
+          "at": "17:02",
+          "open": true
+        },
+        {
+          "id": "p_542f2b5c51",
+          "name": "Davis, Robert House",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.37907,
+          "lon": -71.110787,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1023.5,
+          "at": "17:04",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 13.3,
+        "route": 14.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+1.5 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:15"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: William James: hours assumed; Davis, Robert House: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.557,
+          "b": 0.525,
+          "diff": -0.032,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.678,
+          "b": 0.771,
+          "diff": 0.093,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.094,
+          "b": 0.071,
+          "diff": -0.023,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.504,
+          "b": 0.574,
+          "diff": 0.07,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.902,
+          "b": 0.896,
+          "diff": -0.006,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.138,
+          "b": 0.121,
+          "diff": -0.017,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.478,
+          "b": 0.466,
+          "diff": -0.012,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.114,
+          "b": 0.126,
+          "diff": 0.012,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.844,
+          "b": 0.843,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.308,
+          "b": 0.326,
+          "diff": 0.018,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.202,
+          "b": 0.209,
+          "diff": 0.007,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.087,
+          "b": 0.029,
+          "diff": -0.058,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "history"
+      ],
+      "evidence": [
+        "gaps-psych-01",
+        "gaps-psych-04"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

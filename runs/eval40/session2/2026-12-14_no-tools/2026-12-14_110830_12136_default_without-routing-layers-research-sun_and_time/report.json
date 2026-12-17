@@ -1,0 +1,204 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "15:30",
+      "arrive": "15:48",
+      "extra_min": 7.7,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common (path near the Soldiers Monument)",
+            "pt": [
+              42.3795,
+              -71.1228
+            ]
+          },
+          "match": "places",
+          "off_m": 239,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 220,
+          "lock_min": 1.0,
+          "at_min": 939.0,
+          "at": "15:39",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 10.5,
+        "route": 12.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.7 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:48"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Cambridge Common is 220 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.165,
+          "b": 0.254,
+          "diff": 0.089,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.484,
+          "b": 0.484,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.124,
+          "b": 0.121,
+          "diff": -0.003,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.445,
+          "b": 0.452,
+          "diff": 0.007,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.764,
+          "b": 0.777,
+          "diff": 0.013,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.494,
+          "b": 0.377,
+          "diff": -0.117,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.632,
+          "b": 0.637,
+          "diff": 0.005,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.039,
+          "b": 0.048,
+          "diff": 0.009,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.393,
+          "b": 0.454,
+          "diff": 0.061,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.27,
+          "b": 0.275,
+          "diff": 0.005,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.17,
+          "b": 0.157,
+          "diff": -0.013,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.238,
+          "b": 0.173,
+          "diff": -0.065,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.037,
+          "b": 0.034,
+          "diff": -0.003,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Pressman, S. D., Matthews, K. A., Cohen, S., et al. (2009) Association of enjoyable leisure activities with psychological and physical well-being. Psychosomatic Medicine, 71(7), 725-732",
+          "doi": "10.1097/PSY.0b013e3181ad7978",
+          "finding": "People who engaged in more enjoyable leisure activities reported more positive affect and less depression and stress.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1097/psy.0b013e3181ad7978",
+            "title": "Association of Enjoyable Leisure Activities With Psychological and Physical Well-Being",
+            "year": 2009,
+            "authors": "Pressman, Matthews, Cohen",
+            "journal": "Psychosomatic Medicine"
+          }
+        },
+        {
+          "citation": "Nawijn, J., Marchand, M. A., Veenhoven, R., Vingerhoets, A. J. (2010) Vacationers happier, but most not happier after a holiday. Applied Research in Quality of Life, 5, 35-47",
+          "finding": "Anticipating a planned pleasant event raised happiness before it happened, so planning things ahead is itself a lift.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1007/s11482-009-9091-9",
+              "title": "Vacationers Happier, but Most not Happier After a Holiday",
+              "year": 2010,
+              "authors": "Nawijn, Marchand, Veenhoven",
+              "journal": "Applied Research in Quality of Life"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "17:00",
+      "arrive": "17:20",
+      "extra_min": 6.6,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_4e7eac94f1",
+          "name": "Maria L. Baldwin",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.382246,
+          "lon": -71.116367,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1032.8,
+          "at": "17:13",
+          "open": true
+        },
+        {
+          "id": "p_b2823e9620",
+          "name": "Bench, Alden Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.382223,
+          "lon": -71.116368,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 4.0,
+          "dist_m": 3,
+          "at_min": 1032.8,
+          "at": "17:13",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 13.3,
+        "route": 15.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.6 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:20"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Maria L. Baldwin: hours assumed; Bench, Alden Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.557,
+          "b": 0.411,
+          "diff": -0.146,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.678,
+          "b": 0.643,
+          "diff": -0.035,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.094,
+          "b": 0.138,
+          "diff": 0.044,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.504,
+          "b": 0.488,
+          "diff": -0.016,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.902,
+          "b": 0.839,
+          "diff": -0.063,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.138,
+          "b": 0.093,
+          "diff": -0.045,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.478,
+          "b": 0.503,
+          "diff": 0.025,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.114,
+          "b": 0.098,
+          "diff": -0.016,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.844,
+          "b": 0.749,
+          "diff": -0.095,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.308,
+          "b": 0.326,
+          "diff": 0.018,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.202,
+          "b": 0.234,
+          "diff": 0.032,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.087,
+          "b": 0.155,
+          "diff": 0.068,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.104,
+          "diff": 0.104,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [
+        "history",
+        "noise",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Emmons, R. A., & McCullough, M. E. (2003) Counting blessings versus burdens: an experimental investigation of gratitude and subjective well-being in daily life. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.84.2.377",
+          "finding": "People who regularly wrote down things they were grateful for reported better well-being than control groups.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.84.2.377",
+            "title": "Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life.",
+            "year": 2003,
+            "authors": "Emmons, McCullough",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        },
+        {
+          "citation": "Seligman, M. E. P., Steen, T. A., Park, N., & Peterson, C. (2005) Positive psychology progress: empirical validation of interventions. American Psychologist",
+          "doi": "10.1037/0003-066X.60.5.410",
+          "finding": "Writing down three good things each day and why they happened raised happiness and lowered depressive symptoms for up to six months.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.60.5.410",
+            "title": "Positive Psychology Progress: Empirical Validation of Interventions.",
+            "year": 2005,
+            "authors": "Seligman, Steen, Park",
+            "journal": "American Psychologist"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

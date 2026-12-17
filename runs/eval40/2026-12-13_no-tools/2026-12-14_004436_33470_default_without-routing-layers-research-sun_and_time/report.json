@@ -1,0 +1,208 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r5",
+      "depart": "23:00",
+      "arrive": "23:23",
+      "extra_min": 16.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Quiet walk toward Memorial Drive / river edge",
+            "pt": [
+              42.3665,
+              -71.12
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Quiet walk toward Memorial Drive / river edge",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3665,
+          "lon": -71.12,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1393.4,
+          "at": "23:13",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 6.4,
+        "route": 23.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+16.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 23:00, arrive 23:23"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Quiet walk toward Memorial Drive / river edge: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 6.4,
+        "route": 23.3
+      },
+      "scores": {
+        "noise": {
+          "a": 0.368,
+          "b": 0.372,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.981,
+          "b": 0.636,
+          "diff": -0.345,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.543,
+          "b": 0.515,
+          "diff": -0.028,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.361,
+          "b": 0.161,
+          "diff": -0.2,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.444,
+          "b": 0.601,
+          "diff": 0.157,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.596,
+          "b": 0.62,
+          "diff": 0.024,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.157,
+          "b": 0.598,
+          "diff": 0.441,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.323,
+          "b": 0.188,
+          "diff": -0.135,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.01,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.557,
+          "b": 0.663,
+          "diff": 0.106,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.224,
+          "diff": -0.119,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.015,
+          "b": 0.017,
+          "diff": 0.002,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.24,
+          "b": 0.003,
+          "diff": -0.237,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.412,
+          "b": 0.194,
+          "diff": -0.218,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Chang, Aeschbach, Duffy, Czeisler (2015) Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS",
+          "doi": "10.1073/pnas.1418490112",
+          "finding": "Reading on a light-emitting screen before bed delayed sleep onset and the circadian clock compared with reading a printed book.",
+          "sweep": {
+            "paper": "10.1073/pnas.1418490112",
+            "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1418490112",
+            "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+            "year": 2014,
+            "authors": "Chang, Aeschbach, Duffy",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Kredlow, Capozzoli, Hearon, Calkins, Otto (2015) The effects of physical activity on sleep: a meta-analytic review. Journal of Behavioral Medicine",
+          "doi": "10.1007/s10865-015-9617-6",
+          "finding": "Physical activity is associated with better sleep, including shorter time to fall asleep.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1007/s10865-015-9617-6",
+            "title": "The effects of physical activity on sleep: a meta-analytic review",
+            "year": 2015,
+            "authors": "Kredlow, Capozzoli, Hearon",
+            "journal": "Journal of Behavioral Medicine"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

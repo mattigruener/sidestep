@@ -1,0 +1,174 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r9",
+      "depart": "17:00",
+      "arrive": "17:22",
+      "extra_min": 8.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Yard (Memorial Church area)",
+            "pt": [
+              42.3752,
+              -71.1166
+            ]
+          },
+          "match": "osm",
+          "off_m": 0,
+          "id": null,
+          "name": "Harvard Yard",
+          "category": null,
+          "subcategory": "tourism=yes",
+          "lat": 42.3752,
+          "lon": -71.1166,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 13,
+          "at_min": 1029.169517718918,
+          "at": "17:09",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 13.3,
+        "route": 21.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:22"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Harvard Yard: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.557,
+          "b": 0.211,
+          "diff": -0.346,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.678,
+          "b": 0.53,
+          "diff": -0.148,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.094,
+          "b": 0.11,
+          "diff": 0.016,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.504,
+          "b": 0.404,
+          "diff": -0.1,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.902,
+          "b": 0.739,
+          "diff": -0.163,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.138,
+          "b": 0.117,
+          "diff": -0.021,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.478,
+          "b": 0.65,
+          "diff": 0.172,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.114,
+          "b": 0.044,
+          "diff": -0.07,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.844,
+          "b": 0.508,
+          "diff": -0.336,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.308,
+          "b": 0.195,
+          "diff": -0.113,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.202,
+          "b": 0.215,
+          "diff": 0.013,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.087,
+          "b": 0.158,
+          "diff": 0.071,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.012,
+          "diff": 0.012,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "gaps-psych-01",
+        "gaps-psych-04"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

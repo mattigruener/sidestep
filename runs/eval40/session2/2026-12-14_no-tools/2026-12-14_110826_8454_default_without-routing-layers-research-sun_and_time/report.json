@@ -1,0 +1,226 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "12:05",
+      "arrive": "12:19",
+      "extra_min": 5.8,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank on Memorial Drive path",
+            "pt": [
+              42.3568,
+              -71.104
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank on Memorial Drive path",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3568,
+          "lon": -71.104,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 732.2,
+          "at": "12:12",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 8.5,
+        "route": 10.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.8 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:05, arrive 12:19"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank on Memorial Drive path: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.357,
+          "b": 0.276,
+          "diff": -0.081,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.473,
+          "b": 0.575,
+          "diff": 0.102,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.079,
+          "b": 0.093,
+          "diff": 0.014,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.379,
+          "b": 0.448,
+          "diff": 0.069,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.857,
+          "b": 0.81,
+          "diff": -0.047,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.332,
+          "b": 0.388,
+          "diff": 0.056,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.451,
+          "b": 0.484,
+          "diff": 0.033,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.055,
+          "b": 0.047,
+          "diff": -0.008,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.686,
+          "b": 0.58,
+          "diff": -0.106,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.11,
+          "b": 0.307,
+          "diff": 0.197,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.145,
+          "b": 0.197,
+          "diff": 0.052,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.105,
+          "b": 0.224,
+          "diff": 0.119,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.038,
+          "b": 0.049,
+          "diff": 0.011,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in nature, but not along a busy road, reduced rumination, which is the repetitive negative thinking linked to low mood.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Barton, Pretty (2010) What is the best dose of nature and green exercise for improving mental health? A multi-study analysis. Environmental Science & Technology",
+          "doi": "10.1021/es903183r",
+          "finding": "Short bouts of green exercise, even 5 minutes, improved mood and self-esteem, with water adding to the effect.",
+          "sweep": {
+            "paper": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "year": 2010,
+            "authors": "Barton, Pretty",
+            "journal": "Environmental Science &amp; Technology"
+          }
+        },
+        {
+          "citation": "White, Smith, Humphryes, Pahl, Snelling, Depledge (2010) Blue space: The importance of water for preference, affect, and restorativeness ratings of natural and built scenes. Journal of Environmental Psychology",
+          "doi": "10.1016/j.jenvp.2010.04.004",
+          "finding": "Scenes with water were rated as more restorative and more positive in affect than similar scenes without it.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.jenvp.2010.04.004",
+            "title": "Blue space: The importance of water for preference, affect, and restorativeness ratings of natural and built scenes",
+            "year": 2010,
+            "authors": "White, Smith, Humphryes",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

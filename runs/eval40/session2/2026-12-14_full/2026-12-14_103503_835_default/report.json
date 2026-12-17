@@ -1,0 +1,327 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "07:40",
+      "arrive": "08:12",
+      "extra_min": 4.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_5ab54f3166",
+          "name": "Margaret Fuller House",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.364586,
+          "lon": -71.097385,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 50,
+          "at_min": 476.0164210881603,
+          "at": "07:56",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.7,
+        "route": 31.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:40, arrive 08:12"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Margaret Fuller House: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.378,
+          "b": 0.348,
+          "diff": -0.03,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.355,
+          "b": 0.396,
+          "diff": 0.041,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.241,
+          "b": 0.315,
+          "diff": 0.074,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.373,
+          "b": 0.376,
+          "diff": 0.003,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.747,
+          "diff": -0.028,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.156,
+          "b": 0.185,
+          "diff": 0.029,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.593,
+          "b": 0.601,
+          "diff": 0.008,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.122,
+          "b": 0.107,
+          "diff": -0.015,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.46,
+          "b": 0.436,
+          "diff": -0.024,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.253,
+          "b": 0.423,
+          "diff": 0.17,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.319,
+          "b": 0.302,
+          "diff": -0.017,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.184,
+          "b": 0.357,
+          "diff": 0.173,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.18,
+          "b": 0.272,
+          "diff": 0.092,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "history"
+      ],
+      "evidence": [
+        "envi-20",
+        "envi-19",
+        "gaps-time-02"
+      ]
+    },
+    {
+      "trip_seq": 2,
+      "route_id": "r6",
+      "depart": "21:00",
+      "arrive": "21:14",
+      "extra_min": 1.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_c58f37adc1",
+          "name": "Hovey's Tavern",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.363449,
+          "lon": -71.100641,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 4,
+          "at_min": 1263.3540833617724,
+          "at": "21:03",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 12.7,
+        "route": 13.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+1.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 21:00, arrive 21:14"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Hovey's Tavern: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.7,
+        "route": 13.7
+      },
+      "scores": {
+        "noise": {
+          "a": 0.156,
+          "b": 0.253,
+          "diff": 0.097,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.907,
+          "b": 0.984,
+          "diff": 0.077,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.238,
+          "b": 0.249,
+          "diff": 0.011,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.563,
+          "b": 0.554,
+          "diff": -0.009,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.21,
+          "b": 0.233,
+          "diff": 0.023,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.438,
+          "b": 0.548,
+          "diff": 0.11,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.617,
+          "diff": -0.075,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.013,
+          "b": 0.023,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.291,
+          "b": 0.367,
+          "diff": 0.076,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.495,
+          "b": 0.514,
+          "diff": 0.019,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.177,
+          "diff": -0.018,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.25,
+          "b": 0.444,
+          "diff": 0.194,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.733,
+          "b": 0.635,
+          "diff": -0.098,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "history",
+        "lighting"
+      ],
+      "evidence": [
+        "envi-20",
+        "envi-19"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

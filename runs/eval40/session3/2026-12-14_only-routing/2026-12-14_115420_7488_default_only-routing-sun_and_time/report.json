@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r7",
+      "depart": "18:00",
+      "arrive": "18:32",
+      "extra_min": 8.4,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park",
+            "pt": [
+              42.3705,
+              -71.0763
+            ]
+          },
+          "match": "places",
+          "off_m": 64,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 6,
+          "at_min": 1104.5391775792623,
+          "at": "18:25",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 24.0,
+        "route": 29.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.4 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:32"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.246,
+          "b": 0.276,
+          "diff": 0.03,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.383,
+          "b": 0.323,
+          "diff": -0.06,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.273,
+          "b": 0.213,
+          "diff": -0.06,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.328,
+          "b": 0.308,
+          "diff": -0.02,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.784,
+          "b": 0.804,
+          "diff": 0.02,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.109,
+          "diff": -0.033,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.015,
+          "b": 0.095,
+          "diff": 0.08,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.66,
+          "b": 0.692,
+          "diff": 0.032,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.028,
+          "b": 0.031,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.379,
+          "b": 0.437,
+          "diff": 0.058,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.168,
+          "b": 0.14,
+          "diff": -0.028,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.232,
+          "diff": 0.037,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.051,
+          "b": 0.104,
+          "diff": 0.053,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.284,
+          "b": 0.206,
+          "diff": -0.078,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Emmons, R. A., & McCullough, M. E. (2003) Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.84.2.377",
+          "finding": "People who regularly noted things they were grateful for reported higher well-being than comparison groups.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.84.2.377",
+            "title": "Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life.",
+            "year": 2003,
+            "authors": "Emmons, McCullough",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        },
+        {
+          "citation": "Berman, M. G., Jonides, J., & Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Brief exposure to natural settings improved attention and cognitive restoration compared with urban settings.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

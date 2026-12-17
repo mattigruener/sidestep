@@ -1,0 +1,216 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "12:30",
+      "arrive": "13:14",
+      "extra_min": 9.2,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_f342ad0548",
+          "name": "Little Free Library",
+          "category": "culture",
+          "subcategory": "public_bookcase",
+          "lat": 42.375308,
+          "lon": -71.112491,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 1.0,
+          "dist_m": 0,
+          "at_min": 752.6,
+          "at": "12:33",
+          "open": true
+        },
+        {
+          "id": "p_0c04b5a120",
+          "name": "Bench, Joan Lorentz Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.373644,
+          "lon": -71.110244,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 757.1,
+          "at": "12:38",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 34.8,
+        "route": 38.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.2 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:30, arrive 13:14"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Little Free Library: hours assumed; Bench, Joan Lorentz Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.093,
+          "b": 0.215,
+          "diff": 0.122,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.311,
+          "b": 0.335,
+          "diff": 0.024,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.403,
+          "b": 0.312,
+          "diff": -0.091,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.296,
+          "b": 0.394,
+          "diff": 0.098,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.609,
+          "b": 0.69,
+          "diff": 0.081,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.373,
+          "b": 0.33,
+          "diff": -0.043,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.638,
+          "b": 0.625,
+          "diff": -0.013,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.018,
+          "b": 0.04,
+          "diff": 0.022,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.351,
+          "b": 0.436,
+          "diff": 0.085,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.144,
+          "b": 0.161,
+          "diff": 0.017,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.138,
+          "b": 0.178,
+          "diff": 0.04,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.269,
+          "b": 0.236,
+          "diff": -0.033,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.377,
+          "b": 0.279,
+          "diff": -0.098,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Gollwitzer, P. M., & Sheeran, P. (2006) Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69-119",
+          "doi": "10.1016/S0065-2601(06)38002-1",
+          "finding": "Linking an intended activity to a specific time and place (an 'if-then' plan) makes people much more likely to follow through on it.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0065-2601(06)38002-1",
+            "title": "Implementation Intentions and Goal Achievement: A Meta‐analysis of Effects and Processes",
+            "year": 2006,
+            "authors": "Gollwitzer, Sheeran",
+            "journal": "Advances in Experimental Social Psychology"
+          }
+        },
+        {
+          "citation": "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C., & Gross, J. J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences, 112(28), 8567-8572",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination more than a walk along a busy road. Our stop is much shorter, so expect a smaller effect.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

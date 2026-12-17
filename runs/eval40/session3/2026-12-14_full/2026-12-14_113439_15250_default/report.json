@@ -1,0 +1,173 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "16:00",
+      "arrive": "16:24",
+      "extra_min": 8.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_077aad97f6",
+          "name": "Charles River Basin",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368102,
+          "lon": -71.135026,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 976.0,
+          "at": "16:16",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 15.6,
+        "route": 23.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:00, arrive 16:24"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "5 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.41,
+          "b": 0.152,
+          "diff": -0.258,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.42,
+          "b": 0.625,
+          "diff": 0.205,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.206,
+          "b": 0.22,
+          "diff": 0.014,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.39,
+          "b": 0.481,
+          "diff": 0.091,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.827,
+          "b": 0.595,
+          "diff": -0.232,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.182,
+          "b": 0.174,
+          "diff": -0.008,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.026,
+          "b": 0.289,
+          "diff": 0.263,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.68,
+          "b": 0.737,
+          "diff": 0.057,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.066,
+          "b": 0.035,
+          "diff": -0.031,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.522,
+          "b": 0.264,
+          "diff": -0.258,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.327,
+          "b": 0.314,
+          "diff": -0.013,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.255,
+          "b": 0.267,
+          "diff": 0.012,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.252,
+          "b": 0.191,
+          "diff": -0.061,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.155,
+          "b": 0.188,
+          "diff": 0.033,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "noise",
+        "water"
+      ],
+      "evidence": [
+        "psyc-06",
+        "psyc-07",
+        "feat-05",
+        "psyc-15",
+        "feat-19"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

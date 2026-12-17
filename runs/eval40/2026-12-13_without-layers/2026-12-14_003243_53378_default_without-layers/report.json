@@ -1,0 +1,176 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "09:30",
+      "arrive": "09:58",
+      "extra_min": 8.8,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Kendall Square / MIT edge (pass by)",
+            "pt": [
+              42.3589,
+              -71.0835
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Kendall Square / MIT edge (pass by)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3589,
+          "lon": -71.0835,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 593.1,
+          "at": "09:53",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 18.9,
+        "route": 27.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:30, arrive 09:58"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Kendall Square / MIT edge (pass by): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.343,
+          "b": 0.302,
+          "diff": -0.041,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.41,
+          "b": 0.37,
+          "diff": -0.04,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.327,
+          "b": 0.296,
+          "diff": -0.031,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.36,
+          "b": 0.328,
+          "diff": -0.032,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.794,
+          "b": 0.795,
+          "diff": 0.001,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.175,
+          "diff": 0.033,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.142,
+          "diff": 0.136,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.59,
+          "b": 0.617,
+          "diff": 0.027,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.089,
+          "b": 0.073,
+          "diff": -0.016,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.441,
+          "b": 0.351,
+          "diff": -0.09,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.286,
+          "b": 0.217,
+          "diff": -0.069,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.185,
+          "diff": -0.044,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.071,
+          "b": 0.11,
+          "diff": 0.039,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.344,
+          "b": 0.262,
+          "diff": -0.082,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-19",
+        "psyc-15",
+        "spir-00",
+        "gaps-time-03"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r5",
+      "depart": "10:45",
+      "arrive": "11:11",
+      "extra_min": 6.1,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_7a493bfbe2",
+          "name": "Bench, Sennott Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.368443,
+          "lon": -71.099357,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 653.0,
+          "at": "10:53",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 20.3,
+        "route": 24.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.1 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 11:11, after the fixed 11:05: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Sennott Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.054,
+          "b": 0.381,
+          "diff": 0.327,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.33,
+          "b": 0.475,
+          "diff": 0.145,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.398,
+          "b": 0.209,
+          "diff": -0.189,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.298,
+          "b": 0.473,
+          "diff": 0.175,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.497,
+          "b": 0.783,
+          "diff": 0.286,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.208,
+          "b": 0.297,
+          "diff": 0.089,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.682,
+          "b": 0.561,
+          "diff": -0.121,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.016,
+          "b": 0.069,
+          "diff": 0.053,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.287,
+          "b": 0.566,
+          "diff": 0.279,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.166,
+          "b": 0.138,
+          "diff": -0.028,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.09,
+          "b": 0.155,
+          "diff": 0.065,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.041,
+          "b": 0.213,
+          "diff": 0.172,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.362,
+          "b": 0.125,
+          "diff": -0.237,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Hartvigsen J. et al. (2018) What low back pain is and why we need to pay attention. The Lancet",
+          "doi": "10.1016/S0140-6736(18)30480-X",
+          "finding": "Staying active and walking is recommended for low back pain, and rest or inactivity is discouraged.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(18)30480-x",
+            "title": "What low back pain is and why we need to pay attention",
+            "year": 2018,
+            "authors": "Hartvigsen, Hancock, Kongsted",
+            "journal": "The Lancet"
+          }
+        },
+        {
+          "citation": "Vanti C. et al. (2019) The effectiveness of walking versus exercise on pain and function in chronic low back pain: a systematic review and meta-analysis. Disability and Rehabilitation",
+          "finding": "Walking gave pain and function improvements similar to other exercise in chronic low back pain.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "not_found",
+            "title_match": 1.0,
+            "closest": {
+              "doi": "10.1080/09638288.2017.1410730",
+              "title": "The effectiveness of walking versus exercise on pain and function in chronic low back pain: a systematic review and meta-analysis of randomized trials",
+              "year": 2017,
+              "authors": "Vanti, Andreatta, Borghi",
+              "journal": "Disability and Rehabilitation"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "10:15",
+      "arrive": "10:33",
+      "extra_min": 3.6,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_96c9271188",
+          "name": "Franklin Street Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.367722,
+          "lon": -71.110463,
+          "hours": "sunrise-sunset",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 624.0,
+          "at": "10:24",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 14.7,
+        "route": 18.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.6 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 10:15, arrive 10:33"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.06,
+          "b": 0.381,
+          "diff": 0.321,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.487,
+          "b": 0.421,
+          "diff": -0.066,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.252,
+          "b": 0.157,
+          "diff": -0.095,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.434,
+          "b": 0.327,
+          "diff": -0.107,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.672,
+          "b": 0.804,
+          "diff": 0.132,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.387,
+          "b": 0.379,
+          "diff": -0.008,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.053,
+          "b": 0.041,
+          "diff": -0.012,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.638,
+          "b": 0.588,
+          "diff": -0.05,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.024,
+          "b": 0.062,
+          "diff": 0.038,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.265,
+          "b": 0.559,
+          "diff": 0.294,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.307,
+          "b": 0.178,
+          "diff": -0.129,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.128,
+          "b": 0.121,
+          "diff": -0.007,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.086,
+          "b": 0.1,
+          "diff": 0.014,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.304,
+          "b": 0.13,
+          "diff": -0.174,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Hartvigsen J. et al. (2018) What low back pain is and why we need to pay attention. The Lancet",
+          "doi": "10.1016/S0140-6736(18)30480-X",
+          "finding": "Gentle, regular activity such as walking is part of recommended self-management for low back pain.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(18)30480-x",
+            "title": "What low back pain is and why we need to pay attention",
+            "year": 2018,
+            "authors": "Hartvigsen, Hancock, Kongsted",
+            "journal": "The Lancet"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

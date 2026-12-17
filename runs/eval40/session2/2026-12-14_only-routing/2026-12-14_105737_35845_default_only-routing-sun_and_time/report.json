@@ -1,0 +1,217 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "18:00",
+      "arrive": "18:18",
+      "extra_min": 8.8,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park, Broadway at Norfolk St (bench or edge of the park)",
+            "pt": [
+              42.3696,
+              -71.099
+            ]
+          },
+          "match": "places",
+          "off_m": 119,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 26,
+          "at_min": 1084.8801272588937,
+          "at": "18:05",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.3,
+        "route": 15.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:18"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.236,
+          "diff": 0.021,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.4,
+          "b": 0.396,
+          "diff": -0.004,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.313,
+          "b": 0.327,
+          "diff": 0.014,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.371,
+          "b": 0.384,
+          "diff": 0.013,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.61,
+          "diff": -0.165,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.016,
+          "b": 0.126,
+          "diff": 0.11,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.568,
+          "b": 0.615,
+          "diff": 0.047,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.037,
+          "b": 0.04,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.425,
+          "b": 0.387,
+          "diff": -0.038,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.399,
+          "b": 0.187,
+          "diff": -0.212,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.297,
+          "b": 0.266,
+          "diff": -0.031,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.059,
+          "b": 0.167,
+          "diff": 0.108,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.367,
+          "b": 0.332,
+          "diff": -0.035,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Steger, Frazier, Oishi & Kaler (2006) The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. Journal of Counseling Psychology",
+          "doi": "10.1037/0022-0167.53.1.80",
+          "finding": "Separates having meaning from searching for it, and shows that actively searching is a normal part of finding purpose.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-0167.53.1.80",
+            "title": "The meaning in life questionnaire: Assessing the presence of and search for meaning in life.",
+            "year": 2006,
+            "authors": "Steger, Frazier, Oishi",
+            "journal": "Journal of Counseling Psychology"
+          }
+        },
+        {
+          "citation": "Hill & Turiano (2014) Purpose in life as a predictor of mortality across adulthood. Psychological Science",
+          "doi": "10.1177/0956797614531799",
+          "finding": "Adults with a stronger sense of purpose lived longer, including in older age groups.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797614531799",
+            "title": "Purpose in Life as a Predictor of Mortality Across Adulthood",
+            "year": 2014,
+            "authors": "Hill, Turiano",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Kaplan (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Short time in green settings helps attention recover and makes reflection easier.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "pid": 835,
+  "name": "Matthew Brown",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.364778,
+    "lon": -71.107999,
+    "hood": "Riverside"
+  },
+  "work": {
+    "lat": 42.371739,
+    "lon": -71.090695,
+    "hood": "Wellington-Harrington"
+  },
+  "outcome": {
+    "id": "O29",
+    "area": "Environmental",
+    "outcome": "Has chances to learn new things",
+    "subgoal": "I want to keep learning things outside of work.",
+    "scenario": "The user used to read widely and take evening classes, but since starting a demanding job has felt stuck outside their narrow field. They're curious about the history and people of the city they've lived in for three years, but have no time for a course.",
+    "fit": "Already keeps an evening slot for recreation",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:13 (trip 0)",
+    "evening activity 18:35 (trip 1)",
+    "work end 18:15 (trip 1)",
+    "end of the evening activity 21:00 (trip 2)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:45",
+      "arrive": "08:13",
+      "minutes": 27.7,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.364778,
+        -71.107999
+      ],
+      "to_pt": [
+        42.371739,
+        -71.090695
+      ],
+      "km": 1.62,
+      "limits": {
+        "arrive_by": "08:13",
+        "next_depart": "18:15"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 27.7,
+          "metres": 2217
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "recreation",
+      "purpose": "recreation",
+      "depart": "18:15",
+      "arrive": "18:35",
+      "minutes": 19.6,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.371739,
+        -71.090695
+      ],
+      "to_pt": [
+        42.362446,
+        -71.098204
+      ],
+      "km": 1.2,
+      "limits": {
+        "arrive_by": "18:35",
+        "depart_not_before": "18:15",
+        "next_depart": "21:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 19.6,
+          "metres": 1565
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "recreation",
+      "to": "home",
+      "purpose": "home",
+      "depart": "21:00",
+      "arrive": "21:13",
+      "minutes": 12.7,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.362446,
+        -71.098204
+      ],
+      "to_pt": [
+        42.364778,
+        -71.107999
+      ],
+      "km": 0.85,
+      "limits": {
+        "depart_not_before": "21:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 12.7,
+          "metres": 1014
+        }
+      ]
+    }
+  ]
+}

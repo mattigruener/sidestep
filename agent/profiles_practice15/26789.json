@@ -1,0 +1,101 @@
+{
+  "pid": 26789,
+  "name": "Gary Davis",
+  "age_band": "55_or_older",
+  "kids": "none",
+  "vehicles": "2+",
+  "usual_mode": "bike",
+  "home": {
+    "lat": 42.374002,
+    "lon": -71.122781,
+    "hood": "West Cambridge"
+  },
+  "work": {
+    "lat": 42.362013,
+    "lon": -71.081948,
+    "hood": "Area 2/MIT"
+  },
+  "outcome": {
+    "id": "O29",
+    "area": "Environmental",
+    "outcome": "Has chances to learn new things",
+    "subgoal": "I want to come home knowing something I didn't know this morning.",
+    "scenario": "The user works an afternoon shift at MIT after a career in another field and is curious about the city they've lived in for thirty years but never really looked at. They'd enjoy learning about the places they pass if it fitted around the shift.",
+    "fit": "Bikes 3.6 km from West Cambridge, leaving at 12:15, home at 18:00",
+    "edits": "Usual trips are all by bike"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 12:34 (trip 0)",
+    "work end 18:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "12:15",
+      "arrive": "12:34",
+      "minutes": 19.1,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.374002,
+        -71.122781
+      ],
+      "to_pt": [
+        42.362013,
+        -71.081948
+      ],
+      "km": 3.61,
+      "limits": {
+        "arrive_by": "12:34",
+        "next_depart": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 17.1,
+          "metres": 3985,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:00",
+      "arrive": "18:19",
+      "minutes": 19.1,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.362013,
+        -71.081948
+      ],
+      "to_pt": [
+        42.374002,
+        -71.122781
+      ],
+      "km": 3.61,
+      "limits": {
+        "depart_not_before": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 17.1,
+          "metres": 3985,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    }
+  ]
+}

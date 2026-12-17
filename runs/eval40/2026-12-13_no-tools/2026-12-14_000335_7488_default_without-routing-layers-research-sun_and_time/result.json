@@ -1,0 +1,93 @@
+{
+  "status": "submitted",
+  "pid": 7488,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.366,
+          -71.0825
+        ],
+        [
+          42.3703,
+          -71.0766
+        ]
+      ],
+      "depart": "18:00",
+      "stops": [
+        {
+          "name": "Lechmere Canal Park",
+          "pt": [
+            42.3703,
+            -71.0766
+          ],
+          "minutes": 4
+        }
+      ],
+      "change": "Walk home as usual at 18:00, but go via Lechmere Canal Park. Take about 4 minutes on a bench by the water. Think of one thing from today that mattered to someone, then walk the last few minutes home.",
+      "why": "Laura feels hollow on the walk home and wants her days to add up to something. She doesn't want to change careers. This adds a short, regular ritual of looking back at the day beside a bit of water and sky, right where the commute ends. It costs about 7–8 extra minutes: a 4-minute pause plus a short walk to the park and back. Her home is close to the park, so the detour is small. Naming one good thing she did or received, or someone she helped, links the work to people and not just the code.",
+      "evidence": [
+        {
+          "citation": "Emmons, R. A., & McCullough, M. E. (2003) Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.84.2.377",
+          "finding": "People who regularly noted things they were grateful for reported better well-being than control groups."
+        },
+        {
+          "citation": "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C., & Gross, J. J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination more than a walk along a busy road."
+        }
+      ],
+      "when": "After work, leaving at 18:00 on weekdays",
+      "caveats": "The evidence is from other groups and longer exposures. A 4-minute pause is a small dose, and I can't promise it will change the sense of meaning. The park's exact layout, seating and evening conditions are from memory, not checked. The extra time is my estimate. In bad weather, shorten the pause or skip it.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "18:31",
+      "extra_min": 7.1,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park",
+            "pt": [
+              42.3703,
+              -71.0766
+            ]
+          },
+          "match": "places",
+          "off_m": 38,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 4.0,
+          "dist_m": 6,
+          "at_min": 1102.3065965042715,
+          "at": "18:22",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Laura, on the way home from work tomorrow, try a small change. Walk the same route as usual, but pass through Lechmere Canal Park, near your home, and sit for about four minutes by the water. Ask yourself one question: what did I do today that mattered to someone? Then finish the walk. It adds about 7–8 minutes. It gives the hollow end-of-day feeling somewhere to go, and over a few weeks it may help your days feel like they add up.",
+  "considered": "I looked at the morning walk, but it has a fixed 08:24 arrival and the hollow feeling is mainly on the way home, so I left it unchanged. I also thought about the MIT Chapel and a Kendall rooftop garden. The Chapel is in the opposite direction and would break the 10-minute budget. I was less sure of the garden's opening hours. I kept to one change that could be repeated every week.",
+  "stats": {
+    "steps": 2,
+    "tool_calls": 2,
+    "input_tokens": 8869,
+    "output_tokens": 2772,
+    "cost_usd": 0.0308,
+    "seconds": 25.2
+  },
+  "error": null
+}

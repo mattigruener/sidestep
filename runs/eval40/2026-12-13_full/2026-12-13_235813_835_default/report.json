@@ -1,0 +1,343 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r6",
+      "depart": "21:00",
+      "arrive": "21:18",
+      "extra_min": 5.8,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_c58f37adc1",
+          "name": "Hovey's Tavern",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.363449,
+          "lon": -71.100641,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 4,
+          "at_min": 1263.2860778134784,
+          "at": "21:03",
+          "open": true
+        },
+        {
+          "id": "p_2e62ee6d1f",
+          "name": "Central Square Library - Celebrating the Marshland Mosaic",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.363768,
+          "lon": -71.103738,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 4,
+          "at_min": 1267.8820079832053,
+          "at": "21:11",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 12.7,
+        "route": 13.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.8 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 21:00, arrive 21:18"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Hovey's Tavern: hours assumed; Central Square Library - Celebrating the Marshland Mosaic: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.7,
+        "route": 13.5
+      },
+      "scores": {
+        "noise": {
+          "a": 0.156,
+          "b": 0.27,
+          "diff": 0.114,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": 0.907,
+          "b": 0.925,
+          "diff": 0.018,
+          "stop_min": 5.0
+        },
+        "canopy": {
+          "a": 0.238,
+          "b": 0.252,
+          "diff": 0.014,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.563,
+          "b": 0.565,
+          "diff": 0.002,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.21,
+          "b": 0.237,
+          "diff": 0.027,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.438,
+          "b": 0.545,
+          "diff": 0.107,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.632,
+          "diff": -0.06,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.013,
+          "b": 0.021,
+          "diff": 0.008,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.291,
+          "b": 0.385,
+          "diff": 0.094,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.495,
+          "b": 0.535,
+          "diff": 0.04,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.192,
+          "diff": -0.003,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.25,
+          "b": 0.53,
+          "diff": 0.28,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.733,
+          "b": 0.61,
+          "diff": -0.123,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "history",
+        "lighting",
+        "safety"
+      ],
+      "evidence": [
+        "envi-20",
+        "envi-19",
+        "gaps-time-02"
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "07:40",
+      "arrive": "08:10",
+      "extra_min": 2.5,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_ff6a57bf02",
+          "name": "First Cambridge Newspaper",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.365223,
+          "lon": -71.103735,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 7,
+          "at_min": 465.0472243288858,
+          "at": "07:45",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.7,
+        "route": 28.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.5 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:40, arrive 08:10"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: First Cambridge Newspaper: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.378,
+          "b": 0.367,
+          "diff": -0.011,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.355,
+          "b": 0.383,
+          "diff": 0.028,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.241,
+          "b": 0.274,
+          "diff": 0.033,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.373,
+          "b": 0.391,
+          "diff": 0.018,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.753,
+          "diff": -0.022,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.156,
+          "b": 0.156,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.593,
+          "b": 0.619,
+          "diff": 0.026,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.122,
+          "b": 0.118,
+          "diff": -0.004,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.46,
+          "b": 0.444,
+          "diff": -0.016,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.253,
+          "b": 0.305,
+          "diff": 0.052,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.319,
+          "b": 0.312,
+          "diff": -0.007,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.184,
+          "b": 0.203,
+          "diff": 0.019,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.18,
+          "b": 0.223,
+          "diff": 0.043,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "history"
+      ],
+      "evidence": [
+        "envi-20",
+        "gaps-time-02"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

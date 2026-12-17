@@ -1,0 +1,197 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "09:30",
+      "arrive": "09:59",
+      "extra_min": 9.8,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_48a6cbf4b6",
+          "name": "Bench, Point Park & Galaxy Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.362436,
+          "lon": -71.084297,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 590.8,
+          "at": "09:51",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 18.9,
+        "route": 23.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.8 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:30, arrive 09:59"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Point Park & Galaxy Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.343,
+          "b": 0.279,
+          "diff": -0.064,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.41,
+          "b": 0.482,
+          "diff": 0.072,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.327,
+          "b": 0.321,
+          "diff": -0.006,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.36,
+          "b": 0.397,
+          "diff": 0.037,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.794,
+          "b": 0.728,
+          "diff": -0.066,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.169,
+          "diff": 0.027,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.002,
+          "diff": -0.004,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.59,
+          "b": 0.659,
+          "diff": 0.069,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.089,
+          "b": 0.087,
+          "diff": -0.002,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.441,
+          "b": 0.414,
+          "diff": -0.027,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.286,
+          "b": 0.195,
+          "diff": -0.091,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.209,
+          "diff": -0.02,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.071,
+          "b": 0.146,
+          "diff": 0.075,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.344,
+          "b": 0.131,
+          "diff": -0.213,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Oppezzo & Schwartz (2014) Give your ideas some legs: The positive effect of walking on creative thinking. Journal of Experimental Psychology: Learning, Memory, and Cognition",
+          "doi": "10.1037/a0036577",
+          "finding": "People generated more creative ideas while walking than while sitting.",
+          "sweep": {
+            "paper": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "year": 2014,
+            "authors": "Oppezzo, Schwartz",
+            "journal": "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+          }
+        },
+        {
+          "citation": "Park et al. (2014) The impact of sustained engagement on cognitive function in older adults: The Synapse Project. Psychological Science",
+          "doi": "10.1177/0956797613499592",
+          "finding": "Older adults who took up new, demanding activities such as learning digital photography or quilting improved their memory more than those doing low-demand social or relaxing activities.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797613499592",
+            "title": "The Impact of Sustained Engagement on Cognitive Function in Older Adults",
+            "year": 2013,
+            "authors": "Park, Lodi-Smith, Drew",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

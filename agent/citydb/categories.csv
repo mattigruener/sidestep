@@ -1,0 +1,74 @@
+category,subcategory,label,description,typical_hours,hours_basis
+rest,,Places to sit,"Benches, picnic tables and shelters: a pause on the way",24/7,assumed
+rest,bench,Bench,Public bench (OSM and the city's park benches),24/7,assumed
+rest,picnic_table,Picnic table,"Picnic table or picnic site, mostly in parks",24/7,assumed
+rest,shelter,Shelter,Covered shelter or bus shelter with a seat,24/7,assumed
+water,,Drinking water,Drinking fountains and bottle fillers (many are turned off in winter),24/7,assumed
+water,drinking_water,Drinking fountain,Drinking fountain or bottle filler,24/7,assumed
+toilets,,Toilets,Public toilets (OSM),Mo-Su 08:00-20:00,assumed
+toilets,toilets,Toilets,Public toilets,Mo-Su 08:00-20:00,assumed
+park,,Park,"Parks, squares, plazas and reservations open to the public (area: has entrances)",Mo-Su dawn-dusk,rule
+park,park,Park,"City, state (DCR) or OSM park",Mo-Su dawn-dusk,rule
+park,plaza,Plaza or square,Paved square or privately owned public space,24/7,rule
+park,dog_park,Dog park,Fenced off-leash area,Mo-Su dawn-dusk,rule
+playground,,Playground,Playgrounds and spray decks (area: has entrances),Mo-Su dawn-dusk,rule
+playground,playground,Playground,Playground,Mo-Su dawn-dusk,rule
+playground,spray_deck,Spray deck,Summer water play (city waterplay layer),Mo-Su 09:00-19:00,assumed
+garden,,Garden,Gardens and community gardens (area: has entrances),Mo-Su dawn-dusk,rule
+garden,garden,Garden,Public garden,Mo-Su dawn-dusk,rule
+garden,community,Community garden,"Community garden or allotments; plots are private, paths usually visible from the street",Mo-Su dawn-dusk,rule
+cemetery,,Cemetery,"Cemeteries and burying grounds: green, quiet, rich in birds (area: has entrances)",Mo-Su 08:00-17:00,rule
+cemetery,cemetery,Cemetery,Cemetery,Mo-Su 08:00-17:00,rule
+waterfront,,Waterfront,"River, pond and canal edges you can walk beside, docks and piers (area: entrances are where paths meet the water)",24/7,rule
+waterfront,water_edge,Water edge,"Walkable edge of a named river, pond or canal",24/7,rule
+waterfront,dock,Dock or pier,"Dock, pier, boardwalk or slipway",24/7,rule
+viewpoint,,Viewpoint,Marked viewpoints and hills,24/7,assumed
+viewpoint,viewpoint,Viewpoint,OSM tourism=viewpoint,24/7,assumed
+nature,,Nature,"Woods, wetlands and nature reserves (area: has entrances)",Mo-Su dawn-dusk,rule
+nature,woods,Woods,Wooded area,Mo-Su dawn-dusk,rule
+nature,wetland,Wetland,"Marsh, wet meadow or streambed",Mo-Su dawn-dusk,rule
+nature,nature_reserve,Nature reserve,Reservation or reserve,Mo-Su dawn-dusk,rule
+food,,Food and drink,"Cafes, bakeries, restaurants, ice cream",Mo-Su 08:00-21:00,assumed
+food,cafe,Cafe,Cafe or coffee shop,"Mo-Fr 07:00-18:00; Sa,Su 08:00-17:00",assumed
+food,bakery,Bakery,Bakery or pastry shop,Mo-Sa 07:00-18:00; Su 08:00-15:00,assumed
+food,restaurant,Restaurant,Restaurant,Mo-Su 11:30-22:00,assumed
+food,fast_food,Fast food,Fast food or counter service,Mo-Su 10:30-22:00,assumed
+food,ice_cream,Ice cream,Ice cream or frozen yoghurt,Mo-Su 12:00-22:00,assumed
+groceries,,Groceries,"Supermarkets, corner shops, greengrocers, farmers markets",Mo-Su 07:00-22:00,assumed
+groceries,supermarket,Supermarket,Supermarket,Mo-Su 07:00-22:00,assumed
+groceries,convenience,Corner shop,Convenience store,Mo-Su 07:00-23:00,assumed
+groceries,greengrocer,Greengrocer or deli,"Greengrocer, deli, butcher, fishmonger, health food",Mo-Sa 09:00-19:00; Su 10:00-17:00,assumed
+groceries,market,Market,"Marketplace or farmers market (seasonal, one day a week)",,assumed
+culture,,Culture,"Libraries, museums, galleries, public art, bookcases, theatres, historic sites",Mo-Su 10:00-17:00,assumed
+culture,library,Library,Public or university library,"Mo-Th 09:00-21:00; Fr,Sa 09:00-17:00; Su 13:00-17:00",assumed
+culture,museum,Museum,Museum,Tu-Su 10:00-17:00; Mo off,assumed
+culture,gallery,Gallery or arts centre,Gallery or arts centre,Tu-Sa 11:00-18:00,assumed
+culture,artwork,Public art,"Outdoor sculpture, mosaic or landscape art (OSM and Cambridge Arts)",24/7,assumed
+culture,mural,Mural,Mural or painted wall,24/7,assumed
+culture,public_bookcase,Public bookcase,Little free library / book exchange,24/7,assumed
+culture,theatre,Theatre or cinema,"Theatre, cinema or concert hall (open around performances)",Mo-Su 18:00-23:00,assumed
+culture,historic,Historic site,"Memorial, monument, historical marker or historic building (state survey: year and style in attrs)",24/7,assumed
+culture,bookshop,Bookshop,Bookshop,Mo-Sa 10:00-21:00; Su 11:00-19:00,assumed
+culture,fountain,Fountain,Decorative fountain (not for drinking),24/7,assumed
+social,,Social,"Community centres, places of worship, pubs and bars",Mo-Su 09:00-21:00,assumed
+social,community_centre,Community centre,"Community, senior or youth centre",Mo-Fr 09:00-21:00; Sa 09:00-17:00; Su off,assumed
+social,place_of_worship,Place of worship,"Church, synagogue, mosque, temple: often open only around services",Su 08:00-13:00,assumed
+social,pub,Pub or bar,"Pub, bar or beer garden",Mo-Su 16:00-01:00,assumed
+exercise,,Exercise,"Gyms, sports fields, tracks, fitness stations, pools, rinks",Mo-Su 06:00-22:00,assumed
+exercise,gym,Gym or sports centre,Fitness centre or sports centre,"Mo-Fr 06:00-22:00; Sa,Su 08:00-20:00",assumed
+exercise,field,Sports field or court,"Pitch, field or court (city athletic facilities and OSM)",Mo-Su dawn-dusk,rule
+exercise,track,Running track,Running track,Mo-Su dawn-dusk,rule
+exercise,fitness_station,Outdoor fitness station,Outdoor exercise equipment,Mo-Su dawn-dusk,rule
+exercise,pool,Pool or rink,Swimming pool or ice rink open to the public,"Mo-Fr 07:00-20:00; Sa,Su 09:00-17:00",assumed
+health,,Health,"Pharmacies, clinics and hospitals",Mo-Fr 08:00-18:00,assumed
+health,pharmacy,Pharmacy,Pharmacy or chemist,"Mo-Fr 08:00-21:00; Sa,Su 09:00-18:00",assumed
+health,clinic,Clinic or doctor,"Clinic, doctors' practice",Mo-Fr 08:00-17:00,assumed
+health,hospital,Hospital,Hospital (emergency department always open),24/7,assumed
+errands,,Errands,Post offices and banks,Mo-Fr 09:00-17:00,assumed
+errands,post_office,Post office,Post office,Mo-Fr 08:30-17:00; Sa 08:30-12:00,assumed
+errands,bank,Bank,Bank branch,Mo-Fr 09:00-17:00; Sa 09:00-12:00,assumed
+transit,,Transit,Stations and bus stops (MBTA GTFS),Mo-Su 05:00-01:00,assumed
+transit,station,Station,"Subway, light rail or commuter rail station",Mo-Su 05:00-01:00,assumed
+transit,bus_stop,Bus stop,Bus stop,Mo-Su 05:00-01:00,assumed
+local,,Local businesses,"Independent, locally owned shops and services: Cambridge Local First members and the city's Business Diversity Directory (brick-and-mortar)",Mo-Sa 10:00-18:00; Su 12:00-17:00,assumed
+local,independent,Independent business,Self-identified locally owned business (CLF member or in the city's diversity directory),Mo-Sa 10:00-18:00; Su 12:00-17:00,assumed

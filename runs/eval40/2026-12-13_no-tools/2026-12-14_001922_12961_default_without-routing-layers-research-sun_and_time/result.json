@@ -1,0 +1,89 @@
+{
+  "status": "submitted",
+  "pid": 12961,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.3733,
+          -71.1107
+        ]
+      ],
+      "depart": "12:30",
+      "stops": [
+        {
+          "name": "Cambridge Public Library (Main Branch), 449 Broadway",
+          "pt": [
+            42.3733,
+            -71.1107
+          ],
+          "minutes": 6
+        }
+      ],
+      "change": "Walk home via the Cambridge Public Library on Broadway. Stop for about 6 minutes to sit with a book or sketchbook, or to borrow one, then carry on home as usual.",
+      "why": "You finish work at 12:30 and your afternoons are free, but you say you have no energy once you're home and the evening goes to the phone and TV. The library is a short step off your usual route. A small start on reading or drawing at 12:40, while you're still out and awake, makes the afternoon feel used. Borrowing a book or taking out a sketchbook gives you something to carry home and continue. I estimate about 2 min of extra walking plus 6 min at the library, so about 8 min extra and inside your 10-minute budget. You have no fixed time after 12:30, so you'd get home around 13:13.",
+      "evidence": [
+        {
+          "citation": "Gollwitzer, P. M. (1999) Implementation intentions: Strong effects of simple plans. American Psychologist",
+          "doi": "10.1037/0003-066X.54.7.493",
+          "finding": "A simple if-then plan, such as 'after work I will stop at the library', makes people more likely to follow through on the intended activity."
+        },
+        {
+          "citation": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., Wardle, J. (2010) How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology",
+          "doi": "10.1002/ejsp.674",
+          "finding": "Repeating an action in the same context makes it more automatic over weeks, so a regular stop on the walk home can become a habit."
+        }
+      ],
+      "when": "After work, leaving at 12:30 on the walk home (trip 1), ideally every Wednesday or any workday",
+      "caveats": "The library's hours are assumed (normally open on weekday middays). Extra walking time is my estimate, because I couldn't route it. If you are slow to leave work, shorten the stop. Six minutes is short, so the aim is to start or borrow something, not to finish a drawing. The evidence comes from general populations, not specifically from people with your schedule.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "13:14",
+      "extra_min": 8.8,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Public Library (Main Branch), 449 Broadway",
+            "pt": [
+              42.3733,
+              -71.1107
+            ]
+          },
+          "match": "places",
+          "off_m": 79,
+          "id": "p_6e2ac9367b",
+          "name": "Cambridge Public Library",
+          "category": "culture",
+          "subcategory": "library",
+          "lat": 42.373986,
+          "lon": -71.110467,
+          "hours": "Mo-Th 09:00-21:00; Fr,Sa 09:00-17:00; Su 13:00-17:00",
+          "hours_source": "osm",
+          "stop_min": 6.0,
+          "dist_m": 32,
+          "at_min": 756.4503915337615,
+          "at": "12:36",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Kayla, here's one small thing to try. When you leave work at 12:30, walk home past the Cambridge Public Library on Broadway and stop for about 6 minutes. Read a few pages or sketch something, or borrow a book to take home. You're still out and awake, and the afternoon is free. Starting there should be easier than starting on the sofa in the evening. It adds about 8 minutes to your walk, and you can do it any workday. By the evening you'll already have done a little of what you say you'd love to do.",
+  "considered": "I looked at the morning walk, but it has a fixed 10:20 start and you'd have to leave earlier, so it's a worse fit for your outcome. Your free time is the afternoon, so I put the one change on the walk home. I thought about a cafe or a park bench, but I couldn't verify exact places or opening hours, and the library suits both reading and drawing. I kept to one suggestion because the budget is only 10 minutes.",
+  "stats": {
+    "steps": 2,
+    "tool_calls": 2,
+    "input_tokens": 8882,
+    "output_tokens": 1930,
+    "cost_usd": 0.0224,
+    "seconds": 19.3
+  },
+  "error": null
+}

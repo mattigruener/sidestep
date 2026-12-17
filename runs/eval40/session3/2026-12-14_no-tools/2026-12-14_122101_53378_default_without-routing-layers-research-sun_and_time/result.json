@@ -1,0 +1,96 @@
+{
+  "status": "submitted",
+  "pid": 53378,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.3685,
+          -71.083
+        ],
+        [
+          42.365,
+          -71.0843
+        ],
+        [
+          42.3624,
+          -71.0852
+        ]
+      ],
+      "depart": "09:30",
+      "stops": [
+        {
+          "name": "MIT Press Bookstore (Main St, Kendall Sq)",
+          "pt": [
+            42.3624,
+            -71.0852
+          ],
+          "minutes": 4
+        }
+      ],
+      "change": "Leave 10 minutes earlier and walk down Third St to Main St, then step into the MIT Press Bookstore for a few minutes to browse the new-ideas and learn-a-skill shelves and the event flyers. Then walk the last couple of blocks to work.",
+      "why": "Maria wants to feel there is still something new to work towards, but does not know where to start. Her morning walk passes the heart of Kendall Square, which is full of courses, talks and maker spaces. A short, low-pressure browse each Wednesday lets her notice a first small challenge, such as a public lecture, a class or a book to tackle, without committing to anything. It is a way to look at options. The detour adds about 4 minutes of walking and 4 minutes at the stop, so under 10 in total. Leaving at 09:30 keeps the 09:59 start safe.",
+      "evidence": [
+        {
+          "citation": "Hultsch, D. F., Hertzog, C., Small, B. J., & Dixon, R. A. (1999) Use it or lose it: Engaged lifestyle as a buffer of cognitive decline in aging? Psychology and Aging, 14(2), 245-263",
+          "doi": "10.1037/0882-7974.14.2.245",
+          "finding": "Older adults with more engaged, intellectually and socially active lifestyles showed better cognitive function over time."
+        },
+        {
+          "citation": "Narushima, M., Liu, J., & Diestelkamp, N. (2018) Lifelong learning in active ageing discourse: its conserving effect on wellbeing, health and vulnerability. Ageing & Society, 38(4), 651-675",
+          "finding": "Older adults who kept learning reported greater wellbeing and a sense of purpose and continued growth."
+        }
+      ],
+      "when": "Morning walk to work, leave 09:30 on a Wednesday (or any weekday)",
+      "caveats": "Bookstore opening hours are assumed and I could not check them. If it is not yet open at about 09:45, a quick look at the window and event notices or a coffee at a nearby cafe works the same way. Coordinates are approximate. The data does not say what Maria is interested in, so the browsing is exploratory. The evidence is about older adults in general, not retired teachers specifically.",
+      "index": 0,
+      "route_id": "r4",
+      "arrive": "09:58",
+      "extra_min": 9.4,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "MIT Press Bookstore (Main St, Kendall Sq)",
+            "pt": [
+              42.3624,
+              -71.0852
+            ]
+          },
+          "match": "places",
+          "off_m": 111,
+          "id": "p_b35e24ad33",
+          "name": "MIT Press Bookstore",
+          "category": "culture",
+          "subcategory": "bookshop",
+          "lat": 42.362232,
+          "lon": -71.086534,
+          "hours": "Mo-Fr 10:00-18:00",
+          "hours_source": "osm",
+          "stop_min": 4.0,
+          "dist_m": 110,
+          "at_min": 591.7441014945373,
+          "at": "09:52",
+          "open": false
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Maria, try leaving ten minutes early on your walk to work and going down Third Street to Main Street. Pop into the MIT Press Bookstore for a few minutes. Look at the new-ideas shelves and the event flyers, and see if anything makes you think \"I could try that.\" There's no pressure and nothing to sign up for. It's just a regular chance to spot a new challenge, and plenty of people keep finding new things to work towards well past retirement. You'll still reach work well before 09:59.",
+  "considered": "Evening walk home after 20:30: museums, bookshops and classes are closed by then, and the 17:30 to 17:33 walk to dinner is too tight for any detour. Other ideas I dropped were the MIT Museum, which opens after the 09:59 start, and adult-education centres in Harvard Square, which are too far for the 10-minute budget.",
+  "stats": {
+    "steps": 2,
+    "tool_calls": 2,
+    "input_tokens": 9121,
+    "output_tokens": 3077,
+    "cost_usd": 0.0345,
+    "seconds": 27.6
+  },
+  "error": null
+}

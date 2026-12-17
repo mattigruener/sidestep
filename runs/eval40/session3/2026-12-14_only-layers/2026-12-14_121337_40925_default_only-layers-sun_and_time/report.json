@@ -1,0 +1,180 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:45",
+      "arrive": "18:55",
+      "extra_min": 8.6,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_3083d812bc",
+          "name": "Columbia Market",
+          "category": "groceries",
+          "subcategory": "convenience",
+          "lat": 42.366952,
+          "lon": -71.097993,
+          "hours": "Mo-Su 07:00-23:00",
+          "hours_source": "assumed",
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "at_min": 1128.2,
+          "at": "18:48",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 1.5,
+        "route": 6.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.6 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:45, arrive 18:55"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Columbia Market: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 1.5,
+        "route": 6.1
+      },
+      "scores": {
+        "noise": {
+          "a": 0.159,
+          "b": 0.094,
+          "diff": -0.065,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": 1.0,
+          "b": 1.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "canopy": {
+          "a": 0.364,
+          "b": 0.435,
+          "diff": 0.071,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.415,
+          "b": 0.395,
+          "diff": -0.02,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.415,
+          "b": 0.381,
+          "diff": -0.034,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.656,
+          "b": 0.709,
+          "diff": 0.053,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.038,
+          "b": 0.023,
+          "diff": -0.015,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.603,
+          "b": 0.613,
+          "diff": 0.01,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.019,
+          "diff": -0.003,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.36,
+          "b": 0.305,
+          "diff": -0.055,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.21,
+          "b": 0.219,
+          "diff": 0.009,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.147,
+          "b": 0.147,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.693,
+          "b": 0.531,
+          "diff": -0.162,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Metz, D. H. (2000) Mobility of older people and their quality of life. Transport Policy 7(2), 149-152",
+          "doi": "10.1016/S0967-070X(00)00004-4",
+          "finding": "Being able to get around independently is closely tied to older people's quality of life and wellbeing.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0967-070x(00)00004-4",
+            "title": "Mobility of older people and their quality of life",
+            "year": 2000,
+            "authors": "Metz",
+            "journal": "Transport Policy"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

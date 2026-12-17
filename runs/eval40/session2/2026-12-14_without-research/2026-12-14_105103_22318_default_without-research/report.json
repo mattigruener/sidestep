@@ -1,0 +1,182 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r10",
+      "depart": "16:35",
+      "arrive": "17:10",
+      "extra_min": 8.6,
+      "stop_min": 8.0,
+      "places": [
+        {
+          "id": "p_e6886b9dab",
+          "name": "barismo",
+          "category": "local",
+          "subcategory": "independent",
+          "lat": 42.37054,
+          "lon": -71.104367,
+          "hours": "Mo-Sa 10:00-18:00; Su 12:00-17:00",
+          "hours_source": "assumed",
+          "stop_min": 8.0,
+          "dist_m": 0,
+          "at_min": 1014.1,
+          "at": "16:54",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.8,
+        "route": 27.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.6 min incl. 8 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:35, arrive 17:10"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: barismo: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.283,
+          "b": 0.254,
+          "diff": -0.029,
+          "stop_min": 8.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.401,
+          "b": 0.407,
+          "diff": 0.006,
+          "stop_min": 8.0
+        },
+        "frontage": {
+          "a": 0.366,
+          "b": 0.385,
+          "diff": 0.019,
+          "stop_min": 8.0
+        },
+        "green": {
+          "a": 0.316,
+          "b": 0.336,
+          "diff": 0.02,
+          "stop_min": 8.0
+        },
+        "safety": {
+          "a": 0.664,
+          "b": 0.674,
+          "diff": 0.01,
+          "stop_min": 8.0
+        },
+        "sun": {
+          "a": 0.032,
+          "b": 0.034,
+          "diff": 0.002,
+          "stop_min": 8.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 8.0
+        },
+        "people": {
+          "a": 0.612,
+          "b": 0.628,
+          "diff": 0.016,
+          "stop_min": 8.0
+        },
+        "birdsong": {
+          "a": 0.047,
+          "b": 0.043,
+          "diff": -0.004,
+          "stop_min": 8.0
+        },
+        "air": {
+          "a": 0.489,
+          "b": 0.472,
+          "diff": -0.017,
+          "stop_min": 8.0
+        },
+        "history": {
+          "a": 0.222,
+          "b": 0.191,
+          "diff": -0.031,
+          "stop_min": 8.0
+        },
+        "dogs": {
+          "a": 0.281,
+          "b": 0.272,
+          "diff": -0.009,
+          "stop_min": 8.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.389,
+          "diff": 0.238,
+          "stop_min": 8.0
+        },
+        "local": {
+          "a": 0.337,
+          "b": 0.44,
+          "diff": 0.103,
+          "stop_min": 8.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Newman, D. B., Tay, L., & Diener, E. (2014) Leisure and Subjective Well-Being: A Model of Psychological Mechanisms as Mediating Factors. Journal of Happiness Studies",
+          "doi": "10.1007/s10902-013-9435-x",
+          "finding": "Leisure activities raise well-being through mechanisms such as positive affect, detachment and a sense of autonomy, even in small doses.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1007/s10902-013-9435-x",
+            "title": "Leisure and Subjective Well-Being: A Model of Psychological Mechanisms as Mediating Factors",
+            "year": 2013,
+            "authors": "Newman, Tay, Diener",
+            "journal": "Journal of Happiness Studies"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

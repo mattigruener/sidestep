@@ -1,0 +1,178 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "13:45",
+      "arrive": "14:25",
+      "extra_min": 7.8,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank at Memorial Drive (by MIT)",
+            "pt": [
+              42.3573,
+              -71.093
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank at Memorial Drive (by MIT)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3573,
+          "lon": -71.093,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 840.4,
+          "at": "14:00",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 31.8,
+        "route": 39.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.8 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 13:45, arrive 14:25"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank at Memorial Drive (by MIT): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "6 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.144,
+          "b": 0.112,
+          "diff": -0.032,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.247,
+          "b": 0.365,
+          "diff": 0.118,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.51,
+          "b": 0.402,
+          "diff": -0.108,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.223,
+          "b": 0.242,
+          "diff": 0.019,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.584,
+          "b": 0.51,
+          "diff": -0.074,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.405,
+          "b": 0.391,
+          "diff": -0.014,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.165,
+          "diff": 0.159,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.791,
+          "b": 0.737,
+          "diff": -0.054,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.013,
+          "b": 0.012,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.332,
+          "b": 0.211,
+          "diff": -0.121,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.271,
+          "b": 0.207,
+          "diff": -0.064,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.062,
+          "b": 0.039,
+          "diff": -0.023,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.211,
+          "b": 0.158,
+          "diff": -0.053,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.522,
+          "b": 0.378,
+          "diff": -0.144,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-06",
+        "feat-00",
+        "spir-10",
+        "feat-03",
+        "spir-04",
+        "spir-17"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "05:42",
+      "arrive": "06:09",
+      "extra_min": 1.4,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 25.5,
+        "route": 26.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+1.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 05:42, arrive 06:09"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 23.5,
+        "route": 24.9
+      },
+      "scores": {
+        "noise": {
+          "a": 0.325,
+          "b": 0.353,
+          "diff": 0.028
+        },
+        "lighting": {
+          "a": 0.954,
+          "b": 0.975,
+          "diff": 0.021
+        },
+        "canopy": {
+          "a": 0.506,
+          "b": 0.499,
+          "diff": -0.007
+        },
+        "frontage": {
+          "a": 0.177,
+          "b": 0.16,
+          "diff": -0.017
+        },
+        "green": {
+          "a": 0.429,
+          "b": 0.432,
+          "diff": 0.003
+        },
+        "safety": {
+          "a": 0.729,
+          "b": 0.748,
+          "diff": 0.019
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.022,
+          "diff": 0.022
+        },
+        "people": {
+          "a": 0.354,
+          "b": 0.396,
+          "diff": 0.042
+        },
+        "birdsong": {
+          "a": 0.25,
+          "b": 0.25,
+          "diff": 0.0
+        },
+        "air": {
+          "a": 0.577,
+          "b": 0.579,
+          "diff": 0.002
+        },
+        "history": {
+          "a": 0.296,
+          "b": 0.162,
+          "diff": -0.134
+        },
+        "dogs": {
+          "a": 0.277,
+          "b": 0.29,
+          "diff": 0.013
+        },
+        "culture": {
+          "a": 0.141,
+          "b": 0.105,
+          "diff": -0.036
+        },
+        "local": {
+          "a": 0.107,
+          "b": 0.096,
+          "diff": -0.011
+        }
+      },
+      "cited_scores": [
+        "lighting",
+        "noise",
+        "people",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Painter, K. (1996) The influence of street lighting improvements on crime, fear and pedestrian street use, after dark. Landscape and Urban Planning, 35(2-3), 193-201",
+          "doi": "10.1016/0169-2046(95)00077-1",
+          "finding": "Better street lighting increased pedestrian use after dark and reduced fear of crime.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_not_found",
+            "search": {
+              "verdict": "found",
+              "title_match": 1.0,
+              "match": {
+                "doi": "10.1016/0169-2046(96)00311-8",
+                "title": "The influence of street lighting improvements on crime, fear and pedestrian street use, after dark",
+                "year": 1996,
+                "authors": "Painter",
+                "journal": "Landscape and Urban Planning"
+              }
+            }
+          }
+        },
+        {
+          "citation": "Welsh, B. C. & Farrington, D. P. (2008) Effects of improved street lighting on crime. Campbell Systematic Reviews, 4(1)",
+          "doi": "10.4073/csr.2008.13",
+          "finding": "Improved street lighting was followed by lower crime in the areas studied.",
+          "sweep": {
+            "paper": "10.4073/csr.2008.13",
+            "title": "Effects of Improved Street Lighting on Crime",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.4073/csr.2008.13",
+            "title": "Effects of Improved Street Lighting on Crime",
+            "year": 2008,
+            "authors": "Welsh, Farrington",
+            "journal": "Campbell Systematic Reviews: Better Evidence for a Better World"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.6,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

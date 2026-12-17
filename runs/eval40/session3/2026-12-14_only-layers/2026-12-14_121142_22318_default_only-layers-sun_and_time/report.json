@@ -1,0 +1,193 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "16:35",
+      "arrive": "17:07",
+      "extra_min": 5.6,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_6093bec793",
+          "name": "Barismo",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.370495,
+          "lon": -71.104388,
+          "hours": "Mo-Fr 07:00-18:00; Sa,Su 08:00-17:00",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 5,
+          "at_min": 1014.1,
+          "at": "16:54",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.8,
+        "route": 27.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.6 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:35, arrive 17:07"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Barismo: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.283,
+          "b": 0.263,
+          "diff": -0.02,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.401,
+          "b": 0.416,
+          "diff": 0.015,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.366,
+          "b": 0.384,
+          "diff": 0.018,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.316,
+          "b": 0.342,
+          "diff": 0.026,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.664,
+          "b": 0.669,
+          "diff": 0.005,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.032,
+          "b": 0.027,
+          "diff": -0.005,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.612,
+          "b": 0.626,
+          "diff": 0.014,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.047,
+          "b": 0.044,
+          "diff": -0.003,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.489,
+          "b": 0.476,
+          "diff": -0.013,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.222,
+          "b": 0.198,
+          "diff": -0.024,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.281,
+          "b": 0.272,
+          "diff": -0.009,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.329,
+          "diff": 0.178,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.337,
+          "b": 0.428,
+          "diff": 0.091,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Newman, Tay & Diener (2014) Leisure and Subjective Well-Being: A Model of Psychological Mechanisms as Mediating Factors. Journal of Happiness Studies",
+          "doi": "10.1007/s10902-013-9435-x",
+          "finding": "Leisure experiences, including short everyday ones, are linked to higher subjective well-being through mechanisms such as detachment, autonomy and enjoyment.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1007/s10902-013-9435-x",
+            "title": "Leisure and Subjective Well-Being: A Model of Psychological Mechanisms as Mediating Factors",
+            "year": 2013,
+            "authors": "Newman, Tay, Diener",
+            "journal": "Journal of Happiness Studies"
+          }
+        },
+        {
+          "citation": "Sonnentag (2003) Recovery, Work Engagement, and Proactive Behavior: A New Look at the Interface Between Nonwork and Work. Journal of Applied Psychology",
+          "doi": "10.1037/0021-9010.88.3.518",
+          "finding": "Time spent on recovery activities outside work is associated with better wellbeing and engagement the next day.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0021-9010.88.3.518",
+            "title": "Recovery, work engagement, and proactive behavior: A new look at the interface between nonwork and work.",
+            "year": 2003,
+            "authors": "Sonnentag",
+            "journal": "Journal of Applied Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

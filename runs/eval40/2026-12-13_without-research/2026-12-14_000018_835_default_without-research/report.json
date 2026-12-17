@@ -1,0 +1,352 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "07:40",
+      "arrive": "08:12",
+      "extra_min": 4.3,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_ff6a57bf02",
+          "name": "First Cambridge Newspaper",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.365223,
+          "lon": -71.103735,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 1.0,
+          "dist_m": 6,
+          "at_min": 464.9744590075871,
+          "at": "07:45",
+          "open": true
+        },
+        {
+          "id": "p_cde12e00ee",
+          "name": "Graffiti Alley",
+          "category": "culture",
+          "subcategory": "artwork",
+          "lat": 42.364897,
+          "lon": -71.102304,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 16,
+          "at_min": 466.7467879441061,
+          "at": "07:48",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.7,
+        "route": 29.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.3 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:40, arrive 08:12"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: First Cambridge Newspaper: hours assumed; Graffiti Alley: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "0 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.378,
+          "b": 0.362,
+          "diff": -0.016,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.355,
+          "b": 0.358,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.241,
+          "b": 0.25,
+          "diff": 0.009,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.373,
+          "b": 0.325,
+          "diff": -0.048,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.724,
+          "diff": -0.051,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.156,
+          "b": 0.153,
+          "diff": -0.003,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.593,
+          "b": 0.619,
+          "diff": 0.026,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.122,
+          "b": 0.107,
+          "diff": -0.015,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.46,
+          "b": 0.434,
+          "diff": -0.026,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.253,
+          "b": 0.475,
+          "diff": 0.222,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.319,
+          "b": 0.274,
+          "diff": -0.045,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.184,
+          "b": 0.116,
+          "diff": -0.068,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.18,
+          "b": 0.324,
+          "diff": 0.144,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "history",
+        "local",
+        "safety"
+      ],
+      "evidence": []
+    },
+    {
+      "trip_seq": 2,
+      "route_id": "r5",
+      "depart": "21:00",
+      "arrive": "21:16",
+      "extra_min": 2.8,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_c58f37adc1",
+          "name": "Hovey's Tavern",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.363449,
+          "lon": -71.100641,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 1.0,
+          "dist_m": 4,
+          "at_min": 1263.2950700825563,
+          "at": "21:03",
+          "open": true
+        },
+        {
+          "id": "p_ebd1a54599",
+          "name": "(Seagull)",
+          "category": "culture",
+          "subcategory": "artwork",
+          "lat": 42.363739,
+          "lon": -71.103727,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 1.0,
+          "dist_m": 1,
+          "at_min": 1267.9035768993062,
+          "at": "21:09",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 12.7,
+        "route": 13.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.8 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 21:00, arrive 21:16"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Hovey's Tavern: hours assumed; (Seagull): hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "0 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.7,
+        "route": 13.5
+      },
+      "scores": {
+        "noise": {
+          "a": 0.156,
+          "b": 0.26,
+          "diff": 0.104,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": 0.907,
+          "b": 0.923,
+          "diff": 0.016,
+          "stop_min": 2.0
+        },
+        "canopy": {
+          "a": 0.238,
+          "b": 0.262,
+          "diff": 0.024,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.563,
+          "b": 0.555,
+          "diff": -0.008,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.21,
+          "b": 0.242,
+          "diff": 0.032,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.438,
+          "b": 0.541,
+          "diff": 0.103,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.627,
+          "diff": -0.065,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.013,
+          "b": 0.021,
+          "diff": 0.008,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.291,
+          "b": 0.376,
+          "diff": 0.085,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.495,
+          "b": 0.529,
+          "diff": 0.034,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.196,
+          "diff": 0.001,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.25,
+          "b": 0.486,
+          "diff": 0.236,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.733,
+          "b": 0.59,
+          "diff": -0.143,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "history",
+        "lighting",
+        "safety"
+      ],
+      "evidence": []
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "pid": 18564,
+  "name": "Justin Medeiros",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.355378,
+    "lon": -71.107274,
+    "hood": "Cambridgeport"
+  },
+  "work": {
+    "lat": 42.362799,
+    "lon": -71.086696,
+    "hood": "Area 2/MIT"
+  },
+  "outcome": {
+    "id": "O06",
+    "area": "Psychological",
+    "outcome": "Enjoys their daily life",
+    "subgoal": "I want my weekdays to have something in them I look forward to.",
+    "scenario": "The user, a lab technician in Kendall, says their workdays have become commute, bench, commute, dinner, sleep. They don't dislike their job, but can't remember the last weekday they actually enjoyed, and are too tired in the evenings to plan anything.",
+    "fit": "A regular day near Kendall; a lab technician fits",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:36 (trip 0)",
+    "work end 16:10 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:10",
+      "arrive": "07:36",
+      "minutes": 26.4,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.355378,
+        -71.107274
+      ],
+      "to_pt": [
+        42.362799,
+        -71.086696
+      ],
+      "km": 1.88,
+      "limits": {
+        "arrive_by": "07:36",
+        "next_depart": "16:10"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 26.4,
+          "metres": 2112
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "16:10",
+      "arrive": "16:36",
+      "minutes": 26.4,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.362799,
+        -71.086696
+      ],
+      "to_pt": [
+        42.355378,
+        -71.107274
+      ],
+      "km": 1.88,
+      "limits": {
+        "depart_not_before": "16:10"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 26.4,
+          "metres": 2112
+        }
+      ]
+    }
+  ]
+}

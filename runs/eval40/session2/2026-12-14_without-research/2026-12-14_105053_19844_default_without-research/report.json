@@ -1,0 +1,205 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "18:14",
+      "arrive": "18:49",
+      "extra_min": 9.0,
+      "stop_min": 10.0,
+      "places": [
+        {
+          "id": "p_70387d6fd7",
+          "name": "Moeca",
+          "category": "food",
+          "subcategory": "restaurant",
+          "lat": 42.381849,
+          "lon": -71.120137,
+          "hours": "Mo-Su 11:00-01:00",
+          "hours_source": "city",
+          "stop_min": 10.0,
+          "dist_m": 8,
+          "at_min": 1094.1367755099607,
+          "at": "18:14",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 25.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.0 min incl. 10 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:14, arrive 18:49"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.142,
+          "diff": -0.073,
+          "stop_min": 10.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": {
+            "mean": 0.788,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.343,
+          "b": 0.317,
+          "diff": -0.026,
+          "stop_min": 10.0
+        },
+        "frontage": {
+          "a": 0.466,
+          "b": 0.401,
+          "diff": -0.065,
+          "stop_min": 10.0
+        },
+        "green": {
+          "a": 0.31,
+          "b": 0.331,
+          "diff": 0.021,
+          "stop_min": 10.0
+        },
+        "safety": {
+          "a": 0.63,
+          "b": 0.646,
+          "diff": 0.016,
+          "stop_min": 10.0
+        },
+        "sun": {
+          "a": 0.109,
+          "b": 0.111,
+          "diff": 0.002,
+          "stop_min": 10.0
+        },
+        "water": {
+          "a": 0.01,
+          "b": 0.004,
+          "diff": -0.006,
+          "stop_min": 10.0
+        },
+        "people": {
+          "a": 0.747,
+          "b": 0.705,
+          "diff": -0.042,
+          "stop_min": 10.0
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.024,
+          "diff": 0.002,
+          "stop_min": 10.0
+        },
+        "air": {
+          "a": 0.361,
+          "b": 0.291,
+          "diff": -0.07,
+          "stop_min": 10.0
+        },
+        "history": {
+          "a": 0.228,
+          "b": 0.261,
+          "diff": 0.033,
+          "stop_min": 10.0
+        },
+        "dogs": {
+          "a": 0.182,
+          "b": 0.27,
+          "diff": 0.088,
+          "stop_min": 10.0
+        },
+        "culture": {
+          "a": 0.13,
+          "b": 0.034,
+          "diff": -0.096,
+          "stop_min": 10.0
+        },
+        "local": {
+          "a": 0.509,
+          "b": 0.407,
+          "diff": -0.102,
+          "stop_min": 10.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Holt-Lunstad, Smith & Layton (2010) Social Relationships and Mortality Risk: A Meta-analytic Review. PLoS Medicine",
+          "doi": "10.1371/journal.pmed.1000316",
+          "finding": "Stronger social relationships were linked to a 50% higher likelihood of survival across studies, so keeping up friendships matters.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1371/journal.pmed.1000316",
+            "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+            "year": 2010,
+            "authors": "Holt-Lunstad, Smith, Layton",
+            "journal": "PLoS Medicine"
+          }
+        },
+        {
+          "citation": "Sandstrom & Dunn (2014) Social Interactions and Well-Being: The Surprising Power of Weak Ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief in-person social interactions in a day felt happier and more connected, so even short meet-ups help.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "06:38",
+      "arrive": "06:47",
+      "extra_min": 5.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_bdc35f91b6",
+          "name": "The Common at CX",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.37157,
+          "lon": -71.07391,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 401.1,
+          "at": "06:41",
+          "open": true
+        },
+        {
+          "id": "p_7e4ebebb8a",
+          "name": "Parcel W Plaza",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.37203,
+          "lon": -71.075284,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 403.40000000000003,
+          "at": "06:43",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 3.0,
+        "route": 8.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:38, arrive 06:47"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.593,
+          "b": 0.659,
+          "diff": 0.066,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.498,
+          "b": 0.638,
+          "diff": 0.14,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.057,
+          "b": 0.053,
+          "diff": -0.004,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.404,
+          "b": 0.702,
+          "diff": 0.298,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.884,
+          "b": 0.91,
+          "diff": 0.026,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.005,
+          "diff": -0.009,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.431,
+          "b": 0.451,
+          "diff": 0.02,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.266,
+          "b": 0.437,
+          "diff": 0.171,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.563,
+          "b": 0.679,
+          "diff": 0.116,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.649,
+          "b": 0.588,
+          "diff": -0.061,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.051,
+          "diff": 0.051,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Tudor-Locke & Bassett (2004) How many steps/day are enough? Preliminary pedometer indices for public health. Sports Medicine",
+          "doi": "10.2165/00007256-200434010-00001",
+          "finding": "Under about 5,000 steps a day is a 'sedentary' range, and small additions of steps move people up the activity categories.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.2165/00007256-200434010-00001",
+            "title": "How Many Steps/Day Are Enough?",
+            "year": 2004,
+            "authors": "Tudor-Locke, Bassett",
+            "journal": "Sports Medicine"
+          }
+        },
+        {
+          "citation": "Paluch et al. (2022) Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. Lancet Public Health",
+          "doi": "10.1016/S2468-2667(21)00302-9",
+          "finding": "Risk of death falls as daily steps rise, with the biggest gains at the low end, so a few hundred extra steps matter for the least active.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s2468-2667(21)00302-9",
+            "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
+            "year": 2022,
+            "authors": "Paluch, Bajpai, Bassett",
+            "journal": "The Lancet Public Health"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "16:45",
+      "arrive": "16:54",
+      "extra_min": 5.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_bdc35f91b6",
+          "name": "The Common at CX",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.37157,
+          "lon": -71.07391,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1006.7,
+          "at": "16:47",
+          "open": true
+        },
+        {
+          "id": "p_7e4ebebb8a",
+          "name": "Parcel W Plaza",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.37203,
+          "lon": -71.075284,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1009.0,
+          "at": "16:49",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 3.0,
+        "route": 8.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 16:54"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.432,
+          "b": 0.462,
+          "diff": 0.03,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.498,
+          "b": 0.598,
+          "diff": 0.1,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.057,
+          "b": 0.057,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.404,
+          "b": 0.597,
+          "diff": 0.193,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.884,
+          "b": 0.901,
+          "diff": 0.017,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.002,
+          "b": 0.142,
+          "diff": 0.14,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.005,
+          "diff": -0.009,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.562,
+          "b": 0.598,
+          "diff": 0.036,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.066,
+          "b": 0.1,
+          "diff": 0.034,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.422,
+          "b": 0.51,
+          "diff": 0.088,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.641,
+          "b": 0.53,
+          "diff": -0.111,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.066,
+          "diff": 0.066,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Paluch et al. (2022) Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. Lancet Public Health",
+          "doi": "10.1016/S2468-2667(21)00302-9",
+          "finding": "Benefits of more steps are largest at low step counts, so small additions help the least active most.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s2468-2667(21)00302-9",
+            "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
+            "year": 2022,
+            "authors": "Paluch, Bajpai, Bassett",
+            "journal": "The Lancet Public Health"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.2,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "15:30",
+      "arrive": "15:43",
+      "extra_min": 8.7,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_2f73f787ce",
+          "name": "(Block)",
+          "category": "culture",
+          "subcategory": "artwork",
+          "lat": 42.387275,
+          "lon": -71.133565,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 933.1,
+          "at": "15:33",
+          "open": true
+        },
+        {
+          "id": "p_dd3ba4e836",
+          "name": "Bench, Danehy Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.388721,
+          "lon": -71.133361,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 935.7,
+          "at": "15:36",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 4.1,
+        "route": 9.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.7 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:43"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: (Block): hours assumed; Bench, Danehy Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.603,
+          "b": 0.663,
+          "diff": 0.06,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.558,
+          "b": 0.753,
+          "diff": 0.195,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.095,
+          "diff": -0.1,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.411,
+          "b": 0.798,
+          "diff": 0.387,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.911,
+          "b": 0.945,
+          "diff": 0.034,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.302,
+          "b": 0.331,
+          "diff": 0.029,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.064,
+          "b": 0.134,
+          "diff": 0.07,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.406,
+          "b": 0.392,
+          "diff": -0.014,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.124,
+          "b": 0.205,
+          "diff": 0.081,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.748,
+          "b": 0.85,
+          "diff": 0.102,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.316,
+          "diff": 0.107,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.15,
+          "diff": 0.15,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Thompson Coon, J., Boddy, K., Stein, K., Whear, R., Barton, J., Depledge, M. H. (2011) Does participating in physical activity in outdoor natural environments have a greater effect on physical and mental wellbeing than physical activity indoors? A systematic review. Environmental Science & Technology",
+          "doi": "10.1021/es102947t",
+          "finding": "Activity outdoors in natural settings was linked to better mood, more energy and more enjoyment than the same activity indoors, and people were more likely to repeat it.",
+          "sweep": {
+            "paper": "10.1021/es102947t",
+            "title": "Does Participating in Physical Activity in Outdoor Natural Environments Have a Greater Effect on Physical and Mental Wellbeing than Physical Activity Indoors? A Systematic Review",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1021/es102947t",
+            "title": "Does Participating in Physical Activity in Outdoor Natural Environments Have a Greater Effect on Physical and Mental Wellbeing than Physical Activity Indoors? A Systematic Review",
+            "year": 2011,
+            "authors": "Thompson Coon, Boddy, Stein",
+            "journal": "Environmental Science &amp; Technology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

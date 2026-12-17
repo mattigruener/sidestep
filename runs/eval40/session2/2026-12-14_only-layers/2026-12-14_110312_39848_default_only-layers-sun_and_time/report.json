@@ -1,0 +1,186 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:20",
+      "arrive": "07:54",
+      "extra_min": 6.5,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.2,
+        "route": 33.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.5 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:20, arrive 07:54"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.274,
+          "b": 0.184,
+          "diff": -0.09
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.457,
+          "b": 0.439,
+          "diff": -0.018
+        },
+        "frontage": {
+          "a": 0.231,
+          "b": 0.209,
+          "diff": -0.022
+        },
+        "green": {
+          "a": 0.349,
+          "b": 0.345,
+          "diff": -0.004
+        },
+        "safety": {
+          "a": 0.636,
+          "b": 0.679,
+          "diff": 0.043
+        },
+        "sun": {
+          "a": 0.239,
+          "b": 0.206,
+          "diff": -0.033
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.068,
+          "diff": 0.068
+        },
+        "people": {
+          "a": 0.533,
+          "b": 0.634,
+          "diff": 0.101
+        },
+        "birdsong": {
+          "a": 0.113,
+          "b": 0.068,
+          "diff": -0.045
+        },
+        "air": {
+          "a": 0.265,
+          "b": 0.312,
+          "diff": 0.047
+        },
+        "history": {
+          "a": 0.152,
+          "b": 0.241,
+          "diff": 0.089
+        },
+        "dogs": {
+          "a": 0.273,
+          "b": 0.24,
+          "diff": -0.033
+        },
+        "culture": {
+          "a": 0.127,
+          "b": 0.075,
+          "diff": -0.052
+        },
+        "local": {
+          "a": 0.267,
+          "b": 0.121,
+          "diff": -0.146
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "noise",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Barton, J. & Pretty, J. (2010) What is the best dose of nature and green exercise for improving mental health? A multi-study analysis. Environmental Science & Technology",
+          "doi": "10.1021/es903183r",
+          "finding": "Short bouts of exercise in green settings improved mood and self-esteem, with water adding to the effect.",
+          "sweep": {
+            "paper": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "year": 2010,
+            "authors": "Barton, Pretty",
+            "journal": "Environmental Science &amp; Technology"
+          }
+        },
+        {
+          "citation": "White, M., Smith, A., Humphryes, K., Pahl, S., Snelling, D. & Depledge, M. (2010) Blue space: The importance of water for preference, affect, and restorativeness ratings of natural and built scenes. Journal of Environmental Psychology",
+          "doi": "10.1016/j.jenvp.2010.04.004",
+          "finding": "Scenes with water were rated as more restorative and gave a more positive mood than scenes without.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.jenvp.2010.04.004",
+            "title": "Blue space: The importance of water for preference, affect, and restorativeness ratings of natural and built scenes",
+            "year": 2010,
+            "authors": "White, Smith, Humphryes",
+            "journal": "Journal of Environmental Psychology"
+          }
+        },
+        {
+          "citation": "Sonnentag, S. & Fritz, C. (2007) The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work. Journal of Occupational Health Psychology",
+          "doi": "10.1037/1076-8998.12.3.204",
+          "finding": "Psychological detachment from work during non-work time is a core recovery experience linked to well-being.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/1076-8998.12.3.204",
+            "title": "The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work.",
+            "year": 2007,
+            "authors": "Sonnentag, Fritz",
+            "journal": "Journal of Occupational Health Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

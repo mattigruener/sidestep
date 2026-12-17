@@ -1,0 +1,210 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r9",
+      "depart": "12:08",
+      "arrive": "12:18",
+      "extra_min": 1.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank path, Cambridgeport (near Magazine St / Memorial Drive)",
+            "pt": [
+              42.3553,
+              -71.1065
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank path, Cambridgeport (near Magazine St / Memorial Drive)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3553,
+          "lon": -71.1065,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 733.7,
+          "at": "12:14",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 8.5,
+        "route": 9.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+1.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:08, arrive 12:18"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank path, Cambridgeport (near Magazine St / Memorial Drive): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.357,
+          "b": 0.196,
+          "diff": -0.161,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.473,
+          "b": 0.418,
+          "diff": -0.055,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.079,
+          "b": 0.085,
+          "diff": 0.006,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.379,
+          "b": 0.351,
+          "diff": -0.028,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.857,
+          "b": 0.819,
+          "diff": -0.038,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.332,
+          "b": 0.514,
+          "diff": 0.182,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.004,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.451,
+          "b": 0.468,
+          "diff": 0.017,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.055,
+          "b": 0.028,
+          "diff": -0.027,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.686,
+          "b": 0.46,
+          "diff": -0.226,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.11,
+          "b": 0.093,
+          "diff": -0.017,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.145,
+          "b": 0.137,
+          "diff": -0.008,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.105,
+          "b": 0.066,
+          "diff": -0.039,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.038,
+          "b": 0.012,
+          "diff": -0.026,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination and related brain activity, while an urban walk did not.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Barton, Pretty (2010) What is the best dose of nature and green exercise for improving mental health? A multi-study analysis. Environmental Science & Technology",
+          "doi": "10.1021/es903183r",
+          "finding": "Short bouts of green exercise, even 5 minutes, improved mood and self-esteem.",
+          "sweep": {
+            "paper": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "year": 2010,
+            "authors": "Barton, Pretty",
+            "journal": "Environmental Science &amp; Technology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

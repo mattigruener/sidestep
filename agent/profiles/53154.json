@@ -1,0 +1,101 @@
+{
+  "pid": 53154,
+  "name": "Matthew Huang",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "bike",
+  "home": {
+    "lat": 42.378347,
+    "lon": -71.15447,
+    "hood": "Strawberry Hill"
+  },
+  "work": {
+    "lat": 42.371998,
+    "lon": -71.097385,
+    "hood": "Wellington-Harrington"
+  },
+  "outcome": {
+    "id": "O26",
+    "area": "Environmental",
+    "outcome": "Feels safe in their daily commute",
+    "subgoal": "I want to stop feeling on edge on my way home.",
+    "scenario": "The user finishes work at a hospital after 11 p.m. and walks from Central Square to their apartment, past stretches that feel deserted and badly lit. They don't want to pay for a ride every night, but the last part of the walk leaves them tense and checking over their shoulder.",
+    "fit": "Rides at 5:45 am, in the dark much of the year",
+    "edits": "Late walk home from a hospital → a pre-dawn bike ride to an early shift"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 06:10 (trip 0)",
+    "work end 13:45 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "05:45",
+      "arrive": "06:10",
+      "minutes": 25.5,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.378347,
+        -71.15447
+      ],
+      "to_pt": [
+        42.371998,
+        -71.097385
+      ],
+      "km": 4.75,
+      "limits": {
+        "arrive_by": "06:10",
+        "next_depart": "13:45"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 23.5,
+          "metres": 5476,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "13:45",
+      "arrive": "14:10",
+      "minutes": 25.5,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.371998,
+        -71.097385
+      ],
+      "to_pt": [
+        42.378347,
+        -71.15447
+      ],
+      "km": 4.75,
+      "limits": {
+        "depart_not_before": "13:45"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 23.5,
+          "metres": 5476,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    }
+  ]
+}

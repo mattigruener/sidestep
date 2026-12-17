@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birdsong · data layer</title>
+<!-- layers-style:start, written by build_layout.py -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Shared look of the data-layer pages, written by build_layout.py: edit it there, not here.
+   Matches docs/guide and docs/outcomes/viewer.html: Inter, #fafafa ground, white cards, one blue. Light only. */
+:root{color-scheme:light;--bg:#fafafa;--panel:#fff;--fg:#111827;--ink:#111827;--body:#374151;--muted:#6b7280;--faint:#9ca3af;
+  --line:#e5e7eb;--band:#f3f4f6;--soft:#f3f4f6;--accent:#1d8bc0;--accent-ink:#0f6a96;--pale:#eef7fb;
+  --shadow:0 1px 2px rgba(17,24,39,.06);--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* top bar: breadcrumb and version stamp */
+.bar{position:sticky;top:0;z-index:5;background:var(--band);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:2px;
+  padding:8px clamp(12px,3vw,28px);font-size:13.5px;flex-wrap:wrap}
+.bar a{color:var(--muted);text-decoration:none;padding:3px 8px;border-radius:8px}.bar a:hover{background:#e7e9ec;color:var(--ink)}
+.bar .sep{color:var(--faint);padding:0 1px}.bar b{font-weight:600;padding:3px 8px}
+.bar .ver{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+main{max-width:1120px;margin:0 auto;padding:clamp(18px,3vw,32px) clamp(16px,3vw,28px) 72px}
+/* page header: meaning first, how to read the scale beside it */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px 32px;align-items:start}
+.eyebrow{margin:0 0 6px;font-size:13px;font-weight:500;color:var(--muted)}
+.eyebrow code{background:none;padding:0}
+h1{font-size:clamp(26px,3.2vw,34px);line-height:1.12;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+h1 small{font-size:15px;color:var(--muted);font-weight:400;letter-spacing:0}
+.lede{font-size:16.5px;line-height:1.6;color:var(--body);max-width:70ch;margin:0}
+.lede b{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:12.5px;color:var(--body)}
+.fact:first-child{background:var(--pale);border-color:#d3e9f4;color:var(--accent-ink);font-weight:500}
+.scale{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.scale h2{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 10px;letter-spacing:0}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;margin-bottom:6px}
+.ends span:last-child{text-align:right}.ends small{font-weight:500;color:var(--muted);font-size:12px}
+.ramp{height:12px;border-radius:4px}
+.ticks{position:relative;height:18px;margin-top:4px;font-size:12px;color:var(--muted)}
+.ticks span{position:absolute;top:0;white-space:nowrap;transform:translateX(-50%)}
+.ticks span.l{transform:none}.ticks span.r{transform:translateX(-100%)}
+.scale p{font-size:13.5px;line-height:1.5;margin:10px 0 0;color:var(--body)}
+.scale .when{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.when b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}
+  .scale{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 22px;align-items:start;padding:14px 16px}
+  .scale h2{grid-column:1/-1}.scale>p{grid-column:2;grid-row:2/4;margin:0}.scale>p.when{grid-row:4/6;align-self:end;border:0;padding:0;margin-top:8px}
+  .scale>.ends,.scale>.ramp,.scale>.ticks{grid-column:1}}
+@media(max-width:560px){.scale{display:block}.scale>p{margin:10px 0 0}.scale>p.when{border-top:1px solid var(--line);padding-top:10px}}
+/* common type */
+h2{font-size:20px;letter-spacing:-.01em;margin:40px 0 14px;font-weight:700;scroll-margin-top:64px}
+h3{font-size:15.5px;margin:26px 0 6px;color:var(--ink);font-weight:600}
+p{max-width:75ch}
+.muted{color:var(--muted)}
+.mono,code{font-family:var(--mono);font-size:.86em}
+code{background:var(--band);border-radius:5px;padding:1px 5px}
+pre code{background:none;padding:0}
+/* details tab */
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;font-size:13px}
+.toc a{color:var(--body);text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
+.toc a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:14px;margin:0 0 8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.cards .card{margin:0}
+.card h4{margin:0 0 3px;font-size:15.5px;font-weight:600;line-height:1.35}
+.card .who{font-size:12.5px;color:var(--muted);line-height:1.45}
+.card p{font-size:14px;margin:10px 0 0;color:var(--body)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:12px 0;box-shadow:var(--shadow)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;margin:12px 0}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--band);font-size:12.5px;color:var(--muted);font-weight:600}
+details.code{margin:10px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.code>summary{cursor:pointer;padding:9px 14px;color:var(--accent-ink);font-size:13.5px;font-weight:500}
+details.code>summary:hover{background:var(--pale)}
+details.code pre{margin:0;padding:12px 16px;overflow:auto;font:12.5px/1.55 var(--mono);background:#f9fafb;border-top:1px solid var(--line)}
+.caveat{background:#fdf6e7;border:1px solid #f1e0b5;border-left:4px solid #c98a12;border-radius:12px;padding:14px 18px;color:#3d3420;max-width:none}
+.caveat li{margin:4px 0}.caveat b{color:#5f4106}
+/* pipeline diagrams: drawn white-on-black, shown here as ink on a white card */
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;overflow-x:auto;box-shadow:var(--shadow)}
+.diagram svg{display:block;width:100%;height:auto;min-width:900px}
+.diagram svg>rect[fill="#000"]{fill:#fff}
+.diagram svg text{fill:#111827}
+.diagram svg .e,.diagram svg .h{fill:#6b7280}
+.diagram svg .box{fill:#fff;stroke:#4b5563}
+.diagram svg .ln,.diagram svg .bus{stroke:#4b5563}
+.diagram svg .dash,.diagram svg [stroke="#b5b5b5"]{stroke:#9ca3af}
+.diagram svg [fill="#fff"]{fill:#4b5563}
+.diagram svg a text{fill:#0f6a96}
+</style>
+<!-- layers-style:end -->
+
+</head>
+<body>
+<!-- layers-bar:start -->
+<header class="bar"><nav aria-label="Breadcrumb"><a href="../agent-architecture.html">Agent architecture</a><span class="sep">/</span><a href="index.html">Data layers</a><span class="sep">/</span><b>Birdsong</b></nav><span class="ver">restyle v1.1</span></header>
+<!-- layers-bar:end -->
+<main>
+<header class="hero"><div class="hero-main">
+<p class="eyebrow">Data layer · score id <code>birdsong</code> · version 0.1.1</p>
+<h1>Birdsong</h1>
+<p class="lede">How much songbird song a walker is likely to hear on each segment on a spring or early-summer weekday (May–June), for six times of day. 1 = a path in a large wooded or wet area, away from traffic, during the dawn chorus; 0 = no habitat, traffic loud enough to drown the song, or night.</p>
+<div class="facts"><span class="fact">changes by time of day (6 periods, weekday, May–June)</span><span class="fact">1 = more birdsong audible</span><span class="fact">unit: birdsong index 0–100</span><span class="fact">11 datasets + 2 other layers</span></div>
+</div>
+<!-- layers-scale:start -->
+<aside class="scale" aria-label="How to read the score"><h2>How to read the score</h2><div class="ends"><span><small>0 ·</small> Silent</span><span>Birdsong <small>· 1</small></span></div><div class="ramp" style="background:linear-gradient(90deg,#efe8e6 0%,#f5b9b0 25%,#e8737f 50%,#c03a5a 75%,#7a1838 100%)" role="img" aria-label="Map colours from Silent (0) to Birdsong (1)"></div><div class="ticks" aria-hidden="true"><span class="l" style="left:0%">none</span><span style="left:25%">a little</span><span style="left:50%">some</span><span class="r" style="left:100%">dawn chorus</span></div><p>1 = path in large wooded or wet habitat, quiet, at the dawn chorus; 0 = no habitat, or traffic louder than ~68 dB, or night. Spring and early summer (May-June)</p><p class="when"><b>Six values a day</b>, one per weekday period: early morning 5–7 · morning peak 7–10 · midday 10–16 · evening peak 16–19 · evening 19–22 · night 22–5.</p></aside>
+<!-- layers-scale:end -->
+</header>
+<!-- summary:start, written by build_summaries.py -->
+<style>
+/* Summary tab, written by build_summaries.py (the rest of the page look is in build_layout.py) */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:30px 0 0}
+.tabs button{font:inherit;font-size:14.5px;font-weight:600;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;margin-bottom:-1px;cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--accent)}
+.sum{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px 28px 20px;margin:20px 0;box-shadow:var(--shadow)}
+.sum .k{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .idea{font-size:17px;line-height:1.55;margin:0 0 18px;max-width:72ch;color:var(--ink)}
+.sum .step{display:grid;grid-template-columns:28px minmax(0,5fr) minmax(0,8fr);gap:8px 22px;padding:20px 0;border-top:1px solid var(--line)}
+.sum .num{width:28px;height:28px;border-radius:50%;background:var(--pale);color:var(--accent-ink);font-weight:700;font-size:13px;display:grid;place-items:center}
+.sum .step h3{margin:2px 0 4px;font-size:15.5px;color:var(--ink)}
+.sum .step p{margin:0;color:var(--body);font-size:14.5px}
+.sum .f{overflow-x:auto;overflow-y:hidden;background:#f9fafb;border:1px solid #eef0f2;border-radius:10px;padding:12px 16px}
+.sum math{font-size:1.1em;font-family:"STIX Two Math","Cambria Math","Latin Modern Math",math}.sum math[display=block]{font-size:1.2em;text-align:left;margin:4px 0;width:max-content}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sum .cases mtd{padding:.2em .9em .2em .2em}
+.sum .where{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.sum .nums{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:1px solid var(--line);padding-top:20px}
+.sum .nums>div{background:#f9fafb;border-radius:12px;padding:14px 16px}
+.sum .nums h3{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .nums table{font-size:13.5px;background:none;border:0;border-radius:0;margin:0}.sum .nums td{padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
+.sum .nums tr:last-child td{border-bottom:0}.sum .nums td:first-child{width:42%;color:var(--muted)}
+.sum .foot{font-size:12.5px;color:var(--muted);margin:16px 0 0;max-width:none}
+@media(max-width:820px){.sum .step{grid-template-columns:28px minmax(0,1fr)}.sum .step>div:last-child{grid-column:2}.sum .nums{grid-template-columns:minmax(0,1fr)}.sum{padding:18px 16px}}
+</style>
+<div class="tabs" role="tablist" aria-label="Page view"><button role="tab" id="tab-summary" aria-controls="summary" aria-selected="true">Summary</button><button role="tab" id="tab-details" aria-controls="details" aria-selected="false">Details and code</button></div>
+<section id="summary" role="tabpanel" aria-labelledby="tab-summary">
+<div class="sum">
+<p class="k">How the score is worked out</p>
+<p class="idea">Three questions multiplied together: is there habitat nearby, can you hear song over the traffic, and are birds singing at this hour? eBird records nudge the result by at most 15%.</p>
+<div class="step"><div class="num" aria-hidden="true">1</div><div><h3><span class="sr">1. </span>Habitat around the segment</h3><p>Average how good the land is for songbirds within 75 m.</p></div><div><div class="f"><math display="block"><mrow><mover accent="true"><mrow><mi>q</mi></mrow><mo>¯</mo></mover><mo>=</mo><mtext>mean&#160;of&#160;</mtext><mi>q</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mtext>&#160;over&#160;known&#160;land&#160;within&#160;75&#160;m</mtext></mrow></math></div><p class="where"><math><mrow><mi>q</mi></mrow></math> = 1 tree canopy or vegetated wetland; 0.8 green land outside the city line; 0.4 grass; 0.25 open water; 0 everything else.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">2</div><div><h3><span class="sr">2. </span>Add patch size and street trees</h3><p>Big connected green areas hold more birds. Street trees add a little.</p></div><div><div class="f"><math display="block"><mrow><mi>P</mi><mo>=</mo><msubsup><mrow><mo stretchy="true">[</mo><mrow><mfrac><mrow><mo lspace="0" rspace="0.17em" movablelimits="false">ln</mo><mi>A</mi></mrow><mrow><mo lspace="0" rspace="0.17em" movablelimits="false">ln</mo><mn>30</mn></mrow></mfrac></mrow><mo stretchy="true">]</mo></mrow><mn>0</mn><mn>1</mn></msubsup></mrow></math><math display="block"><mrow><mi>H</mi><mo>=</mo><msubsup><mrow><mo stretchy="true">[</mo><mrow><mn>0.65</mn><mo lspace="0.17em" rspace="0" movablelimits="false">min</mo><mrow><mo stretchy="true">(</mo><mrow><mfrac><mrow><mover accent="true"><mrow><mi>q</mi></mrow><mo>¯</mo></mover></mrow><mrow><mn>0.6</mn></mrow></mfrac><mo>,</mo><mn>1</mn></mrow><mo stretchy="true">)</mo></mrow><mo>+</mo><mn>0.35</mn><mspace width="0.17em"/><mi>P</mi><mo>+</mo><mn>0.05</mn><mo lspace="0.17em" rspace="0" movablelimits="false">min</mo><mrow><mo stretchy="true">(</mo><mrow><mfrac><mrow><mi>T</mi></mrow><mrow><mn>8</mn></mrow></mfrac><mo>,</mo><mn>1</mn></mrow><mo stretchy="true">)</mo></mrow></mrow><mo stretchy="true">]</mo></mrow><mn>0</mn><mn>1</mn></msubsup></mrow></math></div><p class="where"><math><mrow><mi>A</mi></mrow></math> hectares of the largest green area within 75 m; <math><mrow><mi>T</mi></mrow></math> street trees per 100 m.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">3</div><div><h3><span class="sr">3. </span>Nudge with eBird</h3><p>Where birders find more species than the habitat predicts, push up; where fewer, push down.</p></div><div><div class="f"><math display="block"><mrow><msub><mi>z</mi><mi>j</mi></msub><mo>=</mo><mo lspace="0" rspace="0.17em" movablelimits="false">ln</mo><msub><mi>S</mi><mi>j</mi></msub><mo>−</mo><mo stretchy="false">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mspace width="0.17em"/><msub><mi>H</mi><mi>j</mi></msub><mo stretchy="false">)</mo></mrow></math><math display="block"><mrow><mi>ρ</mi><mo>=</mo><mfrac><mrow><munder><mo movablelimits="false">∑</mo><mi>j</mi></munder><msub><mi>w</mi><mi>j</mi></msub><mspace width="0.17em"/><msub><mi>z</mi><mi>j</mi></msub></mrow><mrow><mn>30</mn><mo>+</mo><munder><mo movablelimits="false">∑</mo><mi>j</mi></munder><msub><mi>w</mi><mi>j</mi></msub></mrow></mfrac><mo>,</mo><mspace width="1em"/><msub><mi>w</mi><mi>j</mi></msub><mo>=</mo><msub><mi>n</mi><mi>j</mi></msub><mspace width="0.17em"/><msup><mi>e</mi><mrow><mo>−</mo><msubsup><mi>d</mi><mi>j</mi><mn>2</mn></msubsup><mo>/</mo><mo stretchy="false">(</mo><mn>2</mn><mo>·</mo><msup><mn>150</mn><mn>2</mn></msup><mo stretchy="false">)</mo></mrow></msup></mrow></math><math display="block"><mrow><mi>X</mi><mo>=</mo><msup><mi>e</mi><mrow><mn>0.5</mn><mi>ρ</mi></mrow></msup><mtext>,&#160;kept&#160;between&#160;0.85&#160;and&#160;1.15</mtext></mrow></math></div><p class="where"><math><mrow><msub><mi>S</mi><mi>j</mi></msub></mrow></math> median songbird species per checklist at eBird location <math><mrow><mi>j</mi></mrow></math>; <math><mrow><msub><mi>n</mi><mi>j</mi></msub></mrow></math> its checklists (at least 3); <math><mrow><msub><mi>d</mi><mi>j</mi></msub></mrow></math> distance, up to 400 m; <math><mrow><mi>a</mi><mo>,</mo><mi>b</mi></mrow></math> fitted by least squares.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">4</div><div><h3><span class="sr">4. </span>Audible over traffic</h3><p>Half the song is lost at 63 dB, nearly all of it at 75 dB.</p></div><div><div class="f"><math display="block"><mrow><msub><mi>M</mi><mi>p</mi></msub><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mo stretchy="false">|</mo><mi>p</mi><mo stretchy="false">|</mo></mrow></mfrac><munder><mo movablelimits="false">∑</mo><mrow><mi>h</mi><mo>∈</mo><mi>p</mi></mrow></munder><mfrac><mrow><mn>1</mn></mrow><mrow><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mo stretchy="false">(</mo><mi>L</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mo>−</mo><mn>63</mn><mo stretchy="false">)</mo><mo>/</mo><mn>4</mn></mrow></msup></mrow></mfrac></mrow></math></div><p class="where"><math><mrow><mi>L</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></math> traffic noise in hour <math><mrow><mi>h</mi></mrow></math>: the noise layer's level for the period, shifted by that hour's share of traffic.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">5</div><div><h3><span class="sr">5. </span>Score</h3><p>Multiply by how much birds sing at that time of day.</p></div><div><div class="f"><math display="block"><mrow><msub><mi>v</mi><mi>p</mi></msub><mo>=</mo><mo lspace="0" rspace="0" movablelimits="false">min</mo><mo stretchy="false">(</mo><mi>H</mi><mi>X</mi><mo>,</mo><mn>1</mn><mo stretchy="false">)</mo><mo>·</mo><msub><mi>M</mi><mi>p</mi></msub><mo>·</mo><msub><mi>A</mi><mi>p</mi></msub></mrow></math></div><p class="where"><math><mrow><msub><mi>A</mi><mi>p</mi></msub></mrow></math> song activity: early 1.0, morning peak 0.6, midday 0.3, evening peak 0.3, evening 0.3, night 0.03.</p></div></div>
+<div class="nums"><div><h3>Numbers we chose</h3><table><tr><td>Land values q</td><td>1, 0.8, 0.4, 0.25, 0</td></tr><tr><td>Mix in H</td><td>0.65 habitat, 0.35 patch, 0.05 street trees</td></tr><tr><td>Full habitat</td><td>mean value 0.6; patch 30 ha</td></tr><tr><td>Masking</td><td>half at 63 dB, slope 4 dB</td></tr><tr><td>Song activity by period</td><td>1.0, 0.6, 0.3, 0.3, 0.3, 0.03</td></tr><tr><td>eBird limit</td><td>±15%</td></tr></table></div><div><h3>What comes from data</h3><table><tr><td>Land cover</td><td>canopy, open space, wetlands and water layers</td></tr><tr><td>Noise</td><td>the noise layer</td></tr><tr><td>Species per checklist</td><td>eBird, May–June 2022–2024</td></tr></table></div></div>
+<p class="foot"><math><mrow><msubsup><mrow><mo stretchy="true">[</mo><mrow><mi>x</mi></mrow><mo stretchy="true">]</mo></mrow><mn>0</mn><mn>1</mn></msubsup></mrow></math> means x limited to between 0 and 1. Checked: redoing the last step from the stored values gives the published score on all 20,720 segments (largest difference 0.02, from rounding). The earlier steps were copied from the code, not recomputed.</p>
+</div>
+</section>
+<!-- summary:end -->
+<section id="details" role="tabpanel" aria-labelledby="tab-details">
+<!-- layers-toc:start -->
+<nav class="toc" aria-label="On this tab"><a href="#d-how-it-is-made">How it is made</a><a href="#d-datasets">Datasets</a><a href="#d-the-model-step-by-step">The model, step by step</a><a href="#d-what-it-can-t-tell-you">What it can't tell you</a></nav>
+<!-- layers-toc:end -->
+<p>Three things decide it, multiplied together: <b>is there habitat for songbirds nearby</b>, <b>can you hear them over the traffic</b> (from the <a href="noise.html">noise layer</a>), and <b>are they singing at this hour</b>. A small fourth part comes from eBird: places where birders record more songbird species than the habitat predicts are nudged up, poorer ones down, by at most 15%. Within one period the ranking is what matters: values are low everywhere at midday because birds sing less then.</p>
+
+<h2 id="d-how-it-is-made">How it is made</h2>
+<div class="diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1774 1670" role="img" aria-label="How the birdsong layer is made">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#fff"/>
+    </marker>
+    <style>
+      text { font-family: 'Neue Haas Grotesk Display Pro', 'Neue Haas Grotesk Text Pro', 'Neue Haas Grotesk', 'Helvetica Neue', sans-serif; fill: #fff; }
+      .t { font-size: 22px; font-weight: 500; text-anchor: middle; dominant-baseline: middle; }
+      .s { font-size: 22px; font-weight: 500; dominant-baseline: middle; }
+      .d { font-size: 17px; font-weight: 300; text-anchor: middle; dominant-baseline: middle; }
+      .dl { font-size: 17px; font-weight: 300; dominant-baseline: middle; }
+      .e { font-size: 15px; font-weight: 400; fill: #b5b5b5; dominant-baseline: middle; }
+      .h { font-size: 15px; font-weight: 500; fill: #b5b5b5; letter-spacing: 1.5px; dominant-baseline: middle; }
+      .box { fill: #000; stroke: #fff; stroke-width: 1.6; }
+      .ln { fill: none; stroke: #fff; stroke-width: 1.6; }
+      .bus { fill: none; stroke: #fff; stroke-width: 1.2; }
+      .dash { fill: none; stroke: #b5b5b5; stroke-width: 1.2; stroke-dasharray: 5 5; }
+      a text { text-decoration: underline; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#000"/>
+  <text class="h" x="510" y="50">STEPS</text>
+  <text class="h" x="40" y="316">DATASETS</text>
+  <text class="e" x="152" y="316">●  used in that step</text>
+  <path class="bus" d="M602.0,1188.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M810.0,1388.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1018.0,1288.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1226.0,1588.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M440,388.0 H602.0"/>
+  <circle cx="602.0" cy="388.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,488.0 H810.0"/>
+  <circle cx="602.0" cy="488.0" r="5" fill="#fff"/>
+  <circle cx="810.0" cy="488.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,588.0 H810.0"/>
+  <circle cx="602.0" cy="588.0" r="5" fill="#fff"/>
+  <circle cx="810.0" cy="588.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,688.0 H810.0"/>
+  <circle cx="602.0" cy="688.0" r="5" fill="#fff"/>
+  <circle cx="810.0" cy="688.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,788.0 H810.0"/>
+  <circle cx="602.0" cy="788.0" r="5" fill="#fff"/>
+  <circle cx="810.0" cy="788.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,888.0 H810.0"/>
+  <circle cx="602.0" cy="888.0" r="5" fill="#fff"/>
+  <circle cx="810.0" cy="888.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,988.0 H810.0"/>
+  <circle cx="602.0" cy="988.0" r="5" fill="#fff"/>
+  <circle cx="810.0" cy="988.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,1088.0 H810.0"/>
+  <circle cx="602.0" cy="1088.0" r="5" fill="#fff"/>
+  <circle cx="810.0" cy="1088.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,1188.0 H810.0"/>
+  <circle cx="602.0" cy="1188.0" r="5" fill="#fff"/>
+  <circle cx="810.0" cy="1188.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,1288.0 H1018.0"/>
+  <circle cx="1018.0" cy="1288.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,1388.0 H810.0"/>
+  <circle cx="810.0" cy="1388.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,1488.0 H1226.0"/>
+  <circle cx="1226.0" cy="1488.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,1588.0 H1226.0"/>
+  <circle cx="1226.0" cy="1588.0" r="5" fill="#fff"/>
+  <path class="ln" d="M694,132 H716" marker-end="url(#a)"/>
+  <path class="ln" d="M902,132 H924" marker-end="url(#a)"/>
+  <path class="ln" d="M1110,132 H1132" marker-end="url(#a)"/>
+  <path class="ln" d="M1318,132 H1340" marker-end="url(#a)"/>
+  <path class="ln" d="M1526,132 H1548" marker-end="url(#a)"/>
+  <g id="step0">
+  <rect class="box" x="510" y="80" width="184" height="196"/>
+  <text class="e" x="521" y="98">1</text>
+  <text class="t" x="602.0" y="132">Land cover</text>
+  <text class="d" x="602.0" y="177">Each 2 m cell: trees</text>
+  <text class="d" x="602.0" y="201">and wetland 1, grass</text>
+  <text class="d" x="602.0" y="225">0.4, water 0.25</text>
+  </g>
+  <g id="step1">
+  <rect class="box" x="718" y="80" width="184" height="196"/>
+  <text class="e" x="729" y="98">2</text>
+  <text class="t" x="810.0" y="132">Habitat</text>
+  <text class="d" x="810.0" y="177">Mean within 75 m,</text>
+  <text class="d" x="810.0" y="201">plus the size of the</text>
+  <text class="d" x="810.0" y="225">nearest big green</text>
+  </g>
+  <g id="step2">
+  <rect class="box" x="926" y="80" width="184" height="196"/>
+  <text class="e" x="937" y="98">3</text>
+  <text class="t" x="1018.0" y="132">eBird nudge</text>
+  <text class="d" x="1018.0" y="177">Richer or poorer</text>
+  <text class="d" x="1018.0" y="201">than its habitat</text>
+  <text class="d" x="1018.0" y="225">says: ±15% at most</text>
+  <text class="e" x="1018.0" y="256" text-anchor="middle">9,493 checklists</text>
+  </g>
+  <g id="step3">
+  <rect class="box" x="1134" y="80" width="184" height="196"/>
+  <text class="e" x="1145" y="98">4</text>
+  <text class="t" x="1226.0" y="132">Traffic mask</text>
+  <text class="d" x="1226.0" y="177">Song drowned by</text>
+  <text class="d" x="1226.0" y="201">traffic: half lost</text>
+  <text class="d" x="1226.0" y="225">at 63 dB</text>
+  </g>
+  <g id="step4">
+  <rect class="box" x="1342" y="80" width="184" height="196"/>
+  <text class="e" x="1353" y="98">5</text>
+  <text class="t" x="1434.0" y="132">Song hours</text>
+  <text class="d" x="1434.0" y="177">Dawn chorus 1,</text>
+  <text class="d" x="1434.0" y="201">midday 0.3,</text>
+  <text class="d" x="1434.0" y="225">night 0.03</text>
+  </g>
+  <g id="step5">
+  <rect class="box" x="1550" y="80" width="184" height="196" stroke-width="3"/>
+  <text class="t" x="1642.0" y="132">Birdsong</text>
+  <text class="d" x="1642.0" y="177">May–June,</text>
+  <text class="d" x="1642.0" y="201">6 times of day,</text>
+  <text class="d" x="1642.0" y="225">0 to 1</text>
+  </g>
+  <g id="ds0">
+  <rect class="box" x="40" y="346" width="400" height="84"/>
+  <text class="s" x="56" y="368">Tree canopy 2024</text>
+  <text class="e" x="424" y="369" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="395">60,347 leaf-on tree crowns,</text>
+  <text class="dl" x="56" y="416">public and private</text>
+  </g>
+  <g id="ds1">
+  <rect class="box" x="40" y="446" width="400" height="84"/>
+  <text class="s" x="56" y="468">Open space</text>
+  <text class="e" x="424" y="469" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="495">Parks, playing fields, DCR parkland,</text>
+  <text class="dl" x="56" y="516">gardens</text>
+  </g>
+  <g id="ds2">
+  <rect class="box" x="40" y="546" width="400" height="84"/>
+  <text class="s" x="56" y="568">Cemeteries</text>
+  <text class="e" x="424" y="569" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="595">Cambridge Cemetery and the</text>
+  <text class="dl" x="56" y="616">Cambridge part of Mount Auburn</text>
+  </g>
+  <g id="ds3">
+  <rect class="box" x="40" y="646" width="400" height="84"/>
+  <text class="s" x="56" y="668">Vegetation</text>
+  <text class="e" x="424" y="669" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="695">Vegetated land from the city&#x27;s</text>
+  <text class="dl" x="56" y="716">basemap</text>
+  </g>
+  <g id="ds4">
+  <rect class="box" x="40" y="746" width="400" height="84"/>
+  <text class="s" x="56" y="768">Wetlands</text>
+  <text class="e" x="424" y="769" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="795">Marsh and wooded wetland (worth 1)</text>
+  <text class="dl" x="56" y="816">and open water</text>
+  </g>
+  <g id="ds5">
+  <rect class="box" x="40" y="846" width="400" height="84"/>
+  <text class="s" x="56" y="868">Water bodies</text>
+  <text class="e" x="424" y="869" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="895">The Charles, Fresh Pond, Alewife</text>
+  <text class="dl" x="56" y="916">Brook, ponds and wet areas</text>
+  </g>
+  <g id="ds6">
+  <rect class="box" x="40" y="946" width="400" height="84"/>
+  <text class="s" x="56" y="968">Buildings</text>
+  <text class="e" x="424" y="969" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="995">Footprints, cut out of green</text>
+  <text class="dl" x="56" y="1016">land (no habitat)</text>
+  </g>
+  <g id="ds7">
+  <rect class="box" x="40" y="1046" width="400" height="84"/>
+  <text class="s" x="56" y="1068">Street centerlines</text>
+  <text class="e" x="424" y="1069" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="1095">Roadways, cut out of green land</text>
+  <text class="dl" x="56" y="1116">unless a tree crown is above</text>
+  </g>
+  <g id="ds8">
+  <rect class="box" x="40" y="1146" width="400" height="84"/>
+  <text class="s" x="56" y="1168">City boundary</text>
+  <text class="e" x="424" y="1169" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="1195">Where the tree canopy is known</text>
+  <text class="dl" x="56" y="1216">(it stops at the city line)</text>
+  </g>
+  <g id="ds9">
+  <rect class="box" x="40" y="1246" width="400" height="84"/>
+  <text class="s" x="56" y="1268">eBird via GBIF</text>
+  <text class="e" x="424" y="1269" text-anchor="end">Cornell Lab, GBIF</text>
+  <text class="dl" x="56" y="1295">133,618 songbird records,</text>
+  <text class="dl" x="56" y="1316">May–June 2022–2024</text>
+  </g>
+  <g id="ds10">
+  <rect class="box" x="40" y="1346" width="400" height="84"/>
+  <a href="canopy.html"><text class="s" x="56" y="1368">Canopy score</text></a>
+  <text class="e" x="424" y="1369" text-anchor="end">layer · canopy.html</text>
+  <text class="dl" x="56" y="1395">Living street trees within 15 m</text>
+  <text class="dl" x="56" y="1416">(from the city&#x27;s Street Trees)</text>
+  </g>
+  <g id="ds11">
+  <rect class="box" x="40" y="1446" width="400" height="84"/>
+  <a href="noise.html"><text class="s" x="56" y="1468">Noise score</text></a>
+  <text class="e" x="424" y="1469" text-anchor="end">layer · noise.html</text>
+  <text class="dl" x="56" y="1495">Traffic and rail dB(A) on each</text>
+  <text class="dl" x="56" y="1516">segment, per period</text>
+  </g>
+  <g id="ds12">
+  <rect class="box" x="40" y="1546" width="400" height="84"/>
+  <text class="s" x="56" y="1568">Miovision volumes</text>
+  <text class="e" x="424" y="1569" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="1595">Traffic in each hour, to work out</text>
+  <text class="dl" x="56" y="1616">the masking hour by hour</text>
+  </g>
+</svg>
+</div>
+<p class="muted">The city's land-cover layers become a 2 m map of habitat value (step 1), averaged around each segment and combined with the size of the nearest big green area and the street trees (2). eBird checklists nudge that habitat up or down (3); the noise layer's traffic levels say how much of the song can be heard (4); a fixed curve says how much birds sing at each time of day (5).</p>
+
+<h2 id="d-datasets">Datasets</h2>
+
+<div class="cards">
+<div class="card"><h4>Tree Canopy 2024</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">tree_canopy_2024</span></div>
+<p>60,347 leaf-on crown polygons, public and private trees. Ground under a crown is full habitat (value 1). The layer stops at the city line.</p></div>
+
+<div class="card"><h4>Open Space, Cemeteries, Vegetation</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">open_space</span>, <span class="mono">cemeteries</span>, <span class="mono">vegetation</span></div>
+<p>Green land, picked as the green layer does: parks, cemeteries, golf course, gardens, DCR parkland, playing fields and woods; plazas, courts and similar dropped by name. Green land without canopy (lawns, fields, open cemetery ground) is worth 0.4; outside the city line, where there is no canopy data, green land is worth 0.8 (it is mostly wooded). These areas also give the patch size in step 2.</p></div>
+
+<div class="card"><h4>Wetlands, Water Bodies</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">wetlands</span>, <span class="mono">water_bodies</span></div>
+<p>Vegetated wetland (emergent, forested, wet areas) is worth 1: red-winged blackbirds, yellow warblers, song sparrows. Open water is worth 0.25: swallows over it, songbirds along its edge.</p></div>
+
+<div class="card"><h4>Buildings, Street Centerlines</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">buildings</span>, <span class="mono">street_centerlines</span></div>
+<p>Building footprints and roadways (the centre line widened by 4.5–9 m depending on the street's class) are cut out of green land. A roadway is worth 0 unless a tree crown hangs over it.</p></div>
+
+<div class="card"><h4>City Boundary</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">city_boundary</span></div>
+<p>Where the land cover is known. Inside the city everything is known; outside only green land and water are. 905 segments, mostly across the city line, know less than half their surroundings and take the median habitat of their neighbours within 150 m.</p></div>
+
+<div class="card"><h4>eBird Observation Dataset via GBIF</h4><div class="who">Cornell Lab of Ornithology, served by GBIF · research · CC BY 4.0 · <span class="mono">gbif_ebird_occurrences</span></div>
+<p>133,618 records of songbirds (passerines) in the Cambridge area, May and June of 2022–2024, fetched with <code>scores/fetch_ebird.py</code>: 9,493 checklists at 1,026 eBird locations. Used to check the habitat model and to nudge it, never as counts: record counts mostly measure birders (Mount Auburn Cemetery alone has 3,684 checklists, most streets none).</p></div>
+
+<div class="card"><h4>Canopy layer (street trees)</h4><div class="who">another layer: <a href="canopy.html">canopy</a> · from the city's Street Trees (<span class="mono">street_trees</span>, Cambridge DPW Urban Forestry)</div>
+<p>The number of living street trees within 15 m of each segment, read from the canopy layer's output. A small bonus: young trees with no canopy yet still hold a robin or a house finch.</p></div>
+
+<div class="card"><h4>Noise layer</h4><div class="who">another layer: <a href="noise.html">noise</a> · built from Average Daily Traffic (<span class="mono">avg_daily_traffic_historical</span>), Miovision and rail data</div>
+<p>The modelled traffic and rail noise, dB(A), on each segment in each period. Loud traffic drowns song.</p></div>
+
+<div class="card"><h4>Miovision Traffic Volumes (hourly profile)</h4><div class="who">Cambridge Traffic, Parking &amp; Transportation · city · PDDL 1.0 · <span class="mono">miovision_hourly_volumes</span></div>
+<p>The share of the day's traffic in each hour. It lets the masking be worked out hour by hour within a period: at 5 am there is about half the traffic of 6 am, so the dawn chorus is easier to hear in the quiet hour.</p></div>
+</div>
+
+<h2 id="d-the-model-step-by-step">The model, step by step</h2>
+<ol>
+<li><p><b>Land cover.</b> A 2 m grid of habitat values: canopy or vegetated wetland <b>1</b>, green land outside the city <b>0.8</b>, green land without canopy <b>0.4</b>, open water <b>0.25</b>, anything else (buildings, pavement, yards without trees) <b>0</b>.</p></li>
+<li><p><b>Habitat H.</b> The mean value in a <b>75 m</b> disk around points every 10 m along the segment (most songbird song carries 50–150 m in a city). Patch size P: the area of the largest green area within 75 m, <b>0 at 1 ha, 1 at 30 ha</b>, log-linear, because large connected habitat holds more species and more singing males. Fresh Pond Reservation (62 ha), Cambridge Cemetery, Alewife Brook Reservation and Danehy Park are near or above full. A mean value of <b>0.6</b> counts as full habitat: even the best path has some path, water or field around it.</p>
+<details class="code"><summary>Code: patch size and habitat</summary><pre>W_CANOPY, W_WET, W_GRASS, W_OUTSIDE, W_WATER = 1.0, 1.0, 0.4, 0.8, 0.25
+P0, P1 = 1e4, 30e4        # m2: patch weight 0 at 1 ha, 1 at 30 ha
+W_HAB, W_PATCH = 0.65, 0.35
+
+def patch_weight(a):
+    return np.clip(np.log(np.maximum(a, 1) / P0) / np.log(P1 / P0), 0, 1)
+
+def habitat(h, p, r):
+    return np.clip(W_HAB * np.minimum(h / HAB_FULL, 1) + W_PATCH * p + r, 0, 1)</pre></details>
+<p>The street-tree bonus <code>r</code> is 0.05 × min(street trees per 100 m ÷ 8, 1). A leafy street with half its surroundings under canopy reaches about 0.55; only a segment beside a large green area gets near 1.</p></li>
+<li><p><b>eBird nudge E (0.85–1.15).</b> For each eBird location, the <b>median number of songbird species per checklist</b>, so a hotspot with 3,000 checklists counts no more than one with 30. On the 84 locations with at least 3 checklists, log(median species) is fitted on the location's habitat H (best spot within 200 m, since hotspot pins often sit in a pond or a parking lot): <code>0.52 + 2.06 × H</code>. What is left over says whether a place is richer or poorer than its habitat predicts. It is spread to segments within 400 m (weighted by checklists and a 150 m Gaussian), shrunk towards 0 with a prior of 30 checklists, and <code>E = exp(0.5 × leftover)</code>, clipped to <b>0.85–1.15</b>. Far from any checklist, E = 1.</p></li>
+<li><p><b>Traffic mask M.</b> The share of song you can hear over the traffic: <code>M = 1 / (1 + exp((dB − 63) / 4))</code>. 96% is audible at 50 dB, 88% at 55, 68% at 60, 38% at 65, 15% at 70. The level comes from the noise layer and is adjusted hour by hour with the hourly traffic share, then M is averaged over the period's hours.</p>
+<details class="code"><summary>Code: masking, hour by hour</summary><pre>MASK_MID, MASK_SLOPE = 63.0, 4.0          # dB
+
+def masking(db):
+    return 1 / (1 + np.exp((np.asarray(db, float) - MASK_MID) / MASK_SLOPE))
+
+for j, p in enumerate(PERIODS):
+    hrs = period_hours(p)
+    floor = 37.0 if p["id"] == "night" else 42.0
+    for h in hrs:
+        off = 10 * np.log10(share[h] / share[hrs].mean())
+        M[:, j] += masking(np.maximum(db[:, j] + off, floor)) / len(hrs)</pre></details></li>
+<li><p><b>Song hours A.</b> A fixed curve from the standard dawn-chorus pattern of temperate songbirds (sunrise about 5:10 in May–June), not from local recordings:</p>
+<table>
+<tr><th>Period</th><th>A</th><th>Why</th></tr>
+<tr><td>Early morning 5–7</td><td>1.0</td><td>The dawn chorus</td></tr>
+<tr><td>Morning peak 7–10</td><td>0.6</td><td>Song continues, then falls</td></tr>
+<tr><td>Midday 10–16</td><td>0.3</td><td>Low; some species keep singing</td></tr>
+<tr><td>Evening peak 16–19</td><td>0.3</td><td>Low, a small afternoon rise</td></tr>
+<tr><td>Evening 19–22</td><td>0.3</td><td>Dusk song around sunset (about 8:15)</td></tr>
+<tr><td>Night 22–5</td><td>0.03</td><td>A few mockingbirds and robins under street lights</td></tr>
+</table>
+<p>Night is near 0 rather than empty: we do know the answer, "almost no birdsong anywhere".</p></li>
+<li><p><b>Combined.</b> <code>v = H × E × M × A</code>, capped at 1; the index is 100 × v. Each segment also keeps H, E, the audible share per period and the name and size of the nearest large green area.</p>
+<details class="code"><summary>Code: putting it together</summary><pre>ACTIVITY = {"early": 1.0, "am": 0.6, "midday": 0.3, "pm": 0.3, "evening": 0.3, "night": 0.03}
+
+act = np.array([ACTIVITY[p["id"]] for p in PERIODS])
+He = np.clip(H * E, 0, 1)
+V = np.clip(He[:, None] * M * act[None, :], 0, 1)</pre></details></li>
+</ol>
+
+<h3>What comes out</h3>
+<table>
+<tr><th>Period</th><th>Median traffic noise</th><th>Median song audible</th><th>Median v</th><th>Segments with v ≥ 0.5</th></tr>
+<tr><td>Early morning 5–7</td><td>56 dB</td><td>87%</td><td>0.26</td><td>12.4%</td></tr>
+<tr><td>Morning peak 7–10</td><td>60 dB</td><td>70%</td><td>0.12</td><td>2.0%</td></tr>
+<tr><td>Midday 10–16</td><td>59 dB</td><td>71%</td><td>0.06</td><td>0%</td></tr>
+<tr><td>Evening peak 16–19</td><td>60 dB</td><td>70%</td><td>0.06</td><td>0%</td></tr>
+<tr><td>Evening 19–22</td><td>58 dB</td><td>79%</td><td>0.07</td><td>0%</td></tr>
+<tr><td>Night 22–5</td><td>52 dB</td><td>94%</td><td>0.01</td><td>0%</td></tr>
+</table>
+<p class="muted">From <code>data/out/scores/birdsong_report.json</code>, all 20,720 segments. Habitat H and eBird richness agree (Spearman 0.65 over the 84 locations). In the early morning, Fresh Pond, Danehy Park and Alewife are far above any street; busy streets such as Mass Ave in Central Square are near 0. The riverbank has good habitat but scores low, because the noise layer puts Memorial Drive at about 69 dB even at dawn.</p>
+
+<h2 id="d-what-it-can-t-tell-you">What it can't tell you</h2>
+<div class="caveat">
+<p><b>May–June only.</b> In winter there is far less song and the trees are bare; in July and August song fades too.</p>
+<p><b>Most of Mount Auburn Cemetery is outside the data</b>: only its Cambridge part is in the cemeteries layer, and its eBird pin (the region's busiest) is in Watertown, so segments next to it may be too low. Canopy outside Cambridge is unknown.</p>
+<p><b>Traffic is modelled, weekday only.</b> The masking is only as good as the noise layer; whether Memorial Drive is really that loud at 6 am needs a measurement. Weekend mornings are quieter.</p>
+<p><b>No species, shrubs or gardens.</b> A robin and a warbler count the same; private yards count only through tree canopy. The song curve is fixed, not by species, weather or date. eBird checklists have no duration in the GBIF copy, so the nudge is capped at ±15%.</p>
+</div>
+
+<p class="muted" style="margin-top:40px">Built by <code>scores/build_birdsong.py</code> (eBird records fetched by <code>scores/fetch_ebird.py</code>; run after the noise and canopy layers) · output <code>data/out/scores/birdsong.json</code></p>
+</section><!-- details:end -->
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button')),ids=['summary','details'];
+  function show(id,focus){ids.forEach(function(x,i){var on=x===id;document.getElementById(x).hidden=!on;
+    tabs[i].setAttribute('aria-selected',on);tabs[i].tabIndex=on?0:-1;if(on&&focus)tabs[i].focus()})}
+  function fromHash(){var h=location.hash.slice(1),el=h&&document.getElementById(h);
+    show(h==='tab=details'||el&&document.getElementById('details').contains(el)?'details':'summary');
+    if(el)el.scrollIntoView()}
+  tabs.forEach(function(b,i){b.onclick=function(){show(ids[i]);history.replaceState(null,'','#tab='+ids[i])};
+    b.onkeydown=function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){show(ids[1-i],true);history.replaceState(null,'','#tab='+ids[1-i])}}});
+  window.addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>
+</main>
+</body>
+</html>

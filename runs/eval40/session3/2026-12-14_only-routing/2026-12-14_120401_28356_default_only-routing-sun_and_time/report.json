@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r10",
+      "depart": "09:10",
+      "arrive": "09:25",
+      "extra_min": 7.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Yard (north side, under the elms)",
+            "pt": [
+              42.3752,
+              -71.1172
+            ]
+          },
+          "match": "osm",
+          "off_m": 0,
+          "id": null,
+          "name": "Harvard Yard",
+          "category": null,
+          "subcategory": "tourism=yes",
+          "lat": 42.3752,
+          "lon": -71.1172,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 8,
+          "at_min": 555.7985246310177,
+          "at": "09:16",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 6.8,
+        "route": 14.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:10, arrive 09:25"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Harvard Yard: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.817,
+          "b": 0.595,
+          "diff": -0.222,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.453,
+          "b": 0.569,
+          "diff": 0.116,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.13,
+          "b": 0.126,
+          "diff": -0.004,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.421,
+          "diff": 0.099,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.953,
+          "b": 0.892,
+          "diff": -0.061,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.062,
+          "b": 0.106,
+          "diff": 0.044,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.695,
+          "b": 0.713,
+          "diff": 0.018,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.165,
+          "b": 0.138,
+          "diff": -0.027,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.869,
+          "b": 0.597,
+          "diff": -0.272,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.035,
+          "b": 0.199,
+          "diff": 0.164,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.246,
+          "diff": 0.02,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.249,
+          "b": 0.291,
+          "diff": 0.042,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.009,
+          "diff": 0.009,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Berman, M. G., Jonides, J., & Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "A walk through a park-like setting improved attention and mood more than a walk along busy streets.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Kaplan, S. (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Natural settings help people recover from mental fatigue and feel better.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

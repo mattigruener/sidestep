@@ -1,0 +1,93 @@
+{
+  "status": "submitted",
+  "pid": 44228,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.3626,
+          -71.0796
+        ],
+        [
+          42.3669,
+          -71.083
+        ]
+      ],
+      "depart": "18:00",
+      "stops": [
+        {
+          "name": "Broad Canal Walkway",
+          "pt": [
+            42.3626,
+            -71.0796
+          ],
+          "minutes": 3
+        }
+      ],
+      "change": "Leave work at 6:00 and walk home via the Broad Canal Walkway. Stop there for about 3 minutes and look around, then carry on up through East Cambridge. Each week, pick one small new thing to do on the way, such as saying hello to someone or reading a notice board.",
+      "why": "Maya has started avoiding unfamiliar things, and that makes them feel bigger. This is a small, low-stakes, optional new place on a walk she already makes, close to work and home, so she can leave whenever she likes. Small successes like this build trust in her own ability to handle new things. I estimate about 6 to 8 extra minutes, inside her 10-minute budget. Her walk home has no fixed arrival time, only the 18:00 earliest departure.",
+      "evidence": [
+        {
+          "citation": "Bandura, A. (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Self-efficacy grows mainly from mastery experiences, meaning successfully handling manageable challenges."
+        },
+        {
+          "citation": "Craske, M. G., et al. (2014) Maximizing exposure therapy: An inhibitory learning approach. Behaviour Research and Therapy",
+          "doi": "10.1016/j.brat.2014.04.006",
+          "finding": "Repeated, graded exposure to feared or unfamiliar situations reduces avoidance and builds confidence that she can cope."
+        }
+      ],
+      "when": "After work, leaving at 6:00 pm, any weekday. Early evening daylight is best.",
+      "caveats": "Coordinates are from memory and may be slightly off. The path may be busy with commuters, or damp or dark later in the year. The extra time is my estimate, not a routed figure. The evidence is general and not about newcomers to a city. If she is tired, she can skip the stop and just take the new route.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "18:26",
+      "extra_min": 6.7,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Broad Canal Walkway",
+            "pt": [
+              42.3626,
+              -71.0796
+            ]
+          },
+          "match": "places",
+          "off_m": 18,
+          "id": "p_cd510c171c",
+          "name": "Broad Canal Walkway",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.362672,
+          "lon": -71.081838,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1085.9757378410673,
+          "at": "18:06",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Hi Maya. After work on Wednesday, try a slightly different way home. Walk past the Broad Canal Walkway, stop for about three minutes to look around, then carry on up through East Cambridge. It adds only about 7 minutes. The idea is to get comfortable with small new things, one easy step at a time, and each one will feel more normal. Try one little new thing each week, like a new street or a quick hello, and see how it feels.",
+  "considered": "I considered changing the morning walk. It has a fixed 07:19 arrival, so it would mean leaving earlier and the stress of being late could cancel out the benefit. I also considered cafes and indoor stops, but I'm unsure of their opening hours. I kept one public outdoor stop with no commitment, because she is avoiding unfamiliar things and this lets her opt out easily.",
+  "stats": {
+    "steps": 2,
+    "tool_calls": 2,
+    "input_tokens": 8874,
+    "output_tokens": 2468,
+    "cost_usd": 0.0278,
+    "seconds": 23.9
+  },
+  "error": null
+}

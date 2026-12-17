@@ -1,0 +1,149 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:45",
+      "arrive": "18:54",
+      "extra_min": 7.4,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 1.5,
+        "route": 8.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:45, arrive 18:54"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 1.5,
+        "route": 8.9
+      },
+      "scores": {
+        "noise": {
+          "a": 0.159,
+          "b": 0.348,
+          "diff": 0.189
+        },
+        "lighting": {
+          "a": 1.0,
+          "b": 1.0,
+          "diff": 0.0
+        },
+        "canopy": {
+          "a": 0.364,
+          "b": 0.345,
+          "diff": -0.019
+        },
+        "frontage": {
+          "a": 0.415,
+          "b": 0.208,
+          "diff": -0.207
+        },
+        "green": {
+          "a": 0.415,
+          "b": 0.37,
+          "diff": -0.045
+        },
+        "safety": {
+          "a": 0.656,
+          "b": 0.837,
+          "diff": 0.181
+        },
+        "sun": {
+          "a": 0.038,
+          "b": 0.126,
+          "diff": 0.088
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.603,
+          "b": 0.554,
+          "diff": -0.049
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.048,
+          "diff": 0.026
+        },
+        "air": {
+          "a": 0.36,
+          "b": 0.527,
+          "diff": 0.167
+        },
+        "history": {
+          "a": 0.21,
+          "b": 0.205,
+          "diff": -0.005
+        },
+        "dogs": {
+          "a": 0.147,
+          "b": 0.217,
+          "diff": 0.07
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "local": {
+          "a": 0.693,
+          "b": 0.218,
+          "diff": -0.475
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Webber, S. C., Porter, M. M., & Menec, V. H. (2010) Mobility in older adults: a comprehensive framework. The Gerontologist, 50(4), 443-450",
+          "doi": "10.1093/geront/gnq013",
+          "finding": "Older adults' mobility depends on physical fitness and on knowing the environment, and both support independence.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1093/geront/gnq013",
+            "title": "Mobility in Older Adults: A Comprehensive Framework",
+            "year": 2010,
+            "authors": "Webber, Porter, Menec",
+            "journal": "The Gerontologist"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

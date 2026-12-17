@@ -1,0 +1,198 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "17:00",
+      "arrive": "17:32",
+      "extra_min": 10.5,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_10c073f9c9",
+          "name": "Bench, Charles River Basin",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.361884,
+          "lon": -71.116135,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 1035.1,
+          "at": "17:15",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 27.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+10.5 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:32"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Charles River Basin: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.157,
+          "b": 0.097,
+          "diff": -0.06,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.404,
+          "diff": -0.024,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.234,
+          "diff": 0.01,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.374,
+          "diff": -0.007,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.566,
+          "diff": -0.14,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.301,
+          "diff": 0.174,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.371,
+          "diff": 0.357,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.679,
+          "b": 0.649,
+          "diff": -0.03,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.029,
+          "b": 0.018,
+          "diff": -0.011,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.354,
+          "b": 0.201,
+          "diff": -0.153,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.17,
+          "diff": 0.017,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.211,
+          "b": 0.225,
+          "diff": 0.014,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.06,
+          "diff": -0.099,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.149,
+          "diff": -0.034,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Ulrich, R.S., Simons, R.F., Losito, B.D., Fiorito, E., Miles, M.A., Zelson, M. (1991) Stress recovery during exposure to natural and urban environments. Journal of Environmental Psychology 11(3)",
+          "doi": "10.1016/S0272-4944(05)80184-7",
+          "finding": "People recovered faster from stress (physiological and self-reported) after viewing natural scenes than urban scenes.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0272-4944(05)80184-7",
+            "title": "Stress recovery during exposure to natural and urban environments",
+            "year": 1991,
+            "authors": "Ulrich, Simons, Losito",
+            "journal": "Journal of Environmental Psychology"
+          }
+        },
+        {
+          "citation": "Berman, M.G., Jonides, J., Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science 19(12)",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "A walk in nature improved attention and mood more than a walk on busy urban streets.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

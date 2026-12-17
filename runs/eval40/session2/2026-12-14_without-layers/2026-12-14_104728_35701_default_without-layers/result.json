@@ -1,0 +1,129 @@
+{
+  "status": "submitted",
+  "pid": 35701,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "09:30",
+      "stops": [
+        {
+          "name": "Huron Village café (pick a small independent one)",
+          "pt": [
+            42.3795,
+            -71.1395
+          ],
+          "minutes": 5
+        }
+      ],
+      "change": "Leave 10 minutes earlier, at 9:30, and walk via Huron Village. Stop at a small local café for a coffee and a few words with the staff. Then walk on to work.",
+      "why": "You want easy, unplanned company without having to reach out. A short chat with a barista raised belonging in field experiments, and seeing the same staff at the same time most mornings builds the familiar faces that go with feeling less alone. This route is only 0.2 min longer than your usual walk. With a 5-minute stop you arrive about 10:08, five minutes before your 10:13 start. Extra time is about 5 min, within your 10.",
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03"
+      ],
+      "when": "Morning walk to work, leaving 9:30 am",
+      "caveats": "I picked the café area from memory and have no data on which shop is open or who works there. Choose a place you like. The effect studied was a single purchase, and the daily-repeat benefit is correlational.",
+      "index": 0,
+      "arrive": "10:08",
+      "extra_min": 5.2,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Huron Village café (pick a small independent one)",
+            "pt": [
+              42.3795,
+              -71.1395
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Huron Village café (pick a small independent one)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3795,
+          "lon": -71.1395,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 591.4,
+          "at": "09:51",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 2,
+      "route_id": "r10",
+      "depart": "20:30",
+      "stops": [
+        {
+          "name": "Mass Ave stretch near Linnaean/Rindge corner",
+          "pt": [
+            42.3884,
+            -71.1195
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave at 8:30 pm as usual, but walk back along the livelier, lit Mass Ave side. Pass the shops and people there before turning toward home.",
+      "why": "After dinner it is dark, so a busier, lit street with open shopfronts and other people around is more pleasant than a quiet back street. Seeing people, and the odd nod or hello, adds small moments of company to the end of the evening. It adds about 5.8 min, within your 10.",
+      "evidence": [
+        "feat-17",
+        "soci-03"
+      ],
+      "when": "Walk home after the meal, 8:30 pm",
+      "caveats": "Evening foot traffic and shop opening hours are not known. The street scores are modelled. I avoided parks and the river because it is dark. The evidence is about chatting with strangers, so a nod or hello is only the first step.",
+      "index": 1,
+      "arrive": "21:15",
+      "extra_min": 5.8,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Mass Ave stretch near Linnaean/Rindge corner",
+            "pt": [
+              42.3884,
+              -71.1195
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Mass Ave stretch near Linnaean/Rindge corner",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3884,
+          "lon": -71.1195,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1238.0,
+          "at": "20:38",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r3"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Two small tries for your Wednesday. In the morning, leave at 9:30 and walk through Huron Village. Stop at a small café for a coffee and a friendly word or two with the staff, and you'll still get to work about five minutes early. Over time the same faces start to feel familiar. After dinner, take the livelier, lit stretch of Mass Ave on the way home rather than a quiet street. It adds about six minutes and gives you a few more people and small moments along the way.",
+  "considered": "Trip 1 (work to meal) has no slack: you can't leave before 17:30 and must arrive by 17:58, so a café stop doesn't fit. The bus option saves 4 min but leaves no room for a stop. I tried a river or Brattle-side route (about +1 min) but it arrived 17:59, late. For the morning I tried other via points (+2.2 and +6.8 min) and kept the one that cost almost nothing. For the evening I considered the bus 74 option (saves 18 min), but it gives no extra company or time at a stop, and walking a lit Mass Ave fits the outcome better. I avoided parks and the riverside after dark.",
+  "stats": {
+    "steps": 7,
+    "tool_calls": 12,
+    "input_tokens": 98733,
+    "output_tokens": 10044,
+    "cost_usd": 0.1421,
+    "seconds": 88.0
+  },
+  "error": null
+}

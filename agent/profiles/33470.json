@@ -1,0 +1,165 @@
+{
+  "pid": 33470,
+  "name": "Alexander Zhang",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.370227,
+    "lon": -71.121243,
+    "hood": "Riverside"
+  },
+  "work": {
+    "lat": 42.376596,
+    "lon": -71.116812,
+    "hood": "Baldwin"
+  },
+  "outcome": {
+    "id": "O04",
+    "area": "Physical",
+    "outcome": "Sleeps well and feels rested",
+    "subgoal": "I want to fall asleep without lying awake for an hour.",
+    "scenario": "The user works late shifts at a restaurant in Harvard Square and gets home wired, often lying awake until 3 a.m. scrolling their phone. They know they need to wind down, but the time after work feels like the only time that's theirs, and they don't want to give any of it up.",
+    "fit": "Out in the evening and home at 11 pm after a late meal",
+    "edits": "Late restaurant shifts → late evenings out after a day job near Harvard"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 09:14 (trip 0)",
+    "evening activity 18:18 (trip 1)",
+    "work end 18:10 (trip 1)",
+    "meal out 22:04 (trip 2)",
+    "end of the evening activity 22:00 (trip 2)",
+    "end of the meal 23:00 (trip 3)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "09:00",
+      "arrive": "09:14",
+      "minutes": 13.7,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.370227,
+        -71.121243
+      ],
+      "to_pt": [
+        42.376596,
+        -71.116812
+      ],
+      "km": 0.79,
+      "limits": {
+        "arrive_by": "09:14",
+        "next_depart": "18:10"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 13.7,
+          "metres": 1093
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "recreation",
+      "purpose": "recreation",
+      "depart": "18:10",
+      "arrive": "18:18",
+      "minutes": 7.5,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.376596,
+        -71.116812
+      ],
+      "to_pt": [
+        42.372636,
+        -71.118686
+      ],
+      "km": 0.46,
+      "limits": {
+        "arrive_by": "18:18",
+        "depart_not_before": "18:10",
+        "next_depart": "22:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 7.5,
+          "metres": 603
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "recreation",
+      "to": "a meal",
+      "purpose": "meal",
+      "depart": "22:00",
+      "arrive": "22:04",
+      "minutes": 4.2,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.372636,
+        -71.118686
+      ],
+      "to_pt": [
+        42.372795,
+        -71.121802
+      ],
+      "km": 0.26,
+      "limits": {
+        "arrive_by": "22:04",
+        "depart_not_before": "22:00",
+        "next_depart": "23:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 4.2,
+          "metres": 339
+        }
+      ]
+    },
+    {
+      "seq": 3,
+      "from": "a meal out",
+      "to": "home",
+      "purpose": "home",
+      "depart": "23:00",
+      "arrive": "23:06",
+      "minutes": 6.4,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.372795,
+        -71.121802
+      ],
+      "to_pt": [
+        42.370227,
+        -71.121243
+      ],
+      "km": 0.29,
+      "limits": {
+        "depart_not_before": "23:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 6.4,
+          "metres": 514
+        }
+      ]
+    }
+  ]
+}

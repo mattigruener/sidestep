@@ -1,0 +1,223 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r5",
+      "depart": "23:00",
+      "arrive": "23:17",
+      "extra_min": 10.4,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path near Western Ave bridge (bench)",
+            "pt": [
+              42.3688,
+              -71.1205
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path near Western Ave bridge (bench)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3688,
+          "lon": -71.1205,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1388.7,
+          "at": "23:09",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 6.4,
+        "route": 13.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+10.4 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 23:00, arrive 23:17"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River path near Western Ave bridge (bench): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 6.4,
+        "route": 13.8
+      },
+      "scores": {
+        "noise": {
+          "a": 0.368,
+          "b": 0.363,
+          "diff": -0.005,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": 0.981,
+          "b": 0.816,
+          "diff": -0.165,
+          "stop_min": 3.0
+        },
+        "canopy": {
+          "a": 0.543,
+          "b": 0.458,
+          "diff": -0.085,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.361,
+          "b": 0.132,
+          "diff": -0.229,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.444,
+          "b": 0.755,
+          "diff": 0.311,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.596,
+          "b": 0.698,
+          "diff": 0.102,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.157,
+          "b": 0.651,
+          "diff": 0.494,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.323,
+          "b": 0.202,
+          "diff": -0.121,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.011,
+          "diff": 0.001,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.557,
+          "b": 0.622,
+          "diff": 0.065,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.077,
+          "diff": -0.266,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.015,
+          "b": 0.029,
+          "diff": 0.014,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.24,
+          "b": 0.061,
+          "diff": -0.179,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.412,
+          "b": 0.073,
+          "diff": -0.339,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Gooley et al. (2011) Exposure to room light before bedtime suppresses melatonin onset and shortens melatonin duration in humans. J Clin Endocrinol Metab",
+          "doi": "10.1210/jc.2010-2098",
+          "finding": "Evening light exposure before bed suppressed melatonin, so lower light and less screen time before bed supports sleep onset.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1210/jc.2010-2098",
+            "title": "Exposure to Room Light before Bedtime Suppresses Melatonin Onset and Shortens Melatonin Duration in Humans",
+            "year": 2011,
+            "authors": "Gooley, Chamberlain, Smith",
+            "journal": "The Journal of Clinical Endocrinology &amp; Metabolism"
+          }
+        },
+        {
+          "citation": "Chang et al. (2015) Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS",
+          "doi": "10.1073/pnas.1418490112",
+          "finding": "Reading on a light-emitting screen before bed delayed sleep onset and circadian timing compared with print.",
+          "sweep": {
+            "paper": "10.1073/pnas.1418490112",
+            "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1418490112",
+            "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+            "year": 2014,
+            "authors": "Chang, Aeschbach, Duffy",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Kredlow et al. (2015) The effects of physical activity on sleep: a meta-analytic review. J Behav Med",
+          "doi": "10.1007/s10865-015-9617-6",
+          "finding": "Acute and regular physical activity, including light activity, is linked to better sleep quality.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1007/s10865-015-9617-6",
+            "title": "The effects of physical activity on sleep: a meta-analytic review",
+            "year": 2015,
+            "authors": "Kredlow, Capozzoli, Hearon",
+            "journal": "Journal of Behavioral Medicine"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

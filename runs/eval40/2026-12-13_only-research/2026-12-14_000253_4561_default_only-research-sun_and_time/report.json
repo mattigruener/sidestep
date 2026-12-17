@@ -1,0 +1,175 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r5",
+      "depart": "17:25",
+      "arrive": "18:01",
+      "extra_min": 7.8,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path (Memorial Drive, near Magazine St)",
+            "pt": [
+              42.3575,
+              -71.105
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path (Memorial Drive, near Magazine St)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3575,
+          "lon": -71.105,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1073.9,
+          "at": "17:54",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 28.4,
+        "route": 36.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.8 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:25, arrive 18:01"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River path (Memorial Drive, near Magazine St): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.409,
+          "b": 0.373,
+          "diff": -0.036,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.442,
+          "b": 0.411,
+          "diff": -0.031,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.192,
+          "b": 0.157,
+          "diff": -0.035,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.397,
+          "b": 0.336,
+          "diff": -0.061,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.796,
+          "b": 0.848,
+          "diff": 0.052,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.068,
+          "b": 0.114,
+          "diff": 0.046,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.566,
+          "b": 0.542,
+          "diff": -0.024,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.067,
+          "b": 0.053,
+          "diff": -0.014,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.594,
+          "b": 0.585,
+          "diff": -0.009,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.381,
+          "b": 0.124,
+          "diff": -0.257,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.242,
+          "b": 0.277,
+          "diff": 0.035,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.184,
+          "diff": 0.033,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.215,
+          "b": 0.098,
+          "diff": -0.117,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "phys-13",
+        "phys-14",
+        "phys-12"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

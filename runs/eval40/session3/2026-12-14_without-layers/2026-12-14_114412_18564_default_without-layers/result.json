@@ -1,0 +1,134 @@
+{
+  "status": "submitted",
+  "pid": 18564,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r7",
+      "depart": "16:10",
+      "stops": [
+        {
+          "name": "Charles River edge at Memorial Drive / Mass Ave",
+          "pt": [
+            42.3573,
+            -71.0935
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave work at 16:10 and walk to the Charles River by the Mass Ave / Memorial Drive spot. Then follow the river side toward Cambridgeport and home, instead of the direct streets.",
+      "why": "Your days feel like commute, bench, commute. This turns the walk home into the one thing you look forward to: a short stretch by the water in the afternoon light, which needs no planning when you are tired. Short water-side walks, about 20 minutes, lifted mood in a crossover trial. Even 5 to 15 minutes of green or water gave mood gains. It also takes a different route from your usual one, which is linked to better daily mood. It adds 8.8 min (35.2 min total) and is in daylight (sunset 18:37).",
+      "evidence": [
+        "feat-06",
+        "psyc-07",
+        "feat-05",
+        "psyc-21",
+        "feat-19"
+      ],
+      "when": "After work, leaving 16:10 (most weekdays)",
+      "caveats": "The mood evidence comes from other places and groups, such as a Barcelona beach and office workers. Route scores are modelled and I could not check the path surface or crowds. The via point is my best estimate of the riverfront near Mass Ave. Weather may spoil it.",
+      "index": 0,
+      "arrive": "16:45",
+      "extra_min": 8.8,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River edge at Memorial Drive / Mass Ave",
+            "pt": [
+              42.3573,
+              -71.0935
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River edge at Memorial Drive / Mass Ave",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3573,
+          "lon": -71.0935,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 984.0,
+          "at": "16:24",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2"
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "07:00",
+      "stops": [
+        {
+          "name": "Charles River edge at Memorial Drive / Mass Ave",
+          "pt": [
+            42.3573,
+            -71.0935
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave 10 minutes earlier, at 07:00. Walk via the river at Memorial Drive / Mass Ave, then through MIT to the lab.",
+      "why": "A bit of morning river and sky, and maybe birds, before the bench gives the day a small bright start. It adds 8.8 min and still arrives at 07:35, before the 07:36 start.",
+      "evidence": [
+        "feat-06",
+        "psyc-07",
+        "feat-11",
+        "psyc-13",
+        "feat-19"
+      ],
+      "when": "Morning commute, leaving 07:00",
+      "caveats": "There is only 1 minute of slack before the 07:36 start, so leave on time. The earlier start costs 10 minutes of morning. Use this only on days when it feels worth it, or alternate it with the evening route.",
+      "index": 1,
+      "arrive": "07:35",
+      "extra_min": 8.8,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River edge at Memorial Drive / Mass Ave",
+            "pt": [
+              42.3573,
+              -71.0935
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River edge at Memorial Drive / Mass Ave",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3573,
+          "lon": -71.0935,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 441.2,
+          "at": "07:21",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Try walking home along the Charles. At 16:10, head to the river near Mass Ave and Memorial Drive and follow the water back toward Cambridgeport. It's about 9 minutes longer than your usual walk, and it gives you a bit of water, trees and open sky to look forward to after the bench. If you have the energy one morning, leave at 07:00 and take the same riverside way in. You'll still reach work by 07:35. Nothing to plan or book, just a different way to walk.",
+  "considered": "I tried a northern detour via 42.364,-71.0955 (+5.4 min) and a longer one via 42.3668,-71.0958 (+11.5, over budget). I also tried a double loop through the river and Cambridgeport (+20, over budget). I dropped them because the river route has the better evidence (water plus green) and fits the budget. I skipped a cafe stop because the river route already uses nearly all of the 10 minutes.",
+  "stats": {
+    "steps": 5,
+    "tool_calls": 10,
+    "input_tokens": 59465,
+    "output_tokens": 4365,
+    "cost_usd": 0.0749,
+    "seconds": 39.3
+  },
+  "error": null
+}

@@ -1,0 +1,71 @@
+{
+  "status": "submitted",
+  "pid": 53378,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "09:30",
+      "stops": [
+        {
+          "place_id": "p_eabdba3a65",
+          "minutes": 5
+        }
+      ],
+      "change": "Leave at 9:30 instead of 9:40. Walk down to the Broad Canal and Charles River walkway, then take five minutes at the water's edge to look out at the river and the Boston skyline. Then finish the short walk to work.",
+      "why": "You want to feel there's still something new to work towards. A weekly 15-minute 'awe walk' to a wide view raised joy in older adults in an RCT (psyc-15). Seeing a different part of the neighbourhood also went with better mood in a smaller study (feat-19). This route adds the river to your usual walk: water goes from 0.006 to about 0.36 once the 5-minute stop is counted, and green is about the same (0.36 vs 0.31). The walk is 4.3 min longer, plus the 5-min stop, so 9.3 extra minutes in all. Leaving at 9:30 means you reach the desk at about 9:58, before the 9:59 start. It is daylight, and the walkway is listed as open 24/7. Try it once a week and treat it as a small ritual of noticing something new, for example a different boat or a different view each time.",
+      "evidence": [
+        "psyc-15",
+        "feat-19"
+      ],
+      "scores": {
+        "water": [
+          0.006,
+          0.363
+        ],
+        "green": [
+          0.36,
+          0.314
+        ]
+      },
+      "when": "Morning walk to work, leaving 9:30",
+      "caveats": "The evidence comes from healthy, educated older adults, and the effect depends on actually pausing to look. Scores are modelled. The opening hours are a rule rather than a measured fact. The 9.3 extra minutes leave little slack, so cut the pause short if you are running late. Green is slightly lower on this route. Nothing here tells us whether this leads to a new challenge; it is a small step towards one.",
+      "index": 0,
+      "arrive": "09:58",
+      "extra_min": 9.3,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_eabdba3a65",
+          "name": "Waterfront Walkway",
+          "category": "waterfront",
+          "subcategory": "dock",
+          "lat": 42.362772,
+          "lon": -71.080925,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 587.5,
+          "at": "09:48",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Maria, here's one small change to try. Leave home at 9:30 rather than 9:40. Walk down to the Broad Canal and river walkway and stop for five minutes to look out over the water and the skyline. You'll still reach work around 9:58. Older walkers who took short walks to a good view each week came away happier and more open to new things. It might be a quiet way to start a morning when you're looking for something new to aim at. Try it once a week and look for something different each time.",
+  "considered": "I tried a walk through Gold Star Mothers Park and then the river (r7). It added 9.5 min with no time for a pause, and the park only slightly improved greenness. A park plus dock route (r6) added 12.1 min, which is over budget. A green-and-water weighted route (r5) was almost identical to the usual one. I did not change the dark evening walk home. It has no real view or water option within budget, and lighting and safety matter more at that hour. A lighting-weighted route (r8) was identical in length.",
+  "stats": {
+    "steps": 8,
+    "tool_calls": 18,
+    "input_tokens": 131013,
+    "output_tokens": 4592,
+    "cost_usd": 0.0905,
+    "seconds": 37.2
+  },
+  "error": null
+}

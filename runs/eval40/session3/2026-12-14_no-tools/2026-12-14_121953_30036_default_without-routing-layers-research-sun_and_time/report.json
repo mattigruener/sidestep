@@ -1,0 +1,412 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "06:42",
+      "arrive": "07:26",
+      "extra_min": 7.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Dana Park",
+            "pt": [
+              42.3631,
+              -71.0992
+            ]
+          },
+          "match": "places",
+          "off_m": 677,
+          "id": "p_3a531ec2f9",
+          "name": "Dana Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.361372,
+          "lon": -71.107736,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 627,
+          "at_min": 415.3230679276417,
+          "at": "06:55",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Broad Canal Park walkway",
+            "pt": [
+              42.3627,
+              -71.0835
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Broad Canal Park walkway",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3627,
+          "lon": -71.0835,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 438.4,
+          "at": "07:18",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 35.9,
+        "route": 43.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:42, arrive 07:26"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Dana Park is 627 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.175,
+          "b": 0.308,
+          "diff": 0.133,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.497,
+          "b": 0.332,
+          "diff": -0.165,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.26,
+          "diff": 0.065,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.401,
+          "b": 0.288,
+          "diff": -0.113,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.729,
+          "diff": 0.006,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.153,
+          "b": 0.19,
+          "diff": 0.037,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.012,
+          "b": 0.068,
+          "diff": 0.056,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.675,
+          "b": 0.665,
+          "diff": -0.01,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.056,
+          "b": 0.104,
+          "diff": 0.048,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.347,
+          "b": 0.465,
+          "diff": 0.118,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.125,
+          "b": 0.2,
+          "diff": 0.075,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.249,
+          "b": 0.204,
+          "diff": -0.045,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.148,
+          "b": 0.169,
+          "diff": 0.021,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.141,
+          "b": 0.258,
+          "diff": 0.117,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination and brain activity linked to it, compared with a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Berman, Jonides, Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Walking in nature, or just looking at it, improved attention and mood more than walking on urban streets.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "15:50",
+      "arrive": "16:33",
+      "extra_min": 7.4,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park",
+            "pt": [
+              42.3666,
+              -71.0985
+            ]
+          },
+          "match": "places",
+          "off_m": 167,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 54,
+          "at_min": 980.7429482407725,
+          "at": "16:21",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 35.9,
+        "route": 40.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.4 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:50, arrive 16:33"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.177,
+          "b": 0.222,
+          "diff": 0.045,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.497,
+          "b": 0.434,
+          "diff": -0.063,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.208,
+          "diff": 0.013,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.401,
+          "b": 0.387,
+          "diff": -0.014,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.722,
+          "diff": -0.001,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.04,
+          "b": 0.099,
+          "diff": 0.059,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.012,
+          "b": 0.068,
+          "diff": 0.056,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.694,
+          "b": 0.691,
+          "diff": -0.003,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.028,
+          "b": 0.031,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.407,
+          "b": 0.41,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.125,
+          "b": 0.127,
+          "diff": 0.002,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.223,
+          "b": 0.216,
+          "diff": -0.007,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.148,
+          "b": 0.175,
+          "diff": 0.027,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.141,
+          "b": 0.123,
+          "diff": -0.018,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "Walking in a green setting reduced rumination compared with walking in an urban setting.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

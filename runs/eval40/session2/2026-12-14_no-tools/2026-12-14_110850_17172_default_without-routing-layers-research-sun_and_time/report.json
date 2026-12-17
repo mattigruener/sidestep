@@ -1,0 +1,194 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "19:30",
+      "arrive": "20:07",
+      "extra_min": 10.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Yard",
+            "pt": [
+              42.3744,
+              -71.117
+            ]
+          },
+          "match": "osm",
+          "off_m": 0,
+          "id": null,
+          "name": "Harvard Yard",
+          "category": null,
+          "subcategory": "tourism=yes",
+          "lat": 42.3744,
+          "lon": -71.117,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 2,
+          "at_min": 1180.9135388431848,
+          "at": "19:41",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 27.1,
+        "route": 37.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+10.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:30, arrive 20:07"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Harvard Yard: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 10.1,
+        "route": 37.4
+      },
+      "scores": {
+        "noise": {
+          "a": 0.171,
+          "b": 0.234,
+          "diff": 0.063,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.994,
+          "b": 0.99,
+          "diff": -0.004,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.2,
+          "b": 0.404,
+          "diff": 0.204,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.611,
+          "b": 0.389,
+          "diff": -0.222,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.201,
+          "b": 0.321,
+          "diff": 0.12,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.429,
+          "b": 0.63,
+          "diff": 0.201,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.566,
+          "diff": -0.105,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.021,
+          "b": 0.035,
+          "diff": 0.014,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.329,
+          "b": 0.402,
+          "diff": 0.073,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.438,
+          "b": 0.254,
+          "diff": -0.184,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.169,
+          "b": 0.193,
+          "diff": 0.024,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.108,
+          "b": 0.21,
+          "diff": 0.102,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.672,
+          "b": 0.375,
+          "diff": -0.297,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Zuurbier M. et al. (2010) Commuters' exposure to particulate matter air pollution is affected by mode of transport, fuel type, and route. Environmental Health Perspectives",
+          "doi": "10.1289/ehp.0901118",
+          "finding": "Commuters' exposure to traffic-related particulate matter varied with the route taken, and was lower on routes away from the busiest roads.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_not_found",
+            "search": {
+              "verdict": "found",
+              "title_match": 1.0,
+              "match": {
+                "doi": "10.1289/ehp.0901622",
+                "title": "Commuters’ Exposure to Particulate Matter Air Pollution Is Affected by Mode of Transport, Fuel Type, and Route",
+                "year": 2010,
+                "authors": "Zuurbier, Hoek, Oldenwening",
+                "journal": "Environmental Health Perspectives"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

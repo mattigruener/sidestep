@@ -1,0 +1,236 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "07:24",
+      "arrive": "07:48",
+      "extra_min": 7.0,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_96c9271188",
+          "name": "Franklin Street Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.367722,
+          "lon": -71.110463,
+          "hours": "sunrise-sunset",
+          "hours_source": "osm",
+          "stop_min": 2.0,
+          "dist_m": 13,
+          "at_min": 446.5751189866459,
+          "at": "07:27",
+          "open": true
+        },
+        {
+          "id": "p_b6d7cbdcb1",
+          "name": "Garden, Bergstrom Garden",
+          "category": "garden",
+          "subcategory": "garden",
+          "lat": 42.361697,
+          "lon": -71.082585,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 4.0,
+          "dist_m": 19,
+          "at_min": 461.66817714944,
+          "at": "07:44",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 17.3,
+        "route": 18.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.0 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:24, arrive 07:48"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.295,
+          "b": 0.301,
+          "diff": 0.006,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.431,
+          "b": 0.491,
+          "diff": 0.06,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.373,
+          "b": 0.238,
+          "diff": -0.135,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.332,
+          "b": 0.364,
+          "diff": 0.032,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.593,
+          "b": 0.733,
+          "diff": 0.14,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.176,
+          "b": 0.11,
+          "diff": -0.066,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.023,
+          "b": 0.037,
+          "diff": 0.014,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.738,
+          "b": 0.699,
+          "diff": -0.039,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.116,
+          "b": 0.114,
+          "diff": -0.002,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.408,
+          "b": 0.376,
+          "diff": -0.032,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.158,
+          "b": 0.155,
+          "diff": -0.003,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.127,
+          "b": 0.228,
+          "diff": 0.101,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.117,
+          "b": 0.25,
+          "diff": 0.133,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.246,
+          "b": 0.137,
+          "diff": -0.109,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "canopy",
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        {
+          "citation": "Berman, Jonides & Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "A walk in a natural setting improved directed-attention performance more than a walk on urban streets.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in nature lowered rumination, unlike a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Ward, Duke, Gneezy & Bos (2017) Brain drain: the mere presence of one's smartphone reduces available cognitive capacity. Journal of the Association for Consumer Research",
+          "doi": "10.1086/691462",
+          "finding": "Having a smartphone within reach lowered available cognitive capacity, even when it was not in use.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 0.92,
+            "doi": "10.1086/691462",
+            "title": "Brain Drain: The Mere Presence of One’s Own Smartphone Reduces Available Cognitive Capacity",
+            "year": 2017,
+            "authors": "Ward, Duke, Gneezy",
+            "journal": "Journal of the Association for Consumer Research"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

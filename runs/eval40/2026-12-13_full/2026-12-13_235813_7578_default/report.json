@@ -1,0 +1,302 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:18",
+      "arrive": "07:41",
+      "extra_min": 1.3,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 23.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+1.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:18, arrive 07:41"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.153,
+          "b": 0.488,
+          "diff": 0.335
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.587,
+          "diff": 0.159
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.152,
+          "diff": -0.072
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.429,
+          "diff": 0.048
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.824,
+          "diff": 0.118
+        },
+        "sun": {
+          "a": 0.183,
+          "b": 0.246,
+          "diff": 0.063
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.014,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.68,
+          "b": 0.553,
+          "diff": -0.127
+        },
+        "birdsong": {
+          "a": 0.057,
+          "b": 0.168,
+          "diff": 0.111
+        },
+        "air": {
+          "a": 0.29,
+          "b": 0.495,
+          "diff": 0.205
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.156,
+          "diff": 0.003
+        },
+        "dogs": {
+          "a": 0.234,
+          "b": 0.232,
+          "diff": -0.002
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.144,
+          "diff": -0.015
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.145,
+          "diff": -0.038
+        }
+      },
+      "cited_scores": [
+        "air",
+        "birdsong",
+        "canopy",
+        "noise"
+      ],
+      "evidence": [
+        "spir-08",
+        "spir-06",
+        "feat-12",
+        "feat-03"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "17:00",
+      "arrive": "17:27",
+      "extra_min": 5.4,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_22811254e5",
+          "name": "MIT Sailing Dock",
+          "category": "waterfront",
+          "subcategory": "dock",
+          "lat": 42.358421,
+          "lon": -71.087721,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 1022.6,
+          "at": "17:03",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 23.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.4 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:27"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.157,
+          "b": 0.329,
+          "diff": 0.172,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.551,
+          "diff": 0.123,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.141,
+          "diff": -0.083,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.443,
+          "diff": 0.062,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.692,
+          "diff": -0.014,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.135,
+          "diff": 0.008,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.187,
+          "diff": 0.173,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.679,
+          "b": 0.56,
+          "diff": -0.119,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.029,
+          "b": 0.063,
+          "diff": 0.034,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.354,
+          "b": 0.362,
+          "diff": 0.008,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.158,
+          "diff": 0.005,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.211,
+          "b": 0.183,
+          "diff": -0.028,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.104,
+          "diff": -0.055,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.129,
+          "diff": -0.054,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "noise",
+        "water"
+      ],
+      "evidence": [
+        "spir-00",
+        "spir-04",
+        "spir-06",
+        "spir-08"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:42",
+      "arrive": "17:06",
+      "extra_min": -3.9,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 27.8,
+        "route": 23.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "-3.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:42, arrive 17:06"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.175,
+          "b": 0.155,
+          "diff": -0.02
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.218,
+          "b": 0.343,
+          "diff": 0.125
+        },
+        "frontage": {
+          "a": 0.633,
+          "b": 0.461,
+          "diff": -0.172
+        },
+        "green": {
+          "a": 0.201,
+          "b": 0.26,
+          "diff": 0.059
+        },
+        "safety": {
+          "a": 0.498,
+          "b": 0.591,
+          "diff": 0.093
+        },
+        "sun": {
+          "a": 0.195,
+          "b": 0.187,
+          "diff": -0.008
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.934,
+          "b": 0.748,
+          "diff": -0.186
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.023,
+          "diff": 0.013
+        },
+        "air": {
+          "a": 0.277,
+          "b": 0.338,
+          "diff": 0.061
+        },
+        "history": {
+          "a": 0.372,
+          "b": 0.238,
+          "diff": -0.134
+        },
+        "dogs": {
+          "a": 0.172,
+          "b": 0.198,
+          "diff": 0.026
+        },
+        "culture": {
+          "a": 0.372,
+          "b": 0.206,
+          "diff": -0.166
+        },
+        "local": {
+          "a": 0.575,
+          "b": 0.442,
+          "diff": -0.133
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Gollwitzer (1999) Implementation intentions: Strong effects of simple plans. American Psychologist",
+          "doi": "10.1037/0003-066X.54.7.493",
+          "finding": "Specific if-then plans make people much more likely to act on their goals than goal intentions alone.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.54.7.493",
+            "title": "Implementation intentions: Strong effects of simple plans.",
+            "year": 1999,
+            "authors": "Gollwitzer",
+            "journal": "American Psychologist"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

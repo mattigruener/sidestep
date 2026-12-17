@@ -1,0 +1,101 @@
+{
+  "pid": 41341,
+  "name": "Christian Flores",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "2+",
+  "usual_mode": "bike",
+  "home": {
+    "lat": 42.373106,
+    "lon": -71.08819,
+    "hood": "Wellington-Harrington"
+  },
+  "work": {
+    "lat": 42.363407,
+    "lon": -71.081384,
+    "hood": "East Cambridge"
+  },
+  "outcome": {
+    "id": "O24",
+    "area": "Social",
+    "outcome": "Takes part in community activities",
+    "subgoal": "I want to be part of what's going on around me.",
+    "scenario": "The user sees flyers for neighbourhood clean-ups, talks and farmers' markets but never quite goes, because they hear about things too late or they clash with work. They'd like to be more involved in local life but don't want another fixed commitment.",
+    "fit": "Young, long workday that clashes with local events",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:09 (trip 0)",
+    "work end 18:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:00",
+      "arrive": "07:09",
+      "minutes": 9.2,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.373106,
+        -71.08819
+      ],
+      "to_pt": [
+        42.363407,
+        -71.081384
+      ],
+      "km": 1.21,
+      "limits": {
+        "arrive_by": "07:09",
+        "next_depart": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 7.2,
+          "metres": 1676,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:00",
+      "arrive": "18:09",
+      "minutes": 9.2,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.363407,
+        -71.081384
+      ],
+      "to_pt": [
+        42.373106,
+        -71.08819
+      ],
+      "km": 1.21,
+      "limits": {
+        "depart_not_before": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 7.2,
+          "metres": 1676,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    }
+  ]
+}

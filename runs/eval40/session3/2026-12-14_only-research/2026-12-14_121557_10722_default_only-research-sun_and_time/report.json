@@ -1,0 +1,177 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "13:45",
+      "arrive": "14:24",
+      "extra_min": 7.4,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path by Memorial Drive (near Killian Court / Mass Ave bridge)",
+            "pt": [
+              42.3575,
+              -71.092
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path by Memorial Drive (near Killian Court / Mass Ave bridge)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3575,
+          "lon": -71.092,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 839.5,
+          "at": "14:00",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 31.8,
+        "route": 39.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 13:45, arrive 14:24"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River path by Memorial Drive (near Killian Court / Mass Ave bridge): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "5 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.144,
+          "b": 0.114,
+          "diff": -0.03,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.247,
+          "b": 0.379,
+          "diff": 0.132,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.51,
+          "b": 0.399,
+          "diff": -0.111,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.223,
+          "b": 0.249,
+          "diff": 0.026,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.584,
+          "b": 0.508,
+          "diff": -0.076,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.405,
+          "b": 0.429,
+          "diff": 0.024,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.155,
+          "diff": 0.149,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.791,
+          "b": 0.74,
+          "diff": -0.051,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.013,
+          "b": 0.012,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.332,
+          "b": 0.217,
+          "diff": -0.115,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.271,
+          "b": 0.229,
+          "diff": -0.042,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.062,
+          "b": 0.039,
+          "diff": -0.023,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.211,
+          "b": 0.202,
+          "diff": -0.009,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.522,
+          "b": 0.382,
+          "diff": -0.14,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-06",
+        "feat-00",
+        "spir-10",
+        "spir-04",
+        "spir-09"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

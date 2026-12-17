@@ -1,0 +1,170 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r10",
+      "depart": "09:12",
+      "arrive": "09:25",
+      "extra_min": 5.9,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_8372128cdc",
+          "name": "Garden near Gorham Street",
+          "category": "garden",
+          "subcategory": "garden",
+          "lat": 42.379958,
+          "lon": -71.11406,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 558.5,
+          "at": "09:18",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 6.8,
+        "route": 7.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.9 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:12, arrive 09:25"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.817,
+          "b": 0.851,
+          "diff": 0.034,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.453,
+          "b": 0.557,
+          "diff": 0.104,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.13,
+          "b": 0.145,
+          "diff": 0.015,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.396,
+          "diff": 0.074,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.953,
+          "b": 0.958,
+          "diff": 0.005,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.062,
+          "b": 0.071,
+          "diff": 0.009,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.695,
+          "b": 0.635,
+          "diff": -0.06,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.165,
+          "b": 0.186,
+          "diff": 0.021,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.869,
+          "b": 0.929,
+          "diff": 0.06,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.035,
+          "b": 0.018,
+          "diff": -0.017,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.226,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.249,
+          "b": 0.214,
+          "diff": -0.035,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        "envi-15",
+        "envi-16",
+        "envi-12"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

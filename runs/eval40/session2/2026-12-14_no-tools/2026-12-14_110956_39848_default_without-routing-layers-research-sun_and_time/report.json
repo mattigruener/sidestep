@@ -1,0 +1,411 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r4",
+      "depart": "19:30",
+      "arrive": "20:05",
+      "extra_min": 11.7,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank by Weeks Footbridge",
+            "pt": [
+              42.3712,
+              -71.1151
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank by Weeks Footbridge",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3712,
+          "lon": -71.1151,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 1183.9,
+          "at": "19:44",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 23.0,
+        "route": 30.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+11.7 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:30, arrive 20:05"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank by Weeks Footbridge: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 21.0,
+        "route": 28.7
+      },
+      "scores": {
+        "noise": {
+          "a": 0.172,
+          "b": 0.266,
+          "diff": 0.094,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": 0.997,
+          "b": 0.996,
+          "diff": -0.001,
+          "stop_min": 3.0
+        },
+        "canopy": {
+          "a": 0.372,
+          "b": 0.436,
+          "diff": 0.064,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.35,
+          "b": 0.244,
+          "diff": -0.106,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.331,
+          "b": 0.362,
+          "diff": 0.031,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.595,
+          "b": 0.735,
+          "diff": 0.14,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.004,
+          "diff": -0.002,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.503,
+          "b": 0.431,
+          "diff": -0.072,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.035,
+          "b": 0.051,
+          "diff": 0.016,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.44,
+          "b": 0.532,
+          "diff": 0.092,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.311,
+          "diff": -0.032,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.188,
+          "b": 0.194,
+          "diff": 0.006,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.111,
+          "b": 0.09,
+          "diff": -0.021,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.388,
+          "b": 0.219,
+          "diff": -0.169,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting lowered rumination, whereas a walk along a busy road did not.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Sonnentag, Fritz (2007) The Recovery Experience Questionnaire: development and validation of a measure for assessing recuperation and unwinding from work. Journal of Occupational Health Psychology",
+          "doi": "10.1037/1076-8998.12.3.204",
+          "finding": "Psychological detachment from work during non-work time is linked to better well-being.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/1076-8998.12.3.204",
+            "title": "The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work.",
+            "year": 2007,
+            "authors": "Sonnentag, Fritz",
+            "journal": "Journal of Occupational Health Psychology"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "07:20",
+      "arrive": "07:53",
+      "extra_min": 5.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Weeks Footbridge, Charles River",
+            "pt": [
+              42.3708,
+              -71.1153
+            ]
+          },
+          "match": "osm",
+          "off_m": 294,
+          "id": null,
+          "name": "Weeks Footbridge",
+          "category": null,
+          "subcategory": "highway=footway",
+          "lat": 42.368863,
+          "lon": -71.117728,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 288,
+          "at_min": 456.32883741032583,
+          "at": "07:36",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Memorial Drive riverside path",
+            "pt": [
+              42.3573,
+              -71.0935
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Memorial Drive riverside path",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3573,
+          "lon": -71.0935,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 467.8,
+          "at": "07:48",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.2,
+        "route": 32.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:20, arrive 07:53"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Weeks Footbridge is 288 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.274,
+          "b": 0.09,
+          "diff": -0.184,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.457,
+          "b": 0.39,
+          "diff": -0.067,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.231,
+          "b": 0.337,
+          "diff": 0.106,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.349,
+          "b": 0.31,
+          "diff": -0.039,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.636,
+          "b": 0.575,
+          "diff": -0.061,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.239,
+          "b": 0.213,
+          "diff": -0.026,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.079,
+          "diff": 0.079,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.533,
+          "b": 0.667,
+          "diff": 0.134,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.113,
+          "b": 0.042,
+          "diff": -0.071,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.265,
+          "b": 0.238,
+          "diff": -0.027,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.152,
+          "b": 0.265,
+          "diff": 0.113,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.273,
+          "b": 0.209,
+          "diff": -0.064,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.127,
+          "b": 0.121,
+          "diff": -0.006,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.267,
+          "b": 0.325,
+          "diff": 0.058,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "Time in natural settings reduces rumination compared with urban settings.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

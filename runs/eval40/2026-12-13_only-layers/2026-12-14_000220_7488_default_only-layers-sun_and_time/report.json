@@ -1,0 +1,208 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:00",
+      "arrive": "18:30",
+      "extra_min": 6.3,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_c832a7be87",
+          "name": "The Foundry",
+          "category": "social",
+          "subcategory": "community_centre",
+          "lat": 42.366615,
+          "lon": -71.082764,
+          "hours": "Mo-Tu,Th 10:00-20:00; We 14:00-20:00; Fr-Sa 09:00-22:00",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1093.7,
+          "at": "18:14",
+          "open": true
+        },
+        {
+          "id": "p_7158b42785",
+          "name": "Costa Lopez Taylor Community Garden",
+          "category": "garden",
+          "subcategory": "community",
+          "lat": 42.367669,
+          "lon": -71.079798,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "at_min": 1098.4,
+          "at": "18:18",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 24.0,
+        "route": 26.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.3 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:30"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.246,
+          "b": 0.339,
+          "diff": 0.093,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.383,
+          "b": 0.376,
+          "diff": -0.007,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.273,
+          "b": 0.244,
+          "diff": -0.029,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.328,
+          "b": 0.337,
+          "diff": 0.009,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.784,
+          "b": 0.823,
+          "diff": 0.039,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.091,
+          "diff": -0.051,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.015,
+          "b": 0.011,
+          "diff": -0.004,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.66,
+          "b": 0.642,
+          "diff": -0.018,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.028,
+          "b": 0.04,
+          "diff": 0.012,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.379,
+          "b": 0.472,
+          "diff": 0.093,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.168,
+          "b": 0.177,
+          "diff": 0.009,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.219,
+          "diff": 0.024,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.051,
+          "b": 0.121,
+          "diff": 0.07,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.284,
+          "b": 0.243,
+          "diff": -0.041,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Emmons, R. A. & McCullough, M. E. (2003) Counting blessings versus burdens: an experimental investigation of gratitude and subjective well-being in daily life. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.84.2.377",
+          "finding": "People who regularly noted things they were grateful for reported better well-being than control groups.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.84.2.377",
+            "title": "Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life.",
+            "year": 2003,
+            "authors": "Emmons, McCullough",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        },
+        {
+          "citation": "Steger, M. F., Frazier, P., Oishi, S. & Kaler, M. (2006) The Meaning in Life Questionnaire: assessing the presence of and search for meaning in life. Journal of Counseling Psychology",
+          "doi": "10.1037/0022-0167.53.1.80",
+          "finding": "Presence of meaning in life is a measurable construct linked to well-being, and people can also actively search for it.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-0167.53.1.80",
+            "title": "The meaning in life questionnaire: Assessing the presence of and search for meaning in life.",
+            "year": 2006,
+            "authors": "Steger, Frazier, Oishi",
+            "journal": "Journal of Counseling Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

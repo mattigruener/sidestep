@@ -1,0 +1,364 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "08:55",
+      "arrive": "09:12",
+      "extra_min": 3.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path near Memorial Drive",
+            "pt": [
+              42.3703,
+              -71.1178
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path near Memorial Drive",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3703,
+          "lon": -71.1178,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 540.0,
+          "at": "09:00",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.7,
+        "route": 16.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 08:55, arrive 09:12"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River path near Memorial Drive: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.243,
+          "b": 0.368,
+          "diff": 0.125,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.522,
+          "b": 0.614,
+          "diff": 0.092,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.317,
+          "b": 0.205,
+          "diff": -0.112,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.385,
+          "b": 0.493,
+          "diff": 0.108,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.612,
+          "b": 0.777,
+          "diff": 0.165,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.088,
+          "b": 0.143,
+          "diff": 0.055,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.206,
+          "diff": 0.136,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.818,
+          "b": 0.739,
+          "diff": -0.079,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.091,
+          "b": 0.107,
+          "diff": 0.016,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.192,
+          "b": 0.35,
+          "diff": 0.158,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.432,
+          "b": 0.366,
+          "diff": -0.066,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.263,
+          "b": 0.237,
+          "diff": -0.026,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.191,
+          "b": 0.132,
+          "diff": -0.059,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.317,
+          "b": 0.18,
+          "diff": -0.137,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Roenneberg T, Kumar CJ, Merrow M (2007) The human circadian clock entrains to sun time. Current Biology 17(2):R44-R45",
+          "finding": "Time spent in outdoor daylight is tied to the timing of sleep. More daylight exposure goes with earlier sleep timing.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1016/j.cub.2006.12.011",
+              "title": "The human circadian clock entrains to sun time",
+              "year": 2007,
+              "authors": "Roenneberg, Kumar, Merrow",
+              "journal": "Current Biology"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 3,
+      "route_id": "r6",
+      "depart": "23:00",
+      "arrive": "23:08",
+      "extra_min": 1.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Riverside path near the Charles",
+            "pt": [
+              42.3698,
+              -71.1225
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Riverside path near the Charles",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3698,
+          "lon": -71.1225,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1385.9,
+          "at": "23:06",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 6.4,
+        "route": 8.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+1.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 23:00, arrive 23:08"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Riverside path near the Charles: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 6.4,
+        "route": 8.1
+      },
+      "scores": {
+        "noise": {
+          "a": 0.368,
+          "b": 0.449,
+          "diff": 0.081,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.981,
+          "b": 0.846,
+          "diff": -0.135,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.543,
+          "b": 0.775,
+          "diff": 0.232,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.361,
+          "b": 0.229,
+          "diff": -0.132,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.444,
+          "b": 0.709,
+          "diff": 0.265,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.596,
+          "b": 0.779,
+          "diff": 0.183,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.157,
+          "b": 0.341,
+          "diff": 0.184,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.323,
+          "b": 0.244,
+          "diff": -0.079,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.012,
+          "diff": 0.002,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.557,
+          "b": 0.657,
+          "diff": 0.1,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.088,
+          "diff": -0.255,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.015,
+          "b": 0.032,
+          "diff": 0.017,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.24,
+          "b": 0.084,
+          "diff": -0.156,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.412,
+          "b": 0.141,
+          "diff": -0.271,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Kredlow MA, Capozzoli MC, Hearon BA, Calkins AW, Otto MW (2015) The effects of physical activity on sleep: a meta-analytic review. Journal of Behavioral Medicine 38:427-449",
+          "doi": "10.1007/s10865-015-9617-6",
+          "finding": "Physical activity has small but reliable benefits for sleep, including shorter time to fall asleep.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1007/s10865-015-9617-6",
+            "title": "The effects of physical activity on sleep: a meta-analytic review",
+            "year": 2015,
+            "authors": "Kredlow, Capozzoli, Hearon",
+            "journal": "Journal of Behavioral Medicine"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

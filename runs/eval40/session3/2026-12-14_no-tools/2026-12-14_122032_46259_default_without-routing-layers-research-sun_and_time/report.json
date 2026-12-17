@@ -1,0 +1,212 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:45",
+      "arrive": "19:03",
+      "extra_min": 5.8,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park",
+            "pt": [
+              42.3678,
+              -71.099
+            ]
+          },
+          "match": "places",
+          "off_m": 45,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 5.0,
+          "dist_m": 34,
+          "at_min": 1132.720847099129,
+          "at": "18:53",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 12.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.8 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:45, arrive 19:03"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.1,
+        "route": 12.9
+      },
+      "scores": {
+        "noise": {
+          "a": 0.42,
+          "b": 0.37,
+          "diff": -0.05,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": 0.975,
+          "b": 0.977,
+          "diff": 0.002,
+          "stop_min": 5.0
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.453,
+          "diff": 0.016,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.153,
+          "diff": 0.008,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.452,
+          "diff": 0.053,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.749,
+          "diff": -0.021,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.104,
+          "b": 0.12,
+          "diff": 0.016,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.57,
+          "b": 0.578,
+          "diff": 0.008,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.06,
+          "b": 0.057,
+          "diff": -0.003,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.57,
+          "b": 0.52,
+          "diff": -0.05,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.311,
+          "diff": -0.094,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.166,
+          "b": 0.218,
+          "diff": 0.052,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.224,
+          "diff": 0.084,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.155,
+          "diff": -0.059,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: the surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more casual interactions with weak ties reported greater happiness and a stronger sense of belonging on days with more of those interactions.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley & Schroeder (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "People expect brief interactions with strangers to be unpleasant, but they turn out more positive than expected.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

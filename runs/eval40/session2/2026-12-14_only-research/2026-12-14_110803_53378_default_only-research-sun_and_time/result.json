@@ -1,0 +1,81 @@
+{
+  "status": "submitted",
+  "pid": 53378,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.3585,
+          -71.0835
+        ]
+      ],
+      "depart": "09:30",
+      "stops": [
+        {
+          "name": "Charles River edge at Memorial Drive (Boston skyline view)",
+          "pt": [
+            42.3585,
+            -71.0835
+          ],
+          "minutes": 2
+        }
+      ],
+      "change": "Leave at 09:30 and walk down to the Charles River edge by Memorial Drive. Pause for a minute or two at the open view of the water and Boston skyline, then walk up to work.",
+      "why": "This is a 15-minute 'awe walk' in miniature. In an 8-week trial of older adults, weekly awe walks raised joy and positive feeling. The river and the skyline are the widest views near your commute, so you get a fresh view and a small sense of beginning something. It is also a new route, which is linked to better mood. The detour adds about 7 min walking plus 2 min at the view, so roughly 9 min. Leaving at 09:30 instead of 09:40 keeps you inside the 09:59 start.",
+      "evidence": [
+        "psyc-15",
+        "feat-19"
+      ],
+      "when": "Morning walk to work, leaving 09:30",
+      "caveats": "Distances are my estimate because I could not route it. The exact river point may need a small adjustment, and the extra time could be a bit more or less than 9 min. The awe study used a healthy older sample and a weekly dose. Bad weather would weaken it. I left out the evening walks because it is dark after 20:30 and the meal times are fixed.",
+      "index": 0,
+      "route_id": "r4",
+      "arrive": "10:01",
+      "extra_min": 12.3,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River edge at Memorial Drive (Boston skyline view)",
+            "pt": [
+              42.3585,
+              -71.0835
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River edge at Memorial Drive (Boston skyline view)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3585,
+          "lon": -71.0835,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 593.9,
+          "at": "09:54",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Maria, on your walk to work try leaving at 09:30 and going down to the Charles first. Stop for a minute or two to take in the water and the Boston skyline, then carry on to MIT. Short, regular walks to a wide view like this have been shown to lift joy in people your age. It's also a small new way to start the day. It costs about 9 extra minutes, and you'll still be at work by 09:59.",
+  "considered": "Evening walk home along the river: dark by 20:30, and I can't check lighting, so I dropped it. Lunch/meal trip: only 3 min with fixed 17:30 depart and 17:33 arrive, so no room. A longer Longfellow Bridge detour risked going over the 10-minute budget.",
+  "stats": {
+    "steps": 3,
+    "tool_calls": 4,
+    "input_tokens": 17962,
+    "output_tokens": 2272,
+    "cost_usd": 0.0303,
+    "seconds": 21.3
+  },
+  "error": null
+}

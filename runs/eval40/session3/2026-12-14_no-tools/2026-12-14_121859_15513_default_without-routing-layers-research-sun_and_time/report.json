@@ -1,0 +1,42 @@
+{
+  "suggestions": [],
+  "failed": [
+    {
+      "index": 0,
+      "trip_seq": 0,
+      "kind": "same_as_usual",
+      "reason": "r3 takes the same streets and rides as the usual route r1",
+      "suggestion": {
+        "trip_seq": 0,
+        "mode": "transit",
+        "via": [],
+        "depart": "08:13",
+        "stops": [],
+        "change": "After your usual walk to Central, take the bus along Mass Ave to Kendall/MIT instead of the Red Line. Leave 10 minutes earlier, at 08:13. Spend the ride looking out the window and naming what you see: shops, trees, people, the river light near MIT.",
+        "why": "Your ride is only 2 minutes on the Red Line, so the worry has barely started when you're at the door. On the underground train there is little to look at, so your mind fills the time with 'what if' lists. The bus is above ground and takes about 6-8 minutes longer, so you get a slower, more visual ride. Noticing the outside world is a simple way to interrupt rumination. I chose this over a crowded, rushed platform because a calmer ride suits someone trying to quiet their head. The extra time is about 6-8 minutes, within your 10-minute budget. Leaving at 08:13 keeps your 08:44 start safe.",
+        "evidence": [
+          {
+            "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+            "doi": "10.1073/pnas.1510459112",
+            "finding": "A 90-minute walk in a natural setting reduced self-reported rumination and related brain activity, compared with a walk along a busy road."
+          },
+          {
+            "citation": "Killingsworth & Gilbert (2010) A wandering mind is an unhappy mind. Science",
+            "doi": "10.1126/science.1192439",
+            "finding": "People's minds wander about 47% of the time, and mind-wandering predicts lower happiness, so attention anchored in the present moment is linked with feeling better."
+          }
+        ],
+        "when": "Morning commute (trip 0), leaving home at 08:13 instead of 08:23",
+        "caveats": "I could not check bus timetables or exact stop names, so the bus may not run as often as I assumed. A long wait would eat the extra margin, so check a live arrival board once. The research is on nature walks and attention, not on bus rides, so the benefit here is plausible but not proven. If the bus is crowded or you find it stressful, go back to the Red Line."
+      }
+    }
+  ],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

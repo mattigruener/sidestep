@@ -1,0 +1,392 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "06:46",
+      "arrive": "07:25",
+      "extra_min": 2.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 15,
+          "at_min": 418.1289166739108,
+          "at": "06:58",
+          "open": true
+        },
+        {
+          "id": "p_d8856239d9",
+          "name": "Market Street Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.367365,
+          "lon": -71.09427,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 2,
+          "at_min": 425.2486667434343,
+          "at": "07:05",
+          "open": true
+        },
+        {
+          "id": "p_4bba4218f0",
+          "name": "Binney Street Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.365988,
+          "lon": -71.089288,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 433.4257953712074,
+          "at": "07:13",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 35.9,
+        "route": 38.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:46, arrive 07:25"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "3 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.175,
+          "b": 0.312,
+          "diff": 0.137,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.497,
+          "b": 0.527,
+          "diff": 0.03,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.169,
+          "diff": -0.026,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.401,
+          "b": 0.434,
+          "diff": 0.033,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.79,
+          "diff": 0.067,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.153,
+          "b": 0.158,
+          "diff": 0.005,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.012,
+          "b": 0.007,
+          "diff": -0.005,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.675,
+          "b": 0.585,
+          "diff": -0.09,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.056,
+          "b": 0.089,
+          "diff": 0.033,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.347,
+          "b": 0.46,
+          "diff": 0.113,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.125,
+          "b": 0.126,
+          "diff": 0.001,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.249,
+          "b": 0.269,
+          "diff": 0.02,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.148,
+          "b": 0.072,
+          "diff": -0.076,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.141,
+          "b": 0.071,
+          "diff": -0.07,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "canopy",
+        "green",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        "envi-12",
+        "envi-15",
+        "envi-00",
+        "envi-14"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "15:50",
+      "arrive": "16:29",
+      "extra_min": 2.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_4bba4218f0",
+          "name": "Binney Street Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.365988,
+          "lon": -71.089288,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 961.418165233916,
+          "at": "16:01",
+          "open": true
+        },
+        {
+          "id": "p_d8856239d9",
+          "name": "Market Street Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.367365,
+          "lon": -71.09427,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 2,
+          "at_min": 969.5987226515854,
+          "at": "16:10",
+          "open": true
+        },
+        {
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 14,
+          "at_min": 976.6811827109378,
+          "at": "16:17",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 35.9,
+        "route": 38.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:50, arrive 16:29"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "3 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.177,
+          "b": 0.312,
+          "diff": 0.135,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.497,
+          "b": 0.525,
+          "diff": 0.028,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.17,
+          "diff": -0.025,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.401,
+          "b": 0.435,
+          "diff": 0.034,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.789,
+          "diff": 0.066,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.04,
+          "b": 0.049,
+          "diff": 0.009,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.012,
+          "b": 0.007,
+          "diff": -0.005,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.694,
+          "b": 0.613,
+          "diff": -0.081,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.028,
+          "b": 0.044,
+          "diff": 0.016,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.407,
+          "b": 0.515,
+          "diff": 0.108,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.125,
+          "b": 0.126,
+          "diff": 0.001,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.223,
+          "b": 0.241,
+          "diff": 0.018,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.148,
+          "b": 0.072,
+          "diff": -0.076,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.141,
+          "b": 0.072,
+          "diff": -0.069,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "green",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        "envi-12",
+        "envi-15",
+        "envi-00",
+        "envi-14"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

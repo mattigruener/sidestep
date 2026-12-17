@@ -1,0 +1,335 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "16:35",
+      "arrive": "17:14",
+      "extra_min": 12.2,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Public Library (main branch, Broadway)",
+            "pt": [
+              42.3727,
+              -71.1112
+            ]
+          },
+          "match": "places",
+          "off_m": 149,
+          "id": "p_20d2f1bfc2",
+          "name": "Cambridge Public Library",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.374032,
+          "lon": -71.111044,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 59,
+          "at_min": 1018.781103366663,
+          "at": "16:59",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.8,
+        "route": 36.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+12.2 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:35, arrive 17:14"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Cambridge Public Library: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.283,
+          "b": 0.225,
+          "diff": -0.058,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.401,
+          "b": 0.376,
+          "diff": -0.025,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.366,
+          "b": 0.314,
+          "diff": -0.052,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.316,
+          "b": 0.384,
+          "diff": 0.068,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.664,
+          "b": 0.675,
+          "diff": 0.011,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.032,
+          "b": 0.052,
+          "diff": 0.02,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.612,
+          "b": 0.635,
+          "diff": 0.023,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.047,
+          "b": 0.041,
+          "diff": -0.006,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.489,
+          "b": 0.44,
+          "diff": -0.049,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.222,
+          "b": 0.126,
+          "diff": -0.096,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.281,
+          "b": 0.297,
+          "diff": 0.016,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.144,
+          "diff": -0.007,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.337,
+          "b": 0.286,
+          "diff": -0.051,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "gaps-time-04",
+        "gaps-time-05",
+        "envi-21"
+      ]
+    },
+    {
+      "trip_seq": 3,
+      "route_id": "r9",
+      "depart": "17:30",
+      "arrive": "17:46",
+      "extra_min": 0.5,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank by the Anderson and Weeks Bridges",
+            "pt": [
+              42.3705,
+              -71.119
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank by the Anderson and Weeks Bridges",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3705,
+          "lon": -71.119,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1061.6,
+          "at": "17:42",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 15.8,
+        "route": 16.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.5 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:30, arrive 17:46"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank by the Anderson and Weeks Bridges: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.129,
+          "b": 0.174,
+          "diff": 0.045,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.588,
+          "b": 0.504,
+          "diff": -0.084,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.171,
+          "b": 0.198,
+          "diff": 0.027,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.52,
+          "b": 0.46,
+          "diff": -0.06,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.61,
+          "b": 0.655,
+          "diff": 0.045,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.245,
+          "b": 0.216,
+          "diff": -0.029,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.549,
+          "b": 0.496,
+          "diff": -0.053,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.631,
+          "b": 0.625,
+          "diff": -0.006,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.024,
+          "b": 0.029,
+          "diff": 0.005,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.279,
+          "b": 0.308,
+          "diff": 0.029,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.18,
+          "b": 0.241,
+          "diff": 0.061,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.218,
+          "diff": -0.008,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.134,
+          "b": 0.133,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.095,
+          "b": 0.095,
+          "diff": 0.0,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "gaps-time-00"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

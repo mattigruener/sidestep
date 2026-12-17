@@ -1,0 +1,203 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "09:35",
+      "arrive": "09:58",
+      "extra_min": 3.6,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "MIT Museum, Main St (Kendall Square)",
+            "pt": [
+              42.36215,
+              -71.08637
+            ]
+          },
+          "match": "places",
+          "off_m": 20,
+          "id": "p_00ec2e189f",
+          "name": "MIT Museum",
+          "category": "culture",
+          "subcategory": "museum",
+          "lat": 42.361975,
+          "lon": -71.086415,
+          "hours": "10:00-17:00",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 20,
+          "at_min": 594.0,
+          "at": "09:54",
+          "open": false
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 18.9,
+        "route": 22.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.6 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:35, arrive 09:58"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "MIT Museum is closed at 09:54 (10:00-17:00)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.343,
+          "b": 0.332,
+          "diff": -0.011,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.41,
+          "b": 0.356,
+          "diff": -0.054,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.327,
+          "b": 0.375,
+          "diff": 0.048,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.36,
+          "b": 0.324,
+          "diff": -0.036,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.794,
+          "b": 0.771,
+          "diff": -0.023,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.147,
+          "diff": 0.005,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.005,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.59,
+          "b": 0.648,
+          "diff": 0.058,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.089,
+          "b": 0.077,
+          "diff": -0.012,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.441,
+          "b": 0.441,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.286,
+          "b": 0.271,
+          "diff": -0.015,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.195,
+          "diff": -0.034,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.071,
+          "b": 0.121,
+          "diff": 0.05,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.344,
+          "b": 0.391,
+          "diff": 0.047,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Ryff, C. D. (1989) Happiness is everything, or is it? Explorations on the meaning of psychological well-being. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.57.6.1069",
+          "finding": "Purpose in life and continued personal growth are core parts of psychological well-being, including in later adulthood.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.57.6.1069",
+            "title": "Happiness is everything, or is it? Explorations on the meaning of psychological well-being.",
+            "year": 1989,
+            "authors": "Ryff",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        },
+        {
+          "citation": "Fried, L. P. et al. (2004) A social model for health promotion for an aging population: initial evidence on the Experience Corps model. Journal of Urban Health",
+          "finding": "Older adults who took on meaningful, challenging roles reported more purpose and activity, which supports looking for new roles after retirement.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1093/jurban/jth094",
+              "title": "A Social Model for Health Promotion for an Aging Population: Initial Evidence on the Experience Corps Model",
+              "year": 2004,
+              "authors": "Fried",
+              "journal": "Journal of Urban Health: Bulletin of the New York Academy of Medicine"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

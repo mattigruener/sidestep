@@ -1,0 +1,82 @@
+{
+  "status": "submitted",
+  "pid": 47104,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r9",
+      "depart": "16:30",
+      "stops": [
+        {
+          "name": "Cambridge Public Library (Main Branch), Broadway",
+          "pt": [
+            42.3722,
+            -71.1112
+          ],
+          "minutes": 6
+        }
+      ],
+      "change": "Leave work at 4:30 and walk home via the Main Library on Broadway. Stay about 6 minutes, and spend them on whatever you choose: a magazine, a bench, a book you pick for yourself.",
+      "why": "Your day is set by your manager's schedule and your kids' routines, and this gives you one small stretch where you decide. The stop is yours, with nothing to organise and no one to answer to. The route adds only 2.3 min of walking. With a 6 min stop that makes about 8 min extra, inside your 10 min budget. You would be home around 5:05 pm instead of 4:56. It is on your usual way home, so you can do it on any weekday, and skip it or change it when the day asks for that.",
+      "evidence": [
+        {
+          "citation": "Ryan, R. M., & Deci, E. L. (2000) Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist",
+          "doi": "10.1037/0003-066X.55.1.68",
+          "finding": "Feeling autonomous, meaning that your actions are your own choice, is a basic psychological need and supports well-being."
+        },
+        {
+          "citation": "Sonnentag, S. (2012) Psychological detachment from work during leisure time: The benefits of mentally disengaging from work. Current Directions in Psychological Science",
+          "doi": "10.1177/0963721411434979",
+          "finding": "Mentally switching off from work in non-work time is linked to better well-being and recovery."
+        }
+      ],
+      "when": "After work, leaving at 4:30 pm (trip home)",
+      "caveats": "The profile says you want to be home by about 4:30, but the walk already gets you home around 4:56, so check the extra ~9 minutes is fine for your kids' routine. The library's hours (usually open until evening on weekdays) are assumed, not checked. The route times are modelled. If a day is too tight, take the plain route. The point is that the choice is yours, so swap the library for a cafe or a bench whenever you like.",
+      "index": 0,
+      "arrive": "17:04",
+      "extra_min": 8.3,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Public Library (Main Branch), Broadway",
+            "pt": [
+              42.3722,
+              -71.1112
+            ]
+          },
+          "match": "places",
+          "off_m": 204,
+          "id": "p_20d2f1bfc2",
+          "name": "Cambridge Public Library",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.374032,
+          "lon": -71.111044,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 6.0,
+          "dist_m": 104,
+          "at_min": 999.8275410343877,
+          "at": "16:40",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Try this on your walk home: leave at 4:30 as usual, but go past the Main Library on Broadway and take about 6 minutes there for whatever you feel like. Read, sit, wander the shelves. It adds only around 8 minutes in all, and it's a small stretch of the day that is yours, with nobody's schedule in it. If one day doesn't allow it, just walk straight home. Wanting this isn't selfish.",
+  "considered": "I tried loops via the north of Harvard (the Common area, 7–14 min extra) and via Harvard Square (5.2 min extra, leaving little time to stop). Both ate most of the budget or ran too long. The Broadway library route costs only 2.3 min and leaves room for a 6 min stop. I skipped the morning trip: arrival at 8:41 is fixed and the mornings are driven by the kids, so extra time there would only add pressure.",
+  "stats": {
+    "steps": 6,
+    "tool_calls": 12,
+    "input_tokens": 43008,
+    "output_tokens": 5966,
+    "cost_usd": 0.0724,
+    "seconds": 50.6
+  },
+  "error": null
+}

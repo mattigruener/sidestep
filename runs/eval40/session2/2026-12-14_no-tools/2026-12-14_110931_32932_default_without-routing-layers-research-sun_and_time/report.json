@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "17:00",
+      "arrive": "17:26",
+      "extra_min": 12.4,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common, bench near the Mass Ave edge",
+            "pt": [
+              42.3785,
+              -71.12
+            ]
+          },
+          "match": "places",
+          "off_m": 95,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 79,
+          "at_min": 1034.3,
+          "at": "17:14",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 13.3,
+        "route": 20.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+12.4 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:26"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.557,
+          "b": 0.441,
+          "diff": -0.116,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.678,
+          "b": 0.481,
+          "diff": -0.197,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.094,
+          "b": 0.196,
+          "diff": 0.102,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.504,
+          "b": 0.421,
+          "diff": -0.083,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.902,
+          "b": 0.832,
+          "diff": -0.07,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.138,
+          "b": 0.12,
+          "diff": -0.018,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.478,
+          "b": 0.618,
+          "diff": 0.14,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.114,
+          "b": 0.073,
+          "diff": -0.041,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.844,
+          "b": 0.594,
+          "diff": -0.25,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.308,
+          "b": 0.224,
+          "diff": -0.084,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.202,
+          "b": 0.224,
+          "diff": 0.022,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.087,
+          "b": 0.107,
+          "diff": 0.02,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.051,
+          "diff": 0.051,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Seligman, M. E. P., Steen, T. A., Park, N., & Peterson, C. (2005) Positive psychology progress: Empirical validation of interventions. American Psychologist",
+          "doi": "10.1037/0003-066X.60.5.410",
+          "finding": "Writing down three good things each day, and why they happened, raised happiness and lowered depressive symptoms for up to six months.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.60.5.410",
+            "title": "Positive Psychology Progress: Empirical Validation of Interventions.",
+            "year": 2005,
+            "authors": "Seligman, Steen, Park",
+            "journal": "American Psychologist"
+          }
+        },
+        {
+          "citation": "Emmons, R. A., & McCullough, M. E. (2003) Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.84.2.377",
+          "finding": "Regularly listing things you are grateful for improved well-being compared with listing hassles.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.84.2.377",
+            "title": "Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life.",
+            "year": 2003,
+            "authors": "Emmons, McCullough",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r12",
+      "depart": "19:33",
+      "arrive": "20:05",
+      "extra_min": 4.5,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Red Line station",
+            "pt": [
+              42.3734,
+              -71.1189
+            ]
+          },
+          "match": "places",
+          "off_m": 234,
+          "id": "p_e78c4bb6cf",
+          "name": "Harvard Square History Station",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.375448,
+          "lon": -71.119515,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 99,
+          "at_min": 1179.183707406356,
+          "at": "19:39",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Central Red Line station",
+            "pt": [
+              42.3654,
+              -71.1038
+            ]
+          },
+          "match": "places",
+          "off_m": 17,
+          "id": "p_5ea3d420ad",
+          "name": "Central Square Subway Station",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.365349,
+          "lon": -71.103602,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 5,
+          "at_min": 1183.0,
+          "at": "19:43",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 27.1,
+        "route": 31.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.5 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:33, arrive 20:05"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Harvard Square History Station: hours assumed; Central Square Subway Station: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 10.1,
+        "route": 27.9
+      },
+      "scores": {
+        "noise": {
+          "a": 0.171,
+          "b": 0.111,
+          "diff": -0.06,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.994,
+          "b": 0.993,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.2,
+          "b": 0.302,
+          "diff": 0.102,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.611,
+          "b": 0.471,
+          "diff": -0.14,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.201,
+          "b": 0.276,
+          "diff": 0.075,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.429,
+          "b": 0.462,
+          "diff": 0.033,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.624,
+          "diff": -0.047,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.021,
+          "b": 0.019,
+          "diff": -0.002,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.329,
+          "b": 0.308,
+          "diff": -0.021,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.438,
+          "b": 0.303,
+          "diff": -0.135,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.169,
+          "b": 0.148,
+          "diff": -0.021,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.108,
+          "b": 0.098,
+          "diff": -0.01,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.672,
+          "b": 0.525,
+          "diff": -0.147,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Zuurbier M, Hoek G, Oldenwening M, et al. (2010) Commuters' exposure to particulate matter air pollution is affected by mode of transport, fuel type, and route. Environmental Health Perspectives",
+          "doi": "10.1289/ehp.0900518",
+          "finding": "Commuters in buses and cars had higher particulate exposure than cyclists and walkers, and route choice changed exposure.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_not_found",
+            "search": {
+              "verdict": "found",
+              "title_match": 1.0,
+              "match": {
+                "doi": "10.1289/ehp.0901622",
+                "title": "Commuters’ Exposure to Particulate Matter Air Pollution Is Affected by Mode of Transport, Fuel Type, and Route",
+                "year": 2010,
+                "authors": "Zuurbier, Hoek, Oldenwening",
+                "journal": "Environmental Health Perspectives"
+              }
+            }
+          }
+        },
+        {
+          "citation": "Tainio M, de Nazelle AJ, Götschi T, et al. (2016) Can air pollution negate the health benefits of cycling and walking? Preventive Medicine",
+          "doi": "10.1016/j.ypmed.2016.02.002",
+          "finding": "In most settings the benefits of walking outweigh the extra pollution inhaled, so a walking trip on moderately polluted streets is still a net gain.",
+          "sweep": {
+            "paper": "10.1016/j.ypmed.2016.02.002",
+            "title": "Can air pollution negate the health benefits of cycling and walking?",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.ypmed.2016.02.002",
+            "title": "Can air pollution negate the health benefits of cycling and walking?",
+            "year": 2016,
+            "authors": "Tainio, de Nazelle, Götschi",
+            "journal": "Preventive Medicine"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

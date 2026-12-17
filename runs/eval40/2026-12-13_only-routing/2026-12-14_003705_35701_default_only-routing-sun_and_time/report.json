@@ -1,0 +1,210 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r11",
+      "depart": "09:30",
+      "arrive": "10:12",
+      "extra_min": 9.2,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Formaggio Kitchen, Huron Village (coffee stop)",
+            "pt": [
+              42.3835,
+              -71.1445
+            ]
+          },
+          "match": "places",
+          "off_m": 913,
+          "id": "p_3969b52c11",
+          "name": "Formaggio Kitchen Inc.",
+          "category": "local",
+          "subcategory": "independent",
+          "lat": 42.381396,
+          "lon": -71.133763,
+          "hours": "Mo-Sa 10:00-18:00; Su 12:00-17:00",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 730,
+          "at_min": 607.4817281186456,
+          "at": "10:07",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 33.1,
+        "route": 39.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.2 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:30, arrive 10:12"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Formaggio Kitchen Inc. is 730 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.257,
+          "b": 0.119,
+          "diff": -0.138,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.736,
+          "b": 0.788,
+          "diff": 0.052,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.088,
+          "b": 0.08,
+          "diff": -0.008,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.602,
+          "b": 0.715,
+          "diff": 0.113,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.765,
+          "b": 0.722,
+          "diff": -0.043,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.174,
+          "b": 0.254,
+          "diff": 0.08,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.188,
+          "b": 0.329,
+          "diff": 0.141,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.404,
+          "b": 0.388,
+          "diff": -0.016,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.169,
+          "b": 0.107,
+          "diff": -0.062,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.43,
+          "b": 0.27,
+          "diff": -0.16,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.18,
+          "b": 0.068,
+          "diff": -0.112,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.32,
+          "b": 0.368,
+          "diff": 0.048,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.035,
+          "diff": 0.035,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.005,
+          "b": 0.025,
+          "diff": 0.02,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social Interactions and Well-Being: The Surprising Power of Weak Ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief interactions with weak ties, such as baristas and neighbours, felt happier and more connected on that day.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley & Schroeder (2014) Mistakenly Seeking Solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "Commuters who talked to strangers had a more positive trip than those who kept to themselves, although they expected the opposite.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

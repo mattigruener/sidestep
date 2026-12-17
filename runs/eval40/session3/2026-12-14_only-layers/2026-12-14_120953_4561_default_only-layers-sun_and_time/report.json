@@ -1,0 +1,364 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r5",
+      "depart": "10:38",
+      "arrive": "11:06",
+      "extra_min": 7.6,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_8180275136",
+          "name": "Bench, Donnelly Field",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.370791,
+          "lon": -71.090874,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 660.0,
+          "at": "11:00",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 20.3,
+        "route": 25.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.6 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 11:06, after the fixed 11:05: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Donnelly Field: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.054,
+          "b": 0.353,
+          "diff": 0.299,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.33,
+          "b": 0.441,
+          "diff": 0.111,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.398,
+          "b": 0.204,
+          "diff": -0.194,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.298,
+          "b": 0.479,
+          "diff": 0.181,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.497,
+          "b": 0.798,
+          "diff": 0.301,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.208,
+          "b": 0.331,
+          "diff": 0.123,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.682,
+          "b": 0.571,
+          "diff": -0.111,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.016,
+          "b": 0.065,
+          "diff": 0.049,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.287,
+          "b": 0.551,
+          "diff": 0.264,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.166,
+          "b": 0.098,
+          "diff": -0.068,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.09,
+          "b": 0.158,
+          "diff": 0.068,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.041,
+          "b": 0.191,
+          "diff": 0.15,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.362,
+          "b": 0.162,
+          "diff": -0.2,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "noise"
+      ],
+      "evidence": [
+        {
+          "citation": "Hendrick P, et al. (2010) The effectiveness of walking as an intervention for low back pain: a systematic review. European Spine J",
+          "doi": "10.1007/s00586-010-1412-z",
+          "finding": "Walking was a useful, low-risk part of care for low back pain, with benefit shown mainly for people with chronic symptoms.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1007/s00586-010-1412-z",
+            "title": "The effectiveness of walking as an intervention for low back pain: a systematic review",
+            "year": 2010,
+            "authors": "Hendrick, Te Wake, Tikkisetty",
+            "journal": "European Spine Journal"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 3,
+      "route_id": "r6",
+      "depart": "17:25",
+      "arrive": "18:03",
+      "extra_min": 10.0,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_8180275136",
+          "name": "Bench, Donnelly Field",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.370791,
+          "lon": -71.090874,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1048.9,
+          "at": "17:29",
+          "open": true
+        },
+        {
+          "id": "p_a7ca28517d",
+          "name": "Bench, Sennott Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.368499,
+          "lon": -71.101715,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1066.1000000000001,
+          "at": "17:46",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 28.4,
+        "route": 35.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+10.0 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:25, arrive 18:03"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Bench, Donnelly Field: hours assumed; Bench, Sennott Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.409,
+          "b": 0.289,
+          "diff": -0.12,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.442,
+          "b": 0.501,
+          "diff": 0.059,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.192,
+          "b": 0.167,
+          "diff": -0.025,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.397,
+          "b": 0.47,
+          "diff": 0.073,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.796,
+          "b": 0.754,
+          "diff": -0.042,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.068,
+          "b": 0.11,
+          "diff": 0.042,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.566,
+          "b": 0.62,
+          "diff": 0.054,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.067,
+          "b": 0.057,
+          "diff": -0.01,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.594,
+          "b": 0.489,
+          "diff": -0.105,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.381,
+          "b": 0.203,
+          "diff": -0.178,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.242,
+          "b": 0.293,
+          "diff": 0.051,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.259,
+          "diff": 0.108,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.215,
+          "b": 0.111,
+          "diff": -0.104,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Hendrick P, et al. (2010) The effectiveness of walking as an intervention for low back pain: a systematic review. European Spine J",
+          "doi": "10.1007/s00586-010-1412-z",
+          "finding": "Walking was a useful, low-risk part of care for low back pain, with benefit shown mainly for people with chronic symptoms.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1007/s00586-010-1412-z",
+            "title": "The effectiveness of walking as an intervention for low back pain: a systematic review",
+            "year": 2010,
+            "authors": "Hendrick, Te Wake, Tikkisetty",
+            "journal": "European Spine Journal"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

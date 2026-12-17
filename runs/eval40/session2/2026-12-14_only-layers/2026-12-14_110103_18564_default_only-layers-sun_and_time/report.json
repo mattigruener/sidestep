@@ -1,0 +1,344 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:10",
+      "arrive": "16:51",
+      "extra_min": 14.8,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_11e20467e0",
+          "name": "Bench, Charles River Basin",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.358766,
+          "lon": -71.087283,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 978.0,
+          "at": "16:18",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 39.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+14.8 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:51"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Charles River Basin: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.187,
+          "b": 0.055,
+          "diff": -0.132,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.367,
+          "diff": 0.104,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.102,
+          "diff": -0.06,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.439,
+          "diff": 0.189,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.594,
+          "diff": -0.098,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.211,
+          "b": 0.343,
+          "diff": 0.132,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.702,
+          "diff": 0.702,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.57,
+          "diff": -0.129,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.014,
+          "b": 0.007,
+          "diff": -0.007,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.454,
+          "b": 0.14,
+          "diff": -0.314,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.041,
+          "diff": 0.016,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.192,
+          "b": 0.083,
+          "diff": -0.109,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.031,
+          "diff": -0.027,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.026,
+          "diff": -0.023,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting lowered rumination and related brain activity compared with a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "White, Alcock, Wheeler, Depledge (2013) Coastal proximity, health and well-being: results from a longitudinal panel survey. Health & Place",
+          "finding": "Living nearer the coast was linked to better self-reported health and well-being.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1016/j.healthplace.2013.05.006",
+              "title": "Coastal proximity, health and well-being: Results from a longitudinal panel survey",
+              "year": 2013,
+              "authors": "White, Alcock, Wheeler",
+              "journal": "Health &amp; Place"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:00",
+      "arrive": "07:39",
+      "extra_min": 12.8,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 39.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+12.8 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 07:39, after the fixed 07:36: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.182,
+          "b": 0.056,
+          "diff": -0.126
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.373,
+          "diff": 0.11
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.104,
+          "diff": -0.058
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.438,
+          "diff": 0.188
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.596,
+          "diff": -0.096
+        },
+        "sun": {
+          "a": 0.185,
+          "b": 0.448,
+          "diff": 0.263
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.687,
+          "diff": 0.687
+        },
+        "people": {
+          "a": 0.72,
+          "b": 0.604,
+          "diff": -0.116
+        },
+        "birdsong": {
+          "a": 0.026,
+          "b": 0.018,
+          "diff": -0.008
+        },
+        "air": {
+          "a": 0.394,
+          "b": 0.093,
+          "diff": -0.301
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.04,
+          "diff": 0.015
+        },
+        "dogs": {
+          "a": 0.214,
+          "b": 0.095,
+          "diff": -0.119
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.032,
+          "diff": -0.026
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.027,
+          "diff": -0.022
+        }
+      },
+      "cited_scores": [
+        "green",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "Walking in nature, compared with an urban road, reduced rumination.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

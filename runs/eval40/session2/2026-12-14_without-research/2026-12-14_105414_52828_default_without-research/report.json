@@ -1,0 +1,396 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r7",
+      "depart": "16:10",
+      "arrive": "16:39",
+      "extra_min": 6.5,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_7cb7ee11a7",
+          "name": "Artwork, Reardon Square",
+          "category": "culture",
+          "subcategory": "artwork",
+          "lat": 42.36553,
+          "lon": -71.090839,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 986.1,
+          "at": "16:26",
+          "open": true
+        },
+        {
+          "id": "p_aae2323998",
+          "name": "(Tendrils)",
+          "category": "culture",
+          "subcategory": "artwork",
+          "lat": 42.365965,
+          "lon": -71.094876,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 991.7,
+          "at": "16:35",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 24.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.5 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:39"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Artwork, Reardon Square: hours assumed; (Tendrils): hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.169,
+          "diff": -0.046,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.457,
+          "diff": -0.023,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.205,
+          "diff": 0.016,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.444,
+          "diff": 0.045,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.692,
+          "diff": -0.034,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.101,
+          "b": 0.116,
+          "diff": 0.015,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.001,
+          "diff": -0.001,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.696,
+          "b": 0.685,
+          "diff": -0.011,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.03,
+          "b": 0.026,
+          "diff": -0.004,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.387,
+          "b": 0.352,
+          "diff": -0.035,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.106,
+          "diff": 0.036,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.212,
+          "b": 0.257,
+          "diff": 0.045,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.203,
+          "diff": 0.174,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.153,
+          "diff": 0.028,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "green",
+        "history"
+      ],
+      "evidence": [
+        {
+          "citation": "Kaplan, S. (1995) The restorative effects of nature: toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Attention restores when people take in 'soft fascination' from natural and pleasant surroundings, rather than directed screen-based attention.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 0.86,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        },
+        {
+          "citation": "Nisbet, E. K. & Zelenski, J. M. (2011) Underestimating nearby nature: affective forecasting errors obscure the happy path to sustainability. Psychological Science",
+          "doi": "10.1177/0956797611418527",
+          "finding": "People underestimate how much happier they feel after walking outdoors in nearby nature than through indoor or built routes.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797611418527",
+            "title": "Underestimating Nearby Nature",
+            "year": 2011,
+            "authors": "Nisbet, Zelenski",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "07:05",
+      "arrive": "07:31",
+      "extra_min": 3.5,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_aae2323998",
+          "name": "(Tendrils)",
+          "category": "culture",
+          "subcategory": "artwork",
+          "lat": 42.365965,
+          "lon": -71.094876,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 1.0,
+          "dist_m": 0,
+          "at_min": 427.5,
+          "at": "07:08",
+          "open": true
+        },
+        {
+          "id": "p_7cb7ee11a7",
+          "name": "Artwork, Reardon Square",
+          "category": "culture",
+          "subcategory": "artwork",
+          "lat": 42.36553,
+          "lon": -71.090839,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 1.0,
+          "dist_m": 0,
+          "at_min": 433.1,
+          "at": "07:14",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 24.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.5 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:05, arrive 07:31"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: (Tendrils): hours assumed; Artwork, Reardon Square: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.211,
+          "b": 0.169,
+          "diff": -0.042,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.445,
+          "diff": -0.035,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.218,
+          "diff": 0.029,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.444,
+          "diff": 0.045,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.691,
+          "diff": -0.035,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.165,
+          "b": 0.163,
+          "diff": -0.002,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.001,
+          "diff": -0.001,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.681,
+          "b": 0.665,
+          "diff": -0.016,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.058,
+          "b": 0.053,
+          "diff": -0.005,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.325,
+          "b": 0.297,
+          "diff": -0.028,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.11,
+          "diff": 0.04,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.236,
+          "b": 0.281,
+          "diff": 0.045,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.169,
+          "diff": 0.14,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.164,
+          "diff": 0.039,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "green",
+        "history"
+      ],
+      "evidence": [
+        {
+          "citation": "Kaplan, S. (1995) The restorative effects of nature: toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Attention restores when people take in 'soft fascination' from natural and pleasant surroundings, rather than directed screen-based attention.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 0.86,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

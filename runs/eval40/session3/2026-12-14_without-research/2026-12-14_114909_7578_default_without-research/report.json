@@ -1,0 +1,372 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:18",
+      "arrive": "07:40",
+      "extra_min": 0.4,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 22.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:18, arrive 07:40"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.153,
+          "b": 0.461,
+          "diff": 0.308
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.56,
+          "diff": 0.132
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.145,
+          "diff": -0.079
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.397,
+          "diff": 0.016
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.767,
+          "diff": 0.061
+        },
+        "sun": {
+          "a": 0.183,
+          "b": 0.18,
+          "diff": -0.003
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.014,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.68,
+          "b": 0.526,
+          "diff": -0.154
+        },
+        "birdsong": {
+          "a": 0.057,
+          "b": 0.165,
+          "diff": 0.108
+        },
+        "air": {
+          "a": 0.29,
+          "b": 0.398,
+          "diff": 0.108
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.178,
+          "diff": 0.025
+        },
+        "dogs": {
+          "a": 0.234,
+          "b": 0.223,
+          "diff": -0.011
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.11,
+          "diff": -0.049
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.168,
+          "diff": -0.015
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Stansfeld, S. A. & Matheson, M. P. (2003) Noise pollution: non-auditory effects on health. British Medical Bulletin",
+          "doi": "10.1093/bmb/ldg033",
+          "finding": "Chronic noise exposure is linked to stress responses, annoyance and poorer wellbeing.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1093/bmb/ldg033",
+            "title": "Noise pollution: non-auditory effects on health",
+            "year": 2003,
+            "authors": "Stansfeld, Matheson",
+            "journal": "British Medical Bulletin"
+          }
+        },
+        {
+          "citation": "Berman, M. G., Jonides, J. & Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Time with natural settings improved attention and mood-related restoration compared with urban settings.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r7",
+      "depart": "17:00",
+      "arrive": "17:29",
+      "extra_min": 7.5,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_11e20467e0",
+          "name": "Bench, Charles River Basin",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.358766,
+          "lon": -71.087283,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 1022.6,
+          "at": "17:03",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 23.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.5 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:29"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Charles River Basin: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.157,
+          "b": 0.352,
+          "diff": 0.195,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.493,
+          "diff": 0.065,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.119,
+          "diff": -0.105,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.408,
+          "diff": 0.027,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.702,
+          "diff": -0.004,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.132,
+          "diff": 0.005,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.239,
+          "diff": 0.225,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.679,
+          "b": 0.563,
+          "diff": -0.116,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.029,
+          "b": 0.062,
+          "diff": 0.033,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.354,
+          "b": 0.363,
+          "diff": 0.009,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.144,
+          "diff": -0.009,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.211,
+          "b": 0.164,
+          "diff": -0.047,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.068,
+          "diff": -0.091,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.127,
+          "diff": -0.056,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "noise",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "White, M., Smith, A., Humphryes, K., Pahl, S., Snelling, D. & Depledge, M. (2010) Blue space: The importance of water for preference, affect, and restorativeness ratings of natural and built scenes. Journal of Environmental Psychology",
+          "doi": "10.1016/j.jenvp.2010.01.011",
+          "finding": "Scenes with water were rated more restorative and gave a more positive mood than comparable scenes without water.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_other_paper",
+            "doi_points_to": {
+              "doi": "10.1016/j.jenvp.2010.01.011",
+              "title": "A comparison of the restorative effect of a natural environment with that of a simulated natural environment",
+              "year": 2010,
+              "authors": "Kjellgren, Buhrkall",
+              "journal": "Journal of Environmental Psychology"
+            },
+            "search": {
+              "verdict": "found",
+              "title_match": 1.0,
+              "match": {
+                "doi": "10.1016/j.jenvp.2010.04.004",
+                "title": "Blue space: The importance of water for preference, affect, and restorativeness ratings of natural and built scenes",
+                "year": 2010,
+                "authors": "White, Smith, Humphryes",
+                "journal": "Journal of Environmental Psychology"
+              }
+            }
+          }
+        },
+        {
+          "citation": "Berman, M. G., Jonides, J. & Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Brief exposure to nature improves attention and restoration.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

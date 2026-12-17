@@ -1,0 +1,97 @@
+{
+  "pid": 44228,
+  "name": "Maya Russo",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.369337,
+    "lon": -71.08465,
+    "hood": "East Cambridge"
+  },
+  "work": {
+    "lat": 42.361704,
+    "lon": -71.081982,
+    "hood": "Area 2/MIT"
+  },
+  "outcome": {
+    "id": "O15",
+    "area": "Psychological",
+    "outcome": "Feels confident in their own abilities",
+    "subgoal": "I want to trust that I can handle new things.",
+    "scenario": "The user moved from abroad six months ago for a job in Kendall and still feels unsure of the city, the accents and the unwritten rules at work. They are capable, but have started avoiding anything unfamiliar, which only makes the unfamiliar feel bigger.",
+    "fit": "Young, works near Kendall",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:19 (trip 0)",
+    "work end 18:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:00",
+      "arrive": "07:19",
+      "minutes": 19.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.369337,
+        -71.08465
+      ],
+      "to_pt": [
+        42.361704,
+        -71.081982
+      ],
+      "km": 0.87,
+      "limits": {
+        "arrive_by": "07:19",
+        "next_depart": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 19.1,
+          "metres": 1531
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:00",
+      "arrive": "18:19",
+      "minutes": 19.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.361704,
+        -71.081982
+      ],
+      "to_pt": [
+        42.369337,
+        -71.08465
+      ],
+      "km": 0.87,
+      "limits": {
+        "depart_not_before": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 19.1,
+          "metres": 1531
+        }
+      ]
+    }
+  ]
+}

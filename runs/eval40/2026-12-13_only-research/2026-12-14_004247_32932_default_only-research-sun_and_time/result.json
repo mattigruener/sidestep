@@ -1,0 +1,180 @@
+{
+  "status": "submitted",
+  "pid": 32932,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.3787,
+          -71.1157
+        ],
+        [
+          42.3777,
+          -71.1138
+        ]
+      ],
+      "depart": "08:15",
+      "stops": [
+        {
+          "name": "Harvard Museum of Natural History, Oxford St",
+          "pt": [
+            42.3787,
+            -71.1157
+          ],
+          "minutes": 0
+        },
+        {
+          "name": "Memorial Hall",
+          "pt": [
+            42.3777,
+            -71.1138
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave at your usual 8:15 and walk down Oxford Street past the Natural History Museum, then past Memorial Hall's tower before the last stretch to work.",
+      "why": "You want to feel proud of what you've done over 20 years. Walking past grand old buildings and big trees is a small dose of awe, which in the research left people feeling they had more time and more satisfaction with life. It adds about 1 to 3 minutes and keeps you in time for 8:28. Still on foot, so no change of mode.",
+      "evidence": [
+        "gaps-psych-01",
+        "spir-03",
+        "envi-20"
+      ],
+      "when": "Morning walk to work, leaving 8:15",
+      "caveats": "The evidence is indirect: awe and life satisfaction, not pride in your career, and it comes from lab studies. The route is not timed here. If you are running late, take the usual way.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "08:33",
+      "extra_min": 4.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Museum of Natural History, Oxford St",
+            "pt": [
+              42.3787,
+              -71.1157
+            ]
+          },
+          "match": "places",
+          "off_m": 26,
+          "id": "p_f8c4b9f034",
+          "name": "Harvard Museum of Natural History",
+          "category": "culture",
+          "subcategory": "museum",
+          "lat": 42.378466,
+          "lon": -71.115646,
+          "hours": "Mo-Su 09:00-17:00",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 12,
+          "at_min": 502.7441006917986,
+          "at": "08:23",
+          "open": false
+        },
+        {
+          "given": {
+            "name": "Memorial Hall",
+            "pt": [
+              42.3777,
+              -71.1138
+            ]
+          },
+          "match": "places",
+          "off_m": 226,
+          "id": "p_ad557c564f",
+          "name": "Memorial Hall",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.375942,
+          "lon": -71.115181,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 150,
+          "at_min": 507.6370850183265,
+          "at": "08:28",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.379,
+          -71.1215
+        ]
+      ],
+      "depart": "17:00",
+      "stops": [
+        {
+          "name": "Cambridge Common (big shade trees, near the Washington Elm site)",
+          "pt": [
+            42.379,
+            -71.1215
+          ],
+          "minutes": 3
+        }
+      ],
+      "change": "After work, walk home via Cambridge Common. Take 3 minutes on a bench under the big trees and let yourself think of one thing that a patient or coworker thanked you for this week.",
+      "why": "The Common has dense tree canopy, green space and history, which the evidence links to better mood and well-being. A short bout of walking in green space helps self-esteem and rumination. A quiet pause is a gentle cue to take in the praise you usually brush off. Extra time is about 4 minutes walking plus 3 minutes sitting, around 7 in total, within your 10-minute budget. It is still daylight (sunset 18:37).",
+      "evidence": [
+        "gaps-psych-04",
+        "spir-09",
+        "gaps-psych-01"
+      ],
+      "when": "Walk home, leaving work at 5:00 pm",
+      "caveats": "The evidence is thin and indirect. Some of it is on children, and one study found green no better than urban for self-esteem. The reflection prompt is my own idea, not tested. Extra minutes are my estimate. Skip the bench if you are short of time.",
+      "index": 1,
+      "route_id": "r4",
+      "arrive": "17:29",
+      "extra_min": 16.1,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common (big shade trees, near the Washington Elm site)",
+            "pt": [
+              42.379,
+              -71.1215
+            ]
+          },
+          "match": "places",
+          "off_m": 146,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1032.571828422225,
+          "at": "17:13",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Kenneth, here are two small changes to try. In the morning, leave at 8:15 as usual but go down Oxford Street past the Natural History Museum and Memorial Hall. It costs a minute or two and gives you some fine old buildings to start the day. On the way home, go via Cambridge Common and sit under the big trees for three minutes. Think of one thank-you you got this week and let it count. You've spent twenty years helping people, and a short, pleasant pause is a good time to notice that.",
+  "considered": "I looked at the Charles River and Harvard Yard. Both are too far out of the way for the 10-minute budget on a 13-minute walk, and the Yard adds more distance than the Common. Evidence on pride and achievement is scarce, so I relied on indirect findings on awe, green space and heritage. I did not suggest lit routes or anything for after dark because both trips are in daylight.",
+  "stats": {
+    "steps": 4,
+    "tool_calls": 6,
+    "input_tokens": 28562,
+    "output_tokens": 3441,
+    "cost_usd": 0.0519,
+    "seconds": 35.8
+  },
+  "error": null
+}

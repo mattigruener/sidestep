@@ -1,0 +1,208 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r5",
+      "depart": "23:00",
+      "arrive": "23:15",
+      "extra_min": 8.6,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_e098de78a0",
+          "name": "Bench, Charles River Basin",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.369714,
+          "lon": -71.123405,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1386.5,
+          "at": "23:06",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 6.4,
+        "route": 10.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.6 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 23:00, arrive 23:15"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Charles River Basin: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 6.4,
+        "route": 10.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.368,
+          "b": 0.38,
+          "diff": 0.012,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": 0.981,
+          "b": 0.333,
+          "diff": -0.648,
+          "stop_min": 5.0
+        },
+        "canopy": {
+          "a": 0.543,
+          "b": 0.572,
+          "diff": 0.029,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.361,
+          "b": 0.12,
+          "diff": -0.241,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.444,
+          "b": 0.785,
+          "diff": 0.341,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.596,
+          "b": 0.749,
+          "diff": 0.153,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.157,
+          "b": 0.612,
+          "diff": 0.455,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.323,
+          "b": 0.175,
+          "diff": -0.148,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.011,
+          "diff": 0.001,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.557,
+          "b": 0.58,
+          "diff": 0.023,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.046,
+          "diff": -0.297,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.015,
+          "b": 0.034,
+          "diff": 0.019,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.24,
+          "b": 0.044,
+          "diff": -0.196,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.412,
+          "b": 0.074,
+          "diff": -0.338,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "lighting",
+        "noise",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Chang, Aeschbach, Duffy, Czeisler (2015) Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS",
+          "doi": "10.1073/pnas.1418490112",
+          "finding": "Reading on a light-emitting screen before bed delayed sleep onset and the circadian clock compared with reading a printed book.",
+          "sweep": {
+            "paper": "10.1073/pnas.1418490112",
+            "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1418490112",
+            "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+            "year": 2014,
+            "authors": "Chang, Aeschbach, Duffy",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Astell-Burt, Feng, Kolt (2013) Does access to neighbourhood green space promote a healthy duration of sleep? Novel findings from a cross-sectional study of 259,319 Australians. BMJ Open",
+          "doi": "10.1136/bmjopen-2013-003094",
+          "finding": "Adults with more green space nearby were less likely to report short sleep.",
+          "sweep": {
+            "paper": "10.1136/bmjopen-2013-003094",
+            "title": "Does access to neighbourhood green space promote a healthy duration of sleep? Novel findings from a cross-sectional study of 259 319 Australians",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1136/bmjopen-2013-003094",
+            "title": "Does access to neighbourhood green space promote a healthy duration of sleep? Novel findings from a cross-sectional study of 259 319 Australians",
+            "year": 2013,
+            "authors": "Astell-Burt, Feng, Kolt",
+            "journal": "BMJ Open"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

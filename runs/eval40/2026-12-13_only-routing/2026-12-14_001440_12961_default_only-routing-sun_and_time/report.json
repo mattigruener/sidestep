@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "12:30",
+      "arrive": "13:14",
+      "extra_min": 9.2,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Public Library (Main Branch), 449 Broadway",
+            "pt": [
+              42.37285,
+              -71.11085
+            ]
+          },
+          "match": "places",
+          "off_m": 130,
+          "id": "p_6e2ac9367b",
+          "name": "Cambridge Public Library",
+          "category": "culture",
+          "subcategory": "library",
+          "lat": 42.373986,
+          "lon": -71.110467,
+          "hours": "Mo-Th 09:00-21:00; Fr,Sa 09:00-17:00; Su 13:00-17:00",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 32,
+          "at_min": 757.8101300405945,
+          "at": "12:38",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 34.8,
+        "route": 39.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.2 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:30, arrive 13:14"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.093,
+          "b": 0.203,
+          "diff": 0.11,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.311,
+          "b": 0.319,
+          "diff": 0.008,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.403,
+          "b": 0.342,
+          "diff": -0.061,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.296,
+          "b": 0.382,
+          "diff": 0.086,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.609,
+          "b": 0.674,
+          "diff": 0.065,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.373,
+          "b": 0.302,
+          "diff": -0.071,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.638,
+          "b": 0.631,
+          "diff": -0.007,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.018,
+          "b": 0.038,
+          "diff": 0.02,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.351,
+          "b": 0.43,
+          "diff": 0.079,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.144,
+          "b": 0.136,
+          "diff": -0.008,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.138,
+          "b": 0.18,
+          "diff": 0.042,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.269,
+          "b": 0.242,
+          "diff": -0.027,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.377,
+          "b": 0.305,
+          "diff": -0.072,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Gollwitzer, P. M., & Sheeran, P. (2006) Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69-119",
+          "doi": "10.1016/S0065-2601(06)38002-1",
+          "finding": "Planning when and where you will act (if-then plans) clearly raises the chance of following through on goals.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0065-2601(06)38002-1",
+            "title": "Implementation Intentions and Goal Achievement: A Meta‐analysis of Effects and Processes",
+            "year": 2006,
+            "authors": "Gollwitzer, Sheeran",
+            "journal": "Advances in Experimental Social Psychology"
+          }
+        },
+        {
+          "citation": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010) How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009",
+          "doi": "10.1002/ejsp.674",
+          "finding": "New behaviours become automatic with repetition in a consistent context, so tying a habit to an existing daily trip helps it stick.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1002/ejsp.674",
+            "title": "How are habits formed: Modelling habit formation in the real world",
+            "year": 2009,
+            "authors": "Lally, van Jaarsveld, Potts",
+            "journal": "European Journal of Social Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

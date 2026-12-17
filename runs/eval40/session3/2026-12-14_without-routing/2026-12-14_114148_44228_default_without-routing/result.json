@@ -1,0 +1,130 @@
+{
+  "status": "submitted",
+  "pid": 44228,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.36248,
+          -71.08215
+        ],
+        [
+          42.36246,
+          -71.08379
+        ],
+        [
+          42.3624,
+          -71.0844
+        ]
+      ],
+      "depart": "18:00",
+      "stops": [
+        {
+          "place_id": "p_7c03f9279a",
+          "minutes": 2
+        }
+      ],
+      "change": "Leave work at 6:00 pm as usual, but walk home by way of the Broad Canal walkway and Galaxy Park by Kendall Station. Stop for a couple of minutes at the Galaxy fountain, then carry on north to East Cambridge.",
+      "why": "You want to trust that you can handle new things, and you have started avoiding the unfamiliar. A small, low-stakes change to a walk you know well is a safe way to practise. Days with more varied places go with better mood (psyc-14, feat-19). This route is a few minutes longer than the 19-minute walk, about 4-6 extra including the 2-minute stop. It is in daylight (sunset 18:37), busy, and starts and ends where you know the streets. Public art and a fountain give you something new to notice. Noticing that you handled it fine is the point.",
+      "evidence": [
+        "psyc-14",
+        "feat-19"
+      ],
+      "scores": {},
+      "when": "After work, 6:00 pm, on a day you feel like it",
+      "caveats": "The extra time is my estimate, because I could not time the route here. Route scores for it were not calculated. The evidence is correlational and about mood, not confidence directly. The park hours are rule-based (dawn to dusk), so leave it for another day if it is nearly dark.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "18:24",
+      "extra_min": 5.0,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_7c03f9279a",
+          "name": "Point Park & Galaxy Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.362404,
+          "lon": -71.084387,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 1088.3999999999999,
+          "at": "18:08",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    },
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.36269,
+          -71.0804
+        ],
+        [
+          42.36248,
+          -71.08215
+        ]
+      ],
+      "depart": "06:52",
+      "stops": [
+        {
+          "place_id": "p_ab5d362a87",
+          "minutes": 2
+        }
+      ],
+      "change": "Leave 8 minutes earlier, at 6:52. Walk down to the east end of the Broad Canal and along its boardwalk, then to work. Take a 2-minute pause by the water.",
+      "why": "A different route through a different kind of area, the canal waterfront instead of the usual streets, adds a little variety (psyc-14). A calm, early canal pause makes the new feel manageable before the work day, which has its own unwritten rules. Leaving at 6:52 gives about 27 minutes for a 19-minute walk plus the 2-minute pause and a short detour, so you stay well inside the 07:19 start.",
+      "evidence": [
+        "psyc-14",
+        "feat-19"
+      ],
+      "scores": {},
+      "when": "Morning, leaving home 6:52 am",
+      "caveats": "Extra minutes are estimated, not routed. The boardwalk is open 24/7 by rule, not by an official source. The evidence is correlational and not specific to confidence. If the canal feels too far out of the way, use the evening suggestion alone.",
+      "index": 1,
+      "route_id": "r4",
+      "arrive": "07:19",
+      "extra_min": 8.0,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_ab5d362a87",
+          "name": "Broad Canal Boardwalk",
+          "category": "waterfront",
+          "subcategory": "dock",
+          "lat": 42.362754,
+          "lon": -71.080882,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 2.0,
+          "dist_m": 12,
+          "at_min": 424.80700589189024,
+          "at": "07:05",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Here are two small, low-pressure ways to shake up the walks you already know. On the way home, go past the Broad Canal and the Galaxy fountain by Kendall Station. In the morning, leave a few minutes earlier and take the canal boardwalk, with a short pause by the water. Each is only a few minutes longer, in daylight and with people around, so you won't be late. Each one you do and find easy is a small piece of proof that you can handle the unfamiliar. Try one when you feel up to it. You don't need to do both.",
+  "considered": "I dropped the step-count and pedometer ideas. The evidence is about physical-activity confidence only, and the coaching was what made the difference. I also dropped a longer walk along the river. It would use too much of the 10-minute budget and the morning arrival is fixed. I could not compare candidate routes because no routing tool was available, so the time and score figures are estimates.",
+  "stats": {
+    "steps": 6,
+    "tool_calls": 15,
+    "input_tokens": 106990,
+    "output_tokens": 4758,
+    "cost_usd": 0.1142,
+    "seconds": 39.2
+  },
+  "error": null
+}

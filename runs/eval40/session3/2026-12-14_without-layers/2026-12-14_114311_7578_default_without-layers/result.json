@@ -1,0 +1,194 @@
+{
+  "status": "submitted",
+  "pid": 7578,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:15",
+      "stops": [
+        {
+          "name": "Charles River bank, Harvard stretch",
+          "pt": [
+            42.3703,
+            -71.115
+          ],
+          "minutes": 0
+        },
+        {
+          "name": "Memorial Drive riverfront near MIT",
+          "pt": [
+            42.3571,
+            -71.093
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave 5 minutes earlier and ride down to the Charles, then along the river side to MIT instead of the direct streets.",
+      "why": "You have little energy to spare, so this swaps a stretch of ordinary riding for water and open views (higher water and green are better for staying calm). About 3 extra minutes, and leaving at 07:15 gets you in around 07:40, before 07:42.",
+      "evidence": [
+        "spir-00",
+        "spir-04",
+        "spir-08"
+      ],
+      "when": "Morning ride to work, leave 07:15",
+      "caveats": "Routing does not know bike lanes, one-way streets or traffic stress, so I can't say this is safer for cycling. The route is longer (25 min vs 22), so the 07:40 arrival has only a couple of minutes' margin. The evidence is modest and from other groups.",
+      "index": 0,
+      "arrive": "07:40",
+      "extra_min": 3.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank, Harvard stretch",
+            "pt": [
+              42.3703,
+              -71.115
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank, Harvard stretch",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3703,
+          "lon": -71.115,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 446.5,
+          "at": "07:26",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Memorial Drive riverfront near MIT",
+            "pt": [
+              42.3571,
+              -71.093
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Memorial Drive riverfront near MIT",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3571,
+          "lon": -71.093,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 457.7,
+          "at": "07:38",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "17:00",
+      "stops": [
+        {
+          "name": "Memorial Drive riverfront near MIT",
+          "pt": [
+            42.3571,
+            -71.093
+          ],
+          "minutes": 0
+        },
+        {
+          "name": "Charles River bank, Harvard stretch",
+          "pt": [
+            42.3703,
+            -71.115
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Ride home along the river: out to Memorial Drive by MIT, up the Charles to Harvard, then north to home.",
+      "why": "A calmer, scenic wind-down after a hard workday, with water and trees instead of only busy streets. Costs about 3 extra minutes, and you leave at 17:00 as usual.",
+      "evidence": [
+        "spir-00",
+        "spir-04",
+        "spir-09"
+      ],
+      "when": "Ride home, 17:00",
+      "caveats": "Routing does not know bike lanes, one-way streets or traffic; I cannot call it safer. The bike is used both ways, so it ends up at home as usual. Cyclists on the road get more traffic noise and air pollution. The evidence is mostly about walking.",
+      "index": 1,
+      "arrive": "17:25",
+      "extra_min": 3.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Memorial Drive riverfront near MIT",
+            "pt": [
+              42.3571,
+              -71.093
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Memorial Drive riverfront near MIT",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3571,
+          "lon": -71.093,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1024.3,
+          "at": "17:04",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Charles River bank, Harvard stretch",
+            "pt": [
+              42.3703,
+              -71.115
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank, Harvard stretch",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3703,
+          "lon": -71.115,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1035.5,
+          "at": "17:16",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Try riding via the Charles River both ways this week. In the morning, leave at 07:15 instead of 07:20. In the evening, leave at 17:00 as usual. Each ride takes about 3 minutes longer. You get water, trees and open sky on the way to and from a heavy day, which research links to feeling calmer. You don't have to do anything extra. If you want to, pick one thing to notice on the river each ride.",
+  "considered": "I also made a shorter river variant (r3, via Harvard, +1.3 min). I dropped it because it has less river and would still need an earlier start. I did not suggest walking or transit because the bike ride is the exercise you already get.",
+  "stats": {
+    "steps": 4,
+    "tool_calls": 7,
+    "input_tokens": 39003,
+    "output_tokens": 2813,
+    "cost_usd": 0.0627,
+    "seconds": 25.3
+  },
+  "error": null
+}

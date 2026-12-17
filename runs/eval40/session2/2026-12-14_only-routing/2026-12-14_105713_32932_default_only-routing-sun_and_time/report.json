@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "17:00",
+      "arrive": "17:22",
+      "extra_min": 8.4,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Science Center Plaza",
+            "pt": [
+              42.3769,
+              -71.1167
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Harvard Science Center Plaza",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3769,
+          "lon": -71.1167,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1029.4,
+          "at": "17:09",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 13.3,
+        "route": 18.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.4 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:22"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Harvard Science Center Plaza: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.557,
+          "b": 0.368,
+          "diff": -0.189,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.678,
+          "b": 0.469,
+          "diff": -0.209,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.094,
+          "b": 0.128,
+          "diff": 0.034,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.504,
+          "b": 0.383,
+          "diff": -0.121,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.902,
+          "b": 0.797,
+          "diff": -0.105,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.138,
+          "b": 0.102,
+          "diff": -0.036,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.478,
+          "b": 0.655,
+          "diff": 0.177,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.114,
+          "b": 0.05,
+          "diff": -0.064,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.844,
+          "b": 0.577,
+          "diff": -0.267,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.308,
+          "b": 0.157,
+          "diff": -0.151,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.202,
+          "b": 0.202,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.087,
+          "b": 0.297,
+          "diff": 0.21,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Seligman, M. E. P., Steen, T. A., Park, N., & Peterson, C. (2005) Positive psychology progress: Empirical validation of interventions. American Psychologist",
+          "doi": "10.1037/0003-066X.60.5.410",
+          "finding": "Writing down three good things each day, and why they happened, raised happiness and lowered depressive symptoms for up to six months.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.60.5.410",
+            "title": "Positive Psychology Progress: Empirical Validation of Interventions.",
+            "year": 2005,
+            "authors": "Seligman, Steen, Park",
+            "journal": "American Psychologist"
+          }
+        },
+        {
+          "citation": "Emmons, R. A., & McCullough, M. E. (2003) Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.84.2.377",
+          "finding": "Regularly noting things to be grateful for improved well-being compared with noting hassles.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.84.2.377",
+            "title": "Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life.",
+            "year": 2003,
+            "authors": "Emmons, McCullough",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

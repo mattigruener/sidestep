@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "18:00",
+      "arrive": "18:29",
+      "extra_min": 9.6,
+      "stop_min": 1.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park",
+            "pt": [
+              42.3705,
+              -71.0766
+            ]
+          },
+          "match": "places",
+          "off_m": 60,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 1.0,
+          "dist_m": 6,
+          "at_min": 1097.9985514342675,
+          "at": "18:18",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 27.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.6 min incl. 1 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:29"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.376,
+          "b": 0.185,
+          "diff": -0.191,
+          "stop_min": 1.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.259,
+          "diff": -0.137,
+          "stop_min": 1.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.245,
+          "diff": 0.084,
+          "stop_min": 1.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.299,
+          "diff": -0.009,
+          "stop_min": 1.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.752,
+          "diff": -0.061,
+          "stop_min": 1.0
+        },
+        "sun": {
+          "a": 0.066,
+          "b": 0.079,
+          "diff": 0.013,
+          "stop_min": 1.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.281,
+          "diff": 0.07,
+          "stop_min": 1.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.654,
+          "diff": -0.017,
+          "stop_min": 1.0
+        },
+        "birdsong": {
+          "a": 0.038,
+          "b": 0.023,
+          "diff": -0.015,
+          "stop_min": 1.0
+        },
+        "air": {
+          "a": 0.507,
+          "b": 0.332,
+          "diff": -0.175,
+          "stop_min": 1.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.101,
+          "diff": 0.018,
+          "stop_min": 1.0
+        },
+        "dogs": {
+          "a": 0.175,
+          "b": 0.235,
+          "diff": 0.06,
+          "stop_min": 1.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.103,
+          "diff": 0.098,
+          "stop_min": 1.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.117,
+          "diff": 0.042,
+          "stop_min": 1.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bandura, A. (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Self-efficacy grows mainly through successful mastery experiences, so small manageable challenges that go well build confidence for larger ones.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-295x.84.2.191",
+            "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+            "year": 1977,
+            "authors": "Bandura",
+            "journal": "Psychological Review"
+          }
+        },
+        {
+          "citation": "Berman, M. G., Jonides, J., Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Short exposure to nature settings improved attention and cognitive performance, which may help with the mental load of unfamiliar situations.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

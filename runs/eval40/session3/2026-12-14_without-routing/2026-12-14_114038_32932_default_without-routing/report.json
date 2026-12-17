@@ -1,0 +1,317 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "08:10",
+      "arrive": "08:28",
+      "extra_min": 5.0,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_b2823e9620",
+          "name": "Bench, Alden Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.382223,
+          "lon": -71.116368,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 493.1,
+          "at": "08:13",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.3,
+        "route": 15.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.0 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 08:10, arrive 08:28"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Alden Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.564,
+          "b": 0.452,
+          "diff": -0.112,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.678,
+          "b": 0.637,
+          "diff": -0.041,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.094,
+          "b": 0.151,
+          "diff": 0.057,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.504,
+          "b": 0.488,
+          "diff": -0.016,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.902,
+          "b": 0.849,
+          "diff": -0.053,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.188,
+          "b": 0.166,
+          "diff": -0.022,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.511,
+          "b": 0.533,
+          "diff": 0.022,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.233,
+          "b": 0.19,
+          "diff": -0.043,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.814,
+          "b": 0.723,
+          "diff": -0.091,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.308,
+          "b": 0.3,
+          "diff": -0.008,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.254,
+          "diff": 0.028,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.087,
+          "b": 0.173,
+          "diff": 0.086,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.088,
+          "diff": 0.088,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "gaps-psych-04",
+        "gaps-psych-01"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "17:00",
+      "arrive": "17:23",
+      "extra_min": 10.1,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_8c4f662a34",
+          "name": "Bench on Museum Street",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.380287,
+          "lon": -71.113804,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1027.0,
+          "at": "17:07",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 13.3,
+        "route": 18.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+10.1 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:23"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench on Museum Street: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.557,
+          "b": 0.517,
+          "diff": -0.04,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.678,
+          "b": 0.69,
+          "diff": 0.012,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.094,
+          "b": 0.11,
+          "diff": 0.016,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.504,
+          "b": 0.506,
+          "diff": 0.002,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.902,
+          "b": 0.872,
+          "diff": -0.03,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.138,
+          "b": 0.128,
+          "diff": -0.01,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.478,
+          "b": 0.494,
+          "diff": 0.016,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.114,
+          "b": 0.11,
+          "diff": -0.004,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.844,
+          "b": 0.821,
+          "diff": -0.023,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.308,
+          "b": 0.24,
+          "diff": -0.068,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.202,
+          "b": 0.227,
+          "diff": 0.025,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.087,
+          "b": 0.133,
+          "diff": 0.046,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.068,
+          "diff": 0.068,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "gaps-psych-04",
+        "gaps-psych-01"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

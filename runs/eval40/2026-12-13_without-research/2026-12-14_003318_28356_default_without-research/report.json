@@ -1,0 +1,221 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r11",
+      "depart": "09:12",
+      "arrive": "09:26",
+      "extra_min": 6.8,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_0f7715648c",
+          "name": "Woods on Irving Street",
+          "category": "nature",
+          "subcategory": "woods",
+          "lat": 42.380639,
+          "lon": -71.110982,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 560.9,
+          "at": "09:21",
+          "open": true
+        },
+        {
+          "id": "p_e5378ee568",
+          "name": "Bench on Irving Street",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.380041,
+          "lon": -71.111015,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 22,
+          "at_min": 560.9,
+          "at": "09:21",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 6.8,
+        "route": 11.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.8 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:12, arrive 09:26"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Bench on Irving Street: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.817,
+          "b": 0.754,
+          "diff": -0.063,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.453,
+          "b": 0.601,
+          "diff": 0.148,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.13,
+          "b": 0.14,
+          "diff": 0.01,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.478,
+          "diff": 0.156,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.953,
+          "b": 0.95,
+          "diff": -0.003,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.062,
+          "b": 0.161,
+          "diff": 0.099,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.695,
+          "b": 0.589,
+          "diff": -0.106,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.165,
+          "b": 0.263,
+          "diff": 0.098,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.869,
+          "b": 0.929,
+          "diff": 0.06,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.035,
+          "b": 0.155,
+          "diff": 0.12,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.306,
+          "diff": 0.08,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.249,
+          "b": 0.204,
+          "diff": -0.045,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "birdsong",
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C., Gross, J. J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting lowered rumination and related brain activity, compared with a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Berman, M. G., Jonides, J., Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Walking in a park, or even looking at nature pictures, improved attention and mood more than an urban walk.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

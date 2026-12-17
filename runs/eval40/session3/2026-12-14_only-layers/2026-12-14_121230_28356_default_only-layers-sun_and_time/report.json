@@ -1,0 +1,200 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "09:10",
+      "arrive": "09:27",
+      "extra_min": 10.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_670eaad715",
+          "name": "Shady Hill Square",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.379434,
+          "lon": -71.108827,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 561.5,
+          "at": "09:22",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 6.8,
+        "route": 16.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+10.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:10, arrive 09:27"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.817,
+          "b": 0.691,
+          "diff": -0.126,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.453,
+          "b": 0.611,
+          "diff": 0.158,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.13,
+          "b": 0.123,
+          "diff": -0.007,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.479,
+          "diff": 0.157,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.953,
+          "b": 0.936,
+          "diff": -0.017,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.062,
+          "b": 0.166,
+          "diff": 0.104,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.695,
+          "b": 0.541,
+          "diff": -0.154,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.165,
+          "b": 0.288,
+          "diff": 0.123,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.869,
+          "b": 0.901,
+          "diff": 0.032,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.035,
+          "b": 0.268,
+          "diff": 0.233,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.303,
+          "diff": 0.077,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.249,
+          "b": 0.164,
+          "diff": -0.085,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Ulrich, R.S., Simons, R.F., Losito, B.D., Fiorito, E., Miles, M.A., Zelson, M. (1991) Stress recovery during exposure to natural and urban environments. Journal of Environmental Psychology",
+          "doi": "10.1016/S0272-4944(05)80184-7",
+          "finding": "People recovered from stress faster after viewing natural scenes than urban ones.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0272-4944(05)80184-7",
+            "title": "Stress recovery during exposure to natural and urban environments",
+            "year": 1991,
+            "authors": "Ulrich, Simons, Losito",
+            "journal": "Journal of Environmental Psychology"
+          }
+        },
+        {
+          "citation": "Bratman, G.N., Hamilton, J.P., Hahn, K.S., Daily, G.C., Gross, J.J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, while a walk along a busy road did not.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

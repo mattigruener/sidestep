@@ -1,0 +1,361 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "08:15",
+      "arrive": "08:33",
+      "extra_min": 4.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Museum of Natural History, Oxford St",
+            "pt": [
+              42.3787,
+              -71.1157
+            ]
+          },
+          "match": "places",
+          "off_m": 26,
+          "id": "p_f8c4b9f034",
+          "name": "Harvard Museum of Natural History",
+          "category": "culture",
+          "subcategory": "museum",
+          "lat": 42.378466,
+          "lon": -71.115646,
+          "hours": "Mo-Su 09:00-17:00",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 12,
+          "at_min": 502.7441006917986,
+          "at": "08:23",
+          "open": false
+        },
+        {
+          "given": {
+            "name": "Memorial Hall",
+            "pt": [
+              42.3777,
+              -71.1138
+            ]
+          },
+          "match": "places",
+          "off_m": 226,
+          "id": "p_ad557c564f",
+          "name": "Memorial Hall",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.375942,
+          "lon": -71.115181,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 150,
+          "at_min": 507.6370850183265,
+          "at": "08:28",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.3,
+        "route": 18.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 08:33, after the fixed 08:28: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Memorial Hall is 150 m from the route; Harvard Museum of Natural History is closed at 08:23 (Mo-Su 09:00-17:00)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.564,
+          "b": 0.365,
+          "diff": -0.199,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.678,
+          "b": 0.585,
+          "diff": -0.093,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.094,
+          "b": 0.098,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.504,
+          "b": 0.467,
+          "diff": -0.037,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.902,
+          "b": 0.813,
+          "diff": -0.089,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.188,
+          "b": 0.136,
+          "diff": -0.052,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.511,
+          "b": 0.648,
+          "diff": 0.137,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.233,
+          "b": 0.127,
+          "diff": -0.106,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.814,
+          "b": 0.585,
+          "diff": -0.229,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.308,
+          "b": 0.189,
+          "diff": -0.119,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.226,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.087,
+          "b": 0.381,
+          "diff": 0.294,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.009,
+          "diff": 0.009,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "gaps-psych-01",
+        "spir-03",
+        "envi-20"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "17:00",
+      "arrive": "17:29",
+      "extra_min": 16.1,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common (big shade trees, near the Washington Elm site)",
+            "pt": [
+              42.379,
+              -71.1215
+            ]
+          },
+          "match": "places",
+          "off_m": 146,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1032.571828422225,
+          "at": "17:13",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 13.3,
+        "route": 26.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+16.1 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:29"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.557,
+          "b": 0.195,
+          "diff": -0.362,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.678,
+          "b": 0.461,
+          "diff": -0.217,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.094,
+          "b": 0.13,
+          "diff": 0.036,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.504,
+          "b": 0.411,
+          "diff": -0.093,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.902,
+          "b": 0.771,
+          "diff": -0.131,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.138,
+          "b": 0.185,
+          "diff": 0.047,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.478,
+          "b": 0.636,
+          "diff": 0.158,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.114,
+          "b": 0.049,
+          "diff": -0.065,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.844,
+          "b": 0.342,
+          "diff": -0.502,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.308,
+          "b": 0.335,
+          "diff": 0.027,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.202,
+          "b": 0.245,
+          "diff": 0.043,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.087,
+          "b": 0.162,
+          "diff": 0.075,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.046,
+          "diff": 0.046,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "gaps-psych-04",
+        "spir-09",
+        "gaps-psych-01"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "status": "submitted",
+  "pid": 36443,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.36876,
+          -71.07384
+        ],
+        [
+          42.369083,
+          -71.074671
+        ],
+        [
+          42.370006,
+          -71.075124
+        ],
+        [
+          42.371322,
+          -71.073806
+        ]
+      ],
+      "depart": "06:38",
+      "stops": [
+        {
+          "place_id": "p_cde25d4d28",
+          "minutes": 0
+        },
+        {
+          "place_id": "p_bdc35f91b6",
+          "minutes": 0
+        }
+      ],
+      "change": "Leave ten minutes earlier, at 06:38, and take the long way: go down to the Lechmere Canal edge, walk through Lechmere Canal Park, then cut up through The Common at CX to the office.",
+      "why": "Your walk to work is 3 minutes, which is almost no movement. This turns it into about 8 minutes (roughly 5 extra, well inside your 10-minute budget), with no gym or plan. You still arrive by 06:48. The route takes in park, trees and water for the last stretch of the walk, and short green walks are linked to mood gains. It is also daylight (sunrise 06:35). The water-side streets score lower on air (about 0.28 early vs 0.56 on your usual route), so the walk stays brief and moves quickly into the Common.",
+      "evidence": [
+        "feat-05",
+        "feat-13"
+      ],
+      "scores": {
+        "green": [
+          0.404,
+          0.45
+        ],
+        "canopy": [
+          0.498,
+          0.5
+        ]
+      },
+      "when": "Morning walk to work, leaving 6:38 am instead of 6:45",
+      "caveats": "The new route's scores are estimated from the areas around it, not measured: I could not route it before submitting. The detour time is my own estimate. The canal edge has a lower modelled safety (0.69) and air quality than your usual street. Skip it on wet or icy mornings. Park hours are by rule (dawn-dusk), not confirmed.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "06:51",
+      "extra_min": 10.4,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 402.6,
+          "at": "06:43",
+          "open": true
+        },
+        {
+          "id": "p_bdc35f91b6",
+          "name": "The Common at CX",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.37157,
+          "lon": -71.07391,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 409.70000000000005,
+          "at": "06:50",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.37086,
+          -71.07159
+        ],
+        [
+          42.369401,
+          -71.07069
+        ],
+        [
+          42.3699,
+          -71.072646
+        ]
+      ],
+      "depart": "16:45",
+      "stops": [
+        {
+          "place_id": "p_bbc6c47c72",
+          "minutes": 0
+        }
+      ],
+      "change": "After work, walk home through the park side: past the Hult House field, into Richard McKinnon State Park, then back via Viaduct Courts to your door.",
+      "why": "This adds about 3 minutes (a few hundred metres) to your 3-minute walk, so it is easy to repeat each week. It gives you a small green stretch to wind down, which fits 'moving more without making it a project'. You leave at 16:45 as usual, and it is daylight until 18:37.",
+      "evidence": [
+        "feat-05"
+      ],
+      "scores": {
+        "green": [
+          0.404,
+          0.45
+        ]
+      },
+      "when": "Walk home after work, 4:45 pm",
+      "caveats": "Scores for the new route are estimates. Extra time is my estimate, and the park paths may not match my points exactly. The gain is small: it is about a short green walk, not a workout. Park hours are by rule only.",
+      "index": 1,
+      "route_id": "r4",
+      "arrive": "16:55",
+      "extra_min": 7.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_bbc6c47c72",
+          "name": "Richard McKinnon State Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368916,
+          "lon": -71.069626,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1009.5,
+          "at": "16:50",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Your walks are only 3 minutes each way, so a tiny stretch makes a real difference. Two small changes, with no gym or plan. In the morning, leave at 6:38 instead of 6:45 and wander past the Lechmere Canal and through The Common at CX on your way to the desk. That is about 8 minutes of walking, and you still arrive on time. On the way home, cut through the park by McKinnon and Viaduct Courts, which adds only a few minutes. Try them for a week and keep whichever one feels easy.",
+  "considered": "I looked at the Charles River docks and Science Park. They are further away, and the waterfront has lower modelled air and safety scores, so I kept the loops short. I also considered adding bench stops; they add time but no movement, so I dropped them. I could not test the routes, so extra minutes and scores are estimates.",
+  "stats": {
+    "steps": 5,
+    "tool_calls": 12,
+    "input_tokens": 67689,
+    "output_tokens": 4499,
+    "cost_usd": 0.0841,
+    "seconds": 36.9
+  },
+  "error": null
+}

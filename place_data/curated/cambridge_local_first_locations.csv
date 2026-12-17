@@ -1,0 +1,178 @@
+name,category,neighborhood,address,in_cambridge,website,instagram,phone,black_business_network,family_owned_stated,source_page,location_address,lat,lon,geocode_match
+All She Wrote Books,Books,Neighbors & friends (outside Cambridge),"75 Washington St, Somerville",False,allshewrotebooks.com,,,False,False,7,"75 Washington St, Somerville",,,not_found
+Harvard Book Store,Books,Harvard Square & Mid Cambridge,1256 Massachusetts Ave,True,harvard.com,,,False,False,7,1256 Massachusetts Ave,42.372557,-71.116293,exact
+Lovestruck Books & Cafe,Books,Harvard Square & Mid Cambridge,44 Brattle St,True,lovestruckbooks.com,,,False,False,7,44 Brattle St,42.373915,-71.121580,exact
+MIT Coop,Books,Kendall Square & MIT,3 Cambridge Center,True,thecoop.com/pages/shop-mit,,,False,False,7,3 Cambridge Center,,,not_found
+Bryn Mawr Book Store,Books,Huron Village & Fresh Pond,373 Huron Ave,True,brynmawrbookstore.com,,,False,False,7,373 Huron Ave,42.381258,-71.138905,exact
+Harvard Coop,Books,Harvard Square & Mid Cambridge,1400 Massachusetts Ave,True,thecoop.com/pages/shop-harvard,,,False,False,7,1400 Massachusetts Ave,42.373652,-71.119358,exact
+Lesley University Bookstore,Books,Porter Square & North Cambridge,1815 Massachusetts Ave,True,bncvirtual.com/lesley,,,False,False,7,1815 Massachusetts Ave,42.387136,-71.118975,exact
+MIT Press Bookstore,Books,Kendall Square & MIT,301 Massachusetts Ave,True,mitpressbookstore.mit.edu,,,False,False,7,301 Massachusetts Ave,42.362361,-71.098304,exact
+Porter Square Books,Books,Porter Square & North Cambridge,25 White St,True,portersquarebooks.com,,,False,False,7,25 White St,42.389619,-71.118848,exact
+Broadway Bicycle School,Classes & Learning,Inman Square & East Cambridge,351 Broadway,True,broadwaybicycleschool.com,,,False,False,8,351 Broadway,42.370418,-71.103514,exact
+Cambridge Center for Adult Education,Classes & Learning,Harvard Square & Mid Cambridge,42 Brattle St,True,ccae.org,,,False,False,8,42 Brattle St,42.373721,-71.121541,exact
+Commonwealth Wine School,Classes & Learning,Harvard Square & Mid Cambridge,35 Dunster St,True,commonwealthwineschool.com,,,False,False,8,35 Dunster St,42.372424,-71.119329,exact
+Cambridge Community Center for the Arts (CCCA),Classes & Learning,Kendall Square & MIT,500 Kendall St,True,CCCAonline.org,,,False,False,8,500 Kendall St,42.363962,-71.081698,exact
+Cambridge Community Television,Classes & Learning,Central Square & Cambridgeport,438 Massachusetts Ave,True,cctvcambridge.org,,,False,False,8,438 Massachusetts Ave,42.363527,-71.100859,exact
+Fresh Pond Ballet School,Classes & Learning,Huron Village & Fresh Pond,127 Lake View Ave,True,freshpondballet.com,,,False,False,8,127 Lake View Ave,42.380147,-71.139019,exact
+New School of Music,Classes & Learning,Harvard Square & Mid Cambridge,25 Lowell St,True,newschoolofmusic.org,,,False,False,9,25 Lowell St,42.375400,-71.133580,exact
+Soca Fusion,Classes & Learning,Locally owned & operated online,,False,socafusion.com,,,True,False,9,,,,no_address
+Olympia Fencing Center,Classes & Learning,Huron Village & Fresh Pond,127 Smith Place,True,olympiafencingcenter.com,,,False,False,9,127 Smith Place,42.393844,-71.150424,exact
+The Dance Complex,Classes & Learning,Central Square & Cambridgeport,536 Massachusetts Ave,True,dancecomplex.org,,,False,False,9,536 Massachusetts Ave,42.364318,-71.102196,exact
+Cedar Childcare Center Inc.,Childcare & Kids,Porter Square & North Cambridge,156 Rindge Ave,True,mycedarchildcare.com,,,True,False,10,156 Rindge Ave,42.393315,-71.130919,exact
+Maria L. Baldwin Community Center,Childcare & Kids,Harvard Square & Mid Cambridge,20 Sacramento St,True,agassiz.org,,,False,False,10,20 Sacramento St,42.382454,-71.117789,exact
+Central Square Farmers Market,Farmers Market,Central Square & Cambridgeport,76 Bishop Allen Drive,True,massfarmersmarkets.org/central,,,False,False,10,76 Bishop Allen Drive,42.365090,-71.101201,nearest_number
+Little Star of Ours,Childcare & Kids,Inman Square & East Cambridge,3 Palermo St,True,littlestarofours.com,,,True,True,10,3 Palermo St,42.371858,-71.092610,exact
+Tutoring Plus of Cambridge,Childcare & Kids,Inman Square & East Cambridge,225 Windsor St,True,tutoringplus.org,,,False,False,10,225 Windsor St,42.366534,-71.095775,exact
+MathTalk,Childcare & Kids,Locally owned & operated online,,False,math-talk.com,,,True,False,10,,,,no_address
+1369 Coffee House,Food & Drink,Inman Square & East Cambridge,1369 Cambridge St,True,1369coffeehouse.com,,,False,False,11,1369 Cambridge St,42.373780,-71.100390,exact
+All Star Pizza Bar,Food & Drink,Inman Square & East Cambridge,1238 Cambridge St,True,allstarpizzabar.com,,,False,False,11,1238 Cambridge St,42.373291,-71.098097,exact
+barismo,Food & Drink,Inman Square & East Cambridge,364 Broadway,True,barismo.com,,,False,False,11,364 Broadway,42.370540,-71.104367,exact
+Beraka Juice,Food & Drink,Kendall Square & MIT,675 W Kendall St,True,berakajuice.com,,,True,False,11,675 W Kendall St,42.364636,-71.081932,exact
+All Star Sandwich Bar,Food & Drink,Inman Square & East Cambridge,1245 Cambridge St,True,allstarsandwichbar.com,,,False,False,11,1245 Cambridge St,42.373482,-71.098190,exact
+Andala Coffee House,Food & Drink,Central Square & Cambridgeport,286 Franklin St,True,andalacoffee.com,,,False,False,11,286 Franklin St,42.364764,-71.105745,exact
+Basil Tree Catering,Food & Drink,Huron Village & Fresh Pond,,True,basiltree.com,,,False,False,11,,,,no_address
+Bred Gourmet,Food & Drink,Kendall Square & MIT,730 Main Street,True,bredgourmet.com,,,True,False,11,730 Main Street,42.363021,-71.095562,exact
+Broadway Marketplace,Food & Drink,Harvard Square & Mid Cambridge,468 Broadway,True,broadwaymarketplace.com,,,False,True,12,468 Broadway,42.373960,-71.113066,exact
+Comfort Kitchen,Food & Drink,Neighbors & friends (outside Cambridge),"611 Columbia Road, Dorchester",False,comfortkitchenbos.com,,,True,False,12,"611 Columbia Road, Dorchester",,,not_found
+Dado Tea,Food & Drink,Harvard Square & Mid Cambridge,955 Massachusetts Ave,True,dadotea.com,,,False,False,12,955 Massachusetts Ave,42.369028,-71.109926,exact
+Formaggio Kitchen Inc.,Food & Drink,Huron Village & Fresh Pond,244 Huron Ave,True,formaggiokitchen.com,,,False,False,12,244 Huron Ave,42.381396,-71.133763,exact
+Cambridge Naturals,Food & Drink,Porter Square & North Cambridge,23 White St,True,cambridgenaturals.com,,,False,True,12,23 White St,42.389577,-71.118926,exact
+Cuisine en Locale,Food & Drink,Neighbors & friends (outside Cambridge),"156 Highland Ave, Somerville",False,cuisineenlocale.com,,,False,False,12,"156 Highland Ave, Somerville",,,not_found
+Everybody Gotta Eat,Food & Drink,Kendall Square & MIT,Eastern Edge Food Hall 290 Main St,True,everybodygotta.com,,,True,False,12,Eastern Edge Food Hall 290 Main St,42.362251,-71.085575,exact
+Flour Bakery and Cafe,Food & Drink,Harvard Square & Mid Cambridge,"3 Cambridge Locations:; 114 Mt Auburn St, 190 Mass Ave; 40 Erie St",True,flourbakery.com,,,False,False,12,114 Mt Auburn St,42.373030,-71.122360,exact
+Flour Bakery and Cafe,Food & Drink,Harvard Square & Mid Cambridge,"3 Cambridge Locations:; 114 Mt Auburn St, 190 Mass Ave; 40 Erie St",True,flourbakery.com,,,False,False,12,190 Mass Ave,42.360980,-71.096537,exact
+Flour Bakery and Cafe,Food & Drink,Harvard Square & Mid Cambridge,"3 Cambridge Locations:; 114 Mt Auburn St, 190 Mass Ave; 40 Erie St",True,flourbakery.com,,,False,False,12,40 Erie St,42.357428,-71.104228,exact
+Freezy Bitez,Food & Drink,Locally owned & operated online,,False,freezybitez.com,,,True,False,13,,,,no_address
+Grafton Street Pub & Grill,Food & Drink,Harvard Square & Mid Cambridge,59 JFK St,True,graftonstreetcambridge.com,,,False,False,13,59 JFK St,42.371898,-71.120906,exact
+Honeycomb Creamery,Food & Drink,Porter Square & North Cambridge,1702 Massachusetts Ave,True,honeycombcreamery.com,,,False,False,13,1702 Massachusetts Ave,42.383187,-71.119761,exact
+Jasper White's Summer Shack,Food & Drink,Huron Village & Fresh Pond,149 Alewife Brook Pkwy,True,summershackrestaurant.com,,,False,False,13,149 Alewife Brook Pkwy,42.393754,-71.141205,exact
+Fresh Pond Tea Company,Food & Drink,Huron Village & Fresh Pond,541 Massachusetts Ave,True,freshpondtea.com,,,True,False,13,541 Massachusetts Ave,42.364635,-71.102114,exact
+Grendel's Den Restaurant & Bar,Food & Drink,Harvard Square & Mid Cambridge,89 Winthrop St,True,grendelsden.com,,,False,False,13,89 Winthrop St,42.372396,-71.120810,exact
+Hong Kong Restaurant,Food & Drink,Harvard Square & Mid Cambridge,1238 Massachusetts Ave,True,hongkongharvard.com,,,False,False,13,1238 Massachusetts Ave,42.372362,-71.115943,exact
+Le Macaron French Pastries,Food & Drink,Harvard Square & Mid Cambridge,1374 Massachusetts Ave,True,lemacaroncambridge.com,,,True,False,13,1374 Massachusetts Ave,42.373288,-71.118950,exact
+Iggy's Bread Ltd,Food & Drink,Huron Village & Fresh Pond,130 Fawcett St,True,iggysbread.com,,,False,False,14,130 Fawcett St,42.393360,-71.148158,exact
+Lou's Harvard Square,Food & Drink,Harvard Square & Mid Cambridge,13 Brattle St,True,wearelous.com,,,False,False,14,13 Brattle St,42.373449,-71.120172,exact
+Mariposa Bakery,Food & Drink,Central Square & Cambridgeport,424 Massachusetts Ave,True,mariposabakery.com,,,False,False,14,424 Massachusetts Ave,42.363408,-71.100653,exact
+Mike's Pastry,Food & Drink,Harvard Square & Mid Cambridge,11 Dunster St,True,mikespastry.com,,,False,False,14,11 Dunster St,42.373000,-71.118993,exact
+Lamplighter Brewing Co.,Food & Drink,Inman Square & East Cambridge,284 Broadway,True,lamplighterbrewing.com,,,False,False,14,284 Broadway,42.367969,-71.097865,exact
+Luxor Cafe,Food & Drink,Harvard Square & Mid Cambridge,148 Mt Auburn St,True,luxorcafee.com,,,True,False,14,148 Mt Auburn St,42.374013,-71.124990,exact
+Melt in Your Mouth,Food & Drink,Locally owned & operated online,,False,meltinyourmouthboston.com,,,True,False,14,,,,no_address
+Middle East Restaurant & Nightclub,Food & Drink,Central Square & Cambridgeport,472 Massachusetts Ave,True,mideastclub.com,,,False,True,14,472 Massachusetts Ave,42.363781,-71.101286,exact
+Mother Juice,Food & Drink,Harvard Square & Mid Cambridge,1350 Massachusetts Ave,True,motherjuice.com,,,True,False,15,1350 Massachusetts Ave,42.373011,-71.118472,exact
+Oggi’s,Food & Drink,Harvard Square & Mid Cambridge,30 Dunster St,True,oggigourmetmenu.com,,,True,False,15,30 Dunster St,42.372458,-71.119125,exact
+Pemberton Farms Marketplace,Food & Drink,Porter Square & North Cambridge,2225 Massachusetts Ave,True,pembertonfarms.com,,,False,True,15,2225 Massachusetts Ave,42.393779,-71.125793,exact
+Shays Pub and Wine Bar,Food & Drink,Harvard Square & Mid Cambridge,58 JFK St,True,Shayspubwinebar.com,,,False,False,15,58 JFK St,42.371782,-71.120627,exact
+Simon’s Coffee Shop,Food & Drink,Porter Square & North Cambridge,1736 Massachusetts Ave,True,,@simonscoffeeshop,,False,False,15,1736 Massachusetts Ave,42.384465,-71.119639,exact
+Nüssli118°,Food & Drink,Porter Square & North Cambridge,2259 Massachusetts Ave,True,nussli118.com,,,True,False,15,2259 Massachusetts Ave,42.394429,-71.126641,exact
+Pagu,Food & Drink,Central Square & Cambridgeport,310 Massachusetts Ave,True,gopagu.com,,,False,False,15,310 Massachusetts Ave,42.362404,-71.098955,exact
+Spindler Confections and Savory Delights,Food & Drink,Porter Square & North Cambridge,2257 Massachusetts Ave,True,spindlerconfections.com,,,False,False,15,2257 Massachusetts Ave,42.394401,-71.126609,exact
+Sumiao Hunan Kitchen,Food & Drink,Kendall Square & MIT,270 Third St,True,sumiaohunan.com,,,False,False,15,270 Third St,42.365949,-71.082095,exact
+The Mad Monkfish,Food & Drink,Central Square & Cambridgeport,524 Massachusetts Ave,True,themadmonkfish.com,,,False,False,16,524 Massachusetts Ave,42.364237,-71.102053,exact
+The Russell House Tavern,Food & Drink,Harvard Square & Mid Cambridge,14 JFK St,True,russellhousecambridge.com,,,False,False,16,14 JFK St,42.373173,-71.119517,exact
+Urban Hearth,Food & Drink,Inman Square & East Cambridge,1281 Cambridge St,True,urbanhearth.net,,,False,False,16,1281 Cambridge St,42.373570,-71.098797,exact
+Urban Pharm,Food & Drink,Locally owned & operated online,,False,urban-pharm.com,,,False,False,16,,,,no_address
+The Plough & Stars,Food & Drink,Central Square & Cambridgeport,912 Massachusetts Ave,True,ploughandstars.com,,,False,False,16,912 Massachusetts Ave,42.368284,-71.108815,exact
+The Sea Hag Restaurant & Bar,Food & Drink,Harvard Square & Mid Cambridge,49 Mount Auburn St,True,seahag02138.com,,,False,False,16,49 Mount Auburn St,42.371358,-71.116675,exact
+Veggie Galaxy,Food & Drink,Central Square & Cambridgeport,450 Massachusetts Ave,True,veggiegalaxy.com,,,False,False,16,450 Massachusetts Ave,42.363484,-71.101100,exact
+Wusong Road,Food & Drink,Harvard Square & Mid Cambridge,112 Mt. Auburn St,True,wusongroad.com,,,False,False,16,112 Mt. Auburn St,42.372898,-71.121974,nearest_number
+Apple Cinemas,"Entertainment, Experience & Arts",Huron Village & Fresh Pond,168 Alewife Brook Pkwy,True,applecinemas.com,,,False,False,23,168 Alewife Brook Pkwy,42.391340,-71.138422,exact
+Cambridge KiOSK,"Entertainment, Experience & Arts",Harvard Square & Mid Cambridge,0 Harvard Square,True,cambridgekiosk.org,,,False,False,23,0 Harvard Square,42.373586,-71.119014,exact
+Central Square Theater,"Entertainment, Experience & Arts",Central Square & Cambridgeport,450 Massachusetts Ave,True,centralsquaretheater.org,,,False,False,23,450 Massachusetts Ave,42.363484,-71.101100,exact
+Harvard Art Museums,"Entertainment, Experience & Arts",Harvard Square & Mid Cambridge,32 Quincy St,True,harvardartmuseums.org,,,False,False,23,32 Quincy St,42.374184,-71.114428,exact
+Brattle Theatre,"Entertainment, Experience & Arts",Harvard Square & Mid Cambridge,40 Brattle St,True,brattlefilm.org,,,False,False,23,40 Brattle St,42.373628,-71.121362,exact
+Cambridge Symphony Orchestra,"Entertainment, Experience & Arts",Locally owned & operated online,,False,cambridgesymphony.org,,,False,False,23,,,,no_address
+Club Passim,"Entertainment, Experience & Arts",Harvard Square & Mid Cambridge,47 Palmer St,True,clubpassim.org,,,False,False,23,47 Palmer St,42.374298,-71.120078,exact
+The Comedy Studio,"Entertainment, Experience & Arts",Harvard Square & Mid Cambridge,5 JFK St,True,thecomedystudio.com,,,False,False,23,5 JFK St,42.373258,-71.119724,exact
+MoreFun,"Entertainment, Experience & Arts",Central Square & Cambridgeport,438 Massachusetts Ave,True,morefunus.com,,,False,False,24,438 Massachusetts Ave,42.363527,-71.100859,exact
+Multicultural Arts Center,"Entertainment, Experience & Arts",Kendall Square & MIT,41 Second St,True,multiculturalartscenter.org,,,False,False,24,41 Second St,42.370098,-71.079133,exact
+Sarasa Ensemble,"Entertainment, Experience & Arts",Locally owned & operated online,,False,sarasamusic.org,,,False,False,24,,,,no_address
+Sol y Canto,"Entertainment, Experience & Arts",Locally owned & operated online,,False,solycanto.com,,,False,False,24,,,,no_address
+Trademark Tours,"Entertainment, Experience & Arts",Harvard Square & Mid Cambridge,,True,trademarktours.com,,,False,False,24,,,,no_address
+Musica Sacra,"Entertainment, Experience & Arts",Locally owned & operated online,,False,musicasacra.org,,,False,False,24,,,,no_address
+Miller-Havens Art,"Entertainment, Experience & Arts",Neighbors & friends (outside Cambridge),,False,millerhavens.com,,,False,False,24,,,,no_address
+Still Life Studios,"Entertainment, Experience & Arts",Harvard Square & Mid Cambridge,187 Mount Auburn St,True,stillifestudios.com,,,False,False,24,187 Mount Auburn St,42.374683,-71.128589,exact
+The Lilypad,"Entertainment, Experience & Arts",Inman Square & East Cambridge,1353 Cambridge St,True,lilypadinman.com,,,False,False,24,1353 Cambridge St,42.373734,-71.100065,exact
+B. Royal Boutique,"Clothes, Jewelry, & Accessories",Huron Village & Fresh Pond,675 Concord Ave,True,broyalboutique.com,,,True,False,28,675 Concord Ave,42.390203,-71.150136,exact
+Carla Shaw Sustainable Fashion,"Clothes, Jewelry, & Accessories",Locally owned & operated online,,False,carlashawfashion.com,,,False,False,28,,,,no_address
+Forty Winks,"Clothes, Jewelry, & Accessories",Harvard Square & Mid Cambridge,56 JFK St,True,shopfortywinks.com,,,False,False,28,56 JFK St,42.371797,-71.120616,exact
+IK BIO Jewelry,"Clothes, Jewelry, & Accessories",Neighbors & friends (outside Cambridge),"156 Highland Ave, Somerville",False,ikecojewelry.com,,,True,False,28,"156 Highland Ave, Somerville",,,not_found
+Boomerangs by More Than Words,"Clothes, Jewelry, & Accessories",Central Square & Cambridgeport,563 Massachusetts Ave,True,shopboomerangs.org,,,False,False,28,563 Massachusetts Ave,42.364714,-71.102233,exact
+Clothware,"Clothes, Jewelry, & Accessories",Porter Square & North Cambridge,1773 Massachusetts Ave,True,clothware.com,,,False,False,28,1773 Massachusetts Ave,42.385493,-71.119113,exact
+Great Eastern Trading Co.,"Clothes, Jewelry, & Accessories",Central Square & Cambridgeport,49 River St,True,greateasternvintage.shop,,,True,False,28,49 River St,42.364666,-71.106670,exact
+The Garment District,"Clothes, Jewelry, & Accessories",Kendall Square & MIT,200 Broadway,True,garmentdistrict.com,,,False,False,28,200 Broadway,42.366000,-71.092848,exact
+MOTTO,"Clothes, Jewelry, & Accessories",Harvard Square & Mid Cambridge,26 Church St,True,mottoharvardsq.com,,,False,False,29,26 Church St,42.374312,-71.119969,exact
+Nomad,"Clothes, Jewelry, & Accessories",Porter Square & North Cambridge,1771 Massachusetts Ave,True,nomadcambridge.com,,,False,False,29,1771 Massachusetts Ave,42.385486,-71.119114,exact
+Shepherd's Run Jewelry,"Clothes, Jewelry, & Accessories",Locally owned & operated online,,False,shepherdsrunjewelry.com,,,False,False,29,,,,no_address
+The Andover Shop,"Clothes, Jewelry, & Accessories",Harvard Square & Mid Cambridge,22 Holyoke St,True,theandovershop.com,,,False,False,29,22 Holyoke St,42.372270,-71.118333,exact
+Ninawa Fashion,"Clothes, Jewelry, & Accessories",Neighbors & friends (outside Cambridge),Boston Public Market,False,,@ninawa.zerowasteclothes,,True,False,29,Boston Public Market,,,not_found
+Rebekah Brooks Jewelry,"Clothes, Jewelry, & Accessories",Harvard Square & Mid Cambridge,17 Brattle St,True,rebekahbrooks.com,,,False,False,29,17 Brattle St,42.373449,-71.120357,exact
+Teddy Shoes,"Clothes, Jewelry, & Accessories",Central Square & Cambridgeport,548 Massachusetts Ave.,True,teddyshoes.com,,,False,True,29,548 Massachusetts Ave.,42.364405,-71.102339,exact
+We Thieves,"Clothes, Jewelry, & Accessories",Porter Square & North Cambridge,1735 Massachusetts Ave,True,wethieves.com,,,False,False,29,1735 Massachusetts Ave,42.384298,-71.119272,exact
+Albertine Press,"Home Goods, Design & Galleries",Inman Square & East Cambridge,1309 Cambridge St,True,albertinepress.com,,,False,False,31,1309 Cambridge St,42.373658,-71.099508,exact
+Artifact Soapworks,"Home Goods, Design & Galleries",Locally owned & operated online,,False,artifactsoapworks.com,,,True,False,31,,,,no_address
+Cambridge Artists' Cooperative,"Home Goods, Design & Galleries",Harvard Square & Mid Cambridge,59A Church St,True,cambridgeartistscoop.com,,,False,False,31,59A Church St,42.374180,-71.121152,exact
+GrayMist,"Home Goods, Design & Galleries",Huron Village & Fresh Pond,364 Huron Ave,True,graymist.com,,,False,False,31,364 Huron Ave,42.381067,-71.138816,exact
+Bob Slate Stationer,"Home Goods, Design & Galleries",Harvard Square & Mid Cambridge,30 Brattle St,True,bobslatestationer.com,,,False,False,31,30 Brattle St,42.373149,-71.120664,exact
+Central Square Florist,"Home Goods, Design & Galleries",Central Square & Cambridgeport,653 Massachusetts Ave,True,centralsquareflorist.com,,,False,True,31,653 Massachusetts Ave,42.365603,-71.103732,exact
+Sew & Bloom,"Home Goods, Design & Galleries",Huron Village & Fresh Pond,139 Huron Ave,True,sewandbloom.com,,,False,False,31,139 Huron Ave,42.382893,-71.130565,exact
+Gallery 263,"Home Goods, Design & Galleries",Central Square & Cambridgeport,263 Pearl Street,True,gallery263.org,,,False,False,32,263 Pearl Street,42.358270,-71.109756,exact
+Sign of the Dove Gallery,"Home Goods, Design & Galleries",Porter Square & North Cambridge,36 White St,True,signofthedovegallery.com,,,False,False,32,36 White St,42.389064,-71.117986,nearest_number
+V P Holmes Art & Design,"Home Goods, Design & Galleries",Locally owned & operated online,,False,vpholmesart.com,,,True,False,32,,,,no_address
+Cambridge Cat Clinic,Pets,Porter Square & North Cambridge,1108 Cambridge St,True,cambridgecatclinic.com,,,False,False,34,1108 Cambridge St,42.372992,-71.095779,exact
+Tandem Vetcare,Pets,Kendall Square & MIT,1 Broadway,True,tandem.vet,,,False,False,34,1 Broadway,42.362634,-71.083827,exact
+Crate Escape Walden Crate Escape Too,Pets,Porter Square & North Cambridge,272 Walden St & 368 Huron Ave,True,crate-escape.com,,,False,False,34,272 Walden St,42.385868,-71.131571,exact
+Crate Escape Walden Crate Escape Too,Pets,Porter Square & North Cambridge,272 Walden St & 368 Huron Ave,True,crate-escape.com,,,False,False,34,368 Huron Ave,42.381019,-71.139070,exact
+Stinky’s Kittens & Doggies Too,Pets,Neighbors & friends (outside Cambridge),"110 Bristol Rd, Somerville",False,stinkyskittens-doggiestoo.com,,,False,False,34,"110 Bristol Rd, Somerville",,,not_found
+BREATHE Cambridge,"Health, Wellness, & Personal Care",Harvard Square & Mid Cambridge,"30 JFK St, 2nd Floor",True,breathecambridge.com,,,False,False,35,30 JFK St,42.372816,-71.119810,exact
+Crooked Tree Counseling,"Health, Wellness, & Personal Care",Central Square & Cambridgeport,552 Massachusetts Ave. #202,True,crookedtreecounseling.com,,,False,False,35,552 Massachusetts Ave.,42.364464,-71.102438,exact
+General Optical Co.,"Health, Wellness, & Personal Care",Porter Square & North Cambridge,2038 Massachusetts Ave,True,generaloptical.com,,,False,False,35,2038 Massachusetts Ave,42.390777,-71.122306,exact
+Harvard Square Community Acupuncture,"Health, Wellness, & Personal Care",Harvard Square & Mid Cambridge,1208 Massachusetts Ave Suite 4,True,hsqca.com,,,False,False,35,1208 Massachusetts Ave,42.371889,-71.115351,exact
+Cambridge Insight Meditation Center,"Health, Wellness, & Personal Care",Porter Square & North Cambridge,331 Broadway,True,cambridgeinsight.org,,,False,False,35,331 Broadway,42.369922,-71.102105,exact
+Dental Services P.C.,"Health, Wellness, & Personal Care",Porter Square & North Cambridge,1696 Massachusetts Ave,True,dentalservices-pc.com,,,False,False,35,1696 Massachusetts Ave,42.383031,-71.119833,exact
+Harvard Square Eye Care,"Health, Wellness, & Personal Care",Harvard Square & Mid Cambridge,19 Dunster St,True,hseyecare.com,,,False,False,35,19 Dunster St,42.372764,-71.119133,exact
+Healthworks,"Health, Wellness, & Personal Care",Porter Square & North Cambridge,35 White St,True,healthworksfitness.com,,,False,False,35,35 White St,42.389740,-71.118442,nearest_number
+"Living Harmony, LLC","Health, Wellness, & Personal Care",Locally owned & operated online,,False,living-harmony.org,,,False,False,36,,,,no_address
+Sasha Salon and Spa,"Health, Wellness, & Personal Care",Harvard Square & Mid Cambridge,23 Arrow St.,True,sashasalon.com,,,False,False,36,23 Arrow St.,42.371554,-71.115435,exact
+Simply Erinn's Unisex Hair Salon,"Health, Wellness, & Personal Care",Central Square & Cambridgeport,268 Brookline St,True,simplyerinns.com,,,True,False,36,268 Brookline St,42.357459,-71.107799,exact
+Sweet Spot Dental,"Health, Wellness, & Personal Care",Central Square & Cambridgeport,763 Massachusetts Ave,True,sweetspotdental.com,,,False,False,36,763 Massachusetts Ave,42.366620,-71.105435,exact
+Serenity Wellness Massage,"Health, Wellness, & Personal Care",Locally owned & operated online,,False,serenitywellnessmassage.com,,,True,False,36,,,,no_address
+Smiles Over Cambridge,"Health, Wellness, & Personal Care",Porter Square & North Cambridge,2344 Massachusetts Ave,True,smilesovercambridge.com,,,False,False,36,2344 Massachusetts Ave,42.396008,-71.128932,exact
+Tipzy Nails,"Health, Wellness, & Personal Care",Locally owned & operated online,,False,tipzynails.com,,,False,False,37,,,,no_address
+Synergy Acupuncture and Wellness,"Health, Wellness, & Personal Care",Porter Square & North Cambridge,2400 Massachusetts Ave,True,synergyacupunctureandwellness.com,,,False,False,37,2400 Massachusetts Ave,42.397170,-71.130227,exact
+The Embody School,"Health, Wellness, & Personal Care",Inman Square & East Cambridge,1303 Cambridge St.,True,embodyschool.com,,,False,False,37,1303 Cambridge St.,42.373633,-71.099314,exact
+The Irving House at Harvard,Lodging,Harvard Square & Mid Cambridge,24 Irving Street,True,irvinghouse.com,,,False,False,38,24 Irving Street,42.375550,-71.110832,exact
+Cambridge Spirits,"Beer, Wine & Spirits",Kendall Square & MIT,9 Broad Canal Way,True,cambridgespirits.com,,,False,False,39,9 Broad Canal Way,42.363298,-71.082689,exact
+Dana Hill Liquors,"Beer, Wine & Spirits",Harvard Square & Mid Cambridge,910 Massachusetts Ave,True,,,,False,False,39,910 Massachusetts Ave,42.368282,-71.108784,exact
+The Beer Mobile,"Beer, Wine & Spirits",Neighbors & friends (outside Cambridge),"1284 Washington St, West Newton",False,thebeermobile.com,,,False,False,39,"1284 Washington St, West Newton",,,not_found
+Remnant Brewing Satellite,"Beer, Wine & Spirits",Inman Square & East Cambridge,877 Cambridge St,True,remnantsomerville.com,,,False,False,39,877 Cambridge St,42.372619,-71.091477,exact
+ABG Realty,Real Estate & Home Services,,307 Cambridge St,True,abgrealty.com,,,False,False,40,307 Cambridge St,42.371277,-71.081026,exact
+Austin Architects,Real Estate & Home Services,,,True,austinarchitects.com,,,False,False,40,,,,no_address
+Avest Home Repair and Painting,Real Estate & Home Services,,,True,avesthr.com,,,False,False,40,,,,no_address
+Charlie Allen Renovations,Real Estate & Home Services,,,True,charlie-allen.com,,,False,False,40,,,,no_address
+Graffito SP,Real Estate & Home Services,,,True,graffito.com,,,False,False,40,,,,no_address
+"C. Brendan Noonan & Company, Inc.",Real Estate & Home Services,,360 Huron Avenue,True,noonanrealestate.com,,,False,True,40,360 Huron Avenue,42.381085,-71.138720,exact
+Cambridge Clean Co,Real Estate & Home Services,,,True,cambridgecleanco.com,,,False,False,40,,,,no_address
+Chan Mock Architects,Real Estate & Home Services,,,True,chanmockarchitects.com,,,False,False,40,,,,no_address
+Horizon Capital Realty,Real Estate & Home Services,,,True,horizoncapitalrealty.com,,,False,False,40,,,,no_address
+Intelligent Labor & Moving,Real Estate & Home Services,,,True,intelligentlabor.com,,,False,False,40,,,,no_address
+Hilton Realty,Real Estate & Home Services,,,True,HiltonRealtyHomes.com,,,True,False,41,,,,no_address
+"HMFH Architects, Inc.",Real Estate & Home Services,,,True,hmfh.com,,,False,False,41,,,,no_address
+New Chapter Home Improvement,Real Estate & Home Services,,,True,newchapterhi.com,,,False,False,41,,,,no_address
+John Altobello Architecture,Real Estate & Home Services,,,True,johnaltobelloarchitecture.com,,,False,False,41,,,,no_address
+Maggie Dee + Charles Cherney Team,Real Estate & Home Services,,1100 Massachusetts Avenue,True,cambridgerealestate.com,,,False,False,41,1100 Massachusetts Avenue,42.370466,-71.113596,exact
+Patricia Mazza Real Estate,Real Estate & Home Services,,,True,patmazza.com,,,False,False,41,,,,no_address
+ATD Advisory,Professional Services,,,True,cambridgechamber.org,,617-970-3231,True,False,42,,,,no_address
+Comprehensive Insurance Providers,Professional Services,,,True,askcip.com,,,False,False,42,,,,no_address
+"Carol N Zwanger, CPA",Professional Services,,,True,,,617-285-7515,False,False,42,,,,no_address
+Good News Garage,Professional Services,,75 Hamilton St.,True,goodnewsgaragecambridge.com,,,False,False,42,75 Hamilton St.,42.358253,-71.105929,exact
+Datawheel,Professional Services,,1299 Cambridge St,True,datawheel.us,,,False,False,42,1299 Cambridge St,42.373626,-71.099255,exact
+Golden Lion Photography,Professional Services,,,True,goldenlionphotography.com,,,False,False,42,,,,no_address
+Greg Moine Photography,Professional Services,,,True,gregmoinephotography.com,,,False,False,42,,,,no_address
+Hajiani CPA,Professional Services,,,True,alamircpa.com,,,False,False,42,,,,no_address
+Joanne Barrett Public Relations (JBPR),Professional Services,,,True,,,617-834-6021,False,False,43,,,,no_address
+Karaya Implementation Consulting Co-op,Professional Services,,,True,karayallc.com,,,False,False,43,,,,no_address
+MASS LIVERY SERVICE,Professional Services,,,True,massliveryservice.com,,,True,False,43,,,,no_address
+Ralph J Galante Insurance Agency Inc.,Professional Services,,,True,galanteinsurance.com,,,False,False,43,,,,no_address
+ReveledUp,Professional Services,,,True,reveledup.com,,,True,False,43,,,,no_address
+The Williams Agency,Professional Services,,,True,thewilliamsagency.net,,,True,False,43,,,,no_address
+Velasquez Tax & Business Services,Professional Services,,,True,vtbsuccess.com,,,False,False,43,,,,no_address

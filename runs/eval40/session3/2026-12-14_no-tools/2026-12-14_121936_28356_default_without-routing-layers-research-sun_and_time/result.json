@@ -1,0 +1,89 @@
+{
+  "status": "submitted",
+  "pid": 28356,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.3745,
+          -71.117
+        ]
+      ],
+      "depart": "09:10",
+      "stops": [
+        {
+          "name": "Harvard Yard (tree-lined lawns by Memorial Church)",
+          "pt": [
+            42.3745,
+            -71.117
+          ],
+          "minutes": 1
+        }
+      ],
+      "change": "Leave 10 minutes earlier, at 09:10. Walk south through Harvard Yard under the old elms and oaks, then continue to the lab. You still arrive before 09:27.",
+      "why": "You spend your day in a windowless lab and a food court, and can go a whole weekday without seeing a tree. Your walk is only 7 minutes, so the Yard (about 400 m from home) is the nearest big stand of mature trees. The detour adds about 450 m, roughly 6-7 minutes, within your 10-minute budget. It is a fixed daily route, so there is nothing to search for. Morning is better than evening, since it will be light and you start the day on green.",
+      "evidence": [
+        {
+          "citation": "Berman, Jonides & Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "A short walk among trees improved attention and mood more than a walk along city streets."
+        },
+        {
+          "citation": "Kaplan (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Natural settings help people recover from mental fatigue."
+        }
+      ],
+      "when": "Morning walk to work, leave 09:10 instead of 09:20",
+      "caveats": "Times are my estimates, as I could not route it. If it is raining or you are running late, take the direct route. Yard gates are normally open in daytime, but access rules could change. Evidence comes from general samples, not from lab workers specifically.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "09:28",
+      "extra_min": 10.9,
+      "stop_min": 1.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Yard (tree-lined lawns by Memorial Church)",
+            "pt": [
+              42.3745,
+              -71.117
+            ]
+          },
+          "match": "osm",
+          "off_m": 0,
+          "id": null,
+          "name": "Harvard Yard",
+          "category": null,
+          "subcategory": "tourism=yes",
+          "lat": 42.3745,
+          "lon": -71.117,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 1.0,
+          "dist_m": 21,
+          "at_min": 558.1448765410184,
+          "at": "09:18",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Kelly, try leaving at 09:10 and walking to work through Harvard Yard. It adds about 6-7 minutes, and you still arrive well before 09:27. You get a stretch under big old trees at the start of a day that is otherwise indoors, and you don't need to plan anything. Short doses of trees like this tend to lift mood and focus.",
+  "considered": "An evening version through the Yard: it is dark by 19:30, so the trees would add little. Cambridge Common is further and would use most of the budget. The Natural History Museum is closed in the evening. I did not suggest a lunch change because lunch is not a recorded trip.",
+  "stats": {
+    "steps": 2,
+    "tool_calls": 2,
+    "input_tokens": 8890,
+    "output_tokens": 2391,
+    "cost_usd": 0.027,
+    "seconds": 20.8
+  },
+  "error": null
+}

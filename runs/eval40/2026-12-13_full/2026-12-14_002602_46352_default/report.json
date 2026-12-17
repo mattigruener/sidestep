@@ -1,0 +1,169 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r7",
+      "depart": "15:30",
+      "arrive": "15:43",
+      "extra_min": 8.7,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_1540bac004",
+          "name": "Artwork, Garden Street Glen/Roethlisberger Memorial Park",
+          "category": "culture",
+          "subcategory": "artwork",
+          "lat": 42.387229,
+          "lon": -71.13361,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 933.2,
+          "at": "15:33",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 4.1,
+        "route": 9.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.7 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:43"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Artwork, Garden Street Glen/Roethlisberger Memorial Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.603,
+          "b": 0.679,
+          "diff": 0.076,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.558,
+          "b": 0.743,
+          "diff": 0.185,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.1,
+          "diff": -0.095,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.411,
+          "b": 0.789,
+          "diff": 0.378,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.911,
+          "b": 0.944,
+          "diff": 0.033,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.302,
+          "b": 0.329,
+          "diff": 0.027,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.064,
+          "b": 0.053,
+          "diff": -0.011,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.406,
+          "b": 0.379,
+          "diff": -0.027,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.124,
+          "b": 0.201,
+          "diff": 0.077,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.748,
+          "b": 0.87,
+          "diff": 0.122,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.315,
+          "diff": 0.106,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.415,
+          "diff": 0.415,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        "soci-09",
+        "soci-17",
+        "gaps-time-03"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

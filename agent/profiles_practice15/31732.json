@@ -1,0 +1,97 @@
+{
+  "pid": 31732,
+  "name": "Adam Perez",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.383319,
+    "lon": -71.130935,
+    "hood": "Neighborhood Nine"
+  },
+  "work": {
+    "lat": 42.374072,
+    "lon": -71.134026,
+    "hood": "West Cambridge"
+  },
+  "outcome": {
+    "id": "O20",
+    "area": "Social",
+    "outcome": "Feels part of their community",
+    "subgoal": "I want to recognise some faces on my street.",
+    "scenario": "The user moved to Neighborhood Nine a year ago and walks to work in West Cambridge every day, but still doesn't know anyone nearby. They'd like their neighbourhood to feel like theirs, not just the place they sleep.",
+    "fit": "1 km walk each way, home by 16:45",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:38 (trip 0)",
+    "work end 16:35 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:20",
+      "arrive": "07:38",
+      "minutes": 18.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.383319,
+        -71.130935
+      ],
+      "to_pt": [
+        42.374072,
+        -71.134026
+      ],
+      "km": 1.05,
+      "limits": {
+        "arrive_by": "07:38",
+        "next_depart": "16:35"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 18.1,
+          "metres": 1447
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "16:35",
+      "arrive": "16:53",
+      "minutes": 18.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.374072,
+        -71.134026
+      ],
+      "to_pt": [
+        42.383319,
+        -71.130935
+      ],
+      "km": 1.05,
+      "limits": {
+        "depart_not_before": "16:35"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 18.1,
+          "metres": 1447
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r5",
+      "depart": "18:30",
+      "arrive": "19:06",
+      "extra_min": 8.6,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "given": {
+            "name": "CambridgeSide (errand stop: pharmacy, groceries, quick shop)",
+            "pt": [
+              42.367,
+              -71.0766
+            ]
+          },
+          "match": "osm",
+          "off_m": 22,
+          "id": null,
+          "name": "Cambridgeside",
+          "category": null,
+          "subcategory": "shop=mall",
+          "lat": 42.36719368910716,
+          "lon": -71.07657990573534,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 6.0,
+          "dist_m": 3,
+          "at_min": 1132.5340990579534,
+          "at": "18:53",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 27.4,
+        "route": 30.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.6 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:30, arrive 19:06"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Cambridgeside: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 27.4,
+        "route": 30.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.262,
+          "b": 0.237,
+          "diff": -0.025,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": 0.958,
+          "b": 0.858,
+          "diff": -0.1,
+          "stop_min": 6.0
+        },
+        "canopy": {
+          "a": 0.34,
+          "b": 0.26,
+          "diff": -0.08,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.23,
+          "b": 0.339,
+          "diff": 0.109,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.308,
+          "diff": -0.014,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.798,
+          "b": 0.772,
+          "diff": -0.026,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.112,
+          "diff": -0.015,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.04,
+          "b": 0.12,
+          "diff": 0.08,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.684,
+          "b": 0.679,
+          "diff": -0.005,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.032,
+          "b": 0.025,
+          "diff": -0.007,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.44,
+          "b": 0.422,
+          "diff": -0.018,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.149,
+          "b": 0.072,
+          "diff": -0.077,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.231,
+          "b": 0.203,
+          "diff": -0.028,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.046,
+          "b": 0.171,
+          "diff": 0.125,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.21,
+          "b": 0.33,
+          "diff": 0.12,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Primerano, F., Taylor, M.A.P., Pitaksringkarn, L., Tisato, P. (2008) Defining and understanding trip chaining behaviour. Transportation",
+          "finding": "Linking errands into existing trips (trip chaining) is common, especially among working parents with children, as a way to save time.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "not_found",
+            "title_match": 1.0,
+            "closest": {
+              "doi": "10.1007/s11116-007-9134-8",
+              "title": "Defining and understanding trip chaining behaviour",
+              "year": 2007,
+              "authors": "Primerano, Taylor, Pitaksringkarn",
+              "journal": "Transportation"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.2,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

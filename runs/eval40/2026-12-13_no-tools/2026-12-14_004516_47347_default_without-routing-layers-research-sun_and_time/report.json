@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:45",
+      "arrive": "17:12",
+      "extra_min": 7.0,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path (Memorial Drive, near Riverside)",
+            "pt": [
+              42.3701,
+              -71.1183
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path (Memorial Drive, near Riverside)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3701,
+          "lon": -71.1183,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 1008.2,
+          "at": "16:48",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 20.2,
+        "route": 25.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.0 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 17:12"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River path (Memorial Drive, near Riverside): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.487,
+          "b": 0.439,
+          "diff": -0.048,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.58,
+          "b": 0.598,
+          "diff": 0.018,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.224,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.402,
+          "b": 0.42,
+          "diff": 0.018,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.834,
+          "b": 0.847,
+          "diff": 0.013,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.08,
+          "b": 0.082,
+          "diff": 0.002,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.098,
+          "diff": 0.096,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.681,
+          "diff": -0.011,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.071,
+          "b": 0.068,
+          "diff": -0.003,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.63,
+          "b": 0.594,
+          "diff": -0.036,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.284,
+          "b": 0.276,
+          "diff": -0.008,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.198,
+          "diff": -0.011,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.155,
+          "b": 0.117,
+          "diff": -0.038,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.134,
+          "b": 0.102,
+          "diff": -0.032,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Golden RN, et al. (2005) The efficacy of light therapy in the treatment of mood disorders: a review and meta-analysis of the evidence. American Journal of Psychiatry 162(4):656-662",
+          "doi": "10.1176/appi.ajp.162.4.656",
+          "finding": "Bright-light exposure had a clear antidepressant effect in seasonal and non-seasonal depression.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1176/appi.ajp.162.4.656",
+            "title": "The Efficacy of Light Therapy in the Treatment of Mood Disorders: A Review and Meta-Analysis of the Evidence",
+            "year": 2005,
+            "authors": "Golden, Gaynes, Ekstrom",
+            "journal": "American Journal of Psychiatry"
+          }
+        },
+        {
+          "citation": "Barton J, Pretty J (2010) What is the best dose of nature and green exercise for improving mental health? A multi-study analysis. Environmental Science & Technology 44(10):3947-3955",
+          "doi": "10.1021/es903183r",
+          "finding": "Even short bouts of green exercise improved mood and self-esteem, with the largest gains in the first minutes.",
+          "sweep": {
+            "paper": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "year": 2010,
+            "authors": "Barton, Pretty",
+            "journal": "Environmental Science &amp; Technology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

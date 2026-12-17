@@ -1,0 +1,237 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r6",
+      "depart": "18:00",
+      "arrive": "18:26",
+      "extra_min": 17.6,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Danehy Park edge path",
+            "pt": [
+              42.3893,
+              -71.1418
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Danehy Park edge path",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3893,
+          "lon": -71.1418,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1084.1000000000001,
+          "at": "18:04",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 8.3,
+        "route": 22.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+17.6 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:26"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Danehy Park edge path: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.2,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "no walking",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.376,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.207,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.406,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.655,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.358,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.295,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.625,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.059,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.284,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.0,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.403,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.12,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.065,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "psyc-16",
+        "feat-04"
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "index": 0,
+      "trip_seq": 1,
+      "kind": "same_as_usual",
+      "reason": "r5 takes the same streets and rides as the usual route r2",
+      "suggestion": {
+        "trip_seq": 1,
+        "mode": "transit",
+        "via": [],
+        "depart": "15:05",
+        "stops": [],
+        "change": "Leave work at 15:05, ride the Red Line from Central to Porter as usual, then skip the 83 bus and walk the rest of the way home (about 2.5 km, 30 to 35 minutes), using it as your thinking walk.",
+        "why": "You replay the two thesis options on the bus and just get more stuck. Walking outdoors raised creative idea generation in lab studies, and the benefit lingered when people sat down afterwards. Porter to home is a 30 to 35 minute walk, about the same as the bus wait plus ride plus the walk to your door (about 35 min), so the extra time is roughly 0 to 5 minutes. Leaving 5 minutes earlier than usual (15:05, after the 15:00 finish) keeps you home before 16:12. Try one rule on the walk: let one option 'speak' for each block, then switch.",
+        "evidence": [
+          "psyc-16"
+        ],
+        "when": "After work, leaving 3:05 pm, Wednesday",
+        "caveats": "The evidence is about creative idea generation, not decision quality, and comes from lab studies. Walk time and route are estimated, not routed. Check that the walk fits before 16:12 on a day you try it. The route and its greenery are not measured."
+      }
+    }
+  ],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

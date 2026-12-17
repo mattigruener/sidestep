@@ -1,0 +1,43 @@
+{
+  "suggestions": [],
+  "failed": [
+    {
+      "index": 0,
+      "trip_seq": 1,
+      "kind": "same_as_usual",
+      "reason": "r11 takes the same streets and rides as the usual route r2",
+      "suggestion": {
+        "trip_seq": 1,
+        "route_id": "r11",
+        "depart": "18:04",
+        "stops": [
+          {
+            "name": "Crema Cafe, Brattle St, Harvard Square",
+            "pt": [
+              42.3735,
+              -71.1208
+            ],
+            "minutes": 5
+          }
+        ],
+        "change": "Take the 96 bus to Harvard as usual, then spend about 5 minutes at the same Harvard Square cafe, ideally with a friend you have invited, before taking the Red Line to Kendall.",
+        "why": "You want to see friends, but weeknight plans fall through because everyone is tired and arranging them is a chore. A 5-minute coffee on the way home asks for nothing extra: it is a standing, low-effort meet-up spot that friends in Cambridge or Somerville can drop into. If nobody can come, a short friendly chat with the same staff still raises belonging (feat-16), and repeat familiar faces make happier days (soci-03). The route already has a 4-minute wait for the train at Harvard, so the stop mostly uses time you would spend waiting. I chose the lively, people-and-shops end of the scores because you are not described as finding crowds stressful. The tool shows 0 extra minutes for this route, so the stop plus the walk to the cafe should come to about 5-8 extra minutes, within your 10.",
+        "evidence": [
+          "feat-16",
+          "soci-03",
+          "soci-00"
+        ],
+        "when": "After work, leaving 18:04 (work ends 18:00), Wednesday or any weekday",
+        "caveats": "The cafe's opening hours and exact position relative to the station are from my own knowledge, not the data, so check it is open after 6 pm. The extra minutes depend on which train you catch after the stop. The evidence is mostly about brief chats with strangers and baristas, not friends. Friends may still cancel, and the stop is only as good as the invitation you send."
+      }
+    }
+  ],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:00",
+      "arrive": "18:25",
+      "extra_min": 6.0,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Broad Canal Walk",
+            "pt": [
+              42.3627,
+              -71.0795
+            ]
+          },
+          "match": "osm",
+          "off_m": 24,
+          "id": null,
+          "name": "Broad Canal Walk",
+          "category": null,
+          "subcategory": "highway=footway",
+          "lat": 42.362637,
+          "lon": -71.079226,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 1085.25888382093,
+          "at": "18:05",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 23.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.0 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:25"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Broad Canal Walk: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.376,
+          "b": 0.224,
+          "diff": -0.152,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.283,
+          "diff": -0.113,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.098,
+          "diff": -0.063,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.353,
+          "diff": 0.045,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.76,
+          "diff": -0.053,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.066,
+          "b": 0.041,
+          "diff": -0.025,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.357,
+          "diff": 0.146,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.643,
+          "diff": -0.028,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.038,
+          "b": 0.029,
+          "diff": -0.009,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.507,
+          "b": 0.334,
+          "diff": -0.173,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.094,
+          "diff": 0.011,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.175,
+          "b": 0.253,
+          "diff": 0.078,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.028,
+          "diff": 0.023,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.062,
+          "diff": -0.013,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-19",
+        "psyc-14",
+        "psyc-20"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

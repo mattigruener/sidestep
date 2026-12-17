@@ -1,0 +1,187 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "16:30",
+      "arrive": "17:05",
+      "extra_min": 8.9,
+      "stop_min": 7.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Public Library (Main Branch), Broadway",
+            "pt": [
+              42.3726,
+              -71.1112
+            ]
+          },
+          "match": "places",
+          "off_m": 160,
+          "id": "p_20d2f1bfc2",
+          "name": "Cambridge Public Library",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.374032,
+          "lon": -71.111044,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 7.0,
+          "dist_m": 104,
+          "at_min": 999.859942313487,
+          "at": "16:40",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 25.8,
+        "route": 27.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.9 min incl. 7 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:30, arrive 17:05"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Cambridge Public Library is 104 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.241,
+          "b": 0.327,
+          "diff": 0.086,
+          "stop_min": 7.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.529,
+          "b": 0.462,
+          "diff": -0.067,
+          "stop_min": 7.0
+        },
+        "frontage": {
+          "a": 0.205,
+          "b": 0.178,
+          "diff": -0.027,
+          "stop_min": 7.0
+        },
+        "green": {
+          "a": 0.432,
+          "b": 0.467,
+          "diff": 0.035,
+          "stop_min": 7.0
+        },
+        "safety": {
+          "a": 0.753,
+          "b": 0.786,
+          "diff": 0.033,
+          "stop_min": 7.0
+        },
+        "sun": {
+          "a": 0.055,
+          "b": 0.063,
+          "diff": 0.008,
+          "stop_min": 7.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 7.0
+        },
+        "people": {
+          "a": 0.646,
+          "b": 0.641,
+          "diff": -0.005,
+          "stop_min": 7.0
+        },
+        "birdsong": {
+          "a": 0.048,
+          "b": 0.059,
+          "diff": 0.011,
+          "stop_min": 7.0
+        },
+        "air": {
+          "a": 0.483,
+          "b": 0.507,
+          "diff": 0.024,
+          "stop_min": 7.0
+        },
+        "history": {
+          "a": 0.29,
+          "b": 0.138,
+          "diff": -0.152,
+          "stop_min": 7.0
+        },
+        "dogs": {
+          "a": 0.201,
+          "b": 0.286,
+          "diff": 0.085,
+          "stop_min": 7.0
+        },
+        "culture": {
+          "a": 0.336,
+          "b": 0.232,
+          "diff": -0.104,
+          "stop_min": 7.0
+        },
+        "local": {
+          "a": 0.194,
+          "b": 0.13,
+          "diff": -0.064,
+          "stop_min": 7.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Ryan, R. M., & Deci, E. L. (2000) Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist",
+          "doi": "10.1037/0003-066X.55.1.68",
+          "finding": "Feeling autonomous, in control of one's own choices, is a basic psychological need, and meeting it supports wellbeing and motivation.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.55.1.68",
+            "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being.",
+            "year": 2000,
+            "authors": "Ryan, Deci",
+            "journal": "American Psychologist"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

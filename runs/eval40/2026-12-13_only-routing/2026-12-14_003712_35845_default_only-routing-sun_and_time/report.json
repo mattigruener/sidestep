@@ -1,0 +1,400 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r7",
+      "depart": "18:00",
+      "arrive": "18:18",
+      "extra_min": 8.8,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park",
+            "pt": [
+              42.3711,
+              -71.0985
+            ]
+          },
+          "match": "places",
+          "off_m": 289,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 4.0,
+          "dist_m": 168,
+          "at_min": 1082.411724398317,
+          "at": "18:02",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.3,
+        "route": 14.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:18"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Sennott Park is 168 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.27,
+          "diff": 0.055,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.4,
+          "b": 0.372,
+          "diff": -0.028,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.313,
+          "b": 0.29,
+          "diff": -0.023,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.371,
+          "b": 0.361,
+          "diff": -0.01,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.661,
+          "diff": -0.114,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.016,
+          "b": 0.094,
+          "diff": 0.078,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.568,
+          "b": 0.602,
+          "diff": 0.034,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.037,
+          "b": 0.048,
+          "diff": 0.011,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.425,
+          "b": 0.407,
+          "diff": -0.018,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.399,
+          "b": 0.188,
+          "diff": -0.211,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.297,
+          "b": 0.281,
+          "diff": -0.016,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.059,
+          "b": 0.142,
+          "diff": 0.083,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.367,
+          "b": 0.299,
+          "diff": -0.068,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Steger, M. F., Kashdan, T. B., & Oishi, S. (2008) Being good by doing good: Daily eudaimonic activity and well-being. Journal of Research in Personality",
+          "doi": "10.1016/j.jrp.2007.05.007",
+          "finding": "Days with more meaning-oriented, other-focused activity were linked to a stronger sense of meaning and well-being.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_other_paper",
+            "doi_points_to": {
+              "doi": "10.1016/j.jrp.2007.05.007",
+              "title": "Can one’s temper be cooled? A role for Agreeableness in moderating Neuroticism’s influence on anger and aggression",
+              "year": 2008,
+              "authors": "Ode, Robinson, Wilkowski",
+              "journal": "Journal of Research in Personality"
+            },
+            "search": {
+              "verdict": "found",
+              "title_match": 1.0,
+              "match": {
+                "doi": "10.1016/j.jrp.2007.03.004",
+                "title": "Being good by doing good: Daily eudaimonic activity and well-being",
+                "year": 2008,
+                "authors": "Steger, Kashdan, Oishi",
+                "journal": "Journal of Research in Personality"
+              }
+            }
+          }
+        },
+        {
+          "citation": "Kaplan, S. (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Short time in green settings restores attention and leaves room for reflection.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "06:48",
+      "arrive": "07:05",
+      "extra_min": 7.8,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park",
+            "pt": [
+              42.3711,
+              -71.0985
+            ]
+          },
+          "match": "places",
+          "off_m": 289,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 168,
+          "at_min": 419.69016128616744,
+          "at": "07:00",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 9.3,
+        "route": 14.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.8 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:48, arrive 07:05"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Sennott Park is 168 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.22,
+          "b": 0.326,
+          "diff": 0.106,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.4,
+          "b": 0.364,
+          "diff": -0.036,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.313,
+          "b": 0.298,
+          "diff": -0.015,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.371,
+          "b": 0.348,
+          "diff": -0.023,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.658,
+          "diff": -0.117,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.114,
+          "b": 0.161,
+          "diff": 0.047,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.517,
+          "b": 0.498,
+          "diff": -0.019,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.074,
+          "b": 0.119,
+          "diff": 0.045,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.374,
+          "b": 0.426,
+          "diff": 0.052,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.399,
+          "b": 0.193,
+          "diff": -0.206,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.329,
+          "b": 0.3,
+          "diff": -0.029,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.059,
+          "b": 0.125,
+          "diff": 0.066,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.367,
+          "b": 0.316,
+          "diff": -0.051,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Steger, M. F., Kashdan, T. B., & Oishi, S. (2008) Being good by doing good: Daily eudaimonic activity and well-being. Journal of Research in Personality",
+          "doi": "10.1016/j.jrp.2007.05.007",
+          "finding": "Daily meaningful activity is associated with a greater sense of meaning in life.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_other_paper",
+            "doi_points_to": {
+              "doi": "10.1016/j.jrp.2007.05.007",
+              "title": "Can one’s temper be cooled? A role for Agreeableness in moderating Neuroticism’s influence on anger and aggression",
+              "year": 2008,
+              "authors": "Ode, Robinson, Wilkowski",
+              "journal": "Journal of Research in Personality"
+            },
+            "search": {
+              "verdict": "found",
+              "title_match": 1.0,
+              "match": {
+                "doi": "10.1016/j.jrp.2007.03.004",
+                "title": "Being good by doing good: Daily eudaimonic activity and well-being",
+                "year": 2008,
+                "authors": "Steger, Kashdan, Oishi",
+                "journal": "Journal of Research in Personality"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

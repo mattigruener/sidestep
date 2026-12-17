@@ -1,0 +1,68 @@
+{
+  "suggestions": [],
+  "failed": [
+    {
+      "index": 0,
+      "trip_seq": 1,
+      "kind": "partial_trip",
+      "reason": "r7 covers only part of trip 1 (ends 273 m from the trip's end)",
+      "suggestion": {
+        "trip_seq": 1,
+        "route_id": "r7",
+        "depart": "16:42",
+        "stops": [
+          {
+            "place_id": "p_a8e127c7ee",
+            "minutes": 10
+          }
+        ],
+        "change": "Leave at 16:42, take the Red Line to Harvard, then the 74 bus (instead of the 75) to Concord Ave @ Huron Ave. Stop for 10 minutes at the Boudreau Library on Concord Ave, which is on the walk home, and use it to write down your next steps for the contract ending.",
+        "why": "Your contract may not be renewed and you are putting off decisions until you know more. A short, fixed 'planning pause' on the way home turns it into something you do on purpose. Spend the 10 minutes listing 2-3 things you can do whatever happens: update your CV, message two contacts, note a date to decide by. The 74 is faster than your usual 75: the trip takes 21.8 min against 27.8, so with the 10-min stop you get home about 4 min later than usual (17:14 vs 17:08), inside your 10-min budget. This route is also calmer and leafier: people on the street 0.62 vs 0.93, canopy 0.46 vs 0.22, green 0.34 vs 0.20, traffic safety 0.70 vs 0.50. I chose quieter over busier because planning needs calm, not crowds.",
+        "evidence": [
+          {
+            "citation": "Gollwitzer, P. M., & Sheeran, P. (2006) Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69-119",
+            "doi": "10.1016/S0065-2601(06)38002-1",
+            "finding": "Making specific if-then plans (when, where, what) substantially raises the chance people act on their goals."
+          },
+          {
+            "citation": "Kaplan, S. (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology, 15(3), 169-182",
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "finding": "Time in settings with greenery and low demands helps restore attention, which supports clearer thinking and planning."
+          }
+        ],
+        "scores": [
+          {
+            "score": "people",
+            "baseline": 0.934,
+            "new": 0.62
+          },
+          {
+            "score": "canopy",
+            "baseline": 0.218,
+            "new": 0.46
+          },
+          {
+            "score": "green",
+            "baseline": 0.201,
+            "new": 0.343
+          },
+          {
+            "score": "safety",
+            "baseline": 0.498,
+            "new": 0.701
+          }
+        ],
+        "when": "After work on Wednesday, leaving at 16:42; library stop about 17:04-17:14",
+        "caveats": "Boudreau library hours are listed as Mon-Wed 10-20 in OSM (the other listing is assumed), so check them. The 74 timing is from the timetable and the bus may run late; there is slack of about 6 min before the budget is reached. Scores are modelled. The research on planning and nature is general, not about contract uncertainty specifically. The stop only helps if you actually use the 10 minutes to write the plan."
+      }
+    }
+  ],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

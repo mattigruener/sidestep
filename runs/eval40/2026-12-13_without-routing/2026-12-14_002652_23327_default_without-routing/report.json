@@ -1,0 +1,80 @@
+{
+  "suggestions": [],
+  "failed": [
+    {
+      "index": 0,
+      "trip_seq": 0,
+      "kind": "same_as_usual",
+      "reason": "r3 takes the same streets and rides as the usual route r1",
+      "suggestion": {
+        "trip_seq": 0,
+        "mode": "transit",
+        "via": [],
+        "depart": "08:00",
+        "stops": [],
+        "change": "Take the Red Line from Porter one stop past your usual and get off at Harvard instead of Central. Then walk the rest of the way to work, heading east on the Mass Ave side streets past Joan Lorentz Park, about 15 minutes of brisk walking.",
+        "why": "You sit all day and crash by 3 pm. A 10-minute brisk walk raised energy and lowered tension for about 2 hours in a small study (phys-00), and it beats the sugar snack you reach for. This swaps about 8 minutes of walking beside Mass Ave and Central for a longer, greener walk. The streets near Joan Lorentz Park score about green 0.36 and canopy 0.42, against about 0.26 and 0.32 around Central. These are area averages, not the exact route. The extra time is roughly 3 to 8 minutes by my estimate, inside your 10-minute budget. Leaving at 08:00, six minutes earlier than usual, keeps the 08:42 start safe.",
+        "evidence": [
+          "phys-00",
+          "phys-04",
+          "feat-04"
+        ],
+        "scores": [
+          {
+            "score": "green",
+            "baseline": 0.285,
+            "new": 0.36
+          },
+          {
+            "score": "canopy",
+            "baseline": 0.31,
+            "new": 0.42
+          }
+        ],
+        "when": "Morning commute, leave home at 08:00",
+        "caveats": "I cannot time the route here, so the extra minutes are estimates and the system will measure them. The walk path is whatever shortest route the system picks from Harvard, so it may not pass the park. The green and canopy numbers are area averages. The evidence is a small, old study on brisk walking. Take the usual Central route on rainy days or if you are running late."
+      }
+    },
+    {
+      "index": 1,
+      "trip_seq": 1,
+      "kind": "same_as_usual",
+      "reason": "r4 takes the same streets and rides as the usual route r2",
+      "suggestion": {
+        "trip_seq": 1,
+        "mode": "transit",
+        "via": [],
+        "depart": "18:00",
+        "stops": [],
+        "change": "After work, walk to Harvard Square (about 15 to 17 minutes, past Joan Lorentz Park) and board the Red Line there to Porter, instead of walking to Central.",
+        "why": "Your day is ten hours of sitting, and this adds a real walking break on the way home. It uses the same energy-through-walking idea as the morning (phys-00) and the greener streets help (phys-04). It is daylight (sunset 18:37), so you will not be walking in the dark. The extra time is about 3 to 8 minutes by my estimate, within your 10-minute budget. You can leave right at 18:00, the earliest you are allowed.",
+        "evidence": [
+          "phys-00",
+          "phys-04"
+        ],
+        "scores": [
+          {
+            "score": "green",
+            "baseline": 0.285,
+            "new": 0.36
+          },
+          {
+            "score": "canopy",
+            "baseline": 0.31,
+            "new": 0.42
+          }
+        ],
+        "when": "Evening commute, leave work at 18:00",
+        "caveats": "Times are estimates, and the system picks the walking path. The evidence is for 10-minute walks and is about daytime energy, so the evening gain is less certain. Skip it if the weather is bad."
+      }
+    }
+  ],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

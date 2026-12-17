@@ -1,0 +1,196 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "15:30",
+      "arrive": "15:47",
+      "extra_min": 6.3,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_bf5099d5fb",
+          "name": "Pavement Coffeehouse",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.381842,
+          "lon": -71.119461,
+          "hours": "Mo-Su 07:00-18:00",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 938.4,
+          "at": "15:38",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 10.5,
+        "route": 10.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.3 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:47"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.165,
+          "b": 0.188,
+          "diff": 0.023,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.484,
+          "b": 0.354,
+          "diff": -0.13,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.124,
+          "b": 0.378,
+          "diff": 0.254,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.445,
+          "b": 0.336,
+          "diff": -0.109,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.764,
+          "b": 0.7,
+          "diff": -0.064,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.494,
+          "b": 0.341,
+          "diff": -0.153,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.632,
+          "b": 0.664,
+          "diff": 0.032,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.039,
+          "b": 0.027,
+          "diff": -0.012,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.393,
+          "b": 0.395,
+          "diff": 0.002,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.27,
+          "b": 0.161,
+          "diff": -0.109,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.17,
+          "b": 0.103,
+          "diff": -0.067,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.238,
+          "b": 0.11,
+          "diff": -0.128,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.037,
+          "b": 0.333,
+          "diff": 0.296,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Loewenstein, G. (1987) Anticipation and the valuation of delayed consumption. The Economic Journal 97(387), 666-684",
+          "doi": "10.2307/2232929",
+          "finding": "People get real pleasure from looking forward to a good experience, so a planned treat adds value before it happens.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.2307/2232929",
+            "title": "Anticipation and the Valuation of Delayed Consumption",
+            "year": 1987,
+            "authors": "Loewenstein",
+            "journal": "The Economic Journal"
+          }
+        },
+        {
+          "citation": "Nawijn, J., Marchand, M. A., Veenhoven, R., & Vingerhoets, A. J. (2010) Vacationers happier, but most not happier after a holiday. Applied Research in Quality of Life 5, 35-47",
+          "doi": "10.1007/s11482-009-9091-9",
+          "finding": "Happiness rose in the weeks before a trip, which suggests that anticipating something pleasant lifts mood.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1007/s11482-009-9091-9",
+            "title": "Vacationers Happier, but Most not Happier After a Holiday",
+            "year": 2010,
+            "authors": "Nawijn, Marchand, Veenhoven",
+            "journal": "Applied Research in Quality of Life"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

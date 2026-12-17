@@ -1,0 +1,97 @@
+{
+  "pid": 7488,
+  "name": "Laura Brown",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "2+",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.371858,
+    "lon": -71.077726,
+    "hood": "East Cambridge"
+  },
+  "work": {
+    "lat": 42.360839,
+    "lon": -71.087643,
+    "hood": "Area 2/MIT"
+  },
+  "outcome": {
+    "id": "O32",
+    "area": "Spiritual",
+    "outcome": "Feels their life is meaningful",
+    "subgoal": "I want to feel my days add up to something.",
+    "scenario": "The user does well-paid work in software but increasingly asks what it's all for, and feels a hollowness on the way home. They aren't ready to change careers, but would like to find more meaning in the life they already have.",
+    "fit": "Mid-career at MIT, comfortable household (two cars)",
+    "edits": "Software work is optional"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:24 (trip 0)",
+    "work end 18:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "08:00",
+      "arrive": "08:24",
+      "minutes": 24.0,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.371858,
+        -71.077726
+      ],
+      "to_pt": [
+        42.360839,
+        -71.087643
+      ],
+      "km": 1.47,
+      "limits": {
+        "arrive_by": "08:24",
+        "next_depart": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 24.0,
+          "metres": 1918
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:00",
+      "arrive": "18:24",
+      "minutes": 24.0,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.360839,
+        -71.087643
+      ],
+      "to_pt": [
+        42.371858,
+        -71.077726
+      ],
+      "km": 1.47,
+      "limits": {
+        "depart_not_before": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 24.0,
+          "metres": 1918
+        }
+      ]
+    }
+  ]
+}

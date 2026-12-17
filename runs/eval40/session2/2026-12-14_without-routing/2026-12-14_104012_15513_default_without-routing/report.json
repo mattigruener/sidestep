@@ -1,0 +1,54 @@
+{
+  "suggestions": [],
+  "failed": [
+    {
+      "index": 0,
+      "trip_seq": 0,
+      "kind": "same_as_usual",
+      "reason": "r3 takes the same streets and rides as the usual route r1",
+      "suggestion": {
+        "trip_seq": 0,
+        "mode": "transit",
+        "via": [],
+        "depart": "08:12",
+        "stops": [],
+        "change": "Instead of walking to Central and taking the Red Line, walk to the River St @ Kelly Rd bus stop and take the bus toward Kendall/MIT. The walk goes along the quiet streets past Alberico Park and Hoyt Park. Leave at 08:12, about 10 minutes earlier than usual.",
+        "why": "Rahul's worry starts before he leaves home, and the Red Line leg is only 2 minutes, so the walk to the station is the part that can make a difference. This walk passes more trees and green space, and it is quieter and has more birdsong. In the area around Alberico Park, tree cover is about 0.58 against 0.39 on his usual route. Green is about 0.43 against 0.32, and quietness is about 0.40 against 0.27. The evidence favours more green and quieter, lower-traffic streets for rumination and anxiety (15-minute urban green visits, birdsong, nature walks cut rumination). A short, calm walk with a seat on the bus may break the rehearsing loop better than a crowded platform. I estimate 3-6 extra minutes, inside the 10-minute budget. Leaving at 08:12 keeps the 08:44 start safe.",
+        "evidence": [
+          "psyc-21",
+          "psyc-09",
+          "feat-03",
+          "feat-10",
+          "psyc-17"
+        ],
+        "scores": [
+          {
+            "score": "green",
+            "baseline": 0.324,
+            "new": 0.43
+          },
+          {
+            "score": "canopy",
+            "baseline": 0.394,
+            "new": 0.58
+          },
+          {
+            "score": "noise",
+            "baseline": 0.267,
+            "new": 0.4
+          }
+        ],
+        "when": "Morning commute, leave 08:12 (usually 08:23)",
+        "caveats": "I could not route or time this: the system checks the bus link, the timetable and the extra minutes. The new scores are local averages around the parks, not scores for the exact route. The bus is slower and less predictable than the train, which is why I moved the departure earlier. The evidence mostly comes from longer nature walks (50-90 minutes), so the effect here is likely modest."
+      }
+    }
+  ],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

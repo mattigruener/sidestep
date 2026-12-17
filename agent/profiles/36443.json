@@ -1,0 +1,97 @@
+{
+  "pid": 36443,
+  "name": "Kayla Thompson",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.369957,
+    "lon": -71.073146,
+    "hood": "East Cambridge"
+  },
+  "work": {
+    "lat": 42.371398,
+    "lon": -71.072411,
+    "hood": "East Cambridge"
+  },
+  "outcome": {
+    "id": "O23",
+    "area": "Social",
+    "outcome": "Is satisfied with how active they are",
+    "subgoal": "I want to move more without making it a whole project.",
+    "scenario": "The user's fitness tracker shows they barely reach 3,000 steps on workdays, most of them between the bus stop and their desk. They've joined a gym twice and given up both times, and are wary of another plan that won't last.",
+    "fit": "A 3-minute walk to work: almost no movement in the day",
+    "edits": "\"Between the bus stop and their desk\" → a three-minute walk"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 06:48 (trip 0)",
+    "work end 16:45 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "06:45",
+      "arrive": "06:48",
+      "minutes": 3.0,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.369957,
+        -71.073146
+      ],
+      "to_pt": [
+        42.371398,
+        -71.072411
+      ],
+      "km": 0.17,
+      "limits": {
+        "arrive_by": "06:48",
+        "next_depart": "16:45"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 3.0,
+          "metres": 243
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "16:45",
+      "arrive": "16:48",
+      "minutes": 3.0,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.371398,
+        -71.072411
+      ],
+      "to_pt": [
+        42.369957,
+        -71.073146
+      ],
+      "km": 0.17,
+      "limits": {
+        "depart_not_before": "16:45"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 3.0,
+          "metres": 243
+        }
+      ]
+    }
+  ]
+}

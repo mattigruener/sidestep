@@ -1,0 +1,404 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "16:10",
+      "arrive": "16:41",
+      "extra_min": 8.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Kendall Square (Main St)",
+            "pt": [
+              42.3627,
+              -71.083
+            ]
+          },
+          "match": "places",
+          "off_m": 219,
+          "id": "p_00b9f5e530",
+          "name": "Kendall Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.362691,
+          "lon": -71.085905,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 73,
+          "at_min": 982.9987920849661,
+          "at": "16:23",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Stata Center, Vassar St (MIT)",
+            "pt": [
+              42.3619,
+              -71.0911
+            ]
+          },
+          "match": "osm",
+          "off_m": 7,
+          "id": null,
+          "name": "32 Stata Center",
+          "category": null,
+          "subcategory": "building=university",
+          "lat": 42.3618539467395,
+          "lon": -71.0910500153636,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 4,
+          "at_min": 990.8533128093031,
+          "at": "16:31",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 30.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:41"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: 32 Stata Center: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.336,
+          "diff": 0.121,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.307,
+          "diff": -0.173,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.246,
+          "diff": 0.057,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.262,
+          "diff": -0.137,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.787,
+          "diff": 0.061,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.101,
+          "b": 0.054,
+          "diff": -0.047,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.218,
+          "diff": 0.216,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.696,
+          "b": 0.776,
+          "diff": 0.08,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.03,
+          "b": 0.034,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.387,
+          "b": 0.407,
+          "diff": 0.02,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.046,
+          "diff": -0.024,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.212,
+          "b": 0.187,
+          "diff": -0.025,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.149,
+          "diff": 0.12,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.11,
+          "diff": -0.015,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sturm, V. E., et al. (2020) Big smile, small self: Awe walks promote prosocial positive emotions in older adults. Emotion",
+          "doi": "10.1037/emo0000876",
+          "finding": "Walks taken with deliberate attention to awe-inspiring things raised positive emotion more than ordinary walks.",
+          "sweep": {
+            "paper": "10.1037/emo0000876",
+            "title": "Big smile, small self: Awe walks promote prosocial positive emotions in older adults.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/emo0000876",
+            "title": "Big smile, small self: Awe walks promote prosocial positive emotions in older adults.",
+            "year": 2022,
+            "authors": "Sturm, Datta, Roy",
+            "journal": "Emotion"
+          }
+        },
+        {
+          "citation": "Killingsworth, M. A., & Gilbert, D. T. (2010) A wandering mind is an unhappy mind. Science",
+          "doi": "10.1126/science.1192439",
+          "finding": "People are less happy when their attention drifts from what they are doing, which supports present-focused walking.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1126/science.1192439",
+            "title": "A Wandering Mind Is an Unhappy Mind",
+            "year": 2010,
+            "authors": "Killingsworth, Gilbert",
+            "journal": "Science"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "07:05",
+      "arrive": "07:30",
+      "extra_min": 2.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Kendall/MIT area (Main St & Ames St)",
+            "pt": [
+              42.3625,
+              -71.0862
+            ]
+          },
+          "match": "places",
+          "off_m": 2,
+          "id": "p_e261df9986",
+          "name": "Kendall/MIT",
+          "category": "transit",
+          "subcategory": "station",
+          "lat": 42.362491,
+          "lon": -71.086176,
+          "hours": "Mo-Su 05:00-01:00",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 2,
+          "at_min": 437.5,
+          "at": "07:18",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 25.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:05, arrive 07:30"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Kendall/MIT: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.211,
+          "b": 0.28,
+          "diff": 0.069,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.432,
+          "diff": -0.048,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.298,
+          "diff": 0.109,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.373,
+          "diff": -0.026,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.728,
+          "diff": 0.002,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.165,
+          "b": 0.175,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.006,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.681,
+          "b": 0.738,
+          "diff": 0.057,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.058,
+          "b": 0.072,
+          "diff": 0.014,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.325,
+          "b": 0.375,
+          "diff": 0.05,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.027,
+          "diff": -0.043,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.236,
+          "b": 0.167,
+          "diff": -0.069,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.107,
+          "diff": 0.078,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.245,
+          "diff": 0.12,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Killingsworth, M. A., & Gilbert, D. T. (2010) A wandering mind is an unhappy mind. Science",
+          "doi": "10.1126/science.1192439",
+          "finding": "Mind-wandering is linked to lower happiness, so paying attention to your surroundings may help.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1126/science.1192439",
+            "title": "A Wandering Mind Is an Unhappy Mind",
+            "year": 2010,
+            "authors": "Killingsworth, Gilbert",
+            "journal": "Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

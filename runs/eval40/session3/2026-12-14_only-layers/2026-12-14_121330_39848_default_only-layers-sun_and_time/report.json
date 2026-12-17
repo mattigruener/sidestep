@@ -1,0 +1,219 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r4",
+      "depart": "19:30",
+      "arrive": "19:58",
+      "extra_min": 5.3,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_d6c8623887",
+          "name": "Bench, Cambridge Common",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.376965,
+          "lon": -71.120887,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 4.0,
+          "dist_m": 1,
+          "lock_min": 1.0,
+          "at_min": 1182.8,
+          "at": "19:43",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 23.0,
+        "route": 23.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.3 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:30, arrive 19:58"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Cambridge Common: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 21.0,
+        "route": 21.3
+      },
+      "scores": {
+        "noise": {
+          "a": 0.172,
+          "b": 0.21,
+          "diff": 0.038,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": 0.997,
+          "b": 0.996,
+          "diff": -0.001,
+          "stop_min": 4.0
+        },
+        "canopy": {
+          "a": 0.372,
+          "b": 0.479,
+          "diff": 0.107,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.35,
+          "b": 0.277,
+          "diff": -0.073,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.331,
+          "b": 0.469,
+          "diff": 0.138,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.595,
+          "b": 0.671,
+          "diff": 0.076,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.005,
+          "diff": -0.001,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.503,
+          "b": 0.499,
+          "diff": -0.004,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.035,
+          "b": 0.055,
+          "diff": 0.02,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.44,
+          "b": 0.441,
+          "diff": 0.001,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.33,
+          "diff": -0.013,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.188,
+          "b": 0.258,
+          "diff": 0.07,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.111,
+          "b": 0.098,
+          "diff": -0.013,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.388,
+          "b": 0.316,
+          "diff": -0.072,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "lighting",
+        "noise"
+      ],
+      "evidence": [
+        {
+          "citation": "Sonnentag, S. & Fritz, C. (2007) The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work. Journal of Occupational Health Psychology",
+          "doi": "10.1037/1076-8998.12.3.204",
+          "finding": "Psychological detachment from work during non-work time is linked to better well-being, and it is a core recovery experience.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/1076-8998.12.3.204",
+            "title": "The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work.",
+            "year": 2007,
+            "authors": "Sonnentag, Fritz",
+            "journal": "Journal of Occupational Health Psychology"
+          }
+        },
+        {
+          "citation": "Kaplan, S. (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Time in green, low-demand settings restores directed attention and lowers mental fatigue.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        },
+        {
+          "citation": "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C. & Gross, J. J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A walk in a natural setting reduced rumination, unlike a walk along a busy road. The study used a 90-minute walk, much longer than this stop.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

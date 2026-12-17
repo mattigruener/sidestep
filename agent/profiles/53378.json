@@ -1,0 +1,131 @@
+{
+  "pid": 53378,
+  "name": "Maria Park",
+  "age_band": "55_or_older",
+  "kids": "none",
+  "vehicles": "2+",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.372711,
+    "lon": -71.081028,
+    "hood": "East Cambridge"
+  },
+  "work": {
+    "lat": 42.361556,
+    "lon": -71.084113,
+    "hood": "Area 2/MIT"
+  },
+  "outcome": {
+    "id": "O13",
+    "area": "Psychological",
+    "outcome": "Has opportunities to keep achieving",
+    "subgoal": "I want to feel there's still something new for me to work towards.",
+    "scenario": "The user retired from teaching last year and volunteers two mornings a week at a school in North Cambridge, but feels their best work is behind them. They'd like a new challenge, but worry they're too old to start something and don't know where they'd begin.",
+    "fit": "55+ and still working",
+    "edits": "Retired teacher → late in their career; dinner out after work replaces the volunteering"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 09:59 (trip 0)",
+    "meal out 17:33 (trip 1)",
+    "work end 17:30 (trip 1)",
+    "end of the meal 20:30 (trip 2)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "09:40",
+      "arrive": "09:59",
+      "minutes": 18.9,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.372711,
+        -71.081028
+      ],
+      "to_pt": [
+        42.361556,
+        -71.084113
+      ],
+      "km": 1.26,
+      "limits": {
+        "arrive_by": "09:59",
+        "next_depart": "17:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 18.9,
+          "metres": 1511
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "a meal",
+      "purpose": "meal",
+      "depart": "17:30",
+      "arrive": "17:33",
+      "minutes": 3.0,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.361556,
+        -71.084113
+      ],
+      "to_pt": [
+        42.361978,
+        -71.085674
+      ],
+      "km": 0.14,
+      "limits": {
+        "arrive_by": "17:33",
+        "depart_not_before": "17:30",
+        "next_depart": "20:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 3.0,
+          "metres": 237
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "a meal out",
+      "to": "home",
+      "purpose": "home",
+      "depart": "20:30",
+      "arrive": "20:48",
+      "minutes": 18.5,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.361978,
+        -71.085674
+      ],
+      "to_pt": [
+        42.372711,
+        -71.081028
+      ],
+      "km": 1.25,
+      "limits": {
+        "depart_not_before": "20:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 18.5,
+          "metres": 1479
+        }
+      ]
+    }
+  ]
+}

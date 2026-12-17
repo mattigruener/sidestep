@@ -1,0 +1,87 @@
+{
+  "status": "submitted",
+  "pid": 33176,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "07:24",
+      "stops": [
+        {
+          "name": "Central Station (Red Line)",
+          "pt": [
+            42.3654,
+            -71.1038
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Skip the number 1 bus. Leave at 07:24, walk the 11 minutes down Mass Ave to Central with your phone in your pocket, then take the Red Line one stop to Kendall/MIT.",
+      "why": "Your bus ride goes on messages, so you arrive scattered. This swaps it for a walk with nothing to answer, then a 2-minute train ride. It costs only +1 min against your usual trip, and you'd arrive about 07:42, eight minutes before your 07:50 start. That leaves time to answer the urgent messages at your desk, or to sit for a minute before starting the deadline work. It is also not a wasted minute: the walk is your 'clear head' time, and the trip stays short.",
+      "evidence": [
+        {
+          "citation": "Oppezzo, M. & Schwartz, D. L. (2014) Give your ideas some legs: The positive effect of walking on creative thinking. Journal of Experimental Psychology: Learning, Memory, and Cognition",
+          "doi": "10.1037/a0036577",
+          "finding": "Walking increased creative idea generation compared with sitting, and the effect carried over to the time just after the walk."
+        },
+        {
+          "citation": "Ward, A. F., Duke, K., Gneezy, A. & Bos, M. W. (2017) Brain Drain: The Mere Presence of One's Smartphone Reduces Available Cognitive Capacity. Journal of the Association for Consumer Research",
+          "doi": "10.1086/691462",
+          "finding": "Having your smartphone nearby reduced available cognitive capacity, even when it was not being used."
+        },
+        {
+          "citation": "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C. & Gross, J. J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, while an urban walk did not. This is a longer, greener walk than the one suggested here, so the effect may be smaller."
+        }
+      ],
+      "when": "Wednesday morning, leaving home at 07:24 instead of 07:33",
+      "caveats": "You leave 9 minutes earlier than usual. The timetable is modelled, so check the Red Line times at Central. The evidence comes from lab studies of different groups. A short street walk may help less than a walk in a park. If the messages are urgent, answer them at Central while you wait for the train, or on arrival.",
+      "index": 0,
+      "arrive": "07:42",
+      "extra_min": 1.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Station (Red Line)",
+            "pt": [
+              42.3654,
+              -71.1038
+            ]
+          },
+          "match": "places",
+          "off_m": 17,
+          "id": "p_5ea3d420ad",
+          "name": "Central Square Subway Station",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.365349,
+          "lon": -71.103602,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 5,
+          "at_min": 455.4,
+          "at": "07:35",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Try this on workdays: leave at 07:24 and walk down Mass Ave to Central with your phone put away, then ride the Red Line one stop to Kendall. It adds only about a minute to your trip and you'd still get in around 07:42, well before 07:50. It swaps the bus-and-messages scramble for a short walk that lets your head settle, so you can start your deadline work more focused. Answer messages once you're at your desk.",
+  "considered": "Longer walks all the way to work (about 36 min) and the other buses (64, 70, 69, and the 1 with a longer walk) were all over the 10-minute budget. A walk with a detour via Cambridge Common area to Central was shorter than baseline but no better than the direct walk. Walking to the shop (trip 2) would add 9 min, and it doesn't serve the arrive-at-work-clear-headed goal. The trip home and the evening trip were left unchanged.",
+  "stats": {
+    "steps": 5,
+    "tool_calls": 10,
+    "input_tokens": 39363,
+    "output_tokens": 4656,
+    "cost_usd": 0.0741,
+    "seconds": 41.2
+  },
+  "error": null
+}

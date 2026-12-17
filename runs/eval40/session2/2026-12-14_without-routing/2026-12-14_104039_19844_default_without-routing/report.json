@@ -1,0 +1,166 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:05",
+      "arrive": "18:32",
+      "extra_min": 1.0,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_c1bf8448eb",
+          "name": "Starbucks Coffee",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.373326,
+          "lon": -71.119686,
+          "hours": "Mo-Su 05:00-22:00",
+          "hours_source": "city",
+          "stop_min": 2.0,
+          "dist_m": 162,
+          "at_min": 1095.9491192805854,
+          "at": "18:16",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 25.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+1.0 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:05, arrive 18:32"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Starbucks Coffee is 162 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.143,
+          "diff": -0.072,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.343,
+          "b": 0.305,
+          "diff": -0.038,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.466,
+          "b": 0.349,
+          "diff": -0.117,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.31,
+          "b": 0.34,
+          "diff": 0.03,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.63,
+          "b": 0.619,
+          "diff": -0.011,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.109,
+          "b": 0.135,
+          "diff": 0.026,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.01,
+          "b": 0.005,
+          "diff": -0.005,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.747,
+          "b": 0.731,
+          "diff": -0.016,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.021,
+          "diff": -0.001,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.361,
+          "b": 0.276,
+          "diff": -0.085,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.228,
+          "b": 0.282,
+          "diff": 0.054,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.182,
+          "b": 0.288,
+          "diff": 0.106,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.13,
+          "b": 0.093,
+          "diff": -0.037,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.509,
+          "b": 0.33,
+          "diff": -0.179,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-16",
+        "soci-03",
+        "soci-00"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

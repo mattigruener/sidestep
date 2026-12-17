@@ -1,0 +1,201 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "13:45",
+      "arrive": "14:27",
+      "extra_min": 10.4,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_0bacd0bcee",
+          "name": "Greene • Rose Heritage Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.366227,
+          "lon": -71.094869,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 842.2,
+          "at": "14:02",
+          "open": true
+        },
+        {
+          "id": "p_51000f2b4c",
+          "name": "Squirrel Brand Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.367393,
+          "lon": -71.096745,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 844.4000000000001,
+          "at": "14:07",
+          "open": true
+        },
+        {
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 850.6,
+          "at": "14:14",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 31.8,
+        "route": 39.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+10.4 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 13:45, arrive 14:27"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "3 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.144,
+          "b": 0.188,
+          "diff": 0.044,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.247,
+          "b": 0.506,
+          "diff": 0.259,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.51,
+          "b": 0.201,
+          "diff": -0.309,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.223,
+          "b": 0.459,
+          "diff": 0.236,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.584,
+          "b": 0.691,
+          "diff": 0.107,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.405,
+          "b": 0.317,
+          "diff": -0.088,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.007,
+          "diff": 0.001,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.791,
+          "b": 0.66,
+          "diff": -0.131,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.013,
+          "b": 0.037,
+          "diff": 0.024,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.332,
+          "b": 0.377,
+          "diff": 0.045,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.271,
+          "b": 0.147,
+          "diff": -0.124,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.062,
+          "b": 0.118,
+          "diff": 0.056,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.211,
+          "b": 0.206,
+          "diff": -0.005,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.522,
+          "b": 0.12,
+          "diff": -0.402,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        "feat-00",
+        "spir-10",
+        "spir-09",
+        "feat-11"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

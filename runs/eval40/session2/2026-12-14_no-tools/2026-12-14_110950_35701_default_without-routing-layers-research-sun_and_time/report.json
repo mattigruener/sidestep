@@ -1,0 +1,212 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r4",
+      "depart": "20:30",
+      "arrive": "21:20",
+      "extra_min": 11.0,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Porter Square Books",
+            "pt": [
+              42.3884,
+              -71.1207
+            ]
+          },
+          "match": "places",
+          "off_m": 190,
+          "id": "p_0d4237d9fc",
+          "name": "Porter Square Books",
+          "category": "culture",
+          "subcategory": "bookshop",
+          "lat": 42.387263,
+          "lon": -71.118981,
+          "hours": "Mo-Fr 07:00-20:00; Sa,Su 08:00-19:00",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 29,
+          "at_min": 1236.3052502087846,
+          "at": "20:36",
+          "open": false
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 39.0,
+        "route": 45.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+11.0 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 20:30, arrive 21:20"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Porter Square Books is closed at 20:36 (Mo-Fr 07:00-20:00; Sa,Su 08:00-19:00)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 39.0,
+        "route": 45.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.28,
+          "b": 0.284,
+          "diff": 0.004,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": 0.957,
+          "b": 0.964,
+          "diff": 0.007,
+          "stop_min": 5.0
+        },
+        "canopy": {
+          "a": 0.632,
+          "b": 0.519,
+          "diff": -0.113,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.108,
+          "b": 0.214,
+          "diff": 0.106,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.551,
+          "b": 0.483,
+          "diff": -0.068,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.772,
+          "b": 0.747,
+          "diff": -0.025,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.089,
+          "b": 0.07,
+          "diff": -0.019,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.328,
+          "b": 0.391,
+          "diff": 0.063,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.093,
+          "b": 0.083,
+          "diff": -0.01,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.593,
+          "b": 0.515,
+          "diff": -0.078,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.126,
+          "b": 0.107,
+          "diff": -0.019,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.275,
+          "b": 0.241,
+          "diff": -0.034,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.094,
+          "b": 0.132,
+          "diff": 0.038,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.047,
+          "b": 0.258,
+          "diff": 0.211,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief interactions with acquaintances and strangers felt happier and more connected.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley & Schroeder (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "People underestimate how good it feels to engage in small, brief conversations with others.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "status": "submitted",
+  "pid": 10722,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r15",
+      "depart": "13:45",
+      "stops": [
+        {
+          "name": "Kresge Oval lawn beside the MIT Chapel",
+          "pt": [
+            42.3592,
+            -71.0947
+          ],
+          "minutes": 3
+        }
+      ],
+      "change": "Leave work at 13:45 and walk home by way of the green Kresge Oval beside the MIT Chapel. Sit or stand quietly there for about 3 minutes, then carry on up toward Mid-Cambridge.",
+      "why": "You finish a long shift with your mind still running through your patients, and you want to reach your partner already settled. The walk home is short and the direct route doesn't give you a break from the day. This route adds a small green, quiet place about 17 minutes in, which works as a pause between work and home. The walking adds 6.3 minutes and the pause 3, so about 9.3 extra in total, inside your 10-minute budget. It's daylight at 13:45, so the stretch is easy to do alone. You'd get home around 14:26 rather than 14:17.",
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, while a walk along a busy road did not."
+        },
+        {
+          "citation": "Berman, Jonides, Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Walking in or viewing nature improved attention and mood more than an urban walk."
+        },
+        {
+          "citation": "Kaplan (1995) The restorative benefits of nature: toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Restful, green settings that gently hold attention let a tired mind recover."
+        }
+      ],
+      "when": "After work, leaving at 13:45",
+      "caveats": "The studies used longer nature walks, so a lawn and a 3-minute pause is a much smaller dose. The route is modelled and the lawn is a small campus green, not a large park. A noisy day or rain would reduce the effect. The Chapel's interior hours are unknown, so I only rely on the outdoor lawn. Skip the pause if you need to get home early.",
+      "index": 0,
+      "arrive": "14:26",
+      "extra_min": 9.3,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Kresge Oval lawn beside the MIT Chapel",
+            "pt": [
+              42.3592,
+              -71.0947
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Kresge Oval lawn beside the MIT Chapel",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3592,
+          "lon": -71.0947,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 841.9,
+          "at": "14:02",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "After your shift, try leaving at 13:45 and walking home by way of the green lawn beside the MIT Chapel. Spend a few minutes there letting the day's patients settle, breathing slowly with no phone, then walk on. It adds about 9 minutes in all. You'd walk through the door a bit calmer, with the noise left on the lawn rather than carried home to your partner.",
+  "considered": "I routed many loops for the trip home: bigger riverside and Memorial Drive-side loops (+11 to +16 min, over budget), and shorter variants via other MIT points (+3 to +10). I kept the Kresge Oval variant because it's quiet, green, and leaves room for a short pause within 10 minutes. I left the 05:45 morning walk alone because it's dark until about 06:35 and the fixed 06:17 start leaves no slack for a pause.",
+  "stats": {
+    "steps": 9,
+    "tool_calls": 16,
+    "input_tokens": 69808,
+    "output_tokens": 7637,
+    "cost_usd": 0.0949,
+    "seconds": 67.5
+  },
+  "error": null
+}

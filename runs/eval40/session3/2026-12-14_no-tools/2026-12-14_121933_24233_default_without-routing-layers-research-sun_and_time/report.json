@@ -1,0 +1,211 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:19",
+      "arrive": "18:44",
+      "extra_min": 3.6,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common",
+            "pt": [
+              42.3768,
+              -71.1205
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "at_min": 1112.4981781540976,
+          "at": "18:32",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.7,
+        "route": 21.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.6 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:19, arrive 18:44"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.113,
+          "b": 0.123,
+          "diff": 0.01,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": {
+            "mean": 0.993,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.297,
+          "b": 0.358,
+          "diff": 0.061,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.403,
+          "b": 0.189,
+          "diff": -0.214,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.303,
+          "b": 0.424,
+          "diff": 0.121,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.565,
+          "b": 0.644,
+          "diff": 0.079,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.177,
+          "b": 0.177,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.041,
+          "diff": -0.029,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.806,
+          "b": 0.742,
+          "diff": -0.064,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.017,
+          "b": 0.03,
+          "diff": 0.013,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.233,
+          "b": 0.241,
+          "diff": 0.008,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.144,
+          "b": 0.273,
+          "diff": 0.129,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.151,
+          "b": 0.337,
+          "diff": 0.186,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.052,
+          "diff": -0.088,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.211,
+          "b": 0.057,
+          "diff": -0.154,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination and related brain activity compared with a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Verduyn, Lee, Park, Shablack, Orvell, Bayer, Ybarra, Jonides, Kross (2015) Passive Facebook usage undermines affective well-being: Experimental and longitudinal evidence. Journal of Experimental Psychology: General",
+          "doi": "10.1037/xge0000057",
+          "finding": "Passive browsing of social media lowered affective well-being, partly through envy and social comparison.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/xge0000057",
+            "title": "Passive Facebook usage undermines affective well-being: Experimental and longitudinal evidence.",
+            "year": 2015,
+            "authors": "Verduyn, Lee, Park",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

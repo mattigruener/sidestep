@@ -1,0 +1,484 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r5",
+      "depart": "16:12",
+      "arrive": "16:33",
+      "extra_min": 12.6,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_690ef76a02",
+          "name": "Bench on Steel Place",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.394917,
+          "lon": -71.142633,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 980.1999999999999,
+          "at": "16:20",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 8.3,
+        "route": 17.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+12.6 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:12, arrive 16:33"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench on Steel Place: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.338,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "no walking",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.468,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.15,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.392,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.768,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.214,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.305,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.628,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.074,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.436,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.004,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.406,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.08,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.156,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS 112(28)",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination and related brain activity, while an urban walk did not.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Oppezzo & Schwartz (2014) Give your ideas some legs: the positive effect of walking on creative thinking. J Exp Psychol: Learning, Memory, and Cognition 40(4)",
+          "doi": "10.1037/a0036577",
+          "finding": "Walking increased creative idea generation compared with sitting.",
+          "sweep": {
+            "paper": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "year": 2014,
+            "authors": "Oppezzo, Schwartz",
+            "journal": "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 3,
+      "route_id": "r6",
+      "depart": "18:00",
+      "arrive": "18:49",
+      "extra_min": 40.8,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_a7d6ca4b66",
+          "name": "Little free library, Alewife Brook Reservation",
+          "category": "culture",
+          "subcategory": "public_bookcase",
+          "lat": 42.396025,
+          "lon": -71.14613,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1124.3,
+          "at": "18:44",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 8.3,
+        "route": 46.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+40.8 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:49"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Little free library, Alewife Brook Reservation: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 4.9
+      },
+      "scores": {
+        "noise": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.309,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "no walking",
+          "b": {
+            "mean": null,
+            "unknown_share": 1.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "canopy": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.405,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.249,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.383,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.749,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.221,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.188,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.557,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.07,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.451,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.0,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.306,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.052,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.108,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Berman, Jonides & Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science 19(12)",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Walking in nature improved directed-attention performance more than walking along city streets.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS 112(28)",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "Time in nature lowered self-reported rumination.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

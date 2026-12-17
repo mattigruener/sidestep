@@ -1,0 +1,72 @@
+{
+  "status": "submitted",
+  "pid": 24233,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r17",
+      "depart": "18:10",
+      "stops": [
+        {
+          "place_id": "p_dfe5a10626",
+          "minutes": 5
+        }
+      ],
+      "change": "After work, take the Red Line to Harvard as usual, but skip the 77 bus. Walk home from Harvard through Cambridge Common and spend about 5 minutes on a bench or a slow stroll on the grass before you go on.",
+      "why": "You come away from the commute feeling behind, so this puts a short green break between the screen and home. Short doses of green space are linked to better mood and self-esteem. One analysis found self-esteem up by d=0.46 and mood by d=0.54, with the biggest gains from short bouts (5 min) and in the youngest people. The walk replaces the bus, so the trip takes 21.3 min against 21.7 min before. With the 5-minute stop it is about 4.6 min over the usual trip, well inside your 10 min budget. Green space on the trip rises from 0.30 to 0.43 and tree canopy from 0.30 to 0.37. Leaving at 18:10 gets you to the Common around 18:31, still in daylight (sunset 18:37).",
+      "evidence": [
+        "feat-05",
+        "psyc-06",
+        "feat-00"
+      ],
+      "scores": {
+        "green": [
+          0.303,
+          0.429
+        ],
+        "canopy": [
+          0.297,
+          0.365
+        ]
+      },
+      "when": "After work, leaving at 18:10 and taking the Red Line from Kendall/MIT",
+      "caveats": "The Common is open 24/7 (hours from OSM). Light fades quickly after about 18:35 in late September, so stay shorter if it is getting dark. Water and culture scores are a bit lower than on the baseline (water 0.07 to 0.04, culture 0.14 to 0.05). The research is on short nature exposure in general, not on social-media comparison. Scores are modelled, and the 5 minutes needs to be phone-down to work.",
+      "index": 0,
+      "arrive": "18:36",
+      "extra_min": 4.6,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1103.4981781540976,
+          "at": "18:23",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Try this on your way home: ride the Red Line to Harvard, then skip the bus and walk home through Cambridge Common. Give yourself about five minutes there, on a bench or just wandering the grass, with your phone in your pocket. It costs you almost nothing, about 4 or 5 extra minutes at most, and a few minutes among the trees is a gentle way to reset after a day of comparing yourself with other people's posts. You should reach the Common around 6:30 pm, while it is still light.",
+  "considered": "I tried other ways to reach Harvard or Kendall (buses 75, 77, 78, 96, 1; Porter and Central as boarding or alighting stops). Each added 4 to 29 minutes and had no better green or canopy scores, so I dropped them. A greener walk by the Broad Canal and the river near work was too short to matter. I also found no way to build a full morning route that differs from the baseline, because the morning has a fixed 08:10 arrival and the baseline is already the fastest. So I kept one change, the evening Common walk.",
+  "stats": {
+    "steps": 9,
+    "tool_calls": 22,
+    "input_tokens": 176704,
+    "output_tokens": 10214,
+    "cost_usd": 0.1671,
+    "seconds": 90.5
+  },
+  "error": null
+}

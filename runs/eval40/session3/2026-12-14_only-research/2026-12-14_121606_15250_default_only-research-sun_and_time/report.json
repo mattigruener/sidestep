@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:00",
+      "arrive": "16:28",
+      "extra_min": 12.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path by the Weeks Footbridge",
+            "pt": [
+              42.3703,
+              -71.117
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path by the Weeks Footbridge",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3703,
+          "lon": -71.117,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 973.3,
+          "at": "16:13",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Charles River bank near Eliot Bridge",
+            "pt": [
+              42.3708,
+              -71.1225
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank near Eliot Bridge",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3708,
+          "lon": -71.1225,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 981.5999999999999,
+          "at": "16:22",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 15.6,
+        "route": 27.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+12.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:00, arrive 16:28"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Charles River path by the Weeks Footbridge: hours unknown; Charles River bank near Eliot Bridge: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "6 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.41,
+          "b": 0.266,
+          "diff": -0.144,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.42,
+          "b": 0.656,
+          "diff": 0.236,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.206,
+          "b": 0.139,
+          "diff": -0.067,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.39,
+          "b": 0.539,
+          "diff": 0.149,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.827,
+          "b": 0.741,
+          "diff": -0.086,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.182,
+          "b": 0.157,
+          "diff": -0.025,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.026,
+          "b": 0.327,
+          "diff": 0.301,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.68,
+          "b": 0.685,
+          "diff": 0.005,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.066,
+          "b": 0.047,
+          "diff": -0.019,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.522,
+          "b": 0.379,
+          "diff": -0.143,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.327,
+          "b": 0.2,
+          "diff": -0.127,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.255,
+          "b": 0.278,
+          "diff": 0.023,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.252,
+          "b": 0.206,
+          "diff": -0.046,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.155,
+          "b": 0.09,
+          "diff": -0.065,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "psyc-06",
+        "psyc-07",
+        "feat-00",
+        "feat-05",
+        "psyc-15",
+        "psyc-14"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

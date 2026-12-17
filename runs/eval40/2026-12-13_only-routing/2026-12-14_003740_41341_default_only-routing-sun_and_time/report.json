@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r7",
+      "depart": "18:00",
+      "arrive": "18:17",
+      "extra_min": 7.4,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Inman Square",
+            "pt": [
+              42.3737,
+              -71.1006
+            ]
+          },
+          "match": "osm",
+          "off_m": 6,
+          "id": null,
+          "name": "Inman Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.37365,
+          "lon": -71.100632,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 6,
+          "at_min": 1091.6,
+          "at": "18:12",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.2,
+        "route": 16.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:17"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Inman Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.386,
+          "b": 0.162,
+          "diff": -0.224,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.351,
+          "b": 0.349,
+          "diff": -0.002,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.221,
+          "b": 0.406,
+          "diff": 0.185,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.302,
+          "b": 0.322,
+          "diff": 0.02,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.808,
+          "b": 0.589,
+          "diff": -0.219,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.097,
+          "b": 0.042,
+          "diff": -0.055,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.025,
+          "b": 0.05,
+          "diff": 0.025,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.596,
+          "b": 0.7,
+          "diff": 0.104,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.046,
+          "b": 0.023,
+          "diff": -0.023,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.601,
+          "b": 0.359,
+          "diff": -0.242,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.211,
+          "b": 0.14,
+          "diff": -0.071,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.256,
+          "diff": 0.027,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.186,
+          "b": 0.098,
+          "diff": -0.088,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.164,
+          "b": 0.356,
+          "diff": 0.192,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M., & Dunn, E. W. (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief interactions with acquaintances and neighbours reported greater belonging and well-being.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Granovetter, M. S. (1973) The strength of weak ties. American Journal of Sociology",
+          "doi": "10.1086/225469",
+          "finding": "Casual, loose contacts are an important channel for information that people would not otherwise hear about.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1086/225469",
+            "title": "The Strength of Weak Ties",
+            "year": 1973,
+            "authors": "Granovetter",
+            "journal": "American Journal of Sociology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

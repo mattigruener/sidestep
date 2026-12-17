@@ -1,0 +1,97 @@
+{
+  "pid": 46352,
+  "name": "Ronald Tran",
+  "age_band": "55_or_older",
+  "kids": "none",
+  "vehicles": "2+",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.38918,
+    "lon": -71.130501,
+    "hood": "Neighborhood Nine"
+  },
+  "work": {
+    "lat": 42.388406,
+    "lon": -71.132116,
+    "hood": "Neighborhood Nine"
+  },
+  "outcome": {
+    "id": "O22",
+    "area": "Social",
+    "outcome": "Has enough to do each day",
+    "subgoal": "I want my days to feel full in a good way.",
+    "scenario": "The user went part-time after a health scare and now works three short days a week at a bookshop near Porter Square. They value the rest, but find the long afternoons empty and drifting, and aren't sure what would fill them without wearing them out.",
+    "fit": "55+, short day, home by 3:30",
+    "edits": "Bookshop near Porter → a job in Neighborhood Nine; the health scare is optional"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:34 (trip 0)",
+    "work end 15:30 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:30",
+      "arrive": "07:34",
+      "minutes": 4.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.38918,
+        -71.130501
+      ],
+      "to_pt": [
+        42.388406,
+        -71.132116
+      ],
+      "km": 0.16,
+      "limits": {
+        "arrive_by": "07:34",
+        "next_depart": "15:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 4.1,
+          "metres": 326
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "15:30",
+      "arrive": "15:34",
+      "minutes": 4.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.388406,
+        -71.132116
+      ],
+      "to_pt": [
+        42.38918,
+        -71.130501
+      ],
+      "km": 0.16,
+      "limits": {
+        "depart_not_before": "15:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 4.1,
+          "metres": 326
+        }
+      ]
+    }
+  ]
+}

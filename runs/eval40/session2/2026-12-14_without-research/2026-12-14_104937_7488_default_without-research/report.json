@@ -1,0 +1,221 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "18:00",
+      "arrive": "18:32",
+      "extra_min": 8.0,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_7158b42785",
+          "name": "Costa Lopez Taylor Community Garden",
+          "category": "garden",
+          "subcategory": "community",
+          "lat": 42.367669,
+          "lon": -71.079798,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1101.1,
+          "at": "18:21",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 24.0,
+        "route": 29.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.0 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:32"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.246,
+          "b": 0.394,
+          "diff": 0.148,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.383,
+          "b": 0.349,
+          "diff": -0.034,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.273,
+          "b": 0.246,
+          "diff": -0.027,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.328,
+          "b": 0.322,
+          "diff": -0.006,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.784,
+          "b": 0.844,
+          "diff": 0.06,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.096,
+          "diff": -0.046,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.015,
+          "b": 0.123,
+          "diff": 0.108,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.66,
+          "b": 0.67,
+          "diff": 0.01,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.028,
+          "b": 0.039,
+          "diff": 0.011,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.379,
+          "b": 0.472,
+          "diff": 0.093,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.168,
+          "b": 0.149,
+          "diff": -0.019,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.257,
+          "diff": 0.062,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.051,
+          "b": 0.141,
+          "diff": 0.09,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.284,
+          "b": 0.201,
+          "diff": -0.083,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "noise",
+        "safety",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, compared with a walk along a busy urban road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Hartig, Mitchell, de Vries, Frumkin (2014) Nature and health. Annual Review of Public Health",
+          "doi": "10.1146/annurev-publhealth-032013-182443",
+          "finding": "Reviews evidence that contact with nature and green space supports mental well-being and restoration from stress.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1146/annurev-publhealth-032013-182443",
+            "title": "Nature and Health",
+            "year": 2014,
+            "authors": "Hartig, Mitchell, de Vries",
+            "journal": "Annual Review of Public Health"
+          }
+        },
+        {
+          "citation": "Soga, Gaston, Yamaura (2017) Gardening is beneficial for health: A meta-analysis. Preventive Medicine Reports",
+          "doi": "10.1016/j.pmedr.2016.11.007",
+          "finding": "Gardening is linked to better mental health, including lower stress and improved sense of well-being.",
+          "sweep": {
+            "paper": "10.1016/j.pmedr.2016.11.007",
+            "title": "Gardening is beneficial for health: A meta-analysis",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.pmedr.2016.11.007",
+            "title": "Gardening is beneficial for health: A meta-analysis",
+            "year": 2017,
+            "authors": "Soga, Gaston, Yamaura",
+            "journal": "Preventive Medicine Reports"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

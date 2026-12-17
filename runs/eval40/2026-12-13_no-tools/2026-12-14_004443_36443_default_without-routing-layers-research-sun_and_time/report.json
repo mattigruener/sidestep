@@ -1,0 +1,217 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:45",
+      "arrive": "16:57",
+      "extra_min": 8.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park",
+            "pt": [
+              42.3705,
+              -71.077
+            ]
+          },
+          "match": "places",
+          "off_m": 56,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 60,
+          "at_min": 1011.3,
+          "at": "16:51",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 3.0,
+        "route": 11.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 16:57"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.432,
+          "b": 0.303,
+          "diff": -0.129,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.498,
+          "b": 0.324,
+          "diff": -0.174,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.057,
+          "b": 0.08,
+          "diff": 0.023,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.404,
+          "b": 0.348,
+          "diff": -0.056,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.884,
+          "b": 0.864,
+          "diff": -0.02,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.002,
+          "b": 0.259,
+          "diff": 0.257,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.024,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.562,
+          "b": 0.647,
+          "diff": 0.085,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.066,
+          "b": 0.055,
+          "diff": -0.011,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.422,
+          "b": 0.357,
+          "diff": -0.065,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.641,
+          "b": 0.409,
+          "diff": -0.232,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.012,
+          "diff": 0.012,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Lally, van Jaarsveld, Potts & Wardle (2010) How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology",
+          "doi": "10.1002/ejsp.674",
+          "finding": "New behaviours become automatic with repetition in a consistent context. The median time to automaticity was 66 days, and small cued actions stuck.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1002/ejsp.674",
+            "title": "How are habits formed: Modelling habit formation in the real world",
+            "year": 2009,
+            "authors": "Lally, van Jaarsveld, Potts",
+            "journal": "European Journal of Social Psychology"
+          }
+        },
+        {
+          "citation": "Tudor-Locke & Bassett (2004) How many steps/day are enough? Preliminary pedometer indices for public health. Sports Medicine",
+          "doi": "10.2165/00007256-200434010-00001",
+          "finding": "Fewer than about 5,000 steps a day is a 'sedentary' level, so adding steps to routine days moves people toward healthier activity categories.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.2165/00007256-200434010-00001",
+            "title": "How Many Steps/Day Are Enough?",
+            "year": 2004,
+            "authors": "Tudor-Locke, Bassett",
+            "journal": "Sports Medicine"
+          }
+        },
+        {
+          "citation": "Paluch et al. (2022) Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. The Lancet Public Health",
+          "doi": "10.1016/S2468-2667(21)00302-9",
+          "finding": "Risk of dying early falls as steps rise, with clear benefit from moderate increases above low baseline levels.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s2468-2667(21)00302-9",
+            "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
+            "year": 2022,
+            "authors": "Paluch, Bajpai, Bassett",
+            "journal": "The Lancet Public Health"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.2,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r7",
+      "depart": "18:00",
+      "arrive": "18:31",
+      "extra_min": 6.6,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park (waterside by home)",
+            "pt": [
+              42.3708,
+              -71.0768
+            ]
+          },
+          "match": "places",
+          "off_m": 90,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 5.0,
+          "dist_m": 73,
+          "at_min": 1102.6468140595164,
+          "at": "18:23",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 24.0,
+        "route": 25.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.6 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:31"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.246,
+          "b": 0.242,
+          "diff": -0.004,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.383,
+          "b": 0.35,
+          "diff": -0.033,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.273,
+          "b": 0.271,
+          "diff": -0.002,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.328,
+          "b": 0.338,
+          "diff": 0.01,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.784,
+          "b": 0.791,
+          "diff": 0.007,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.136,
+          "diff": -0.006,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.015,
+          "b": 0.12,
+          "diff": 0.105,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.66,
+          "b": 0.669,
+          "diff": 0.009,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.028,
+          "b": 0.029,
+          "diff": 0.001,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.379,
+          "b": 0.376,
+          "diff": -0.003,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.168,
+          "b": 0.133,
+          "diff": -0.035,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.244,
+          "diff": 0.049,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.051,
+          "b": 0.096,
+          "diff": 0.045,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.284,
+          "b": 0.228,
+          "diff": -0.056,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Emmons, R. A., & McCullough, M. E. (2003) Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.84.2.377",
+          "finding": "People who regularly listed things they were grateful for reported better well-being and more positive outlook than control groups.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.84.2.377",
+            "title": "Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life.",
+            "year": 2003,
+            "authors": "Emmons, McCullough",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        },
+        {
+          "citation": "Bratman, G. N., et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in nature reduced rumination compared with an urban walk.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

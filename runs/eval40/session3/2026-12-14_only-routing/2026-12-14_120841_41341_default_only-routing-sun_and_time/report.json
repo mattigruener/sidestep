@@ -1,0 +1,188 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "18:00",
+      "arrive": "18:16",
+      "extra_min": 7.2,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park (notice boards and events)",
+            "pt": [
+              42.37,
+              -71.076
+            ]
+          },
+          "match": "places",
+          "off_m": 13,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 1086.703576650337,
+          "at": "18:07",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.2,
+        "route": 12.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.2 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:16"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.386,
+          "b": 0.242,
+          "diff": -0.144,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.351,
+          "b": 0.254,
+          "diff": -0.097,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.221,
+          "b": 0.303,
+          "diff": 0.082,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.302,
+          "b": 0.301,
+          "diff": -0.001,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.808,
+          "b": 0.76,
+          "diff": -0.048,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.097,
+          "b": 0.086,
+          "diff": -0.011,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.025,
+          "b": 0.213,
+          "diff": 0.188,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.596,
+          "b": 0.65,
+          "diff": 0.054,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.046,
+          "b": 0.029,
+          "diff": -0.017,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.601,
+          "b": 0.405,
+          "diff": -0.196,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.211,
+          "b": 0.098,
+          "diff": -0.113,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.283,
+          "diff": 0.054,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.186,
+          "b": 0.129,
+          "diff": -0.057,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.164,
+          "b": 0.272,
+          "diff": 0.108,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Leyden, K. M. (2003) Social capital and the built environment: the importance of walkable neighborhoods. American Journal of Public Health",
+          "doi": "10.2105/AJPH.93.9.1546",
+          "finding": "People in neighbourhoods with more public, walkable places reported more social trust and more participation in community life.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.2105/ajph.93.9.1546",
+            "title": "Social Capital and the Built Environment: The Importance of Walkable Neighborhoods",
+            "year": 2003,
+            "authors": "Leyden",
+            "journal": "American Journal of Public Health"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

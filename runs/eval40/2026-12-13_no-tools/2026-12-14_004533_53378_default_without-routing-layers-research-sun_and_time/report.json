@@ -1,0 +1,217 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "09:30",
+      "arrive": "09:58",
+      "extra_min": 8.9,
+      "stop_min": 7.0,
+      "places": [
+        {
+          "given": {
+            "name": "Voltage Coffee & Art, Third St",
+            "pt": [
+              42.3655,
+              -71.0815
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Voltage Coffee & Art, Third St",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3655,
+          "lon": -71.0815,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 7.0,
+          "dist_m": 0,
+          "at_min": 582.5,
+          "at": "09:42",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 18.9,
+        "route": 20.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.9 min incl. 7 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:30, arrive 09:58"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Voltage Coffee & Art, Third St: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.343,
+          "b": 0.293,
+          "diff": -0.05,
+          "stop_min": 7.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.41,
+          "b": 0.402,
+          "diff": -0.008,
+          "stop_min": 7.0
+        },
+        "frontage": {
+          "a": 0.327,
+          "b": 0.302,
+          "diff": -0.025,
+          "stop_min": 7.0
+        },
+        "green": {
+          "a": 0.36,
+          "b": 0.374,
+          "diff": 0.014,
+          "stop_min": 7.0
+        },
+        "safety": {
+          "a": 0.794,
+          "b": 0.775,
+          "diff": -0.019,
+          "stop_min": 7.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.112,
+          "diff": -0.03,
+          "stop_min": 7.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.005,
+          "diff": -0.001,
+          "stop_min": 7.0
+        },
+        "people": {
+          "a": 0.59,
+          "b": 0.642,
+          "diff": 0.052,
+          "stop_min": 7.0
+        },
+        "birdsong": {
+          "a": 0.089,
+          "b": 0.073,
+          "diff": -0.016,
+          "stop_min": 7.0
+        },
+        "air": {
+          "a": 0.441,
+          "b": 0.408,
+          "diff": -0.033,
+          "stop_min": 7.0
+        },
+        "history": {
+          "a": 0.286,
+          "b": 0.175,
+          "diff": -0.111,
+          "stop_min": 7.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.225,
+          "diff": -0.004,
+          "stop_min": 7.0
+        },
+        "culture": {
+          "a": 0.071,
+          "b": 0.043,
+          "diff": -0.028,
+          "stop_min": 7.0
+        },
+        "local": {
+          "a": 0.344,
+          "b": 0.292,
+          "diff": -0.052,
+          "stop_min": 7.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Gollwitzer, P. M. & Sheeran, P. (2006) Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69-119",
+          "doi": "10.1016/S0065-2601(06)38002-1",
+          "finding": "Making specific if-then plans about when and where to act on a goal makes people substantially more likely to follow through.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0065-2601(06)38002-1",
+            "title": "Implementation Intentions and Goal Achievement: A Meta‐analysis of Effects and Processes",
+            "year": 2006,
+            "authors": "Gollwitzer, Sheeran",
+            "journal": "Advances in Experimental Social Psychology"
+          }
+        },
+        {
+          "citation": "Levy, B. R., Slade, M. D., Kunkel, S. R. & Kasl, S. V. (2002) Longevity increased by positive self-perceptions of aging. Journal of Personality and Social Psychology, 83(2), 261-270",
+          "doi": "10.1037/0022-3514.83.2.261",
+          "finding": "Older adults with more positive views of their own ageing lived longer and functioned better.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.83.2.261",
+            "title": "Longevity increased by positive self-perceptions of aging.",
+            "year": 2002,
+            "authors": "Levy, Slade, Kunkel",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        },
+        {
+          "citation": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W. & Wardle, J. (2010) How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009",
+          "doi": "10.1002/ejsp.674",
+          "finding": "New behaviours become automatic with repetition in a stable context, which suits a fixed weekly commute.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1002/ejsp.674",
+            "title": "How are habits formed: Modelling habit formation in the real world",
+            "year": 2009,
+            "authors": "Lally, van Jaarsveld, Potts",
+            "journal": "European Journal of Social Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

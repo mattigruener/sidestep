@@ -1,0 +1,86 @@
+{
+  "status": "submitted",
+  "pid": 44228,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.3627,
+          -71.0795
+        ],
+        [
+          42.3662,
+          -71.0802
+        ]
+      ],
+      "depart": "18:00",
+      "stops": [
+        {
+          "name": "Broad Canal Walk",
+          "pt": [
+            42.3627,
+            -71.0795
+          ],
+          "minutes": 2
+        }
+      ],
+      "change": "Leave work at 6:00 pm and, instead of your usual streets, walk east to the Broad Canal path, then go up Third Street and cut back west to your door. Treat it as a small 'explore' you pick yourself.",
+      "why": "You've been avoiding unfamiliar things, so this gives you a low-stakes bit of newness on a walk you already know the end of. Days with more varied places went with better mood, and a different route through a different part of the neighbourhood is the dose that counts. Choosing the detour yourself supports a sense of control. It's still daylight (sunset 18:37), and the walk adds about 5 minutes, within your 10-minute budget. Nothing is fixed after 18:00.",
+      "evidence": [
+        "feat-19",
+        "psyc-14",
+        "psyc-20"
+      ],
+      "when": "After work, leaving at 6:00 pm",
+      "caveats": "The evidence is correlational: variety may follow good mood, and it doesn't measure confidence directly. I could not time the route, so extra minutes are my estimate. The canal point and the Third Street waypoint are approximate. Try a different variation each week if it feels good.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "18:25",
+      "extra_min": 6.0,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Broad Canal Walk",
+            "pt": [
+              42.3627,
+              -71.0795
+            ]
+          },
+          "match": "osm",
+          "off_m": 24,
+          "id": null,
+          "name": "Broad Canal Walk",
+          "category": null,
+          "subcategory": "highway=footway",
+          "lat": 42.362637,
+          "lon": -71.079226,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 1085.25888382093,
+          "at": "18:05",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Maya, on your walk home try a different way: leave at 6:00, pass the Broad Canal path, then go up Third Street and back west to your door. It adds only about 5 minutes, it's still light, and it's a small, safe way to meet something unfamiliar and see that you handle it fine. Each week you could pick a new variation yourself.",
+  "considered": "I considered a morning variation, but arrival at 07:19 is fixed and it would mean leaving earlier. I also looked at Lechmere Canal Park, but the out-and-back would go over the 10-minute budget. I skipped pedometer or step-goal ideas because the evidence is only about physical-activity confidence. I skipped the green-space evidence because the effect is mixed and it comes from studies of children.",
+  "stats": {
+    "steps": 3,
+    "tool_calls": 4,
+    "input_tokens": 18722,
+    "output_tokens": 2485,
+    "cost_usd": 0.035,
+    "seconds": 23.3
+  },
+  "error": null
+}

@@ -1,0 +1,169 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "18:02",
+      "arrive": "18:36",
+      "extra_min": 8.0,
+      "stop_min": 10.0,
+      "places": [
+        {
+          "id": "p_6f9ee1f65e",
+          "name": "Tatte Bakery & Cafe",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.364936,
+          "lon": -71.082691,
+          "hours": "Mo-Sa 07:00-20:00; Su 08:00-19:00",
+          "hours_source": "osm",
+          "stop_min": 10.0,
+          "dist_m": 21,
+          "at_min": 1102.612067416907,
+          "at": "18:23",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 24.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.0 min incl. 10 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:02, arrive 18:36"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.258,
+          "diff": 0.043,
+          "stop_min": 10.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.343,
+          "b": 0.307,
+          "diff": -0.036,
+          "stop_min": 10.0
+        },
+        "frontage": {
+          "a": 0.466,
+          "b": 0.412,
+          "diff": -0.054,
+          "stop_min": 10.0
+        },
+        "green": {
+          "a": 0.31,
+          "b": 0.267,
+          "diff": -0.043,
+          "stop_min": 10.0
+        },
+        "safety": {
+          "a": 0.63,
+          "b": 0.692,
+          "diff": 0.062,
+          "stop_min": 10.0
+        },
+        "sun": {
+          "a": 0.109,
+          "b": 0.065,
+          "diff": -0.044,
+          "stop_min": 10.0
+        },
+        "water": {
+          "a": 0.01,
+          "b": 0.005,
+          "diff": -0.005,
+          "stop_min": 10.0
+        },
+        "people": {
+          "a": 0.747,
+          "b": 0.707,
+          "diff": -0.04,
+          "stop_min": 10.0
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.022,
+          "diff": 0.0,
+          "stop_min": 10.0
+        },
+        "air": {
+          "a": 0.361,
+          "b": 0.412,
+          "diff": 0.051,
+          "stop_min": 10.0
+        },
+        "history": {
+          "a": 0.228,
+          "b": 0.122,
+          "diff": -0.106,
+          "stop_min": 10.0
+        },
+        "dogs": {
+          "a": 0.182,
+          "b": 0.184,
+          "diff": 0.002,
+          "stop_min": 10.0
+        },
+        "culture": {
+          "a": 0.13,
+          "b": 0.182,
+          "diff": 0.052,
+          "stop_min": 10.0
+        },
+        "local": {
+          "a": 0.509,
+          "b": 0.387,
+          "diff": -0.122,
+          "stop_min": 10.0
+        }
+      },
+      "cited_scores": [
+        "noise",
+        "people"
+      ],
+      "evidence": [
+        "feat-16",
+        "soci-03",
+        "feat-17"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

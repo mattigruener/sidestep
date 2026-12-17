@@ -1,0 +1,171 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "08:19",
+      "arrive": "08:43",
+      "extra_min": 3.0,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_b6d7cbdcb1",
+          "name": "Garden, Bergstrom Garden",
+          "category": "garden",
+          "subcategory": "garden",
+          "lat": 42.361697,
+          "lon": -71.082585,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 4.0,
+          "dist_m": 19,
+          "at_min": 518.66817714944,
+          "at": "08:39",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.3,
+        "route": 20.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.0 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 08:19, arrive 08:43"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.267,
+          "b": 0.137,
+          "diff": -0.13,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.394,
+          "b": 0.443,
+          "diff": 0.049,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.272,
+          "b": 0.363,
+          "diff": 0.091,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.324,
+          "b": 0.37,
+          "diff": 0.046,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.756,
+          "b": 0.643,
+          "diff": -0.113,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.09,
+          "b": 0.085,
+          "diff": -0.005,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.347,
+          "diff": 0.333,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.598,
+          "b": 0.692,
+          "diff": 0.094,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.102,
+          "b": 0.039,
+          "diff": -0.063,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.402,
+          "b": 0.142,
+          "diff": -0.26,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.234,
+          "b": 0.079,
+          "diff": -0.155,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.309,
+          "b": 0.248,
+          "diff": -0.061,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.068,
+          "b": 0.103,
+          "diff": 0.035,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.27,
+          "b": 0.19,
+          "diff": -0.08,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "water"
+      ],
+      "evidence": [
+        "psyc-21",
+        "psyc-09",
+        "psyc-08",
+        "feat-03"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

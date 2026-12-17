@@ -1,0 +1,379 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:00",
+      "arrive": "18:28",
+      "extra_min": 8.6,
+      "stop_min": 8.0,
+      "places": [
+        {
+          "id": "p_f0361d8c05",
+          "name": "Bakey",
+          "category": "food",
+          "subcategory": "bakery",
+          "lat": 42.362136,
+          "lon": -71.084563,
+          "hours": "Mo-Su 06:30-21:00",
+          "hours_source": "osm",
+          "stop_min": 8.0,
+          "dist_m": 0,
+          "at_min": 1086.4,
+          "at": "18:06",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 19.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.6 min incl. 8 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:28"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.376,
+          "b": 0.266,
+          "diff": -0.11,
+          "stop_min": 8.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.396,
+          "diff": 0.0,
+          "stop_min": 8.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.363,
+          "diff": 0.202,
+          "stop_min": 8.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.315,
+          "diff": 0.007,
+          "stop_min": 8.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.675,
+          "diff": -0.138,
+          "stop_min": 8.0
+        },
+        "sun": {
+          "a": 0.066,
+          "b": 0.098,
+          "diff": 0.032,
+          "stop_min": 8.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.097,
+          "diff": -0.114,
+          "stop_min": 8.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.716,
+          "diff": 0.045,
+          "stop_min": 8.0
+        },
+        "birdsong": {
+          "a": 0.038,
+          "b": 0.03,
+          "diff": -0.008,
+          "stop_min": 8.0
+        },
+        "air": {
+          "a": 0.507,
+          "b": 0.406,
+          "diff": -0.101,
+          "stop_min": 8.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.108,
+          "diff": 0.025,
+          "stop_min": 8.0
+        },
+        "dogs": {
+          "a": 0.175,
+          "b": 0.118,
+          "diff": -0.057,
+          "stop_min": 8.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.109,
+          "diff": 0.104,
+          "stop_min": 8.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.108,
+          "diff": 0.033,
+          "stop_min": 8.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "frontage",
+        "people",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Bandura, A. (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Confidence in one's abilities grows mainly from personally succeeding at manageable tasks (mastery experiences), so small successes with the unfamiliar build self-efficacy.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-295x.84.2.191",
+            "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+            "year": 1977,
+            "authors": "Bandura",
+            "journal": "Psychological Review"
+          }
+        },
+        {
+          "citation": "Kashdan, T.B. & Rottenberg, J. (2010) Psychological flexibility as a fundamental aspect of health. Clinical Psychology Review",
+          "doi": "10.1016/j.cpr.2010.03.005",
+          "finding": "Engaging with new and uncertain situations rather than avoiding them is linked to better psychological health.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_other_paper",
+            "doi_points_to": {
+              "doi": "10.1016/j.cpr.2010.03.005",
+              "title": "Gratitude and well-being: A review and theoretical integration",
+              "year": 2010,
+              "authors": "Wood, Froh, Geraghty",
+              "journal": "Clinical Psychology Review"
+            },
+            "search": {
+              "verdict": "found",
+              "title_match": 1.0,
+              "match": {
+                "doi": "10.1016/j.cpr.2010.03.001",
+                "title": "Psychological flexibility as a fundamental aspect of health",
+                "year": 2010,
+                "authors": "Kashdan, Rottenberg",
+                "journal": "Clinical Psychology Review"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "06:58",
+      "arrive": "07:18",
+      "extra_min": 1.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_6f9ffb9035",
+          "name": "Ed Walsh's Way",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.363011,
+          "lon": -71.081998,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 431.0,
+          "at": "07:11",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 20.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+1.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:58, arrive 07:18"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Ed Walsh's Way: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.378,
+          "b": 0.391,
+          "diff": 0.013,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.39,
+          "diff": -0.006,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.162,
+          "diff": 0.001,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.301,
+          "diff": -0.007,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.817,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.174,
+          "b": 0.179,
+          "diff": 0.005,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.242,
+          "diff": 0.031,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.658,
+          "b": 0.66,
+          "diff": 0.002,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.075,
+          "b": 0.074,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.465,
+          "b": 0.467,
+          "diff": 0.002,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.079,
+          "diff": -0.004,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.207,
+          "diff": 0.012,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.015,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.079,
+          "diff": 0.004,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Bandura, A. (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Mastery experiences with manageable challenges are the strongest source of self-efficacy.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-295x.84.2.191",
+            "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+            "year": 1977,
+            "authors": "Bandura",
+            "journal": "Psychological Review"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

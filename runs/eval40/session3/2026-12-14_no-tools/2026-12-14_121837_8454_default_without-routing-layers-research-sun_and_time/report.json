@@ -1,0 +1,211 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "12:07",
+      "arrive": "12:22",
+      "extra_min": 6.0,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank at Memorial Drive (near Western Ave)",
+            "pt": [
+              42.3568,
+              -71.112
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank at Memorial Drive (near Western Ave)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3568,
+          "lon": -71.112,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 730.3,
+          "at": "12:10",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 8.5,
+        "route": 9.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.0 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:07, arrive 12:22"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank at Memorial Drive (near Western Ave): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.357,
+          "b": 0.449,
+          "diff": 0.092,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.473,
+          "b": 0.534,
+          "diff": 0.061,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.079,
+          "b": 0.094,
+          "diff": 0.015,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.379,
+          "b": 0.451,
+          "diff": 0.072,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.857,
+          "b": 0.893,
+          "diff": 0.036,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.332,
+          "b": 0.29,
+          "diff": -0.042,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.451,
+          "b": 0.392,
+          "diff": -0.059,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.055,
+          "b": 0.09,
+          "diff": 0.035,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.686,
+          "b": 0.588,
+          "diff": -0.098,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.11,
+          "b": 0.131,
+          "diff": 0.021,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.145,
+          "b": 0.142,
+          "diff": -0.003,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.105,
+          "b": 0.045,
+          "diff": -0.06,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.038,
+          "b": 0.047,
+          "diff": 0.009,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Barton J, Pretty J (2010) What is the best dose of nature and green exercise for improving mental health? A multi-study analysis. Environmental Science & Technology",
+          "doi": "10.1021/es903183r",
+          "finding": "Even about 5 minutes of green exercise produced measurable improvements in mood and self-esteem, with water adding to the benefit.",
+          "sweep": {
+            "paper": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "year": 2010,
+            "authors": "Barton, Pretty",
+            "journal": "Environmental Science &amp; Technology"
+          }
+        },
+        {
+          "citation": "Berman MG, Jonides J, Kaplan S (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Brief exposure to natural settings improved attention and mood compared with urban settings.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

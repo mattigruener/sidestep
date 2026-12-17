@@ -1,0 +1,216 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:05",
+      "arrive": "18:40",
+      "extra_min": 9.0,
+      "stop_min": 10.0,
+      "places": [
+        {
+          "id": "p_6f9ee1f65e",
+          "name": "Tatte Bakery & Cafe",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.364936,
+          "lon": -71.082691,
+          "hours": "Mo-Sa 07:00-20:00; Su 08:00-19:00",
+          "hours_source": "osm",
+          "stop_min": 10.0,
+          "dist_m": 21,
+          "at_min": 1106.612067416907,
+          "at": "18:27",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 25.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.0 min incl. 10 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:05, arrive 18:40"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.2,
+          "diff": -0.015,
+          "stop_min": 10.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.343,
+          "b": 0.313,
+          "diff": -0.03,
+          "stop_min": 10.0
+        },
+        "frontage": {
+          "a": 0.466,
+          "b": 0.313,
+          "diff": -0.153,
+          "stop_min": 10.0
+        },
+        "green": {
+          "a": 0.31,
+          "b": 0.321,
+          "diff": 0.011,
+          "stop_min": 10.0
+        },
+        "safety": {
+          "a": 0.63,
+          "b": 0.688,
+          "diff": 0.058,
+          "stop_min": 10.0
+        },
+        "sun": {
+          "a": 0.109,
+          "b": 0.091,
+          "diff": -0.018,
+          "stop_min": 10.0
+        },
+        "water": {
+          "a": 0.01,
+          "b": 0.004,
+          "diff": -0.006,
+          "stop_min": 10.0
+        },
+        "people": {
+          "a": 0.747,
+          "b": 0.692,
+          "diff": -0.055,
+          "stop_min": 10.0
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.023,
+          "diff": 0.001,
+          "stop_min": 10.0
+        },
+        "air": {
+          "a": 0.361,
+          "b": 0.352,
+          "diff": -0.009,
+          "stop_min": 10.0
+        },
+        "history": {
+          "a": 0.228,
+          "b": 0.161,
+          "diff": -0.067,
+          "stop_min": 10.0
+        },
+        "dogs": {
+          "a": 0.182,
+          "b": 0.249,
+          "diff": 0.067,
+          "stop_min": 10.0
+        },
+        "culture": {
+          "a": 0.13,
+          "b": 0.116,
+          "diff": -0.014,
+          "stop_min": 10.0
+        },
+        "local": {
+          "a": 0.509,
+          "b": 0.258,
+          "diff": -0.251,
+          "stop_min": 10.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "people",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Holt-Lunstad, Smith & Layton (2010) Social Relationships and Mortality Risk: A Meta-analytic Review. PLoS Medicine",
+          "doi": "10.1371/journal.pmed.1000316",
+          "finding": "Stronger social relationships were linked to a 50% higher likelihood of survival across studies, which shows how much regular contact matters.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1371/journal.pmed.1000316",
+            "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+            "year": 2010,
+            "authors": "Holt-Lunstad, Smith, Layton",
+            "journal": "PLoS Medicine"
+          }
+        },
+        {
+          "citation": "Gollwitzer (1999) Implementation Intentions: Strong Effects of Simple Plans. American Psychologist",
+          "doi": "10.1037/0003-066X.54.7.493",
+          "finding": "Fixing when and where you will do something ('if-then' plans) makes people much more likely to follow through.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.54.7.493",
+            "title": "Implementation intentions: Strong effects of simple plans.",
+            "year": 1999,
+            "authors": "Gollwitzer",
+            "journal": "American Psychologist"
+          }
+        },
+        {
+          "citation": "Sandstrom & Dunn (2014) Social Interactions and Well-Being: The Surprising Power of Weak Ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "Even brief everyday social interactions raised people's sense of belonging and wellbeing.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

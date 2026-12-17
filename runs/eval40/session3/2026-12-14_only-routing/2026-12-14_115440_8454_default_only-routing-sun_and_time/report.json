@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r8",
+      "depart": "12:05",
+      "arrive": "12:20",
+      "extra_min": 6.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Magazine Beach (Charles River)",
+            "pt": [
+              42.3563,
+              -71.119
+            ]
+          },
+          "match": "places",
+          "off_m": 249,
+          "id": "p_b9bdd1ba1b",
+          "name": "Magazine Beach",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.356307,
+          "lon": -71.11512,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 1,
+          "at_min": 732.7006046718587,
+          "at": "12:13",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 8.5,
+        "route": 15.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:05, arrive 12:20"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.357,
+          "b": 0.229,
+          "diff": -0.128,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.473,
+          "b": 0.455,
+          "diff": -0.018,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.079,
+          "b": 0.089,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.379,
+          "b": 0.472,
+          "diff": 0.093,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.857,
+          "b": 0.813,
+          "diff": -0.044,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.332,
+          "b": 0.394,
+          "diff": 0.062,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.225,
+          "diff": 0.225,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.451,
+          "b": 0.409,
+          "diff": -0.042,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.055,
+          "b": 0.041,
+          "diff": -0.014,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.686,
+          "b": 0.41,
+          "diff": -0.276,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.11,
+          "b": 0.06,
+          "diff": -0.05,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.145,
+          "b": 0.194,
+          "diff": 0.049,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.105,
+          "b": 0.0,
+          "diff": -0.105,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.038,
+          "b": 0.015,
+          "diff": -0.023,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Capaldi, Dopko & Zelenski (2014) The relationship between nature connectedness and happiness: a meta-analysis. Frontiers in Psychology",
+          "doi": "10.3389/fpsyg.2014.00976",
+          "finding": "Feeling connected to nature is reliably associated with higher well-being and happiness.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.3389/fpsyg.2014.00976",
+            "title": "The relationship between nature connectedness and happiness: a meta-analysis",
+            "year": 2014,
+            "authors": "Capaldi, Dopko, Zelenski",
+            "journal": "Frontiers in Psychology"
+          }
+        },
+        {
+          "citation": "White et al. (2019) Spending at least 120 minutes a week in nature is associated with good health and wellbeing. Scientific Reports",
+          "doi": "10.1038/s41598-019-44097-3",
+          "finding": "People with at least 120 minutes of nature contact per week reported better health and wellbeing.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1038/s41598-019-44097-3",
+            "title": "Spending at least 120 minutes a week in nature is associated with good health and wellbeing",
+            "year": 2019,
+            "authors": "White, Alcock, Grellier",
+            "journal": "Scientific Reports"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

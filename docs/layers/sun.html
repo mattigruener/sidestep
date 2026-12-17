@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sun and shade · data layer</title>
+<!-- layers-style:start, written by build_layout.py -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Shared look of the data-layer pages, written by build_layout.py: edit it there, not here.
+   Matches docs/guide and docs/outcomes/viewer.html: Inter, #fafafa ground, white cards, one blue. Light only. */
+:root{color-scheme:light;--bg:#fafafa;--panel:#fff;--fg:#111827;--ink:#111827;--body:#374151;--muted:#6b7280;--faint:#9ca3af;
+  --line:#e5e7eb;--band:#f3f4f6;--soft:#f3f4f6;--accent:#1d8bc0;--accent-ink:#0f6a96;--pale:#eef7fb;
+  --shadow:0 1px 2px rgba(17,24,39,.06);--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* top bar: breadcrumb and version stamp */
+.bar{position:sticky;top:0;z-index:5;background:var(--band);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:2px;
+  padding:8px clamp(12px,3vw,28px);font-size:13.5px;flex-wrap:wrap}
+.bar a{color:var(--muted);text-decoration:none;padding:3px 8px;border-radius:8px}.bar a:hover{background:#e7e9ec;color:var(--ink)}
+.bar .sep{color:var(--faint);padding:0 1px}.bar b{font-weight:600;padding:3px 8px}
+.bar .ver{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+main{max-width:1120px;margin:0 auto;padding:clamp(18px,3vw,32px) clamp(16px,3vw,28px) 72px}
+/* page header: meaning first, how to read the scale beside it */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px 32px;align-items:start}
+.eyebrow{margin:0 0 6px;font-size:13px;font-weight:500;color:var(--muted)}
+.eyebrow code{background:none;padding:0}
+h1{font-size:clamp(26px,3.2vw,34px);line-height:1.12;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+h1 small{font-size:15px;color:var(--muted);font-weight:400;letter-spacing:0}
+.lede{font-size:16.5px;line-height:1.6;color:var(--body);max-width:70ch;margin:0}
+.lede b{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:12.5px;color:var(--body)}
+.fact:first-child{background:var(--pale);border-color:#d3e9f4;color:var(--accent-ink);font-weight:500}
+.scale{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.scale h2{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 10px;letter-spacing:0}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;margin-bottom:6px}
+.ends span:last-child{text-align:right}.ends small{font-weight:500;color:var(--muted);font-size:12px}
+.ramp{height:12px;border-radius:4px}
+.ticks{position:relative;height:18px;margin-top:4px;font-size:12px;color:var(--muted)}
+.ticks span{position:absolute;top:0;white-space:nowrap;transform:translateX(-50%)}
+.ticks span.l{transform:none}.ticks span.r{transform:translateX(-100%)}
+.scale p{font-size:13.5px;line-height:1.5;margin:10px 0 0;color:var(--body)}
+.scale .when{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.when b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}
+  .scale{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 22px;align-items:start;padding:14px 16px}
+  .scale h2{grid-column:1/-1}.scale>p{grid-column:2;grid-row:2/4;margin:0}.scale>p.when{grid-row:4/6;align-self:end;border:0;padding:0;margin-top:8px}
+  .scale>.ends,.scale>.ramp,.scale>.ticks{grid-column:1}}
+@media(max-width:560px){.scale{display:block}.scale>p{margin:10px 0 0}.scale>p.when{border-top:1px solid var(--line);padding-top:10px}}
+/* common type */
+h2{font-size:20px;letter-spacing:-.01em;margin:40px 0 14px;font-weight:700;scroll-margin-top:64px}
+h3{font-size:15.5px;margin:26px 0 6px;color:var(--ink);font-weight:600}
+p{max-width:75ch}
+.muted{color:var(--muted)}
+.mono,code{font-family:var(--mono);font-size:.86em}
+code{background:var(--band);border-radius:5px;padding:1px 5px}
+pre code{background:none;padding:0}
+/* details tab */
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;font-size:13px}
+.toc a{color:var(--body);text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
+.toc a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:14px;margin:0 0 8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.cards .card{margin:0}
+.card h4{margin:0 0 3px;font-size:15.5px;font-weight:600;line-height:1.35}
+.card .who{font-size:12.5px;color:var(--muted);line-height:1.45}
+.card p{font-size:14px;margin:10px 0 0;color:var(--body)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:12px 0;box-shadow:var(--shadow)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;margin:12px 0}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--band);font-size:12.5px;color:var(--muted);font-weight:600}
+details.code{margin:10px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.code>summary{cursor:pointer;padding:9px 14px;color:var(--accent-ink);font-size:13.5px;font-weight:500}
+details.code>summary:hover{background:var(--pale)}
+details.code pre{margin:0;padding:12px 16px;overflow:auto;font:12.5px/1.55 var(--mono);background:#f9fafb;border-top:1px solid var(--line)}
+.caveat{background:#fdf6e7;border:1px solid #f1e0b5;border-left:4px solid #c98a12;border-radius:12px;padding:14px 18px;color:#3d3420;max-width:none}
+.caveat li{margin:4px 0}.caveat b{color:#5f4106}
+/* pipeline diagrams: drawn white-on-black, shown here as ink on a white card */
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;overflow-x:auto;box-shadow:var(--shadow)}
+.diagram svg{display:block;width:100%;height:auto;min-width:900px}
+.diagram svg>rect[fill="#000"]{fill:#fff}
+.diagram svg text{fill:#111827}
+.diagram svg .e,.diagram svg .h{fill:#6b7280}
+.diagram svg .box{fill:#fff;stroke:#4b5563}
+.diagram svg .ln,.diagram svg .bus{stroke:#4b5563}
+.diagram svg .dash,.diagram svg [stroke="#b5b5b5"]{stroke:#9ca3af}
+.diagram svg [fill="#fff"]{fill:#4b5563}
+.diagram svg a text{fill:#0f6a96}
+</style>
+<!-- layers-style:end -->
+</head>
+<body>
+<!-- layers-bar:start -->
+<header class="bar"><nav aria-label="Breadcrumb"><a href="../agent-architecture.html">Agent architecture</a><span class="sep">/</span><a href="index.html">Data layers</a><span class="sep">/</span><b>Sun and shade</b></nav><span class="ver">restyle v1.1</span></header>
+<!-- layers-bar:end -->
+<main>
+<header class="hero"><div class="hero-main">
+<p class="eyebrow">Data layer · score id <code>sun</code> · version 0.2</p>
+<h1>Sun and shade</h1>
+<p class="lede">How much direct sunlight reaches each ~50 m segment, for six times of day, on a clear Wednesday, 25 September 2030 (the autumn equilux).
+1 means the whole segment is in full sun, 0 all in building shade; a segment entirely under trees scores 0.25. Neither end is
+better: morning light may be wanted, shade in summer heat.</p>
+<div class="facts"><span class="fact">changes by time of day (6 periods)</span><span class="fact">1 = more direct sun</span><span class="fact">3 datasets</span><span class="fact">night = no value</span><span class="fact">built 12 Dec 2026</span></div>
+</div>
+<!-- layers-scale:start -->
+<aside class="scale" aria-label="How to read the score"><h2>How to read the score</h2><div class="ends"><span><small>0 ·</small> Shaded</span><span>Sunny <small>· 1</small></span></div><div class="ramp" style="background:linear-gradient(90deg,#3f4f6b 0%,#7f8fa8 25%,#c4b483 50%,#efc21a 75%,#f2a900 100%)" role="img" aria-label="Map colours from Shaded (0) to Sunny (1)"></div><div class="ticks" aria-hidden="true"><span class="l" style="left:0%">All shade</span><span style="left:50%">Half</span><span class="r" style="left:100%">All sun</span></div><p>1 = whole segment in direct sun, 0 = all in building shade; leaf-on tree shade lets 25% through; clear sky on Wed 25 Sep 2030; periods with the sun below 3° are unknown</p><p class="when"><b>Six values a day</b>, one per weekday period: early morning 5–7 · morning peak 7–10 · midday 10–16 · evening peak 16–19 · evening 19–22 · night 22–5.</p></aside>
+<!-- layers-scale:end -->
+</header>
+<!-- summary:start, written by build_summaries.py -->
+<style>
+/* Summary tab, written by build_summaries.py (the rest of the page look is in build_layout.py) */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:30px 0 0}
+.tabs button{font:inherit;font-size:14.5px;font-weight:600;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;margin-bottom:-1px;cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--accent)}
+.sum{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px 28px 20px;margin:20px 0;box-shadow:var(--shadow)}
+.sum .k{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .idea{font-size:17px;line-height:1.55;margin:0 0 18px;max-width:72ch;color:var(--ink)}
+.sum .step{display:grid;grid-template-columns:28px minmax(0,5fr) minmax(0,8fr);gap:8px 22px;padding:20px 0;border-top:1px solid var(--line)}
+.sum .num{width:28px;height:28px;border-radius:50%;background:var(--pale);color:var(--accent-ink);font-weight:700;font-size:13px;display:grid;place-items:center}
+.sum .step h3{margin:2px 0 4px;font-size:15.5px;color:var(--ink)}
+.sum .step p{margin:0;color:var(--body);font-size:14.5px}
+.sum .f{overflow-x:auto;overflow-y:hidden;background:#f9fafb;border:1px solid #eef0f2;border-radius:10px;padding:12px 16px}
+.sum math{font-size:1.1em;font-family:"STIX Two Math","Cambria Math","Latin Modern Math",math}.sum math[display=block]{font-size:1.2em;text-align:left;margin:4px 0;width:max-content}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sum .cases mtd{padding:.2em .9em .2em .2em}
+.sum .where{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.sum .nums{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:1px solid var(--line);padding-top:20px}
+.sum .nums>div{background:#f9fafb;border-radius:12px;padding:14px 16px}
+.sum .nums h3{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .nums table{font-size:13.5px;background:none;border:0;border-radius:0;margin:0}.sum .nums td{padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
+.sum .nums tr:last-child td{border-bottom:0}.sum .nums td:first-child{width:42%;color:var(--muted)}
+.sum .foot{font-size:12.5px;color:var(--muted);margin:16px 0 0;max-width:none}
+@media(max-width:820px){.sum .step{grid-template-columns:28px minmax(0,1fr)}.sum .step>div:last-child{grid-column:2}.sum .nums{grid-template-columns:minmax(0,1fr)}.sum{padding:18px 16px}}
+</style>
+<div class="tabs" role="tablist" aria-label="Page view"><button role="tab" id="tab-summary" aria-controls="summary" aria-selected="true">Summary</button><button role="tab" id="tab-details" aria-controls="details" aria-selected="false">Details and code</button></div>
+<section id="summary" role="tabpanel" aria-labelledby="tab-summary">
+<div class="sum">
+<p class="k">How the score is worked out</p>
+<p class="idea">Work out where the sun is on a clear 25 September (the autumn equilux), cast the shadow of every building and tree, and measure how much direct sun reaches the segment.</p>
+<div class="step"><div class="num" aria-hidden="true">1</div><div><h3><span class="sr">1. </span>Shadow length</h3><p>The lower the sun, the longer the shadow. It points away from the sun.</p></div><div><div class="f"><math display="block"><mrow><mi>s</mi><mo>=</mo><mfrac><mrow><mi>H</mi></mrow><mrow><mo lspace="0" rspace="0.17em" movablelimits="false">tan</mo><mi>e</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mfrac></mrow></math></div><p class="where"><math><mrow><mi>H</mi></mrow></math> height of the building or tree; <math><mrow><mi>e</mi><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></math> height of the sun above the horizon in degrees at time <math><mrow><mi>t</mi></mrow></math> (NOAA formulas).</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">2</div><div><h3><span class="sr">2. </span>Sun at each point</h3><p>Check points at most 5 m apart along the segment.</p></div><div><div class="f"><math display="block"><mrow><mi>τ</mi><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mrow><mo stretchy="true">{</mo><mtable class="cases"><mtr><mtd style="text-align:left"><mrow><mn>0</mn></mrow></mtd><mtd style="text-align:left"><mrow><mtext>in&#160;a&#160;building&#x27;s&#160;shadow</mtext></mrow></mtd></mtr><mtr><mtd style="text-align:left"><mrow><mn>0.25</mn></mrow></mtd><mtd style="text-align:left"><mrow><mtext>in&#160;tree&#160;shade&#160;only</mtext></mrow></mtd></mtr><mtr><mtd style="text-align:left"><mrow><mn>1</mn></mrow></mtd><mtd style="text-align:left"><mrow><mtext>in&#160;no&#160;shadow</mtext></mrow></mtd></mtr></mtable></mrow></mrow></math></div><p class="where">A tree's shade is its crown overhead plus the shadow of the crown, which starts a third of the way up the tree.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">3</div><div><h3><span class="sr">3. </span>Score</h3><p>Average along the segment and over the period, every 15 minutes.</p></div><div><div class="f"><math display="block"><mrow><msub><mi>v</mi><mi>p</mi></msub><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mo stretchy="false">|</mo><msub><mi>T</mi><mi>p</mi></msub><mo stretchy="false">|</mo></mrow></mfrac><munder><mo movablelimits="false">∑</mo><mrow><mi>t</mi><mo>∈</mo><msub><mi>T</mi><mi>p</mi></msub></mrow></munder><mrow><mo stretchy="true">(</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>K</mi></mrow></mfrac><munderover><mo movablelimits="false">∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>K</mi></mrow></munderover><mi>τ</mi><mo stretchy="false">(</mo><msub><mi>x</mi><mi>k</mi></msub><mo>,</mo><mi>t</mi><mo stretchy="false">)</mo></mrow><mo stretchy="true">)</mo></mrow></mrow></math></div><p class="where"><math><mrow><msub><mi>x</mi><mi>k</mi></msub></mrow></math> the <math><mrow><mi>K</mi></mrow></math> points on the segment; <math><mrow><msub><mi>T</mi><mi>p</mi></msub></mrow></math> the sampled times with the sun at least 3° up. No score if there are none (night).</p></div></div>
+<div class="nums"><div><h3>Numbers we chose</h3><table><tr><td>Date</td><td>one clear day, 25 Sep 2030 (equilux)</td></tr><tr><td>Sun through leaves</td><td>25%</td></tr><tr><td>Crown starts at</td><td>1/3 of the tree's height</td></tr><tr><td>Lowest sun that counts</td><td>3°</td></tr></table></div><div><h3>What comes from data</h3><table><tr><td>Building heights</td><td>city buildings, halfway between roof edge and top</td></tr><tr><td>Tree crowns and heights</td><td>2024 canopy map</td></tr></table></div></div>
+<p class="foot">Checked: redoing the last step from the stored values gives the published score on all 20,720 segments (largest difference 0.01, from rounding). The earlier steps were copied from the code, not recomputed.</p>
+</div>
+</section>
+<!-- summary:end -->
+<section id="details" role="tabpanel" aria-labelledby="tab-details">
+<!-- layers-toc:start -->
+<nav class="toc" aria-label="On this tab"><a href="#d-how-it-is-made">How it is made</a><a href="#d-datasets">Datasets</a><a href="#d-the-model-step-by-step">The model, step by step</a><a href="#d-what-it-can-t-tell-you">What it can't tell you</a></nav>
+<!-- layers-toc:end -->
+
+<h2 id="d-how-it-is-made">How it is made</h2>
+<div class="diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1716 670" role="img" aria-label="How the sun and shade layer is made: three datasets feed four steps (building blocks, tree crowns, cast shadows, sample segments) that make the sun score for six times of day.">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#fff"/>
+    </marker>
+    <style>
+      text { font-family: 'Neue Haas Grotesk Display Pro', 'Neue Haas Grotesk Text Pro', 'Neue Haas Grotesk', 'Helvetica Neue', sans-serif; fill: #fff; }
+      .t { font-size: 22px; font-weight: 500; text-anchor: middle; dominant-baseline: middle; }
+      .s { font-size: 22px; font-weight: 500; dominant-baseline: middle; }
+      .d { font-size: 17px; font-weight: 300; text-anchor: middle; dominant-baseline: middle; }
+      .dl { font-size: 17px; font-weight: 300; dominant-baseline: middle; }
+      .e { font-size: 15px; font-weight: 400; fill: #b5b5b5; dominant-baseline: middle; }
+      .h { font-size: 15px; font-weight: 500; fill: #b5b5b5; letter-spacing: 1.5px; dominant-baseline: middle; }
+      .box { fill: #000; stroke: #fff; stroke-width: 1.6; }
+      .ln { fill: none; stroke: #fff; stroke-width: 1.6; }
+      .bus { fill: none; stroke: #fff; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#000"/>
+  <text class="h" x="512" y="50">STEPS</text>
+  <text class="h" x="40" y="316">DATASETS</text>
+  <text class="e" x="152" y="316">●  used in that step</text>
+  <path class="bus" d="M618.0,388.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M856.0,488.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1094.0,488.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1332.0,588.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M440,388.0 H1332.0"/>
+  <circle cx="618.0" cy="388.0" r="5" fill="#fff"/>
+  <circle cx="1094.0" cy="388.0" r="5" fill="#fff"/>
+  <circle cx="1332.0" cy="388.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,488.0 H1332.0"/>
+  <circle cx="856.0" cy="488.0" r="5" fill="#fff"/>
+  <circle cx="1094.0" cy="488.0" r="5" fill="#fff"/>
+  <circle cx="1332.0" cy="488.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,588.0 H1332.0"/>
+  <circle cx="1332.0" cy="588.0" r="5" fill="#fff"/>
+  <path class="ln" d="M724,132 H748" marker-end="url(#a)"/>
+  <path class="ln" d="M962,132 H986" marker-end="url(#a)"/>
+  <path class="ln" d="M1200,132 H1224" marker-end="url(#a)"/>
+  <path class="ln" d="M1438,132 H1462" marker-end="url(#a)"/>
+  <rect class="box" x="512" y="80" width="212" height="196"/>
+  <text class="e" x="523" y="98">1</text>
+  <text class="t" x="618.0" y="132">Building blocks</text>
+  <text class="d" x="618.0" y="177">Each footprint raised</text>
+  <text class="d" x="618.0" y="201">to halfway between</text>
+  <text class="d" x="618.0" y="225">eaves and top</text>
+  <text class="e" x="618.0" y="256" text-anchor="middle">18,235 buildings</text>
+  <rect class="box" x="750" y="80" width="212" height="196"/>
+  <text class="e" x="761" y="98">2</text>
+  <text class="t" x="856.0" y="132">Tree crowns</text>
+  <text class="d" x="856.0" y="177">Crowns from ⅓ of the</text>
+  <text class="d" x="856.0" y="201">tree height to the top;</text>
+  <text class="d" x="856.0" y="225">let 25% of sun through</text>
+  <text class="e" x="856.0" y="256" text-anchor="middle">60,347 crowns</text>
+  <rect class="box" x="988" y="80" width="212" height="196"/>
+  <text class="e" x="999" y="98">3</text>
+  <text class="t" x="1094.0" y="132">Cast shadows</text>
+  <text class="d" x="1094.0" y="177">Sun position every</text>
+  <text class="d" x="1094.0" y="201">15 min on a clear</text>
+  <text class="d" x="1094.0" y="225">25 Sep 2030</text>
+  <text class="e" x="1094.0" y="256" text-anchor="middle">55 times, sun ≥ 3°</text>
+  <rect class="box" x="1226" y="80" width="212" height="196"/>
+  <text class="e" x="1237" y="98">4</text>
+  <text class="t" x="1332.0" y="132">Sample segments</text>
+  <text class="d" x="1332.0" y="177">Points every 5 m: sun</text>
+  <text class="d" x="1332.0" y="201">100%, tree shade 25%,</text>
+  <text class="d" x="1332.0" y="225">building shade 0%</text>
+  <text class="e" x="1332.0" y="256" text-anchor="middle">134,067 points</text>
+  <rect class="box" x="1464" y="80" width="212" height="196" stroke-width="3"/>
+  <text class="t" x="1570.0" y="132">Sun and shade</text>
+  <text class="d" x="1570.0" y="177">% of direct sun,</text>
+  <text class="d" x="1570.0" y="201">averaged over each</text>
+  <text class="d" x="1570.0" y="225">of six periods</text>
+  <text class="e" x="1570.0" y="256" text-anchor="middle">no better end</text>
+  <rect class="box" x="40" y="346" width="400" height="84"/>
+  <text class="s" x="56" y="368">Buildings</text>
+  <text class="e" x="424" y="369" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="395">Footprints with roofline and top</text>
+  <text class="dl" x="56" y="416">heights (2021 imagery)</text>
+  <rect class="box" x="40" y="446" width="400" height="84"/>
+  <text class="s" x="56" y="468">Tree Canopy 2024</text>
+  <text class="e" x="424" y="469" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="495">Leaf-on crown outlines, each</text>
+  <text class="dl" x="56" y="516">with a lidar height</text>
+  <rect class="box" x="40" y="546" width="400" height="84"/>
+  <text class="s" x="56" y="568">Walking segments</text>
+  <text class="e" x="424" y="569" text-anchor="end">City GIS + OSM</text>
+  <text class="dl" x="56" y="595">Sidewalk centerlines and OSM paths,</text>
+  <text class="dl" x="56" y="616">cut into ~50 m pieces</text>
+</svg>
+</div>
+<p class="muted">A geometric shadow model, not a measurement: buildings are opaque blocks, tree crowns are partly see-through
+blocks, and the sun's position is computed for each sample time.</p>
+
+<h2 id="d-datasets">Datasets</h2>
+<p>All are City of Cambridge data, public domain (PDDL 1.0). The segments also use OpenStreetMap paths (© OpenStreetMap
+contributors, ODbL).</p>
+
+<div class="cards">
+<div class="card"><h4>Buildings (footprints with heights)</h4><div class="who">City of Cambridge GIS · city · <span class="mono">buildings</span></div>
+<p>18,235 footprints (2021 imagery) with heights in feet above ground: the highest point (<code>TOP_GL</code>) and the roofline edge
+(<code>ELEV_GL</code>). Each building is a flat-roofed block at the height halfway between the two, which splits the difference on
+pitched roofs (median 9.1 m, tallest 92 m). The 246 with no height get the median of their building type. A sample point inside a
+footprint (under a building or covered walkway) is always in shade.</p></div>
+
+<div class="card"><h4>Tree Canopy 2024</h4><div class="who">City of Cambridge GIS · city · <span class="mono">tree_canopy_2024</span></div>
+<p>60,347 leaf-on crown outlines, each with a lidar height (median 10.8 m). Ground under a crown is tree shade at every hour, and the
+crown also casts a shadow. 38% of all sample points lie under a crown.</p></div>
+
+<div class="card"><h4>Walking segments: Sidewalk Centerlines + OSM paths</h4><div class="who">City of Cambridge GIS and OpenStreetMap · <span class="mono">sidewalk_centerlines</span></div>
+<p>The segments being scored, cut into ~50 m pieces. Points at most 5 m apart along each one (134,067 points) are tested for shade.</p></div>
+</div>
+
+<h2 id="d-the-model-step-by-step">The model, step by step</h2>
+<h3>1 · Building blocks</h3>
+<p>Each footprint becomes a block of its height. Its shadow is the footprint plus every edge swept along the shadow vector (length =
+height ÷ tan(sun elevation), pointing away from the sun): a set of parallelograms. That is exact for any footprint shape, including
+courtyards. Assumes flat ground: Cambridge is nearly flat.</p>
+
+<h3>2 · Tree crowns</h3>
+<p>A crown is a block from ⅓ of the tree's height to its top (street trees are pruned for clearance, so low sun gets in under the
+crown). Its shadow is the outline of the crown moved by the shadow vector of its base and of its top. Leaf-on crowns let
+<b>25%</b> of the direct sun through (the literature gives roughly 10–30%; 25% sits toward the open end because many street trees are
+young or thin). Overlapping crowns count once.</p>
+
+<h3>3 · Cast shadows</h3>
+<p>The sun's position comes from the NOAA solar-position formulas for Cambridge (42.375 N, 71.11 W), Eastern daylight time: sunrise
+5:27, solar noon 12:41 with the sun 65.8° up, sunset 19:56. Four sample times per hour (:08, :23, :38, :53). A time counts only when
+the sun is at least <b>3°</b> up; lower sun is weak and its shadows run far beyond the building data. So early morning gets 5 of its
+8 times, evening (19–22) only 2, and night none: night is always null.</p>
+<details class="code"><summary>Code: shadows at one sample time</summary><pre>        L = 1 / math.tan(math.radians(el))                       # shadow length per metre of height
+        g = math.radians(az + 180 + conv)                        # shadow direction, grid azimuth
+        ux, uy = math.sin(g) * L, math.cos(g) * L
+        # Buildings: each edge swept along its building's shadow vector (a parallelogram).
+        sx, sy = (eh * ux)[:, None], (eh * uy)[:, None]
+        quad = np.stack([e0, e1, e1 + np.hstack([sx, sy]), e0 + np.hstack([sx, sy]), e0], axis=1)
+        qpoly = shapely.polygons(quad)
+        hb = np.zeros(len(pts), bool)
+        hb[np.unique(shapely.STRtree(qpoly).query(pts, predicate="intersects")[0])] = True
+        hb |= in_bldg
+        # Trees: hull of the crown moved by the shadow of its base and of its top.
+        hc = th[ci2] * np.where(top2 == 1, 1, CROWN_BASE)
+        mp = shapely.multipoints(shapely.points(cc2 + np.column_stack([hc * ux, hc * uy])), indices=ci2)
+        tsh = shapely.convex_hull(mp)
+        ht = under.copy()
+        rest = np.flatnonzero(~ht)
+        ht[rest[np.unique(shapely.STRtree(tsh).query(pts[rest], predicate="intersects")[0])]] = True
+        sunny = np.where(hb, 0.0, np.where(ht, CANOPY_TRANSMITTANCE, 1.0))</pre></details>
+
+<h3>4 · Sample segments</h3>
+<p>Each sample point gets 100% of direct sun when in no shadow, 0% in a building's shadow, 25% in tree shade only. A segment's value
+at one time is the length-weighted mean of its points; <code>raw</code> is that, averaged over the period's daylit times
+("% of direct sunlight reaching the segment"), and v = raw ÷ 100. The layer also keeps, for midday, the % of length in building
+shade and in tree shade only.</p>
+<table>
+<tr><th>Period</th><th>Hours</th><th>Daylit times</th><th>Median sun reaching (all segments)</th><th>Middle half</th></tr>
+<tr><td>Early morning</td><td>5–7</td><td>5 of 8</td><td>0%</td><td>0–12%</td></tr>
+<tr><td>Morning peak</td><td>7–10</td><td>12 of 12</td><td>25%</td><td>11–41%</td></tr>
+<tr><td>Midday</td><td>10–16</td><td>24 of 24</td><td>41%</td><td>25–67%</td></tr>
+<tr><td>Evening peak</td><td>16–19</td><td>12 of 12</td><td>19%</td><td>6–32%</td></tr>
+<tr><td>Evening</td><td>19–22</td><td>2 of 12</td><td>0%</td><td>0–8%</td></tr>
+<tr><td>Night</td><td>22–5</td><td>0</td><td>null</td><td>–</td></tr>
+</table>
+<p class="muted">From the build report. Trees, not buildings, make most of the shade: at midday the typical sidewalk is 46% in tree
+shade only and 7% in building shade. Leafy Avon Hill / Brattle St gets 38% at midday, Kendall 43%; in the morning and evening the
+order flips as building shadows grow long.</p>
+
+<h2 id="d-what-it-can-t-tell-you">What it can't tell you</h2>
+<div class="caveat">
+<ul style="margin:0;padding-left:18px">
+<li><b>One date, clear sky.</b> 25 September only, no clouds. The date is one constant (<code>DATE</code>); winter would also need a
+leaf-off canopy.</li>
+<li><b>Buildings outside Cambridge are missing</b>, so border streets (Somerville, Belmont, Watertown, the Boston side at low sun)
+read too sunny.</li>
+<li>One transmittance for every crown and every sun angle: wooded paths sit at a floor of 25% all day, even at dawn, when low sun
+really crosses more leaves.</li>
+<li>Not modelled: awnings, arcades, bus shelters, scaffolding, reflections off glass, terrain, and which side of the street you are
+on (each segment is the sidewalk centerline).</li>
+<li>Sun is not heat: surface temperature would be a separate input.</li>
+</ul></div>
+
+<p class="muted" style="margin-top:40px">Built by <code>scores/build_sun.py</code> · output <code>data/out/scores/sun.json</code></p>
+</section><!-- details:end -->
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button')),ids=['summary','details'];
+  function show(id,focus){ids.forEach(function(x,i){var on=x===id;document.getElementById(x).hidden=!on;
+    tabs[i].setAttribute('aria-selected',on);tabs[i].tabIndex=on?0:-1;if(on&&focus)tabs[i].focus()})}
+  function fromHash(){var h=location.hash.slice(1),el=h&&document.getElementById(h);
+    show(h==='tab=details'||el&&document.getElementById('details').contains(el)?'details':'summary');
+    if(el)el.scrollIntoView()}
+  tabs.forEach(function(b,i){b.onclick=function(){show(ids[i]);history.replaceState(null,'','#tab='+ids[i])};
+    b.onkeydown=function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){show(ids[1-i],true);history.replaceState(null,'','#tab='+ids[1-i])}}});
+  window.addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>
+</main>
+</body>
+</html>

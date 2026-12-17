@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tree canopy · data layer</title>
+<!-- layers-style:start, written by build_layout.py -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Shared look of the data-layer pages, written by build_layout.py: edit it there, not here.
+   Matches docs/guide and docs/outcomes/viewer.html: Inter, #fafafa ground, white cards, one blue. Light only. */
+:root{color-scheme:light;--bg:#fafafa;--panel:#fff;--fg:#111827;--ink:#111827;--body:#374151;--muted:#6b7280;--faint:#9ca3af;
+  --line:#e5e7eb;--band:#f3f4f6;--soft:#f3f4f6;--accent:#1d8bc0;--accent-ink:#0f6a96;--pale:#eef7fb;
+  --shadow:0 1px 2px rgba(17,24,39,.06);--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* top bar: breadcrumb and version stamp */
+.bar{position:sticky;top:0;z-index:5;background:var(--band);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:2px;
+  padding:8px clamp(12px,3vw,28px);font-size:13.5px;flex-wrap:wrap}
+.bar a{color:var(--muted);text-decoration:none;padding:3px 8px;border-radius:8px}.bar a:hover{background:#e7e9ec;color:var(--ink)}
+.bar .sep{color:var(--faint);padding:0 1px}.bar b{font-weight:600;padding:3px 8px}
+.bar .ver{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+main{max-width:1120px;margin:0 auto;padding:clamp(18px,3vw,32px) clamp(16px,3vw,28px) 72px}
+/* page header: meaning first, how to read the scale beside it */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px 32px;align-items:start}
+.eyebrow{margin:0 0 6px;font-size:13px;font-weight:500;color:var(--muted)}
+.eyebrow code{background:none;padding:0}
+h1{font-size:clamp(26px,3.2vw,34px);line-height:1.12;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+h1 small{font-size:15px;color:var(--muted);font-weight:400;letter-spacing:0}
+.lede{font-size:16.5px;line-height:1.6;color:var(--body);max-width:70ch;margin:0}
+.lede b{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:12.5px;color:var(--body)}
+.fact:first-child{background:var(--pale);border-color:#d3e9f4;color:var(--accent-ink);font-weight:500}
+.scale{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.scale h2{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 10px;letter-spacing:0}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;margin-bottom:6px}
+.ends span:last-child{text-align:right}.ends small{font-weight:500;color:var(--muted);font-size:12px}
+.ramp{height:12px;border-radius:4px}
+.ticks{position:relative;height:18px;margin-top:4px;font-size:12px;color:var(--muted)}
+.ticks span{position:absolute;top:0;white-space:nowrap;transform:translateX(-50%)}
+.ticks span.l{transform:none}.ticks span.r{transform:translateX(-100%)}
+.scale p{font-size:13.5px;line-height:1.5;margin:10px 0 0;color:var(--body)}
+.scale .when{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.when b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}
+  .scale{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 22px;align-items:start;padding:14px 16px}
+  .scale h2{grid-column:1/-1}.scale>p{grid-column:2;grid-row:2/4;margin:0}.scale>p.when{grid-row:4/6;align-self:end;border:0;padding:0;margin-top:8px}
+  .scale>.ends,.scale>.ramp,.scale>.ticks{grid-column:1}}
+@media(max-width:560px){.scale{display:block}.scale>p{margin:10px 0 0}.scale>p.when{border-top:1px solid var(--line);padding-top:10px}}
+/* common type */
+h2{font-size:20px;letter-spacing:-.01em;margin:40px 0 14px;font-weight:700;scroll-margin-top:64px}
+h3{font-size:15.5px;margin:26px 0 6px;color:var(--ink);font-weight:600}
+p{max-width:75ch}
+.muted{color:var(--muted)}
+.mono,code{font-family:var(--mono);font-size:.86em}
+code{background:var(--band);border-radius:5px;padding:1px 5px}
+pre code{background:none;padding:0}
+/* details tab */
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;font-size:13px}
+.toc a{color:var(--body);text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
+.toc a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:14px;margin:0 0 8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.cards .card{margin:0}
+.card h4{margin:0 0 3px;font-size:15.5px;font-weight:600;line-height:1.35}
+.card .who{font-size:12.5px;color:var(--muted);line-height:1.45}
+.card p{font-size:14px;margin:10px 0 0;color:var(--body)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:12px 0;box-shadow:var(--shadow)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;margin:12px 0}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--band);font-size:12.5px;color:var(--muted);font-weight:600}
+details.code{margin:10px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.code>summary{cursor:pointer;padding:9px 14px;color:var(--accent-ink);font-size:13.5px;font-weight:500}
+details.code>summary:hover{background:var(--pale)}
+details.code pre{margin:0;padding:12px 16px;overflow:auto;font:12.5px/1.55 var(--mono);background:#f9fafb;border-top:1px solid var(--line)}
+.caveat{background:#fdf6e7;border:1px solid #f1e0b5;border-left:4px solid #c98a12;border-radius:12px;padding:14px 18px;color:#3d3420;max-width:none}
+.caveat li{margin:4px 0}.caveat b{color:#5f4106}
+/* pipeline diagrams: drawn white-on-black, shown here as ink on a white card */
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;overflow-x:auto;box-shadow:var(--shadow)}
+.diagram svg{display:block;width:100%;height:auto;min-width:900px}
+.diagram svg>rect[fill="#000"]{fill:#fff}
+.diagram svg text{fill:#111827}
+.diagram svg .e,.diagram svg .h{fill:#6b7280}
+.diagram svg .box{fill:#fff;stroke:#4b5563}
+.diagram svg .ln,.diagram svg .bus{stroke:#4b5563}
+.diagram svg .dash,.diagram svg [stroke="#b5b5b5"]{stroke:#9ca3af}
+.diagram svg [fill="#fff"]{fill:#4b5563}
+.diagram svg a text{fill:#0f6a96}
+</style>
+<!-- layers-style:end -->
+</head>
+<body>
+<!-- layers-bar:start -->
+<header class="bar"><nav aria-label="Breadcrumb"><a href="../agent-architecture.html">Agent architecture</a><span class="sep">/</span><a href="index.html">Data layers</a><span class="sep">/</span><b>Tree canopy</b></nav><span class="ver">restyle v1.1</span></header>
+<!-- layers-bar:end -->
+<main>
+<header class="hero"><div class="hero-main">
+<p class="eyebrow">Data layer · score id <code>canopy</code> · version 0.2</p>
+<h1>Tree canopy</h1>
+<p class="lede">How green and shaded the walk is overhead: the share of a 20 m wide band around each ~50 m sidewalk segment that is under a tree crown in the city's 2024 canopy map. <b>1 = 60% canopy or more</b>, <b>0 = no canopy</b>, linear in between. Measured from aerial imagery, private trees included, with the leaves out.</p>
+<div class="facts"><span class="fact">static</span><span class="fact">1 = more tree canopy</span><span class="fact">unit % of a 20 m band under canopy</span><span class="fact">3 datasets</span></div>
+</div>
+<!-- layers-scale:start -->
+<aside class="scale" aria-label="How to read the score"><h2>How to read the score</h2><div class="ends"><span><small>0 ·</small> Bare</span><span>Leafy <small>· 1</small></span></div><div class="ramp" style="background:linear-gradient(90deg,#c9b99a 0%,#a9bf78 25%,#6fa556 50%,#33803f 75%,#0f5128 100%)" role="img" aria-label="Map colours from Bare (0) to Leafy (1)"></div><div class="ticks" aria-hidden="true"><span class="l" style="left:0%">0%</span><span style="left:50%">30%</span><span class="r" style="left:100%">60%+</span></div><p>1 = 60% canopy or more, 0 = none (linear)</p><p class="when"><b>One value per segment</b>, the same all day.</p></aside>
+<!-- layers-scale:end -->
+</header>
+<!-- summary:start, written by build_summaries.py -->
+<style>
+/* Summary tab, written by build_summaries.py (the rest of the page look is in build_layout.py) */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:30px 0 0}
+.tabs button{font:inherit;font-size:14.5px;font-weight:600;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;margin-bottom:-1px;cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--accent)}
+.sum{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px 28px 20px;margin:20px 0;box-shadow:var(--shadow)}
+.sum .k{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .idea{font-size:17px;line-height:1.55;margin:0 0 18px;max-width:72ch;color:var(--ink)}
+.sum .step{display:grid;grid-template-columns:28px minmax(0,5fr) minmax(0,8fr);gap:8px 22px;padding:20px 0;border-top:1px solid var(--line)}
+.sum .num{width:28px;height:28px;border-radius:50%;background:var(--pale);color:var(--accent-ink);font-weight:700;font-size:13px;display:grid;place-items:center}
+.sum .step h3{margin:2px 0 4px;font-size:15.5px;color:var(--ink)}
+.sum .step p{margin:0;color:var(--body);font-size:14.5px}
+.sum .f{overflow-x:auto;overflow-y:hidden;background:#f9fafb;border:1px solid #eef0f2;border-radius:10px;padding:12px 16px}
+.sum math{font-size:1.1em;font-family:"STIX Two Math","Cambria Math","Latin Modern Math",math}.sum math[display=block]{font-size:1.2em;text-align:left;margin:4px 0;width:max-content}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sum .cases mtd{padding:.2em .9em .2em .2em}
+.sum .where{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.sum .nums{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:1px solid var(--line);padding-top:20px}
+.sum .nums>div{background:#f9fafb;border-radius:12px;padding:14px 16px}
+.sum .nums h3{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .nums table{font-size:13.5px;background:none;border:0;border-radius:0;margin:0}.sum .nums td{padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
+.sum .nums tr:last-child td{border-bottom:0}.sum .nums td:first-child{width:42%;color:var(--muted)}
+.sum .foot{font-size:12.5px;color:var(--muted);margin:16px 0 0;max-width:none}
+@media(max-width:820px){.sum .step{grid-template-columns:28px minmax(0,1fr)}.sum .step>div:last-child{grid-column:2}.sum .nums{grid-template-columns:minmax(0,1fr)}.sum{padding:18px 16px}}
+</style>
+<div class="tabs" role="tablist" aria-label="Page view"><button role="tab" id="tab-summary" aria-controls="summary" aria-selected="true">Summary</button><button role="tab" id="tab-details" aria-controls="details" aria-selected="false">Details and code</button></div>
+<section id="summary" role="tabpanel" aria-labelledby="tab-summary">
+<div class="sum">
+<p class="k">How the score is worked out</p>
+<p class="idea">Draw a band 10 m either side of the sidewalk and measure how much of it is under trees.</p>
+<div class="step"><div class="num" aria-hidden="true">1</div><div><h3><span class="sr">1. </span>Share under trees</h3><p>From the city's 2024 map of tree crowns, private trees included.</p></div><div><div class="f"><math display="block"><mrow><mi>c</mi><mo>=</mo><mn>100</mn><mo>×</mo><mfrac><mrow><mtext>area&#160;of&#160;band&#160;under&#160;tree&#160;crowns</mtext></mrow><mrow><mtext>area&#160;of&#160;band&#160;inside&#160;Cambridge</mtext></mrow></mfrac></mrow></math></div><p class="where"><math><mrow><mi>c</mi></mrow></math> in %, at most 100. If less than half the band is inside Cambridge, <math><mrow><mi>c</mi></mrow></math> is the median of measured segments within 150 m.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">2</div><div><h3><span class="sr">2. </span>Score</h3><p>Full marks at 60% cover.</p></div><div><div class="f"><math display="block"><mrow><mi>v</mi><mo>=</mo><mo lspace="0" rspace="0" movablelimits="false">min</mo><mrow><mo stretchy="true">(</mo><mrow><mfrac><mrow><mi>c</mi></mrow><mrow><mn>60</mn></mrow></mfrac><mo>,</mo><mn>1</mn></mrow><mo stretchy="true">)</mo></mrow></mrow></math></div></div></div>
+<div class="nums"><div><h3>Numbers we chose</h3><table><tr><td>Band</td><td>10 m each side</td></tr><tr><td>Full score</td><td>60% cover</td></tr></table></div><div><h3>What comes from data</h3><table><tr><td>Tree crowns</td><td>Tree Canopy 2024, summer imagery</td></tr></table></div></div>
+<p class="foot">Checked: redoing the last step from the stored values gives the published score on all 20,720 segments (largest difference 0.01, from rounding). The earlier steps were copied from the code, not recomputed.</p>
+</div>
+</section>
+<!-- summary:end -->
+<section id="details" role="tabpanel" aria-labelledby="tab-details">
+<!-- layers-toc:start -->
+<nav class="toc" aria-label="On this tab"><a href="#d-how-it-is-made">How it is made</a><a href="#d-datasets">Datasets</a><a href="#d-the-model-step-by-step">The model, step by step</a><a href="#d-what-it-can-t-tell-you">What it can't tell you</a></nav>
+<!-- layers-toc:end -->
+
+<h2 id="d-how-it-is-made">How it is made</h2>
+<div class="diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1774 776" role="img">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#fff"/>
+    </marker>
+    <style>
+      text { font-family: 'Neue Haas Grotesk Display Pro', 'Neue Haas Grotesk Text Pro', 'Neue Haas Grotesk', 'Helvetica Neue', sans-serif; fill: #fff; }
+      .t { font-size: 22px; font-weight: 500; text-anchor: middle; dominant-baseline: middle; }
+      .s { font-size: 22px; font-weight: 500; dominant-baseline: middle; }
+      .d { font-size: 17px; font-weight: 300; text-anchor: middle; dominant-baseline: middle; }
+      .dl { font-size: 17px; font-weight: 300; dominant-baseline: middle; }
+      .e { font-size: 15px; font-weight: 400; fill: #b5b5b5; dominant-baseline: middle; }
+      .h { font-size: 15px; font-weight: 500; fill: #b5b5b5; letter-spacing: 1.5px; dominant-baseline: middle; }
+      .box { fill: #000; stroke: #fff; stroke-width: 1.6; }
+      .ln { fill: none; stroke: #fff; stroke-width: 1.6; }
+      .bus { fill: none; stroke: #fff; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#000"/>
+  <text class="h" x="510" y="50">STEPS</text>
+  <text class="h" x="40" y="316">DATASETS</text>
+  <text class="e" x="152" y="316">●  used in that step</text>
+  <path class="bus" d="M602.0,388.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M810.0,588.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1018.0,588.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1434.0,688.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M440,388.0 H1434.0"/>
+  <circle cx="602.0" cy="388.0" r="5" fill="#fff"/>
+  <circle cx="1434.0" cy="388.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,488.0 H810.0"/>
+  <circle cx="810.0" cy="488.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,588.0 H1018.0"/>
+  <circle cx="810.0" cy="588.0" r="5" fill="#fff"/>
+  <circle cx="1018.0" cy="588.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,688.0 H1434.0"/>
+  <circle cx="1434.0" cy="688.0" r="5" fill="#fff"/>
+  <path class="ln" d="M694,132 H716" marker-end="url(#a)"/>
+  <path class="ln" d="M902,132 H924" marker-end="url(#a)"/>
+  <path class="ln" d="M1110,132 H1132" marker-end="url(#a)"/>
+  <path class="ln" d="M1318,132 H1340" marker-end="url(#a)"/>
+  <path class="ln" d="M1526,132 H1548" marker-end="url(#a)"/>
+  <rect class="box" x="510" y="80" width="184" height="196"/>
+  <text class="e" x="521" y="98">1</text>
+  <text class="t" x="602.0" y="132">Draw a band</text>
+  <text class="d" x="602.0" y="177">10 m to each side,</text>
+  <text class="d" x="602.0" y="201">flat ends; round</text>
+  <text class="d" x="602.0" y="225">for pieces &lt; 10 m</text>
+  <rect class="box" x="718" y="80" width="184" height="196"/>
+  <text class="e" x="729" y="98">2</text>
+  <text class="t" x="810.0" y="132">Canopy share</text>
+  <text class="d" x="810.0" y="177">Crown area in the</text>
+  <text class="d" x="810.0" y="201">band ÷ the band&#x27;s</text>
+  <text class="d" x="810.0" y="225">area in Cambridge</text>
+  <text class="e" x="810.0" y="256" text-anchor="middle">60,347 crowns</text>
+  <rect class="box" x="926" y="80" width="184" height="196"/>
+  <text class="e" x="937" y="98">3</text>
+  <text class="t" x="1018.0" y="132">Fill the border</text>
+  <text class="d" x="1018.0" y="177">Band mostly outside</text>
+  <text class="d" x="1018.0" y="201">the city? Median of</text>
+  <text class="d" x="1018.0" y="225">neighbours ≤ 150 m</text>
+  <text class="e" x="1018.0" y="256" text-anchor="middle">1,092 filled</text>
+  <rect class="box" x="1134" y="80" width="184" height="196"/>
+  <text class="e" x="1145" y="98">4</text>
+  <text class="t" x="1226.0" y="132">Scale</text>
+  <text class="d" x="1226.0" y="177">60% canopy or more</text>
+  <text class="d" x="1226.0" y="201">scores 1; linear</text>
+  <text class="d" x="1226.0" y="225">below that</text>
+  <rect class="box" x="1342" y="80" width="184" height="196"/>
+  <text class="e" x="1353" y="98">5</text>
+  <text class="t" x="1434.0" y="132">Tree details</text>
+  <text class="d" x="1434.0" y="177">Living street trees</text>
+  <text class="d" x="1434.0" y="201">within 15 m: count,</text>
+  <text class="d" x="1434.0" y="225">big and flowering</text>
+  <text class="e" x="1434.0" y="256" text-anchor="middle">28,729 trees</text>
+  <rect class="box" x="1550" y="80" width="184" height="196"/>
+  <text class="t" x="1642.0" y="132">Tree canopy</text>
+  <text class="d" x="1642.0" y="177">% canopy and a</text>
+  <text class="d" x="1642.0" y="201">0–1 score; tree</text>
+  <text class="d" x="1642.0" y="225">counts as details</text>
+  <rect class="box" x="40" y="346" width="400" height="84"/>
+  <text class="s" x="56" y="368">Walking segments</text>
+  <text class="e" x="424" y="369" text-anchor="end">City GIS + OSM</text>
+  <text class="dl" x="56" y="395">Sidewalks and paths cut</text>
+  <text class="dl" x="56" y="416">into ~50 m pieces</text>
+  <rect class="box" x="40" y="446" width="400" height="84"/>
+  <text class="s" x="56" y="468">Tree Canopy 2024</text>
+  <text class="e" x="424" y="469" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="495">One outline per tree crown,</text>
+  <text class="dl" x="56" y="516">from 2024 aerial imagery</text>
+  <rect class="box" x="40" y="546" width="400" height="84"/>
+  <text class="s" x="56" y="568">City boundary</text>
+  <text class="e" x="424" y="569" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="595">The city line</text>
+  <rect class="box" x="40" y="646" width="400" height="84"/>
+  <text class="s" x="56" y="668">Street trees</text>
+  <text class="e" x="424" y="669" text-anchor="end">Cambridge DPW</text>
+  <text class="dl" x="56" y="695">43,527 trees and</text>
+  <text class="dl" x="56" y="716">planting sites</text>
+</svg>
+</div>
+
+<h2 id="d-datasets">Datasets</h2>
+<div class="cards">
+<div class="card"><h4>Walking segments: sidewalk centerlines and OpenStreetMap paths</h4><div class="who">City of Cambridge GIS (city) and OpenStreetMap contributors (crowdsourced, ODbL) · <span class="mono">sidewalk_centerlines + osm_paths</span></div>
+<p>Not a source of this layer's values but the thing it scores: every sidewalk in the city's sidewalk centerlines, plus park, riverside and shared-use paths from OpenStreetMap that the city layer lacks, cut into ~50 m segments by <code>scores/segments.py</code> (20,720 segments). Every layer is keyed by these segment ids.</p></div>
+<div class="card"><h4>Tree Canopy 2024</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">tree_canopy_2024</span></div>
+<p>60,347 polygons, one per tree crown, traced from leaf-on aerial imagery and lidar, each with a height. They include private trees in yards, parks and campuses, not only street trees, and cover 4.96 km², about a quarter of the city. The file is in Massachusetts State Plane US feet and is converted to metres. This is the only dataset that sets the score.</p></div>
+<div class="card"><h4>City boundary</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">city_boundary</span></div>
+<p>Both tree layers stop at the city line, so canopy is measured only over the part of each band that is inside Cambridge, and segments mostly outside are filled in.</p></div>
+<div class="card"><h4>Street trees</h4><div class="who">Cambridge DPW Urban Forestry via City GIS · city · PDDL 1.0 · <span class="mono">street_trees</span></div>
+<p>43,527 records of city, DCR, Harvard and MIT trees and planting sites, with species and trunk diameter. Only living trees are kept (31,406). They add details the agent can mention ("a street of old oaks", "cherries in bloom") but <b>do not change the score</b>.</p></div>
+</div>
+<p class="muted">The street centerlines (<span class="mono">street_centerlines</span>) are read too, but only to name the street beside each segment in the build's report tables; they don't affect the layer.</p>
+
+<h2 id="d-the-model-step-by-step">The model, step by step</h2>
+<h3>1 · A band around each segment</h3>
+<p>A band reaching <b>10 m</b> to each side of the sidewalk's centre line, about 20 m × 50 m. It covers the sidewalk, the planting strip, most of the street and the front yards or building edge on the other side; a wider band would mostly measure back yards. The ends are cut flat so the bands of neighbouring segments don't overlap. Pieces shorter than <b>10 m</b> (22% of segments, mostly corners and crossing stubs) get round ends so their band isn't a sliver. The band is the same on both sides: the sidewalk line doesn't say which side is the street.</p>
+<details class="code"><summary>Code: the band</summary><pre>buf = np.where(seg_len &gt;= SHORT, shapely.buffer(lines, BUFFER, cap_style=&quot;flat&quot;), shapely.buffer(lines, BUFFER))
+buf_area = shapely.area(buf)</pre></details>
+<h3>2 · Measure the canopy</h3>
+<p>The band is cut by the crown outlines and the crown area inside it is added up. Crowns barely overlap, so the sum is the canopy area (capped at 100%). <code>raw</code> = canopy area ÷ the band's area inside Cambridge, in %. Low crowns count the same as tall ones; lawns and hedges count as nothing.</p>
+<details class="code"><summary>Code: canopy share of each band</summary><pre>si, ci = shapely.STRtree(crowns).query(buf, predicate=&quot;intersects&quot;)
+inter = shapely.area(shapely.intersection(buf[si], crowns[ci]))
+cov = np.bincount(si, weights=inter, minlength=len(ids))
+# The canopy layer (and the street-tree list) stop at the city line. Measure over the part of
+# the band inside Cambridge; bands mostly outside (border streets in Somerville, Belmont,
+# Watertown) get the median of measured segments within FILL_R m, else the city median.
+city = shapely.union_all(gpd.read_file(need(RAW / &quot;city_boundary.geojson&quot;, &quot;Fetch city_boundary.&quot;)).to_crs(26986).geometry.values)
+inside = shapely.area(shapely.intersection(buf, city))
+measured = inside &gt;= MIN_INSIDE * buf_area
+pct = np.where(measured, np.minimum(100 * cov / np.maximum(inside, 1e-9), 100), np.nan)</pre></details>
+<h3>3 · Fill in the border</h3>
+<p>A segment whose band is less than <b>half</b> inside Cambridge can't be measured (border streets in Somerville, Belmont and Watertown). It gets the median of measured segments within <b>150 m</b>, or the city median (28%) if there are none, and is flagged <code>extra.outside = 1</code>. 1,092 segments: 1,032 from neighbours, 60 with the city median.</p>
+<h3>4 · Scale to 0–1</h3>
+<p><b>v = raw ÷ 60</b>, capped at 1: at 60% canopy the sidewalk is already under a continuous green ceiling, and streets at 80–100% don't feel twice as green. Linear below that, so 30% canopy scores 0.5. The canopy is leaf-on (summer imagery), which fits the evaluation day, a weekday in May.</p>
+<details class="code"><summary>Code: the scale</summary><pre>v = np.clip(pct / FULL, 0, 1)</pre></details>
+<table><tr><th>Canopy over the band</th><th>Segments</th><th>Share</th><th>Score</th></tr><tr><td>0–5%</td><td>2,673</td><td>14%</td><td>0.00–0.08</td></tr><tr><td>5–10%</td><td>1,538</td><td>8%</td><td>0.08–0.17</td></tr><tr><td>10–20%</td><td>3,184</td><td>16%</td><td>0.17–0.33</td></tr><tr><td>20–30%</td><td>2,966</td><td>15%</td><td>0.33–0.50</td></tr><tr><td>30–40%</td><td>2,680</td><td>14%</td><td>0.50–0.67</td></tr><tr><td>40–60%</td><td>3,829</td><td>20%</td><td>0.67–1.00</td></tr><tr><td>60–80%</td><td>1,934</td><td>10%</td><td>1.00</td></tr><tr><td>80–100%</td><td>824</td><td>4%</td><td>1.00</td></tr></table>
+<p class="muted">Segments measured inside Cambridge, from <code>canopy_report.json</code>. Avon Hill and the Brattle St area have a median of 35%; Central and Kendall Squares 14–15%.</p>
+<h3>5 · Street-tree details</h3>
+<p>Living street trees (site type "Tree" with no removal or retirement date) within <b>15 m</b> of a segment are counted for their nearest segment only. Each segment keeps <code>trees</code>, <code>big</code> (trunk 24 in / 61 cm or more, a mature shade tree) and <code>flower</code> (spring-flowering genera: cherry and plum, pear, crabapple, lilac, serviceberry, dogwood, redbud, magnolia, horse chestnut, hawthorn, yellowwood, silverbell, fringetree, katsura). They stay out of the score: the canopy map already sees every street tree from above, and a newly planted tree gives no shade for years.</p>
+<details class="code"><summary>Code: living trees, each counted once for its nearest segment</summary><pre>tr = tr[(tr.SiteType == &quot;Tree&quot;) &amp; tr.RemovalDate.isna() &amp; tr.CartegraphRetireDate.isna()]
+...
+li, ti = shapely.STRtree(lines).query(tpts, predicate=&quot;dwithin&quot;, distance=TREE_DIST)
+# each tree counts once, for its nearest segment
+d = shapely.distance(tpts[li], lines[ti])
+order = np.lexsort((d, li))
+first = np.r_[True, li[order][1:] != li[order][:-1]]
+tree_i, seg_i = li[order][first], ti[order][first]
+n_trees = np.bincount(seg_i, minlength=len(ids))
+n_big = np.bincount(seg_i, weights=dbh[tree_i] &gt;= BIG_DBH, minlength=len(ids)).astype(int)
+n_flower = np.bincount(seg_i, weights=flower[tree_i], minlength=len(ids)).astype(int)</pre></details>
+
+<h2 id="d-what-it-can-t-tell-you">What it can't tell you</h2>
+<div class="caveat"><ul style="margin:0;padding-left:18px"><li><b>Summer only.</b> In winter most of the canopy is bare and gives little shade or green.</li><li><b>Canopy is not shade.</b> The score says nothing about where shadows fall at a given hour.</li><li>The canopy map is from 2024: trees lost or planted since are not in it.</li><li>The band is symmetric, so a sidewalk beside a leafy park reads leafy even if the trees are behind a fence 10 m away.</li><li>The 1,092 border segments outside Cambridge are filled in from neighbours, not measured.</li><li>Street trees and canopy agree only loosely (rank correlation 0.25): private ways have big yard trees and few listed street trees, and new streets have many young trees but little canopy yet.</li></ul></div>
+
+<p class="muted" style="margin-top:40px">Built by <code>scores/build_canopy.py</code> · output <code>data/out/scores/canopy.json</code></p>
+</section><!-- details:end -->
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button')),ids=['summary','details'];
+  function show(id,focus){ids.forEach(function(x,i){var on=x===id;document.getElementById(x).hidden=!on;
+    tabs[i].setAttribute('aria-selected',on);tabs[i].tabIndex=on?0:-1;if(on&&focus)tabs[i].focus()})}
+  function fromHash(){var h=location.hash.slice(1),el=h&&document.getElementById(h);
+    show(h==='tab=details'||el&&document.getElementById('details').contains(el)?'details':'summary');
+    if(el)el.scrollIntoView()}
+  tabs.forEach(function(b,i){b.onclick=function(){show(ids[i]);history.replaceState(null,'','#tab='+ids[i])};
+    b.onkeydown=function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){show(ids[1-i],true);history.replaceState(null,'','#tab='+ids[1-i])}}});
+  window.addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>
+</main>
+</body>
+</html>

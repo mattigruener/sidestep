@@ -1,0 +1,399 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "07:08",
+      "arrive": "07:31",
+      "extra_min": 0.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_9864c38ca5",
+          "name": "Arbor",
+          "category": "culture",
+          "subcategory": "artwork",
+          "lat": 42.365881,
+          "lon": -71.093957,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 431.1,
+          "at": "07:11",
+          "open": true
+        },
+        {
+          "id": "p_21c8078787",
+          "name": "Blake and Knowles Machine Shop #3",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.365991,
+          "lon": -71.083068,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 445.3,
+          "at": "07:25",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 23.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:08, arrive 07:31"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Arbor: hours assumed; Blake and Knowles Machine Shop #3: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.211,
+          "b": 0.197,
+          "diff": -0.014,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.419,
+          "diff": -0.061,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.199,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.39,
+          "diff": -0.009,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.707,
+          "diff": -0.019,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.165,
+          "b": 0.165,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.002,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.681,
+          "b": 0.671,
+          "diff": -0.01,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.058,
+          "b": 0.057,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.325,
+          "b": 0.306,
+          "diff": -0.019,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.094,
+          "diff": 0.024,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.236,
+          "b": 0.252,
+          "diff": 0.016,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.082,
+          "diff": 0.053,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.153,
+          "diff": 0.028,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "history"
+      ],
+      "evidence": [
+        {
+          "citation": "Killingsworth & Gilbert (2010) A wandering mind is an unhappy mind. Science",
+          "doi": "10.1126/science.1192439",
+          "finding": "People's minds wander in about 47% of waking hours, and being absorbed in the present activity is associated with greater happiness.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1126/science.1192439",
+            "title": "A Wandering Mind Is an Unhappy Mind",
+            "year": 2010,
+            "authors": "Killingsworth, Gilbert",
+            "journal": "Science"
+          }
+        },
+        {
+          "citation": "Kaplan (1995) The restorative benefits of nature: toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Environments with soft fascination, such as natural or aesthetically rich scenes, help restore directed attention.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "16:10",
+      "arrive": "16:40",
+      "extra_min": 7.5,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_90551be903",
+          "name": "Bench, Charles Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.366016,
+          "lon": -71.076697,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 7,
+          "at_min": 971.9767210430965,
+          "at": "16:12",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 27.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.5 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:40"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Charles Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.168,
+          "diff": -0.047,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.527,
+          "diff": 0.047,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.219,
+          "diff": 0.03,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.465,
+          "diff": 0.066,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.696,
+          "diff": -0.03,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.101,
+          "b": 0.094,
+          "diff": -0.007,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.049,
+          "diff": 0.047,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.696,
+          "b": 0.686,
+          "diff": -0.01,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.03,
+          "b": 0.025,
+          "diff": -0.005,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.387,
+          "b": 0.328,
+          "diff": -0.059,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.073,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.212,
+          "b": 0.285,
+          "diff": 0.073,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.218,
+          "diff": 0.189,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.137,
+          "diff": 0.012,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "culture",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Keltner & Haidt (2003) Approaching awe, a moral, spiritual, and aesthetic emotion. Cognition and Emotion",
+          "doi": "10.1080/02699930302297",
+          "finding": "Awe arises from perceptually vast or striking things and shifts attention outward, away from the self.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1080/02699930302297",
+            "title": "Approaching awe, a moral, spiritual, and aesthetic emotion",
+            "year": 2003,
+            "authors": "Keltner, Haidt",
+            "journal": "Cognition and Emotion"
+          }
+        },
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination compared with an urban walk.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

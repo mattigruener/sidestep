@@ -1,0 +1,162 @@
+{
+  "pid": 4561,
+  "name": "Julie Sanchez",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.360592,
+    "lon": -71.107568,
+    "hood": "Cambridgeport"
+  },
+  "work": {
+    "lat": 42.371886,
+    "lon": -71.091639,
+    "hood": "Wellington-Harrington"
+  },
+  "outcome": {
+    "id": "O01",
+    "area": "Physical",
+    "outcome": "Isn't held back by physical pain",
+    "subgoal": "I want my back to stop deciding what I can do.",
+    "scenario": "The user has had lower-back pain since a long stretch of working from home, and standing for 25 minutes on a crowded Red Line train leaves them stiff all morning. Their physiotherapist told them to walk more, but on bad days they're wary of anything that might make it worse.",
+    "fit": "Starts the day with a health visit, then shopping, before work at 10:45: fits regular physio",
+    "edits": "Standing on the Red Line → walking; the physio visits are already in the diary"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "health visit 09:24 (trip 0)",
+    "end of the health visit 10:15 (trip 1)",
+    "work start 11:05 (trip 2)",
+    "work end 17:25 (trip 3)",
+    "physio visits are already in the diary"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "a health visit",
+      "purpose": "health",
+      "depart": "09:10",
+      "arrive": "09:24",
+      "minutes": 13.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.360592,
+        -71.107568
+      ],
+      "to_pt": [
+        42.365262,
+        -71.115617
+      ],
+      "km": 0.84,
+      "limits": {
+        "arrive_by": "09:24",
+        "next_depart": "10:15"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 13.8,
+          "metres": 1103
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "a health visit",
+      "to": "shopping",
+      "purpose": "shop",
+      "depart": "10:15",
+      "arrive": "10:30",
+      "minutes": 14.7,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.365262,
+        -71.115617
+      ],
+      "to_pt": [
+        42.365694,
+        -71.103573
+      ],
+      "km": 0.99,
+      "limits": {
+        "depart_not_before": "10:15",
+        "next_depart": "10:45"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 14.7,
+          "metres": 1174
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "shopping",
+      "to": "work",
+      "purpose": "work",
+      "depart": "10:45",
+      "arrive": "11:05",
+      "minutes": 20.3,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.365694,
+        -71.103573
+      ],
+      "to_pt": [
+        42.371886,
+        -71.091639
+      ],
+      "km": 1.2,
+      "limits": {
+        "arrive_by": "11:05",
+        "next_depart": "17:25"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 20.3,
+          "metres": 1625
+        }
+      ]
+    },
+    {
+      "seq": 3,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "17:25",
+      "arrive": "17:53",
+      "minutes": 28.4,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.371886,
+        -71.091639
+      ],
+      "to_pt": [
+        42.360592,
+        -71.107568
+      ],
+      "km": 1.81,
+      "limits": {
+        "depart_not_before": "17:25"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 28.4,
+          "metres": 2272
+        }
+      ]
+    }
+  ]
+}

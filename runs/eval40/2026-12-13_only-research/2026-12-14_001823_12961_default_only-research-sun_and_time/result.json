@@ -1,0 +1,81 @@
+{
+  "status": "submitted",
+  "pid": 12961,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.3729,
+          -71.1109
+        ]
+      ],
+      "depart": "12:30",
+      "stops": [
+        {
+          "name": "Cambridge Public Library (Main Branch), 449 Broadway",
+          "pt": [
+            42.3729,
+            -71.1109
+          ],
+          "minutes": 6
+        }
+      ],
+      "change": "On the walk home, stop at the Cambridge Public Library on Broadway for about 6 minutes. Pick a book or sit with your sketchbook, then walk the rest of the way home.",
+      "why": "Your afternoons are free but your evenings disappear into the phone. This puts the reading or drawing you say you'd love to do at the start of your free afternoon, right after work, when you still have energy. The library is almost on your usual line home, so the detour is about 2-3 minutes of walking plus 6 minutes there, around 8-9 extra in total, inside your 10-minute budget. Borrowing a book or starting a sketch gives you something to pick up again at home. The evidence on short museum, library and culture stops is weak and indirect, and it is about wellbeing in general, not about time use. Choosing a different route and place is also linked to more positive days (weak to moderate evidence).",
+      "evidence": [
+        "gaps-time-05",
+        "soci-17"
+      ],
+      "when": "After work, leaving at 12:30 pm on the walk home",
+      "caveats": "Opening hours are assumed (the main library is normally open on weekday midday, but check). The evidence is indirect: it covers short culture stops and route variety, not whether people feel their time was well spent. The extra time is my estimate, since I couldn't time the route. If you run late, cut the stop to 3-4 minutes. If you want to avoid the stop, just walk past and pick up a book next time.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "13:15",
+      "extra_min": 10.0,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Public Library (Main Branch), 449 Broadway",
+            "pt": [
+              42.3729,
+              -71.1109
+            ]
+          },
+          "match": "places",
+          "off_m": 126,
+          "id": "p_6e2ac9367b",
+          "name": "Cambridge Public Library",
+          "category": "culture",
+          "subcategory": "library",
+          "lat": 42.373986,
+          "lon": -71.110467,
+          "hours": "Mo-Th 09:00-21:00; Fr,Sa 09:00-17:00; Su 13:00-17:00",
+          "hours_source": "osm",
+          "stop_min": 6.0,
+          "dist_m": 32,
+          "at_min": 757.5926823421865,
+          "at": "12:38",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Hi Kayla! Your afternoons are free, so try this after work at 12:30. On the way home, stop at the Cambridge Public Library on Broadway for about 6 minutes. Look at a book, or sketch a little. It's almost on your usual way, so it costs only about 8-9 minutes. Starting the reading or drawing while you still have energy may mean the day ends feeling better spent, and a book you borrow will be waiting at home to pick up again.",
+  "considered": "I considered a riverside or park route for awe and green space, but it would add more than 10 minutes from East Cambridge. I also considered changing the morning walk, but it already arrives exactly at 10:20, so any detour would need an earlier start, and the morning isn't where the problem is. I kept one suggestion: the afternoon library stop, because it ties best to her goal of drawing and reading.",
+  "stats": {
+    "steps": 3,
+    "tool_calls": 4,
+    "input_tokens": 18930,
+    "output_tokens": 1694,
+    "cost_usd": 0.0276,
+    "seconds": 17.5
+  },
+  "error": null
+}

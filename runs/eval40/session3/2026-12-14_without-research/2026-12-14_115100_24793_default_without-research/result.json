@@ -1,0 +1,83 @@
+{
+  "status": "submitted",
+  "pid": 24793,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r12",
+      "depart": "16:35",
+      "stops": [
+        {
+          "place_id": "p_bf5099d5fb",
+          "minutes": 8
+        }
+      ],
+      "change": "Leave work at 16:35 and walk home up Mass Ave, stopping at Pavement Coffeehouse (1663 Mass Ave) for a coffee or tea for about 8 minutes. Then walk the last stretch home.",
+      "why": "You tend to keep to yourself because you fear feeling out of place. A short, low-stakes stop in a busy, lively cafe lets you be around people without any pressure to join in. Doing it regularly can make the faces familiar, and a nod or small talk from the barista or fellow regulars is a low-risk way to feel part of the place. The walk is only 1.3 min longer than your usual one, plus an 8 min stop, so 9.3 min in all, inside your 10 min budget. You'd still be home by about 16:57, well before you leave again at 17:15. The route has more people about (0.59 to 0.66), much more shopfront activity (0.08 to 0.42) and more local independent businesses (0.03 to 0.38).",
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M., & Dunn, E. W. (2014) Social interactions and well-being: the surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more casual interactions with acquaintances and strangers in a day felt a greater sense of belonging and happiness."
+        },
+        {
+          "citation": "Epley, N., & Schroeder, J. (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "People expected talking to strangers on commutes to be unpleasant, but those who did so reported a more positive experience than those who kept to themselves."
+        }
+      ],
+      "scores": {
+        "people": [
+          0.594,
+          0.66
+        ],
+        "frontage": [
+          0.081,
+          0.421
+        ],
+        "local": [
+          0.025,
+          0.381
+        ]
+      },
+      "when": "After work, leaving 16:35 on a weekday (any day you want to try it)",
+      "caveats": "The cafe's hours (07:00-18:00) come from OSM and may be wrong. Scores are modelled. The route is a little less quiet and less safe on the traffic-crash measure (0.79 to 0.71), as it runs along Mass Ave. The cafe may not be busy with students at that hour, and the data can't tell who goes there or whether anyone will talk to you. The studies were done with general adult samples, not specifically with mature students.",
+      "index": 0,
+      "arrive": "16:56",
+      "extra_min": 9.3,
+      "stop_min": 8.0,
+      "places": [
+        {
+          "id": "p_bf5099d5fb",
+          "name": "Pavement Coffeehouse",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.381842,
+          "lon": -71.119461,
+          "hours": "Mo-Su 07:00-18:00",
+          "hours_source": "osm",
+          "stop_min": 8.0,
+          "dist_m": 0,
+          "at_min": 1001.4,
+          "at": "16:41",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "On your walk home from work, try stopping at Pavement Coffeehouse on Mass Ave for about 8 minutes. Leave at 16:35 and take the Mass Ave route past the shops. It adds only a minute or so of walking, and you'll still be home well before your 17:15 outing. You don't need to talk to anyone. Being a regular face in a lively place, and swapping a few words with the staff or whoever is next to you, is an easy, low-pressure way to start feeling you belong. If it feels good, make it a weekly habit.",
+  "considered": "I tried a people-and-shopfront-weighted route home (r9, +0.9 min) and a pass by Montrose Spa (r10), but neither gave a concrete place to stop. I made a walking version of the car trip to the shops (r8, +5.7 min), but it had no social element I could point to, so I dropped it. I also tried a busier route to work (r11), but it came out the same as the baseline. The nearby churches only keep assumed Sunday hours and the pubs aren't a good fit for a weekday afternoon, so I chose the cafe as the stop.",
+  "stats": {
+    "steps": 8,
+    "tool_calls": 20,
+    "input_tokens": 155681,
+    "output_tokens": 5818,
+    "cost_usd": 0.1225,
+    "seconds": 51.9
+  },
+  "error": null
+}

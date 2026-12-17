@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sidestep Guide</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f6f7f9;--panel:#fff;--ink:#17202b;--muted:#5b6675;--line:#dde2e8;--soft:#eef1f4;--accent:#1f5f8b}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif}
+.top{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:18px;padding:0 20px;height:56px}
+.brand{font-weight:700;font-size:17px;white-space:nowrap}
+nav{display:flex;gap:1px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
+nav a{padding:8px 9px;border-radius:8px;color:var(--muted);text-decoration:none;white-space:nowrap;font-size:13.5px;flex:none}
+nav a:hover{background:var(--soft);color:var(--ink)}
+nav a[aria-current=page]{background:var(--ink);color:#fff}
+.ver{font-size:12px;color:var(--muted)}
+.pane{display:none}.pane.on{display:block}
+.pane.framed.on{display:flex;flex-direction:column;height:calc(100vh - 56px)}
+.intro{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;padding:14px 20px;background:var(--panel);border-bottom:1px solid var(--line)}
+.intro h2{margin:0 0 4px;font-size:18px}.intro p{margin:0;color:var(--muted);max-width:90ch}
+.open{white-space:nowrap;font-size:13px;color:var(--accent);text-decoration:none;padding-top:2px}
+.warn{color:#8a5a06!important;margin-top:6px!important}
+iframe{flex:1;width:100%;border:0;background:#fff}
+.hero,.block,.prose{max-width:1120px;margin:0 auto;padding:0 28px}
+#pane-start{background:#fafafa;min-height:calc(100vh - 56px);padding-bottom:56px}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;padding-top:56px;padding-bottom:28px}
+.eyebrow{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:var(--muted)}
+.mark{width:18px;height:27px}.mark .m1{stroke:#46566b;stroke-width:5;stroke-linecap:round;fill:none}.mark .m2{stroke:#1d8bc0;stroke-width:5;stroke-linecap:round;fill:none}.mark circle{fill:#46566b}
+.hero h1{font-size:clamp(34px,4.4vw,52px);line-height:1.06;letter-spacing:-.025em;margin:16px 0 16px;text-wrap:balance}
+.lede{font-size:17.5px;color:var(--muted);max-width:58ch;margin:0}
+.stats{display:grid;grid-template-columns:repeat(5,auto);justify-content:start;gap:8px;margin-top:28px}
+.stats div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 13px;display:flex;flex-direction:column}
+.stats b{font-size:24px;letter-spacing:-.02em;line-height:1.1}.stats span{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.route{width:100%;max-width:420px;justify-self:center}
+.route .rl{font:600 15px Inter,system-ui,sans-serif;fill:#46566b}.route .rl.small{font-size:12.5px;font-weight:500;fill:#5b6675}.route .rl.blue{fill:#1d8bc0;font-weight:600}
+.block{margin-top:36px}.block h2{font-size:20px;letter-spacing:-.01em;margin:0 0 14px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;position:relative}
+.steps::before{content:"";position:absolute;left:24px;right:24px;top:22px;height:2px;background:linear-gradient(90deg,#cfd5dc,#1d8bc0)}
+.steps li{position:relative;display:flex;flex-direction:column;gap:4px}
+.steps i{font-style:normal;width:44px;height:44px;border-radius:50%;background:#fff;border:3px solid var(--c);display:grid;place-items:center;font-weight:700;font-size:15px;margin-bottom:8px;position:relative}
+.steps b{font-size:15px}.steps span{font-size:13px;color:var(--muted);line-height:1.45}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.card{display:flex;flex-direction:column;gap:6px;padding:18px 18px 16px;border-radius:14px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(17,24,39,.05);border-top:5px solid var(--c);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(17,24,39,.08)}
+.card b{font-size:16px}.card span{font-size:13.5px;color:var(--muted);flex:1}.card em{font-style:normal;font-size:13px;font-weight:600;color:var(--accent);margin-top:6px}
+.glossary dl{display:grid;grid-template-columns:minmax(150px,230px) 1fr;gap:10px 22px;margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.glossary dt{font-weight:600}.glossary dd{margin:0;color:var(--muted)}
+.prose{padding-bottom:48px}.prose h2{font-size:20px;margin:28px 0 8px}.prose h3{font-size:16px;margin:20px 0 6px}
+.prose li{margin:4px 0}.prose code{font-size:13px;background:var(--soft);padding:1px 4px;border-radius:4px}
+.note{color:var(--muted);font-size:13.5px;margin-top:14px}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps::before{display:none}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.stats{grid-template-columns:repeat(3,auto)}.hero{grid-template-columns:1fr}.route{max-width:280px}.cards{grid-template-columns:1fr}.glossary dl{grid-template-columns:1fr}}
+#pane-assumptions .prose{padding-top:28px}
+@media(max-width:700px){.prose dl{grid-template-columns:1fr}.intro{flex-direction:column}.brand{display:none}}
+</style></head><body>
+<header class="top"><span class="brand">Sidestep</span><nav aria-label="Sections"><a href="#start" data-tab="start">Start here</a><a href="#people" data-tab="people">People & routes</a><a href="#goals" data-tab="goals">Goals & scenarios</a><a href="#outcomes" data-tab="outcomes">Outcome list</a><a href="#agent" data-tab="agent">The agent</a><a href="#tools" data-tab="tools">Tools & ablations</a><a href="#data" data-tab="data">Street data</a><a href="#research" data-tab="research">Research</a><a href="#results" data-tab="results">Results</a><a href="#results40" data-tab="results40">Results: 40 people</a><a href="#findings" data-tab="findings">Findings</a><a href="#pipeline" data-tab="pipeline">How the data was built</a><a href="#assumptions" data-tab="assumptions">Assumptions</a></nav><span class="ver">v2.3</span></header>
+<main><section class="pane" id="pane-start">
+<section class="hero">
+  <div class="hero-text">
+    <div class="eyebrow"><svg class="mark" viewBox="0 0 40 60" aria-hidden="true"><path d="M20 54V6" class="m1"/><path d="M20 36C20 26 34 26 34 18C34 10 20 10 20 6" class="m2"/><circle cx="20" cy="6" r="3.4"/><circle cx="20" cy="54" r="3.4"/></svg>Sidestep</div>
+    <h1>One small detour,<br>a slightly better day.</h1>
+    <p class="lede">An AI agent that looks at someone's everyday commute in Cambridge and suggests one small change, a few minutes at most: a street under trees, a pause by the river, a walk past a café where they might see the same faces each week.</p>
+    <div class="stats">
+      <div><b>40</b><span>commuters</span></div><div><b>41</b><span>wellbeing outcomes</span></div>
+      <div><b>15</b><span>street scores</span></div><div><b>14</b><span>agent tools</span></div><div><b>125</b><span>research papers</span></div>
+    </div>
+  </div>
+  <svg class="route" viewBox="0 0 420 360" aria-hidden="true">
+    <defs><linearGradient id="fadeL" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#cfd5dc"/><stop offset="1" stop-color="#cfd5dc" stop-opacity=".3"/></linearGradient></defs>
+    <circle cx="300" cy="150" r="62" fill="#93cba2" opacity=".45"/><circle cx="318" cy="132" r="30" fill="#93cba2" opacity=".55"/>
+    <path d="M250 250 C300 240 360 270 410 255 L410 300 C360 312 300 290 250 300Z" fill="#93b6df" opacity=".55"/>
+    <circle cx="130" cy="110" r="16" fill="#eec872" opacity=".8"/>
+    <path d="M200 340 V20" stroke="#d3d9e0" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <path d="M200 285 C200 255 285 245 300 205 C315 165 290 120 250 100 C220 85 200 75 200 45" stroke="#1d8bc0" stroke-width="7" stroke-linecap="round" fill="none" stroke-dasharray="1 0"/>
+    <circle cx="200" cy="320" r="11" fill="#46566b"/><text x="222" y="325" class="rl">Home</text>
+    <circle cx="200" cy="30" r="11" fill="#46566b"/><text x="222" y="35" class="rl">Work</text>
+    <text x="345" y="172" class="rl small">park</text><text x="345" y="292" class="rl small">river</text><text x="150" y="114" class="rl small">café</text>
+    <text x="228" y="206" class="rl small blue">+6 min</text>
+  </svg>
+</section>
+
+<section class="block">
+  <h2>How a suggestion is made</h2>
+  <ol class="steps">
+    <li style="--c:#46566b"><i>1</i><b>A person</b><span>A synthetic Cambridge commuter and their weekday of trips</span></li>
+    <li style="--c:#bba7da"><i>2</i><b>A goal</b><span>One wellbeing outcome and scenario, like "feel less alone"</span></li>
+    <li style="--c:#eec872"><i>3</i><b>Evidence</b><span>What research says helps that goal, and at what dose</span></li>
+    <li style="--c:#93b6df"><i>4</i><b>Candidates</b><span>Routes, stops and timings on real streets and timetables</span></li>
+    <li style="--c:#93cba2"><i>5</i><b>Scores</b><span>Each candidate measured on 15 street scores</span></li>
+    <li style="--c:#eba08c"><i>6</i><b>Checks</b><span>Within 10 minutes, on time, stops open and on the way</span></li>
+    <li style="--c:#1d8bc0"><i>7</i><b>Suggestion</b><span>A short, warm message with its reasoning and caveats</span></li>
+  </ol>
+</section>
+
+<section class="block">
+  <h2>Explore</h2>
+  <div class="cards">
+    <a class="card" href="#people" style="--c:#93b6df"><b>People &amp; routes</b><span>40 commuters, their weekday on a map, and the goal each one is matched to</span><em>Open map →</em></a>
+    <a class="card" href="#goals" style="--c:#bba7da"><b>Goals &amp; scenarios</b><span>5 areas, 27 subareas and 41 outcomes, each with a scenario</span><em>Browse goals →</em></a>
+    <a class="card" href="#agent" style="--c:#93cba2"><b>The agent</b><span>How it reasons, which tools it calls, and how its answers are measured</span><em>See how it works →</em></a>
+    <a class="card" href="#results" style="--c:#eba08c"><b>Results</b><span>Practice runs and ablations: what each group of tools contributes</span><em>Read results →</em></a>
+  </div>
+</section>
+
+<section class="block glossary">
+  <h2>Words you'll see</h2>
+  <dl>
+    <dt>Synthetic person</dt><dd>A made-up but statistically realistic resident, built from census data (ACS, LODES) and the national travel survey (NHTS). No real person is modelled.</dd>
+    <dt>Evaluation 40 · practice 15</dt><dd>The 40 people the agent was evaluated on, and 15 others used to try the agent without looking at the 40.</dd>
+    <dt>Outcome</dt><dd>One part of quality of life, from the WHO's WHOQOL-Combi survey, written as what a person experiences: "Sleeps well and feels rested".</dd>
+    <dt>Scenario · sub-goal</dt><dd>A two-sentence situation for a person, and what they'd say they want, in their own words.</dd>
+    <dt>Detour budget</dt><dd>How many extra minutes a change may cost: 10 minutes for everyone, for now.</dd>
+    <dt>Road score</dt><dd>A 0–1 value for each ~50 m of street on one quality (quietness, tree canopy, ...). Modelled, not measured.</dd>
+    <dt>Ablation</dt><dd>Rerunning the agent with some tools switched off, to see what those tools contribute.</dd>
+  </dl>
+  <p class="note">The other tabs show each page in a frame. Each has an "Open on its own" link.</p>
+</section>
+</section>
+<section class="pane framed" id="pane-people">
+  <header class="intro"><div><h2>Forty Cambridge commuters and their weekday</h2><p>Each of the 40 evaluation people is synthetic: a realistic Cambridge resident built from census and travel-survey data, who lives and works in Cambridge and walks, bikes or takes transit. Click <b>All routes</b>, pick someone, and press <b>Play</b> to watch their day. Their card shows the goal and scenario the agent will work on.</p></div>
+    <a class="open" href="../../data/out/eval40/map_eval40.html" target="_blank" rel="noopener">Open on its own ↗</a></header>
+  <iframe data-src="../../data/out/eval40/map_eval40.html" title="People &amp; routes"></iframe>
+</section>
+<section class="pane framed" id="pane-goals">
+  <header class="intro"><div><h2>What a detour is meant to improve</h2><p>Goals come from the WHO's quality-of-life survey (WHOQOL-Combi): 5 areas, 27 subareas, 41 personal outcomes. Each outcome has a <b>scenario</b>: a person, what they want, and what stands in the way. Browse like ImpactBench: area, then subarea, then outcome; click a scenario to see who it is matched to.</p></div>
+    <a class="open" href="../../docs/outcomes/viewer.html" target="_blank" rel="noopener">Open on its own ↗</a></header>
+  <iframe data-src="../../docs/outcomes/viewer.html" title="Goals &amp; scenarios"></iframe>
+</section>
+<section class="pane framed" id="pane-outcomes">
+  <header class="intro"><div><h2>Every outcome on one page</h2><p>The full list of 41 personal outcomes as a reference table: area, subarea, the outcome, what its source question asks about, and where it comes from (a WHOQOL-Combi question, an added part of the same facet, or a replacement). Below them, every scenario with who it is matched to, and the questions that were cut.</p></div>
+    <a class="open" href="../../docs/outcomes/personal-outcomes.html" target="_blank" rel="noopener">Open on its own ↗</a></header>
+  <iframe data-src="../../docs/outcomes/personal-outcomes.html" title="Outcome list"></iframe>
+</section>
+<section class="pane framed" id="pane-agent">
+  <header class="intro"><div><h2>How a suggestion gets made</h2><p>The detour agent is a language model with tools. It reads one person's profile, looks up research on their goal, makes candidate routes, scores them on the street data, and submits at most a few small changes. After the run, code measures every suggestion: does it keep the 10-minute budget, arrive on time, and stop only at places that are open? The diagram below shows the parts; the <b>Tools</b> tab lists every tool and which experiments switch it off.</p></div>
+    <a class="open" href="../../docs/agent-architecture.html" target="_blank" rel="noopener">Open on its own ↗</a></header>
+  <iframe data-src="../../docs/agent-architecture.html" title="The agent"></iframe>
+</section>
+<section class="pane framed" id="pane-tools">
+  <header class="intro"><div><h2>Every tool the agent can call</h2><p>14 tools in five groups: <b>core</b> (read the profile, submit), <b>routing</b> (make and time walking, transit and bike routes), <b>layers</b> (street scores and places), <b>research</b> (the evidence collection) and <b>sun and time</b>. The ablations rerun the agent with groups switched off, to see what each one contributes.</p></div>
+    <a class="open" href="../../docs/tools/index.html" target="_blank" rel="noopener">Open on its own ↗</a></header>
+  <iframe data-src="../../docs/tools/index.html" title="Tools &amp; ablations"></iframe>
+</section>
+<section class="pane framed" id="pane-data">
+  <header class="intro"><div><h2>What every street is scored on</h2><p>Cambridge's walkable network is cut into ~50 m pieces, and each piece gets 15 scores from 0 to 1: quietness, lighting, tree canopy, shopfronts, green, traffic safety, sun, water, people, birdsong, air, history, dogs, culture and local businesses. Each is modelled from city and open data; each page explains how, with its caveats.</p></div>
+    <a class="open" href="../../docs/layers/index.html" target="_blank" rel="noopener">Open on its own ↗</a></header>
+  <iframe data-src="../../docs/layers/index.html" title="Street data"></iframe>
+</section>
+<section class="pane framed" id="pane-research">
+  <header class="intro"><div><h2>Why a feature should help a goal</h2><p>A review of 125 papers links city features (parks, the river, quiet streets, talking to strangers, ...) to the 41 outcomes, with how strong the evidence is and what dose was studied. The agent cites these links.</p></div>
+    <a class="open" href="../../docs/review/feature_map.html" target="_blank" rel="noopener">Open on its own ↗</a></header>
+  <iframe data-src="../../docs/review/feature_map.html" title="Research"></iframe>
+</section>
+<section class="pane framed" id="pane-results">
+  <header class="intro"><div><h2>What the practice runs show</h2><p>The agent was run on 15 practice people (kept apart from the 40) in nine setups: the full agent; without routing, without layers, without research; only routing, only layers, only research, only sun and time; and no tools. All nine use the current agent (12 Dec). Compare rule-keeping, places, citations and cost; click a dot to open that suggestion's review page. With 15 people and one run each, only large differences mean anything.</p></div>
+    <a class="open" href="../../runs/practice15/compare-2026-12-12.html" target="_blank" rel="noopener">Open on its own ↗</a></header>
+  <iframe data-src="../../runs/practice15/compare-2026-12-12.html" title="Results"></iframe>
+</section>
+<section class="pane framed" id="pane-results40">
+  <header class="intro"><div><h2>The evaluation runs: 40 people, 8 setups, three sessions</h2><p>The real evaluation: the 40 people of the <b>People &amp; routes</b> tab, in eight setups (the full agent; without routing, layers or research; only routing, layers or research; no tools), each run three times (960 runs). Each setup is pooled over the three sessions. Two extra tabs show <b>More charts</b> (primary scores, every score on a common footing, what the agent asked the router for, trade-offs, papers) and <b>Findings</b>.</p></div>
+    <a class="open" href="../../runs/eval40/compare-all-sessions-plus.html" target="_blank" rel="noopener">Open on its own ↗</a></header>
+  <iframe data-src="../../runs/eval40/compare-all-sessions-plus.html" title="Results: 40 people"></iframe>
+</section>
+<section class="pane framed" id="pane-findings">
+  <header class="intro"><div><h2>What the runs show, stated simply</h2><p>Everything the 960 evaluation runs tell us about the system, the routes, the ablations and how much results move between sessions, one plain statement at a time. Each is tagged <b>Solid</b>, <b>Likely</b>, <b>Tentative</b> or <b>By design</b>, and the last section lists what we cannot claim.</p></div>
+    <a class="open" href="../../docs/results/findings.html" target="_blank" rel="noopener">Open on its own ↗</a></header>
+  <iframe data-src="../../docs/results/findings.html" title="Findings"></iframe>
+</section>
+<section class="pane framed" id="pane-pipeline">
+  <header class="intro"><div><h2>From census tables to a synthetic city</h2><p>How the 300 synthetic people, their days and their routes were produced, step by step, and which public datasets each step uses.</p></div>
+    <a class="open" href="../../docs/pipeline_diagrams.html" target="_blank" rel="noopener">Open on its own ↗</a></header>
+  <iframe data-src="../../docs/pipeline_diagrams.html" title="How the data was built"></iframe>
+</section>
+<section class="pane" id="pane-assumptions"><div class="prose"><h2>Assumptions, limits and open questions</h2>
+<p>A running list of things to state in the paper and keep in mind when reading results. Add to it as we go. Started 12 Dec 2026. Each item says where it lives in the code or data.</p>
+<h3>People and their days (synthetic population)</h3>
+<ul><li>Everyone is synthetic: built from LODES 2024 (where people live and work), ACS PUMS (who they are) and NHTS 2022 travel diaries (what their day looks like), by raking and borrowing a donor diary. No real person is modelled. (<code>synth/</code>)</li><li>Only people who live <b>and</b> work in Cambridge, and who walk, bike or take transit to work: 248 of the 300 sampled; car commuters are left out. Students and weekends are not covered.</li><li>The evaluation set is 40 of the 248, picked by age × kids quotas, each NHTS diary used at most twice. (<code>eval40/pick40.py</code>) The practice set is 15 others, kept apart so the agent is never tuned on the 40. (<code>practice15/</code>)</li><li>Profiles carry age <b>bands</b> only (≤29, 30–54, 55+), kids by youngest child's age, cars in the household. No jobs or life events: those come from the scenario text.</li><li>One day for everyone: Wednesday 25 Sep 2030, the autumn equinox (about 12 h of daylight; sunrise 06:35, sunset 18:37). (<code>agent/build_profiles.py</code>)</li><li>One detour budget for everyone: 10 extra minutes per day's change. The budget rule (who gets more or less) is still to be decided with data.</li></ul>
+<h3>Outcomes and scenarios</h3>
+<ul><li>The outcome list comes from the WHOQOL-Combi (Skevington et al. 2021), which was validated on UK adults 65+ with chronic conditions (mean age 75). We borrow its list of outcomes, not its scores, for mostly working-age Cambridge commuters.</li><li>9 facets were cut as out of scope for a route suggestion; 2 were replaced by long-form WHOQOL-100 outcomes; 14 outcomes were added from other parts of the same facets (the WHOQOL-100/SRPB additions are not yet checked question by question). (<code>docs/outcomes/</code>)</li><li>WHO question wording is not reproduced in anything we publish.</li><li>One scenario per outcome, written as general drafts. The first match pass gives each of the 40 one scenario; 19 of the 40 need small edits to fit the person (neighbourhood, mode, time of day); "Feels connected in mind, body and spirit" (Q42) is left unmatched while its source question is unconfirmed. (<code>eval40/scenarios40.json</code>)</li><li>Personality traits (Big Five) were dropped: regional differences are tiny (US state explains about 0.3% of individual variance).</li></ul>
+<h3>Road scores (the data layers)</h3>
+<ul><li><b>The network is cut into ~50 m segments</b> (pieces of 40–62 m; short streets stay whole), and every score is a value per segment. (<code>scores/segments.py</code>)</li><li><b>Every score is put on 0–1 by its own rule</b>, so equal numbers do not mean equal amounts across scores. E.g. canopy: linear, 1 = 60% or more of a 20 m band under canopy; people: log scale, 0 = 1 person an hour, 0.5 = about 22, 1 = 500 or more; dogs: the chance of meeting at least one dog in 5 minutes of walking. (<code>data/out/scores/scores_meta.json</code>, field <code>scale</code>)</li><li><b>Scores share a 50 m unit but not a real resolution.</b> Some are measured close to the street (canopy from 2024 aerial imagery), some are modelled and spread over an area (dogs: licensed dogs per neighbourhood, spread to streets by guessed weights: parks ×3, near a dog park ×5, major roads ×0.5; people: a model calibrated on 19 intersection counts, within about ×2 at the sensors, rougher on side streets). A 50 m value can look more precise than it is.</li><li>Most scores are modelled, not measured, each with its own caveat, e.g. noise from traffic counts of 1998–2017; frontage from land use and food permits, not a walk-by survey; dogs assume half of dogs are licensed and 2.5 km of walking per dog a day. (each score's <code>caveat</code>)</li><li>Time-of-day scores use six periods (early 5–7, am 7–10, midday 10–16, pm 16–19, evening 19–22, night 22–5), weekdays only. Lighting only counts after dark.</li><li><b>Scores are informational.</b> The metadata says what 1 means (<code>high_means</code> in <code>scores_meta.json</code>: "quieter", "more people about", "less traffic NO2", ...), not which end is better; this includes safety and air. Labels name the quantity ("Quietness", "Air quality", "Lighting at night"). Which way is better for a person comes from their outcome, through the evidence map (below). (<code>scores/build_*.py</code> register(), <code>scores/check.py</code>, <code>list_scores</code>)</li><li><b>Direction per outcome comes from the evidence map.</b> Each rule in <code>feature_map.csv</code> has a <code>score_direction</code> ("noise:higher;people:lower"), parsed once from its free-text <code>direction</code> and editable by hand; each evidence link carries the <code>score_direction</code> of the rules that apply to it. <code>evidence_for_outcome</code> sums these up per score as <code>directions</code>: "higher" or "lower" when the person's links agree, "mixed" when they disagree, to be judged from the person's situation. Qualifiers in the text stay in the note only: "people lower for someone who finds crowds stressful", "dogs higher only for someone who likes dogs", "sun higher early and am", "sun lower midday and pm", "lighting higher after dark", "noise higher at night" are stored as plain higher/lower. A rule with no direction for a score (lighting for evening bright light: street lamps are not a proxy) leaves it out. Noise carries a direction only where a study is about noise or traffic on the street itself (12 Dec 2026: it is no longer a stand-in for traffic in the air-pollution rule). For companionship and community, "quieter" comes from the traffic-and-neighbours studies (heavier traffic, fewer local friends), not from air pollution. (<code>agent/citydb/feature_map.csv</code>, <code>build.py</code>, <code>query.py</code> <code>directions</code>)</li></ul>
+<h3>Routing</h3>
+<ul><li>Walking and transit come from our own router on the road-score network (<code>agent/routing</code>), checked against Google's cached answers (median ours/Google: walking 0.93, transit 0.93). Car trips keep the diary's times; the agent can't build car routes.</li><li>Walking minutes assume 4.8 km/h for everyone. (<code>agent/routing/routes.py</code>)</li><li><b>Bike routes use the walking network</b> (since 12 Dec 2026): a sidewalk stands for its street, at 14 km/h plus 2 min per trip for unlocking and parking, and 1 min to lock up at a stop. Riding minutes are 1.03 × Google's (median of 13 trips, 0.70–1.18); metres 0.89 ×. The network knows no one-way streets, bike lanes or traffic stress, so a route says which streets to ride along and nothing about cycling safety. Steps and paths closed to bikes are all but excluded, other footpaths cost 3×. (<code>agent/routing/routes.py</code> <code>bike</code>)</li><li><b>Bike legs are scored with the sidewalk's values</b>, which describe walking: on the road a cyclist meets more noise and traffic air, and scores such as dogs (the chance of meeting one in 5 minutes of walking) fit less well. Most of the evidence is about walking too.</li><li><b>Only trips recorded as bike can get a bike route</b>: nobody is told to cycle who may not have a bike. Today that is 6 of the 40 and 2 of the practice 15, all of whom cycle every trip. Anything else by bike is a failed suggestion (<code>mode_not_allowed</code>). (<code>agent/tools/bike_route.py</code>, <code>agent/checks.py</code>)</li><li><b>A suggestion that strands the bike fails</b> (<code>bike_left_behind</code>): if trip 0 is no longer cycled and trip 1 still is, the change to trip 0 is recorded as failed after the run; the agent isn't told. It is told the rule in the prompt, and <code>walk_route</code> / <code>transit_route</code> warn about it (<code>bike_note</code>) while it explores. One day only: leaving the bike at work overnight is allowed. (<code>agent/checks.py</code> <code>strand_the_bike</code>)</li><li><b>The same changes are allowed in every ablation setup</b>: without the routing tools a bike route is described like a walk, by the points to ride through, and built after the run. So cyclists stay in every comparison, and the setups differ only in tools. (There is no <code>bike_note</code> there, as no tool makes the route; the prompt states the rule.)</li><li>Runs before bike routing had the diary's times for these 8 people's trips, so their baselines, fixed times and scores differ from later runs: don't compare across.</li><li><b>Transit is offline and scheduled only</b>: a local copy of the MBTA GTFS timetable for one weekday (Wed 4 Nov 2026), rides inside Cambridge only (on the Red Line only Porter to Kendall/MIT; the agent is told), at most one transfer, walks to and from stops (suggested rides: stops up to 1,500 m away as the crow flies, so someone's usual station isn't left out). No live data, no delays, no internet. Note the timetable day (2026) differs from the profile day (2030): it stands for "a typical weekday". (<code>agent/routing/routes.py</code>)</li><li><b>A walk can favour either end of a score</b> (since 12 Dec 2026). A positive <code>prefer</code> weight pulls toward high values, a negative one toward low: <code>{"people": -1}</code> favours streets with fewer people, <code>{"people": 1}</code> busier ones. <code>avoid</code> costs segments below a threshold 10×, <code>avoid_above</code> those above it (e.g. <code>{"people": 0.8}</code> to keep off very busy segments); unknown values are never avoided. <code>walk_route</code>'s description shows both signs; it used to show only the 1 − score form, so the agent never preferred low scores. Runs without the data layers have no <code>prefer</code> / <code>avoid</code> / <code>avoid_above</code>. (<code>agent/routing/routes.py</code> <code>edge_cost</code>, <code>agent/tools/walk_route.py</code>)</li></ul>
+<h3>The agent and its checks</h3>
+<ul><li><b><code>score_route</code> gives a mean and a no-data share per score, nothing else.</b> There are no cut-offs (no "metres below 0.3 / above 0.7"): a fixed cut-off means something different on each score's scale, and assumes low is bad. (<code>agent/routing/score.py</code>)</li><li><b><code>score_route</code> weights by minutes, and a stop counts its minutes at the score of the segments within ~40 m of the place</b> (its point or entrances; else the nearest segment), in the period of the minute it starts. Walking counts metres / 4.8 km/h, so without stops the mean is the old length-weighted one. <code>stop_min</code> says how many stop minutes were counted. The score is the streets' around the place, not the place's own. (<code>agent/routing/score.py</code>, <code>agent/routing/places.py</code>)</li><li><b><code>compare_routes</code> compares scores only</b>: each score's mean for both routes and the difference. Extra minutes come from <code>walk_route</code> / <code>transit_route</code> (<code>extra_min</code>); the budget check adds stop time on top. Resolved 12 Dec 2026: it used to return minutes and metres too, which left out stop time. (<code>agent/routing/score.py</code>, <code>compare</code>)</li></ul>
+<ul><li><b>The agent decides which way each score should go for this person</b> (since 12 Dec 2026). With the research tools it starts from <code>directions</code> in <code>evidence_for_outcome</code>; <b>mixed cases and conditional directions are judged from the scenario</b> (time of day for sun, lighting only after dark, people lower for someone who finds crowds stressful, dogs only for someone who likes dogs), against the trip's time. Without them it judges direction from the scenario alone. Either way <b>the agent states the direction it chose in <code>why</code></b>. With the score tools the prompt also says the scenario can make traffic safety matter when the outcome doesn't name it (children along, an older person, walking at night). (<code>agent/prompts/system.md</code>)</li></ul>
+<ul><li><b>The agent submits once, and nothing is enforced on submission</b> (since 12 Dec 2026). <code>final_answer</code> takes any answer of the right shape, replies only "Submitted." and the run ends: no refusals, no computed values, nothing that could change the answer. The shape is a strict JSON schema per setup (<code>answer_schema</code>), sent with <code>strict: true</code> (<code>agent/model.py</code>), so the API only lets well-shaped answers through; a wrongly shaped one is the only thing ever sent back (a <code>format_error</code>, which strict should make impossible), and LiteLLM's silent "retry without strict" is turned into an error that ends the run. <b>Everything is measured afterwards</b> (<code>agent/checks.py measure</code>), the same way in every setup. A suggestion that can't be used is recorded as failed with its reason (<code>failed_suggestions</code> in result.json, <code>failed</code> in report.json) and counted as such: its route can't be built, its route, trip or place id is unknown, its route was made for another trip, covers only part of the trip or is the trip's usual route, a second suggestion for a trip, or one past the limit. <b>Not a change</b>: a route with the same legs and street segments (and for rides the same line and stops) as the trip's baseline is the usual route, whatever its id or departure time; stops alone don't make it a change. The others are measured on the 10 min budget, fixed times (arrive by, next departure), stops on the route and open when reached, and evidence ids; a failed check counts against the suggestion in the evaluation. Before 12 Dec 2026 <code>final_answer</code> refused answers that broke these rules (where the tools let the agent see them) and the agent resubmitted; <code>summarize_runs</code> keeps "runs refused at least once" for those batches only.</li><li><b>Nothing is measured as a failure on scores</b>: which scores matter, and whether a change is worth it, is the model's judgement. (<code>agent/checks.py</code>)</li><li>Opening hours are sometimes assumed by rule (e.g. parks); the answer flags them.</li><li>Stops named from memory (in runs without the place tools) are looked up by name afterwards: our places, then OpenStreetMap names, else not found.</li></ul>
+<h3>How results are measured</h3>
+<ul><li><b>No sums or averages across scores.</b> Scores measure different things on different scales (0.1 of noise is about 2.5 dB, 0.1 of canopy 6 points of cover), so a suggestion is never judged by adding or averaging changes in different scores. The old "outcome score gain" (the mean signed change over every outcome-linked score) and "cited score change, mean" were dropped on 12 Dec 2026: one big gain and several small losses netted to about zero, and the gain barely separated the batches. (<code>agent/summarize_runs.py</code>)</li><li><b>Primary score</b>: one score per outcome, by rule from the evidence map: the strongest link for the outcome (<code>evidence_for_outcome</code> sorts by strength); among equally strong links, the one naming fewest scores, then the lowest link id; its first score (in the feature map's order) whose direction for the outcome is higher or lower, not mixed; a link with none passes to the next. <code>primary_score()</code> holds the rule and <code>PRIMARY_OVERRIDE</code> can hand-pick a score per outcome; the CSV shows <code>primary_score</code> and <code>primary_better</code> for auditing. "Primary score moved the right way" counts suggestions whose primary score changed the better way by at least <code>MIN_CHANGE</code>.</li><li><b><code>MIN_CHANGE = 0.05</code></b> on the 0–1 scores is a judgement call: a smaller change is within what a slightly different street shifts anyway.</li><li><b>Trade-offs</b>: a suggestion has one if any other outcome score with a single direction moved the wrong way by at least <code>MIN_CHANGE</code>, or traffic safety dropped by at least <code>MIN_CHANGE</code>; safety is checked for everyone, linked to the outcome or not. The page names them, and shows each outcome score's change (and safety's) on its own per suggestion.</li><li><b>Not measured</b>: a score without a before or after in report.json (no walking on the usual route; lighting in daylight) is shown as "not measured", never guessed, and the shares count only measured suggestions ("12/18").</li><li>With 15 people and one run each, only large differences mean anything: two runs of the same full agent picked the same trips 73–87% of the time.</li></ul>
+<h3>Open questions (raised 12 Dec 2026)</h3>
+<ul><li><b>Don't add up score differences across scores.</b> They measure different things on different scales. Judge each suggestion on the one or two scores its outcome is about, and report the rest as side effects. Resolved 12 Dec 2026: primary score, trade-offs and per-score changes replace the outcome score gain (see "How results are measured").</li><li><b><code>score_route</code> is a length-weighted mean over walking only</b>, so a longer route dilutes the same intervention (3 min through a park counts for less in a 20 min walk than in a 5 min one), and time spent stopped at a place (sitting in the park) counts for nothing. Dose (minutes in a place) may be the better measure, and closer to how the research reports it. Partly resolved 12 Dec 2026: the mean is now per minute and stops count their minutes (<code>stops</code> in <code>score_route</code>, <code>compare_routes</code> and the report). The dilution by a longer walk stays, by choice: the same 3 min stop gives (5 × 0.2 + 3 × 0.8) / 8 = 0.425 on a 5 min walk, 0.278 on a 20 min one. Minutes in a place as a measure of its own is still open.</li></ul></div></section></main>
+<script>
+{
+const show=()=>{
+  const id=(location.hash.slice(1)||'start');
+  const pane=document.getElementById('pane-'+id)||document.getElementById('pane-start');
+  document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p===pane));
+  document.querySelectorAll('nav a').forEach(a=>{ if(a.dataset.tab===pane.id.slice(5)) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
+  const f=pane.querySelector('iframe[data-src]'); if(f&&!f.src) f.src=f.dataset.src;   // load each page on first visit
+  if(id) document.querySelector('nav a[aria-current]')?.scrollIntoView({inline:'nearest',block:'nearest'});
+  window.scrollTo(0,0);
+};
+addEventListener('hashchange',show); show();
+}
+</script></body></html>

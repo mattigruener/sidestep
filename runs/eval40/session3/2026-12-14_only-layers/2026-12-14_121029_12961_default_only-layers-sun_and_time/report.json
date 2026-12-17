@@ -1,0 +1,208 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "12:30",
+      "arrive": "13:16",
+      "extra_min": 11.4,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_f77b442e4c",
+          "name": "Free Little Library",
+          "category": "culture",
+          "subcategory": "public_bookcase",
+          "lat": 42.375029,
+          "lon": -71.110092,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 1.0,
+          "dist_m": 0,
+          "at_min": 755.1,
+          "at": "12:35",
+          "open": true
+        },
+        {
+          "id": "p_0c04b5a120",
+          "name": "Bench, Joan Lorentz Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.373644,
+          "lon": -71.110244,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 759.3000000000001,
+          "at": "12:40",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 34.8,
+        "route": 40.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+11.4 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:30, arrive 13:16"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Free Little Library: hours assumed; Bench, Joan Lorentz Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.093,
+          "b": 0.205,
+          "diff": 0.112,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.311,
+          "b": 0.346,
+          "diff": 0.035,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.403,
+          "b": 0.303,
+          "diff": -0.1,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.296,
+          "b": 0.4,
+          "diff": 0.104,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.609,
+          "b": 0.697,
+          "diff": 0.088,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.373,
+          "b": 0.318,
+          "diff": -0.055,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.638,
+          "b": 0.625,
+          "diff": -0.013,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.018,
+          "b": 0.039,
+          "diff": 0.021,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.351,
+          "b": 0.433,
+          "diff": 0.082,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.144,
+          "b": 0.141,
+          "diff": -0.003,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.138,
+          "b": 0.176,
+          "diff": 0.038,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.269,
+          "b": 0.284,
+          "diff": 0.015,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.377,
+          "b": 0.267,
+          "diff": -0.11,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Gollwitzer, P. M. (1999) Implementation intentions: Strong effects of simple plans. American Psychologist",
+          "doi": "10.1037/0003-066X.54.7.493",
+          "finding": "Deciding in advance when and where you will do something (if-then plans) makes people much more likely to follow through.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.54.7.493",
+            "title": "Implementation intentions: Strong effects of simple plans.",
+            "year": 1999,
+            "authors": "Gollwitzer",
+            "journal": "American Psychologist"
+          }
+        },
+        {
+          "citation": "Wood, W., & Neal, D. T. (2007) A new look at habits and the habit-goal interface. Psychological Review",
+          "doi": "10.1037/0033-295X.114.4.843",
+          "finding": "Repeating an action in the same context builds habits, so a fixed place and time cue makes the behaviour more automatic.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-295x.114.4.843",
+            "title": "A new look at habits and the habit-goal interface.",
+            "year": 2007,
+            "authors": "Wood, Neal",
+            "journal": "Psychological Review"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

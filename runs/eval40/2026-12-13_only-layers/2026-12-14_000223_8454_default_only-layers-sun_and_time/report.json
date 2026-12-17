@@ -1,0 +1,204 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "12:05",
+      "arrive": "12:18",
+      "extra_min": 4.1,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_ca8c0aa323",
+          "name": "Emily Garden",
+          "category": "garden",
+          "subcategory": "community",
+          "lat": 42.360042,
+          "lon": -71.104932,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 731.2,
+          "at": "12:11",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 8.5,
+        "route": 8.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.1 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:05, arrive 12:18"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.357,
+          "b": 0.316,
+          "diff": -0.041,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.473,
+          "b": 0.464,
+          "diff": -0.009,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.079,
+          "b": 0.07,
+          "diff": -0.009,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.379,
+          "b": 0.38,
+          "diff": 0.001,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.857,
+          "b": 0.836,
+          "diff": -0.021,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.332,
+          "b": 0.303,
+          "diff": -0.029,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.451,
+          "b": 0.474,
+          "diff": 0.023,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.055,
+          "b": 0.045,
+          "diff": -0.01,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.686,
+          "b": 0.673,
+          "diff": -0.013,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.11,
+          "b": 0.108,
+          "diff": -0.002,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.145,
+          "b": 0.135,
+          "diff": -0.01,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.105,
+          "b": 0.185,
+          "diff": 0.08,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.038,
+          "b": 0.025,
+          "diff": -0.013,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in nature, but not along a busy road, lowered rumination (repetitive negative self-focus) and its brain correlate. The walk was far longer than this stop, so the effect here is likely smaller.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Soga, Gaston, Yamaura (2017) Gardening is beneficial for health: A meta-analysis. Preventive Medicine Reports",
+          "doi": "10.1016/j.pmedr.2016.11.007",
+          "finding": "Gardening was linked to lower depression and anxiety, and better wellbeing. This concerns doing gardening, not just looking at a garden.",
+          "sweep": {
+            "paper": "10.1016/j.pmedr.2016.11.007",
+            "title": "Gardening is beneficial for health: A meta-analysis",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.pmedr.2016.11.007",
+            "title": "Gardening is beneficial for health: A meta-analysis",
+            "year": 2017,
+            "authors": "Soga, Gaston, Yamaura",
+            "journal": "Preventive Medicine Reports"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

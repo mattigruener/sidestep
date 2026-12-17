@@ -1,0 +1,284 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r11",
+      "depart": "23:00",
+      "arrive": "23:10",
+      "extra_min": 3.8,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 6.4,
+        "route": 10.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.8 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 23:00, arrive 23:10"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 6.4,
+        "route": 10.2
+      },
+      "scores": {
+        "noise": {
+          "a": 0.368,
+          "b": 0.411,
+          "diff": 0.043
+        },
+        "lighting": {
+          "a": 0.981,
+          "b": 0.801,
+          "diff": -0.18
+        },
+        "canopy": {
+          "a": 0.543,
+          "b": 0.644,
+          "diff": 0.101
+        },
+        "frontage": {
+          "a": 0.361,
+          "b": 0.204,
+          "diff": -0.157
+        },
+        "green": {
+          "a": 0.444,
+          "b": 0.656,
+          "diff": 0.212
+        },
+        "safety": {
+          "a": 0.596,
+          "b": 0.764,
+          "diff": 0.168
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null
+        },
+        "water": {
+          "a": 0.157,
+          "b": 0.452,
+          "diff": 0.295
+        },
+        "people": {
+          "a": 0.323,
+          "b": 0.219,
+          "diff": -0.104
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.011,
+          "diff": 0.001
+        },
+        "air": {
+          "a": 0.557,
+          "b": 0.608,
+          "diff": 0.051
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.126,
+          "diff": -0.217
+        },
+        "dogs": {
+          "a": 0.015,
+          "b": 0.031,
+          "diff": 0.016
+        },
+        "culture": {
+          "a": 0.24,
+          "b": 0.099,
+          "diff": -0.141
+        },
+        "local": {
+          "a": 0.412,
+          "b": 0.118,
+          "diff": -0.294
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Kredlow, M. A., Capozzoli, M. C., Hearon, B. A., Calkins, A. W., & Otto, M. W. (2015) The effects of physical activity on sleep: a meta-analytic review. Journal of Behavioral Medicine",
+          "doi": "10.1007/s10865-015-9617-6",
+          "finding": "Physical activity, even acute bouts, is associated with better sleep outcomes such as more deep sleep and shorter time to fall asleep.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1007/s10865-015-9617-6",
+            "title": "The effects of physical activity on sleep: a meta-analytic review",
+            "year": 2015,
+            "authors": "Kredlow, Capozzoli, Hearon",
+            "journal": "Journal of Behavioral Medicine"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r8",
+      "depart": "09:00",
+      "arrive": "09:14",
+      "extra_min": 0.3,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.7,
+        "route": 14.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:00, arrive 09:14"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.243,
+          "b": 0.104,
+          "diff": -0.139
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.522,
+          "b": 0.438,
+          "diff": -0.084
+        },
+        "frontage": {
+          "a": 0.317,
+          "b": 0.363,
+          "diff": 0.046
+        },
+        "green": {
+          "a": 0.385,
+          "b": 0.377,
+          "diff": -0.008
+        },
+        "safety": {
+          "a": 0.612,
+          "b": 0.538,
+          "diff": -0.074
+        },
+        "sun": {
+          "a": 0.088,
+          "b": 0.101,
+          "diff": 0.013
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.069,
+          "diff": -0.001
+        },
+        "people": {
+          "a": 0.818,
+          "b": 0.815,
+          "diff": -0.003
+        },
+        "birdsong": {
+          "a": 0.091,
+          "b": 0.044,
+          "diff": -0.047
+        },
+        "air": {
+          "a": 0.192,
+          "b": 0.136,
+          "diff": -0.056
+        },
+        "history": {
+          "a": 0.432,
+          "b": 0.451,
+          "diff": 0.019
+        },
+        "dogs": {
+          "a": 0.263,
+          "b": 0.298,
+          "diff": 0.035
+        },
+        "culture": {
+          "a": 0.191,
+          "b": 0.236,
+          "diff": 0.045
+        },
+        "local": {
+          "a": 0.317,
+          "b": 0.356,
+          "diff": 0.039
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Wams, E. J., Woelders, T., Marring, I., et al. (2017) Linking light exposure and subsequent sleep: a field polysomnography study in humans. Sleep",
+          "doi": "10.1093/sleep/zsx165",
+          "finding": "Higher daytime light exposure was linked to differences in later sleep, supporting a role for daytime light in sleep timing and quality.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1093/sleep/zsx165",
+            "title": "Linking Light Exposure and Subsequent Sleep: A Field Polysomnography Study in Humans",
+            "year": 2017,
+            "authors": "Wams, Woelders, Marring",
+            "journal": "Sleep"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

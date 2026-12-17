@@ -1,0 +1,398 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r11",
+      "depart": "16:10",
+      "arrive": "16:45",
+      "extra_min": 8.6,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "MIT Chapel and Kresge Oval lawn",
+            "pt": [
+              42.3585,
+              -71.095
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "MIT Chapel and Kresge Oval lawn",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3585,
+          "lon": -71.095,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 983.9,
+          "at": "16:24",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 32.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.6 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:45"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: MIT Chapel and Kresge Oval lawn: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.187,
+          "b": 0.301,
+          "diff": 0.114,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.288,
+          "diff": 0.025,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.193,
+          "diff": 0.031,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.209,
+          "diff": -0.041,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.782,
+          "diff": 0.09,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.211,
+          "b": 0.268,
+          "diff": 0.057,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.697,
+          "diff": -0.002,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.014,
+          "b": 0.022,
+          "diff": 0.008,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.454,
+          "b": 0.473,
+          "diff": 0.019,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.054,
+          "diff": 0.029,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.192,
+          "b": 0.114,
+          "diff": -0.078,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.07,
+          "diff": 0.012,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.047,
+          "diff": -0.002,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination and its neural correlates, compared with a walk in an urban setting.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Ryan, Weinstein, Bernstein, Brown, Mistretta, Gagné (2010) Vitalizing effects of being outdoors and in nature. Journal of Environmental Psychology",
+          "doi": "10.1016/j.jenvp.2009.09.003",
+          "finding": "Spending time outdoors in natural settings increased people's reported energy and vitality.",
+          "sweep": {
+            "paper": "10.1016/j.jenvp.2009.10.009",
+            "title": "Vitalizing effects of being outdoors and in nature",
+            "by": "title"
+          },
+          "crossref": {
+            "verdict": "doi_not_found",
+            "search": {
+              "verdict": "found",
+              "title_match": 1.0,
+              "match": {
+                "doi": "10.1016/j.jenvp.2009.10.009",
+                "title": "Vitalizing effects of being outdoors and in nature",
+                "year": 2010,
+                "authors": "Ryan, Weinstein, Bernstein",
+                "journal": "Journal of Environmental Psychology"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r13",
+      "depart": "07:03",
+      "arrive": "07:35",
+      "extra_min": 5.6,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "MIT Chapel / Kresge Oval",
+            "pt": [
+              42.3585,
+              -71.095
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "MIT Chapel / Kresge Oval",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3585,
+          "lon": -71.095,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 441.1,
+          "at": "07:21",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 32.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.6 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:03, arrive 07:35"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: MIT Chapel / Kresge Oval: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.182,
+          "b": 0.259,
+          "diff": 0.077,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.297,
+          "diff": 0.034,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.176,
+          "diff": 0.014,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.218,
+          "diff": -0.032,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.76,
+          "diff": 0.068,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.185,
+          "b": 0.239,
+          "diff": 0.054,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.72,
+          "b": 0.73,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.026,
+          "b": 0.037,
+          "diff": 0.011,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.394,
+          "b": 0.404,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.032,
+          "diff": 0.007,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.214,
+          "b": 0.137,
+          "diff": -0.077,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.072,
+          "diff": 0.014,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.04,
+          "diff": -0.009,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Ryan, Weinstein, Bernstein, Brown, Mistretta, Gagné (2010) Vitalizing effects of being outdoors and in nature. Journal of Environmental Psychology",
+          "doi": "10.1016/j.jenvp.2009.09.003",
+          "finding": "Being outdoors in natural settings raised people's vitality.",
+          "sweep": {
+            "paper": "10.1016/j.jenvp.2009.10.009",
+            "title": "Vitalizing effects of being outdoors and in nature",
+            "by": "title"
+          },
+          "crossref": {
+            "verdict": "doi_not_found",
+            "search": {
+              "verdict": "found",
+              "title_match": 1.0,
+              "match": {
+                "doi": "10.1016/j.jenvp.2009.10.009",
+                "title": "Vitalizing effects of being outdoors and in nature",
+                "year": 2010,
+                "authors": "Ryan, Weinstein, Bernstein",
+                "journal": "Journal of Environmental Psychology"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "pid": 9000,
+  "name": "Carmen Davis",
+  "age_band": "55_or_older",
+  "kids": "none",
+  "vehicles": "2+",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.358778,
+    "lon": -71.112943,
+    "hood": "Cambridgeport"
+  },
+  "work": {
+    "lat": 42.378743,
+    "lon": -71.114211,
+    "hood": "Baldwin"
+  },
+  "outcome": {
+    "id": "O34",
+    "area": "Spiritual",
+    "outcome": "Experiences awe in their surroundings",
+    "subgoal": "I want my walk to surprise me now and then.",
+    "scenario": "The user has walked the same route between Cambridgeport and Harvard for over a decade and says they could do it with their eyes closed. They used to love the old buildings and trees around the university and want to feel some of that again.",
+    "fit": "Walks 2.2 km each way to a Harvard workplace",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:31 (trip 0)",
+    "work end 17:30 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "08:00",
+      "arrive": "08:31",
+      "minutes": 31.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.358778,
+        -71.112943
+      ],
+      "to_pt": [
+        42.378743,
+        -71.114211
+      ],
+      "km": 2.21,
+      "limits": {
+        "arrive_by": "08:31",
+        "next_depart": "17:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 31.1,
+          "metres": 2486
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "17:30",
+      "arrive": "18:01",
+      "minutes": 31.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.378743,
+        -71.114211
+      ],
+      "to_pt": [
+        42.358778,
+        -71.112943
+      ],
+      "km": 2.21,
+      "limits": {
+        "depart_not_before": "17:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 31.1,
+          "metres": 2486
+        }
+      ]
+    }
+  ]
+}

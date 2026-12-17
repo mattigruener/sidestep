@@ -1,0 +1,101 @@
+{
+  "pid": 8454,
+  "name": "Julia Wang",
+  "age_band": "29_or_younger",
+  "kids": "6to17",
+  "vehicles": "2+",
+  "usual_mode": "bike",
+  "home": {
+    "lat": 42.357758,
+    "lon": -71.112909,
+    "hood": "Cambridgeport"
+  },
+  "work": {
+    "lat": 42.36016,
+    "lon": -71.100256,
+    "hood": "Cambridgeport"
+  },
+  "outcome": {
+    "id": "O38",
+    "area": "Spiritual",
+    "outcome": "Feels hopeful about their life",
+    "subgoal": "I want to feel things can get better.",
+    "scenario": "The user was laid off in the spring and has since taken a lower-paid job out of necessity. They're grateful to be working, but feel their life has stalled and find it hard to believe things will improve.",
+    "fit": "Young parent on an afternoon-to-night shift",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 12:24 (trip 0)",
+    "work end 21:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "12:15",
+      "arrive": "12:24",
+      "minutes": 8.5,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.357758,
+        -71.112909
+      ],
+      "to_pt": [
+        42.36016,
+        -71.100256
+      ],
+      "km": 1.07,
+      "limits": {
+        "arrive_by": "12:24",
+        "next_depart": "21:00"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 6.5,
+          "metres": 1512,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "21:00",
+      "arrive": "21:08",
+      "minutes": 8.5,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.36016,
+        -71.100256
+      ],
+      "to_pt": [
+        42.357758,
+        -71.112909
+      ],
+      "km": 1.07,
+      "limits": {
+        "depart_not_before": "21:00"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 6.5,
+          "metres": 1512,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    }
+  ]
+}

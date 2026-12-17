@@ -1,0 +1,225 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "09:30",
+      "arrive": "10:11",
+      "extra_min": 7.5,
+      "stop_min": 7.0,
+      "places": [
+        {
+          "given": {
+            "name": "Huron Village (Huron Ave, café stop)",
+            "pt": [
+              42.3775,
+              -71.1385
+            ]
+          },
+          "match": "osm",
+          "off_m": 445,
+          "id": null,
+          "name": "Huron Village",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.381486,
+          "lon": -71.138942,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 7.0,
+          "dist_m": 98,
+          "at_min": 589.1073016219212,
+          "at": "09:49",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 33.1,
+        "route": 33.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.5 min incl. 7 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:30, arrive 10:11"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Huron Village: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.257,
+          "b": 0.28,
+          "diff": 0.023,
+          "stop_min": 7.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.736,
+          "b": 0.669,
+          "diff": -0.067,
+          "stop_min": 7.0
+        },
+        "frontage": {
+          "a": 0.088,
+          "b": 0.171,
+          "diff": 0.083,
+          "stop_min": 7.0
+        },
+        "green": {
+          "a": 0.602,
+          "b": 0.556,
+          "diff": -0.046,
+          "stop_min": 7.0
+        },
+        "safety": {
+          "a": 0.765,
+          "b": 0.781,
+          "diff": 0.016,
+          "stop_min": 7.0
+        },
+        "sun": {
+          "a": 0.174,
+          "b": 0.219,
+          "diff": 0.045,
+          "stop_min": 7.0
+        },
+        "water": {
+          "a": 0.188,
+          "b": 0.154,
+          "diff": -0.034,
+          "stop_min": 7.0
+        },
+        "people": {
+          "a": 0.404,
+          "b": 0.398,
+          "diff": -0.006,
+          "stop_min": 7.0
+        },
+        "birdsong": {
+          "a": 0.169,
+          "b": 0.151,
+          "diff": -0.018,
+          "stop_min": 7.0
+        },
+        "air": {
+          "a": 0.43,
+          "b": 0.48,
+          "diff": 0.05,
+          "stop_min": 7.0
+        },
+        "history": {
+          "a": 0.18,
+          "b": 0.147,
+          "diff": -0.033,
+          "stop_min": 7.0
+        },
+        "dogs": {
+          "a": 0.32,
+          "b": 0.283,
+          "diff": -0.037,
+          "stop_min": 7.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.034,
+          "diff": 0.034,
+          "stop_min": 7.0
+        },
+        "local": {
+          "a": 0.005,
+          "b": 0.131,
+          "diff": 0.126,
+          "stop_min": 7.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M. & Dunn, E. W. (2014) Social interactions and well-being: the surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief interactions with acquaintances and strangers on a given day felt happier and a stronger sense of belonging.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley, N. & Schroeder, J. (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "People who talked with strangers on commutes reported a more positive experience than those who stayed solitary, though they expected the opposite.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        },
+        {
+          "citation": "Holt-Lunstad, J., Smith, T. B., Baker, M., Harris, T. & Stephenson, D. (2015) Loneliness and social isolation as risk factors for mortality: a meta-analytic review. Perspectives on Psychological Science",
+          "doi": "10.1177/1745691614568352",
+          "finding": "Loneliness and social isolation are linked to a higher risk of early death.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/1745691614568352",
+            "title": "Loneliness and Social Isolation as Risk Factors for Mortality",
+            "year": 2015,
+            "authors": "Holt-Lunstad, Smith, Baker",
+            "journal": "Perspectives on Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

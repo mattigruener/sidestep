@@ -1,0 +1,175 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "18:00",
+      "arrive": "18:16",
+      "extra_min": 7.3,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park",
+            "pt": [
+              42.3705,
+              -71.0772
+            ]
+          },
+          "match": "places",
+          "off_m": 59,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 4.0,
+          "dist_m": 18,
+          "lock_min": 1.0,
+          "at_min": 1086.6283210333804,
+          "at": "18:07",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.2,
+        "route": 11.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.3 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:16"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.386,
+          "b": 0.238,
+          "diff": -0.148,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.351,
+          "b": 0.286,
+          "diff": -0.065,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.221,
+          "b": 0.293,
+          "diff": 0.072,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.302,
+          "b": 0.312,
+          "diff": 0.01,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.808,
+          "b": 0.76,
+          "diff": -0.048,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.097,
+          "b": 0.089,
+          "diff": -0.008,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.025,
+          "b": 0.208,
+          "diff": 0.183,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.596,
+          "b": 0.643,
+          "diff": 0.047,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.046,
+          "b": 0.029,
+          "diff": -0.017,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.601,
+          "b": 0.4,
+          "diff": -0.201,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.211,
+          "b": 0.134,
+          "diff": -0.077,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.281,
+          "diff": 0.052,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.186,
+          "b": 0.151,
+          "diff": -0.035,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.164,
+          "b": 0.259,
+          "diff": 0.095,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "soci-07",
+        "soci-05"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

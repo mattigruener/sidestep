@@ -1,0 +1,411 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "07:00",
+      "arrive": "07:29",
+      "extra_min": 6.2,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_8c1022e43e",
+          "name": "Bench, Charles River",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.362736,
+          "lon": -71.08083,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 439.3,
+          "at": "07:19",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 25.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.2 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:00, arrive 07:29"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Charles River: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.211,
+          "b": 0.286,
+          "diff": 0.075,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.511,
+          "diff": 0.031,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.147,
+          "diff": -0.042,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.392,
+          "diff": -0.007,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.796,
+          "diff": 0.07,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.165,
+          "b": 0.207,
+          "diff": 0.042,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.331,
+          "diff": 0.329,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.681,
+          "b": 0.765,
+          "diff": 0.084,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.058,
+          "b": 0.065,
+          "diff": 0.007,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.325,
+          "b": 0.273,
+          "diff": -0.052,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.026,
+          "diff": -0.044,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.236,
+          "b": 0.304,
+          "diff": 0.068,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.054,
+          "diff": 0.025,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.073,
+          "diff": -0.052,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "noise",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Nisbet, E. K., & Zelenski, J. M. (2011) Underestimating nearby nature: Affective forecasting errors obscure the benefits of nearby nature. Psychological Science",
+          "doi": "10.1177/0956797611418527",
+          "finding": "People underestimate how much happier a short walk in nature makes them, compared with an indoor or built route.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797611418527",
+            "title": "Underestimating Nearby Nature",
+            "year": 2011,
+            "authors": "Nisbet, Zelenski",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Kaplan, S. (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Gentle, soft fascination in natural settings restores directed attention, which supports being present.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "16:10",
+      "arrive": "16:37",
+      "extra_min": 4.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_4231b1ee48",
+          "name": "Blake and Knowles Erecting and Assembling Building",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.366156,
+          "lon": -71.084035,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 977.2,
+          "at": "16:17",
+          "open": true
+        },
+        {
+          "id": "p_758e824a98",
+          "name": "Blake and Knowles Machine Shop #2",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.366078,
+          "lon": -71.083637,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 34,
+          "at_min": 977.2,
+          "at": "16:17",
+          "open": true
+        },
+        {
+          "id": "p_21c8078787",
+          "name": "Blake and Knowles Machine Shop #3",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.365991,
+          "lon": -71.083068,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 44,
+          "at_min": 979.1,
+          "at": "16:19",
+          "open": true
+        },
+        {
+          "id": "p_61d4c51f06",
+          "name": "Blake and Knowles Smith Shop and Brass Foundry",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.365931,
+          "lon": -71.082543,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 979.1,
+          "at": "16:19",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 27.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:37"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "4 places on the route and open (unsure: Blake and Knowles Erecting and Assembling Building: hours assumed; Blake and Knowles Machine Shop #2: hours assumed; Blake and Knowles Machine Shop #3: hours assumed; Blake and Knowles Smith Shop and Brass Foundry: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.201,
+          "diff": -0.014,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.416,
+          "diff": -0.064,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.189,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.382,
+          "diff": -0.017,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.703,
+          "diff": -0.023,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.101,
+          "b": 0.134,
+          "diff": 0.033,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.001,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.696,
+          "b": 0.693,
+          "diff": -0.003,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.03,
+          "b": 0.028,
+          "diff": -0.002,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.387,
+          "b": 0.379,
+          "diff": -0.008,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.158,
+          "diff": 0.088,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.212,
+          "b": 0.222,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.076,
+          "diff": 0.047,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.166,
+          "diff": 0.041,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "culture",
+        "history"
+      ],
+      "evidence": [
+        {
+          "citation": "Kaplan, S. (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Settings that hold effortless attention, through fascination and variety, help restore attention.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

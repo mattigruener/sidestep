@@ -1,0 +1,221 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "16:00",
+      "arrive": "16:23",
+      "extra_min": 7.1,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_b414880f36",
+          "name": "Bench, Cambridge Common",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.376244,
+          "lon": -71.120108,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "at_min": 968.2,
+          "at": "16:08",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 15.6,
+        "route": 16.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.1 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:00, arrive 16:23"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Cambridge Common: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.41,
+          "b": 0.409,
+          "diff": -0.001,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.42,
+          "b": 0.568,
+          "diff": 0.148,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.206,
+          "b": 0.141,
+          "diff": -0.065,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.39,
+          "b": 0.579,
+          "diff": 0.189,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.827,
+          "b": 0.839,
+          "diff": 0.012,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.182,
+          "b": 0.165,
+          "diff": -0.017,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.026,
+          "b": 0.017,
+          "diff": -0.009,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.68,
+          "b": 0.683,
+          "diff": 0.003,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.066,
+          "b": 0.077,
+          "diff": 0.011,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.522,
+          "b": 0.483,
+          "diff": -0.039,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.327,
+          "b": 0.401,
+          "diff": 0.074,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.255,
+          "b": 0.351,
+          "diff": 0.096,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.252,
+          "b": 0.152,
+          "diff": -0.1,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.155,
+          "b": 0.101,
+          "diff": -0.054,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "canopy",
+        "green",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination and its neural correlates, compared with a walk in an urban setting.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Berman, Jonides, Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Walking in a park improved attention and mood-related measures compared with walking along busy streets.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "White, Alcock, Grellier, Wheeler, Hartig, Warber, et al. (2019) Spending at least 120 minutes a week in nature is associated with good health and wellbeing. Scientific Reports",
+          "doi": "10.1038/s41598-019-44097-3",
+          "finding": "People with at least 120 minutes a week of nature contact were more likely to report good health and wellbeing.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1038/s41598-019-44097-3",
+            "title": "Spending at least 120 minutes a week in nature is associated with good health and wellbeing",
+            "year": 2019,
+            "authors": "White, Alcock, Grellier",
+            "journal": "Scientific Reports"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

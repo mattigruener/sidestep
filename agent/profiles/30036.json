@@ -1,0 +1,97 @@
+{
+  "pid": 30036,
+  "name": "Richard Flores",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.370436,
+    "lon": -71.108878,
+    "hood": "Mid-Cambridge"
+  },
+  "work": {
+    "lat": 42.363748,
+    "lon": -71.080151,
+    "hood": "East Cambridge"
+  },
+  "outcome": {
+    "id": "O31",
+    "area": "Environmental",
+    "outcome": "Can get around easily and pleasantly",
+    "subgoal": "I want my walk to work to be something I enjoy, not just get through.",
+    "scenario": "The user walks twenty minutes to work along wide, loud roads past parking lots and construction, and arrives irritable. They chose to walk for the exercise and want to keep doing it, but the walk has become a chore.",
+    "fit": "One of the longest walks in the set",
+    "edits": "Twenty minutes → thirty-five"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:26 (trip 0)",
+    "work end 15:50 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "06:50",
+      "arrive": "07:26",
+      "minutes": 35.9,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.370436,
+        -71.108878
+      ],
+      "to_pt": [
+        42.363748,
+        -71.080151
+      ],
+      "km": 2.48,
+      "limits": {
+        "arrive_by": "07:26",
+        "next_depart": "15:50"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 35.9,
+          "metres": 2873
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "15:50",
+      "arrive": "16:26",
+      "minutes": 35.9,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.363748,
+        -71.080151
+      ],
+      "to_pt": [
+        42.370436,
+        -71.108878
+      ],
+      "km": 2.48,
+      "limits": {
+        "depart_not_before": "15:50"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 35.9,
+          "metres": 2873
+        }
+      ]
+    }
+  ]
+}

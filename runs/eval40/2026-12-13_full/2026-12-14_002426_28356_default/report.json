@@ -1,0 +1,186 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "09:12",
+      "arrive": "09:27",
+      "extra_min": 8.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_6a6615c3a2",
+          "name": "Mary Conlan Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.378285,
+          "lon": -71.120371,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 23,
+          "at_min": 556.1954621010736,
+          "at": "09:16",
+          "open": true
+        },
+        {
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 556.7,
+          "at": "09:17",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 6.8,
+        "route": 14.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:12, arrive 09:27"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.817,
+          "b": 0.681,
+          "diff": -0.136,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.453,
+          "b": 0.546,
+          "diff": 0.093,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.13,
+          "b": 0.109,
+          "diff": -0.021,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.429,
+          "diff": 0.107,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.953,
+          "b": 0.943,
+          "diff": -0.01,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.062,
+          "b": 0.062,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.695,
+          "b": 0.712,
+          "diff": 0.017,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.165,
+          "b": 0.149,
+          "diff": -0.016,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.869,
+          "b": 0.609,
+          "diff": -0.26,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.035,
+          "b": 0.099,
+          "diff": 0.064,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.245,
+          "diff": 0.019,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.249,
+          "b": 0.21,
+          "diff": -0.039,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        "envi-12",
+        "envi-15",
+        "envi-16",
+        "envi-17"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

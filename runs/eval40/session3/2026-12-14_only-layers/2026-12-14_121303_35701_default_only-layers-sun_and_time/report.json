@@ -1,0 +1,390 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "09:30",
+      "arrive": "10:10",
+      "extra_min": 7.2,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_50b12121e4",
+          "name": "kismet coffee",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.381121,
+          "lon": -71.138538,
+          "hours": "Mo-Su 07:00-22:00",
+          "hours_source": "city",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "at_min": 590.9,
+          "at": "09:51",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 33.1,
+        "route": 34.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.2 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:30, arrive 10:10"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.257,
+          "b": 0.262,
+          "diff": 0.005,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.736,
+          "b": 0.636,
+          "diff": -0.1,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.088,
+          "b": 0.227,
+          "diff": 0.139,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.602,
+          "b": 0.528,
+          "diff": -0.074,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.765,
+          "b": 0.773,
+          "diff": 0.008,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.174,
+          "b": 0.235,
+          "diff": 0.061,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.188,
+          "b": 0.156,
+          "diff": -0.032,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.404,
+          "b": 0.417,
+          "diff": 0.013,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.169,
+          "b": 0.125,
+          "diff": -0.044,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.43,
+          "b": 0.484,
+          "diff": 0.054,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.18,
+          "b": 0.097,
+          "diff": -0.083,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.32,
+          "b": 0.267,
+          "diff": -0.053,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.03,
+          "diff": 0.03,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.005,
+          "b": 0.208,
+          "diff": 0.203,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local"
+      ],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People felt happier and more connected on days with more brief interactions with acquaintances, such as baristas and regulars.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley & Schroeder (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "People expected brief talk with strangers to be unpleasant, but it left them more positive than staying silent.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 2,
+      "route_id": "r5",
+      "depart": "20:30",
+      "arrive": "21:16",
+      "extra_min": 7.1,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_484ad504d7",
+          "name": "Paddys",
+          "category": "food",
+          "subcategory": "restaurant",
+          "lat": 42.386006,
+          "lon": -71.13123,
+          "hours": "Mo-We 08:00-01:00; Th-Sa 08:00-02:00; Su 11:00-01:00",
+          "hours_source": "city",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "at_min": 1247.2,
+          "at": "20:47",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 39.0,
+        "route": 40.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.1 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 20:30, arrive 21:16"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 39.0,
+        "route": 40.1
+      },
+      "scores": {
+        "noise": {
+          "a": 0.28,
+          "b": 0.255,
+          "diff": -0.025,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": 0.957,
+          "b": 0.963,
+          "diff": 0.006,
+          "stop_min": 6.0
+        },
+        "canopy": {
+          "a": 0.632,
+          "b": 0.562,
+          "diff": -0.07,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.108,
+          "b": 0.117,
+          "diff": 0.009,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.551,
+          "b": 0.493,
+          "diff": -0.058,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.772,
+          "b": 0.76,
+          "diff": -0.012,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.089,
+          "b": 0.075,
+          "diff": -0.014,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.328,
+          "b": 0.33,
+          "diff": 0.002,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.093,
+          "b": 0.088,
+          "diff": -0.005,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.593,
+          "b": 0.565,
+          "diff": -0.028,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.126,
+          "b": 0.137,
+          "diff": 0.011,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.275,
+          "b": 0.264,
+          "diff": -0.011,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.094,
+          "b": 0.078,
+          "diff": -0.016,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.047,
+          "b": 0.114,
+          "diff": 0.067,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "Brief everyday interactions with people you know a little are linked to more belonging and better mood.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Holt-Lunstad, Smith, Baker, Harris & Stephenson (2015) Loneliness and social isolation as risk factors for mortality: A meta-analytic review. Perspectives on Psychological Science",
+          "doi": "10.1177/1745691614568352",
+          "finding": "Loneliness and social isolation are linked to a higher risk of early death, which is why small regular contact matters.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/1745691614568352",
+            "title": "Loneliness and Social Isolation as Risk Factors for Mortality",
+            "year": 2015,
+            "authors": "Holt-Lunstad, Smith, Baker",
+            "journal": "Perspectives on Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

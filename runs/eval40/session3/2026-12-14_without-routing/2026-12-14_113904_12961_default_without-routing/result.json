@@ -1,0 +1,118 @@
+{
+  "status": "submitted",
+  "pid": 12961,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.372155,
+          -71.090247
+        ]
+      ],
+      "depart": "12:30",
+      "stops": [
+        {
+          "place_id": "p_64cdbe4500",
+          "minutes": 7
+        }
+      ],
+      "change": "On the walk home, stop in at the Valente Branch Library (826 Cambridge St, just before home) for about 7 minutes. Borrow a book or a magazine, or sketch a quick page from the shelves, then walk the last few minutes home.",
+      "why": "Her afternoons are free, but evenings are lost to phone and TV. This puts reading and drawing into the 12:30 walk, before the low-energy evening. The library is on her usual route, so the cost is only the stop, about 7 extra minutes and inside the 10-minute budget. A library stop is a culture stop, and the evidence links short culture visits (a lunchtime gallery visit, a single museum visit) with lower stress and better wellbeing. That evidence is weak and indirect. Library hours Mo-We 10-20 come from OSM, so it is open at about 13:00. Borrowing a book gives her something to start at home in the afternoon instead of the evening.",
+      "evidence": [
+        "envi-19",
+        "gaps-time-05"
+      ],
+      "scores": {},
+      "when": "Walk home after work, leaving 12:30 on Wednesday",
+      "caveats": "The evidence is about museums and galleries, not libraries, and the studies are small and weak. Nothing here measures whether it helps her use her time better. Seven minutes is short, so the aim is to pick up a book, not to settle in. The extra time is my estimate, since I could not route it.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "13:12",
+      "extra_min": 7.3,
+      "stop_min": 7.0,
+      "places": [
+        {
+          "id": "p_64cdbe4500",
+          "name": "Valente Branch Library",
+          "category": "culture",
+          "subcategory": "library",
+          "lat": 42.372155,
+          "lon": -71.090247,
+          "hours": "Mo-We 10:00-20:00; Th,Fr 10:00-18:00; Sa 13:00-17:00",
+          "hours_source": "osm",
+          "stop_min": 7.0,
+          "dist_m": 0,
+          "at_min": 776.4,
+          "at": "12:56",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    },
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.375029,
+          -71.110092
+        ]
+      ],
+      "depart": "09:40",
+      "stops": [
+        {
+          "place_id": "p_f77b442e4c",
+          "minutes": 3
+        }
+      ],
+      "change": "Leave 5 minutes earlier, at 9:40. Pause for about 3 minutes at the Free Little Library near Joan Lorentz Park on Cambridge St and pick out something to read in the afternoon.",
+      "why": "It is a small, repeatable way to add a bit of variety to the morning walk and to have a book ready for her free afternoons. The little library is directly on her usual route, so the cost is only the stop. Leaving 5 minutes earlier keeps her at work by the fixed 10:20 start, with about 2 minutes to spare. Variety and culture are the supported directions for this outcome, but the evidence is weak.",
+      "evidence": [
+        "gaps-time-05",
+        "soci-17"
+      ],
+      "scores": {},
+      "when": "Morning walk to work, leaving 9:40 instead of 9:45",
+      "caveats": "What is in the little library varies day to day and may not suit her. The stock is not in the data, and its 24/7 hours are assumed. The baseline already arrives exactly at 10:20, so leave on time. Walking speed is assumed from the baseline.",
+      "index": 1,
+      "route_id": "r4",
+      "arrive": "10:18",
+      "extra_min": 3.1,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_f77b442e4c",
+          "name": "Free Little Library",
+          "category": "culture",
+          "subcategory": "public_bookcase",
+          "lat": 42.375029,
+          "lon": -71.110092,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 609.8,
+          "at": "10:10",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Hi Kayla! Your afternoons are free, so I'd use them for reading and drawing instead of waiting until the evening. On the walk home at 12:30, pop into the Valente Library on Cambridge St for about 7 minutes and borrow something to read or doodle from. On the way to work, leave at 9:40 and take 3 minutes at the Free Little Library near Joan Lorentz Park to pick a book. Both stops are right on your usual route, so they add very little time. By afternoon you'll already have something you want to start, and that should help you end the day feeling it was well spent.",
+  "considered": "I looked at parks along the route (Vellucci Plaza, Gold Star Mothers Park, Joan Lorentz Park) and the artworks near home. They are green or cultural, but they add little beyond a stop at a library. The river is too far out of the way for the 10-minute budget. I dropped the volunteering and \"time for others\" evidence because it is indirect and needs ongoing roles, not a detour. I also did not suggest a bigger library detour, such as Cambridge Public Library, because it adds too many minutes.",
+  "stats": {
+    "steps": 5,
+    "tool_calls": 11,
+    "input_tokens": 76714,
+    "output_tokens": 3733,
+    "cost_usd": 0.0897,
+    "seconds": 31.7
+  },
+  "error": null
+}

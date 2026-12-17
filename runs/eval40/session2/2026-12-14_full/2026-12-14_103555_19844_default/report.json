@@ -1,0 +1,170 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "18:02",
+      "arrive": "18:36",
+      "extra_min": 8.0,
+      "stop_min": 10.0,
+      "places": [
+        {
+          "id": "p_f4e6f68f15",
+          "name": "Life Alive Organic Cafe",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.372966,
+          "lon": -71.119634,
+          "hours": "Mo-Su 07:00-22:00",
+          "hours_source": "osm",
+          "stop_min": 10.0,
+          "dist_m": 76,
+          "at_min": 1089.0,
+          "at": "18:09",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 24.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.0 min incl. 10 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:02, arrive 18:36"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.211,
+          "diff": -0.004,
+          "stop_min": 10.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.343,
+          "b": 0.178,
+          "diff": -0.165,
+          "stop_min": 10.0
+        },
+        "frontage": {
+          "a": 0.466,
+          "b": 0.626,
+          "diff": 0.16,
+          "stop_min": 10.0
+        },
+        "green": {
+          "a": 0.31,
+          "b": 0.161,
+          "diff": -0.149,
+          "stop_min": 10.0
+        },
+        "safety": {
+          "a": 0.63,
+          "b": 0.459,
+          "diff": -0.171,
+          "stop_min": 10.0
+        },
+        "sun": {
+          "a": 0.109,
+          "b": 0.069,
+          "diff": -0.04,
+          "stop_min": 10.0
+        },
+        "water": {
+          "a": 0.01,
+          "b": 0.005,
+          "diff": -0.005,
+          "stop_min": 10.0
+        },
+        "people": {
+          "a": 0.747,
+          "b": 0.837,
+          "diff": 0.09,
+          "stop_min": 10.0
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.016,
+          "diff": -0.006,
+          "stop_min": 10.0
+        },
+        "air": {
+          "a": 0.361,
+          "b": 0.25,
+          "diff": -0.111,
+          "stop_min": 10.0
+        },
+        "history": {
+          "a": 0.228,
+          "b": 0.432,
+          "diff": 0.204,
+          "stop_min": 10.0
+        },
+        "dogs": {
+          "a": 0.182,
+          "b": 0.209,
+          "diff": 0.027,
+          "stop_min": 10.0
+        },
+        "culture": {
+          "a": 0.13,
+          "b": 0.176,
+          "diff": 0.046,
+          "stop_min": 10.0
+        },
+        "local": {
+          "a": 0.509,
+          "b": 0.745,
+          "diff": 0.236,
+          "stop_min": 10.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "people"
+      ],
+      "evidence": [
+        "feat-16",
+        "soci-03",
+        "feat-17"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

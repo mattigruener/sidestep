@@ -1,0 +1,258 @@
+{
+  "pid": 33688,
+  "name": "Michelle Gonzalez",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.370948,
+    "lon": -71.096033,
+    "hood": "Wellington-Harrington"
+  },
+  "work": {
+    "lat": 42.371659,
+    "lon": -71.090356,
+    "hood": "Wellington-Harrington"
+  },
+  "outcome": {
+    "id": "O26",
+    "area": "Environmental",
+    "outcome": "Feels safe in their daily commute",
+    "subgoal": "I want my walk back from the gym to feel less tense.",
+    "scenario": "The user walks everywhere in Wellington-Harrington and East Cambridge, including to a late exercise class. Walking home after 9:30 at night along quiet streets makes them uneasy, and they've started thinking about giving up the class.",
+    "fit": "Walks everywhere, last trip home from exercise at 21:30",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:08 (trip 0)",
+    "meal out 12:42 (trip 1)",
+    "work end 12:30 (trip 1)",
+    "work start 13:12 (trip 2)",
+    "end of the meal 13:00 (trip 2)",
+    "meal out 18:21 (trip 3)",
+    "work end 18:05 (trip 3)",
+    "end of the meal 19:05 (trip 4)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "08:00",
+      "arrive": "08:08",
+      "minutes": 8.4,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.370948,
+        -71.096033
+      ],
+      "to_pt": [
+        42.371659,
+        -71.090356
+      ],
+      "km": 0.47,
+      "limits": {
+        "arrive_by": "08:08",
+        "next_depart": "12:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 8.4,
+          "metres": 670
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "a meal",
+      "purpose": "meal",
+      "depart": "12:30",
+      "arrive": "12:42",
+      "minutes": 11.6,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.371659,
+        -71.090356
+      ],
+      "to_pt": [
+        42.371357,
+        -71.09756
+      ],
+      "km": 0.59,
+      "limits": {
+        "arrive_by": "12:42",
+        "depart_not_before": "12:30",
+        "next_depart": "13:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 11.6,
+          "metres": 928
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "a meal out",
+      "to": "work",
+      "purpose": "work",
+      "depart": "13:00",
+      "arrive": "13:12",
+      "minutes": 11.6,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.371357,
+        -71.09756
+      ],
+      "to_pt": [
+        42.371659,
+        -71.090356
+      ],
+      "km": 0.59,
+      "limits": {
+        "arrive_by": "13:12",
+        "depart_not_before": "13:00",
+        "next_depart": "18:05"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 11.6,
+          "metres": 928
+        }
+      ]
+    },
+    {
+      "seq": 3,
+      "from": "work",
+      "to": "a meal",
+      "purpose": "meal",
+      "depart": "18:05",
+      "arrive": "18:21",
+      "minutes": 16.0,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.371659,
+        -71.090356
+      ],
+      "to_pt": [
+        42.363488,
+        -71.08712
+      ],
+      "km": 0.94,
+      "limits": {
+        "arrive_by": "18:21",
+        "depart_not_before": "18:05",
+        "next_depart": "19:05"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 16.0,
+          "metres": 1276
+        }
+      ]
+    },
+    {
+      "seq": 4,
+      "from": "a meal out",
+      "to": "home",
+      "purpose": "home",
+      "depart": "19:05",
+      "arrive": "19:21",
+      "minutes": 15.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.363488,
+        -71.08712
+      ],
+      "to_pt": [
+        42.370948,
+        -71.096033
+      ],
+      "km": 1.1,
+      "limits": {
+        "depart_not_before": "19:05",
+        "next_depart": "21:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 15.8,
+          "metres": 1267
+        }
+      ]
+    },
+    {
+      "seq": 5,
+      "from": "home",
+      "to": "exercise",
+      "purpose": "exercise",
+      "depart": "21:00",
+      "arrive": "21:23",
+      "minutes": 23.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.370948,
+        -71.096033
+      ],
+      "to_pt": [
+        42.360373,
+        -71.093067
+      ],
+      "km": 1.19,
+      "limits": {
+        "next_depart": "21:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 23.1,
+          "metres": 1845
+        }
+      ]
+    },
+    {
+      "seq": 6,
+      "from": "exercise",
+      "to": "home",
+      "purpose": "home",
+      "depart": "21:30",
+      "arrive": "21:53",
+      "minutes": 23.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.360373,
+        -71.093067
+      ],
+      "to_pt": [
+        42.370948,
+        -71.096033
+      ],
+      "km": 1.19,
+      "limits": {},
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 23.1,
+          "metres": 1845
+        }
+      ]
+    }
+  ]
+}

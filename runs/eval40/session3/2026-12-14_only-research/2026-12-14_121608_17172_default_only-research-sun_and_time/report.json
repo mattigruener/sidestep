@@ -1,0 +1,178 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "19:40",
+      "arrive": "20:17",
+      "extra_min": 10.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Yard (Johnston Gate / Mass Ave side)",
+            "pt": [
+              42.3744,
+              -71.117
+            ]
+          },
+          "match": "osm",
+          "off_m": 0,
+          "id": null,
+          "name": "Harvard Yard",
+          "category": null,
+          "subcategory": "tourism=yes",
+          "lat": 42.3744,
+          "lon": -71.117,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 2,
+          "at_min": 1190.9135388431848,
+          "at": "19:51",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 27.1,
+        "route": 37.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+10.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:40, arrive 20:17"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Harvard Yard: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 10.1,
+        "route": 37.4
+      },
+      "scores": {
+        "noise": {
+          "a": 0.171,
+          "b": 0.234,
+          "diff": 0.063,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.994,
+          "b": 0.99,
+          "diff": -0.004,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.2,
+          "b": 0.404,
+          "diff": 0.204,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.611,
+          "b": 0.389,
+          "diff": -0.222,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.201,
+          "b": 0.321,
+          "diff": 0.12,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.429,
+          "b": 0.63,
+          "diff": 0.201,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.566,
+          "diff": -0.105,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.021,
+          "b": 0.035,
+          "diff": 0.014,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.329,
+          "b": 0.402,
+          "diff": 0.073,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.438,
+          "b": 0.254,
+          "diff": -0.184,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.169,
+          "b": 0.193,
+          "diff": 0.024,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.108,
+          "b": 0.21,
+          "diff": 0.102,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.672,
+          "b": 0.375,
+          "diff": -0.297,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "envi-00",
+        "envi-02",
+        "feat-13",
+        "envi-01"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

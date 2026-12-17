@@ -1,0 +1,183 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:35",
+      "arrive": "08:08",
+      "extra_min": 5.7,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_dd0e457602",
+          "name": "Lewis and Milton Clarke",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.365978,
+          "lon": -71.100863,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 465.4,
+          "at": "07:45",
+          "open": true
+        },
+        {
+          "id": "p_62c1124082",
+          "name": "First Town Hall",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.367415,
+          "lon": -71.099487,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 468.2,
+          "at": "07:50",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.7,
+        "route": 29.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.7 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:35, arrive 08:08"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Lewis and Milton Clarke: hours assumed; First Town Hall: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.378,
+          "b": 0.38,
+          "diff": 0.002,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.355,
+          "b": 0.335,
+          "diff": -0.02,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.241,
+          "b": 0.23,
+          "diff": -0.011,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.373,
+          "b": 0.34,
+          "diff": -0.033,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.786,
+          "diff": 0.011,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.156,
+          "b": 0.158,
+          "diff": 0.002,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.593,
+          "b": 0.588,
+          "diff": -0.005,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.122,
+          "b": 0.117,
+          "diff": -0.005,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.46,
+          "b": 0.482,
+          "diff": 0.022,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.253,
+          "b": 0.345,
+          "diff": 0.092,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.319,
+          "b": 0.292,
+          "diff": -0.027,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.184,
+          "b": 0.157,
+          "diff": -0.027,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.18,
+          "b": 0.197,
+          "diff": 0.017,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [
+        "history"
+      ],
+      "evidence": [
+        "envi-20",
+        "gaps-time-02",
+        "envi-19"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "pid": 20030,
+  "name": "Anjali Nakamura",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.371224,
+    "lon": -71.072533,
+    "hood": "East Cambridge"
+  },
+  "work": {
+    "lat": 42.362799,
+    "lon": -71.086696,
+    "hood": "Area 2/MIT"
+  },
+  "outcome": {
+    "id": "O41",
+    "area": "Spiritual",
+    "outcome": "Feels their life is in balance",
+    "subgoal": "I want a clear line between my work day and my evening.",
+    "scenario": "The user checks in on an elderly neighbour at dawn, grabs breakfast and is at their desk at MIT before seven. They don't leave until six and carry work home in their head, so the evening never quite starts.",
+    "fit": "Starts at 06:20 with a visit and breakfast, works until 18:00",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "meal out 06:36 (trip 1)",
+    "work start 07:02 (trip 2)",
+    "end of the meal 06:41 (trip 2)",
+    "work end 18:00 (trip 3)",
+    "the morning visit to the neighbour"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "a visit",
+      "purpose": "visit",
+      "depart": "06:20",
+      "arrive": "06:22",
+      "minutes": 1.7,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.371224,
+        -71.072533
+      ],
+      "to_pt": [
+        42.370954,
+        -71.073708
+      ],
+      "km": 0.1,
+      "limits": {
+        "next_depart": "06:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 1.7,
+          "metres": 133
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "visit",
+      "to": "a meal",
+      "purpose": "meal",
+      "depart": "06:30",
+      "arrive": "06:36",
+      "minutes": 5.5,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.370954,
+        -71.073708
+      ],
+      "to_pt": [
+        42.37189,
+        -71.077691
+      ],
+      "km": 0.34,
+      "limits": {
+        "arrive_by": "06:36",
+        "next_depart": "06:41"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 5.5,
+          "metres": 444
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "a meal out",
+      "to": "work",
+      "purpose": "work",
+      "depart": "06:41",
+      "arrive": "07:02",
+      "minutes": 21.2,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.37189,
+        -71.077691
+      ],
+      "to_pt": [
+        42.362799,
+        -71.086696
+      ],
+      "km": 1.25,
+      "limits": {
+        "arrive_by": "07:02",
+        "depart_not_before": "06:41",
+        "next_depart": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 21.2,
+          "metres": 1698
+        }
+      ]
+    },
+    {
+      "seq": 3,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:00",
+      "arrive": "18:25",
+      "minutes": 25.4,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.362799,
+        -71.086696
+      ],
+      "to_pt": [
+        42.371224,
+        -71.072533
+      ],
+      "km": 1.49,
+      "limits": {
+        "depart_not_before": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 25.4,
+          "metres": 2036
+        }
+      ]
+    }
+  ]
+}

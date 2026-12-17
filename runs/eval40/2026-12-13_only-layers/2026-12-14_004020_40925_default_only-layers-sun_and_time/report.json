@@ -1,0 +1,181 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:45",
+      "arrive": "18:53",
+      "extra_min": 6.8,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_12e4524041",
+          "name": "Broadway @ Columbia St",
+          "category": "transit",
+          "subcategory": "bus_stop",
+          "lat": 42.367979,
+          "lon": -71.097511,
+          "hours": "Mo-Su 05:00-01:00",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 1130.1000000000001,
+          "at": "18:50",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 1.5,
+        "route": 6.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.8 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:45, arrive 18:53"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Broadway @ Columbia St: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 1.5,
+        "route": 6.3
+      },
+      "scores": {
+        "noise": {
+          "a": 0.159,
+          "b": 0.109,
+          "diff": -0.05,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": 1.0,
+          "b": 0.994,
+          "diff": -0.006,
+          "stop_min": 2.0
+        },
+        "canopy": {
+          "a": 0.364,
+          "b": 0.378,
+          "diff": 0.014,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.415,
+          "b": 0.392,
+          "diff": -0.023,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.415,
+          "b": 0.405,
+          "diff": -0.01,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.656,
+          "b": 0.658,
+          "diff": 0.002,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.038,
+          "b": 0.12,
+          "diff": 0.082,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.603,
+          "b": 0.614,
+          "diff": 0.011,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.02,
+          "diff": -0.002,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.36,
+          "b": 0.329,
+          "diff": -0.031,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.21,
+          "b": 0.202,
+          "diff": -0.008,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.147,
+          "b": 0.235,
+          "diff": 0.088,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.059,
+          "diff": 0.059,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.693,
+          "b": 0.488,
+          "diff": -0.205,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Marottoli, R.A. et al. (1997) Driving cessation and increased depressive symptoms: prospective evidence from the New Haven EPESE. Journal of the American Geriatrics Society",
+          "finding": "Older adults who stopped driving had more depressive symptoms, which is why keeping alternative ways of getting around feels manageable matters.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1111/j.1532-5415.1997.tb04508.x",
+              "title": "Driving Cessation and Increased Depressive Symptoms: Prospective Evidence from the New Haven EPESE",
+              "year": 1997,
+              "authors": "Marottoli, de Leon, Glass",
+              "journal": "Journal of the American Geriatrics Society"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

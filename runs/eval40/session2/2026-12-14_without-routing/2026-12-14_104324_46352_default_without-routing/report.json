@@ -1,0 +1,167 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "15:30",
+      "arrive": "15:50",
+      "extra_min": 15.5,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_f956089b97",
+          "name": "Raymond Park Community Garden",
+          "category": "garden",
+          "subcategory": "community",
+          "lat": 42.386823,
+          "lon": -71.12846,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 939.8,
+          "at": "15:40",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 4.1,
+        "route": 17.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+15.5 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:50"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.603,
+          "b": 0.283,
+          "diff": -0.32,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.558,
+          "b": 0.609,
+          "diff": 0.051,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.089,
+          "diff": -0.106,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.411,
+          "b": 0.612,
+          "diff": 0.201,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.911,
+          "b": 0.802,
+          "diff": -0.109,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.302,
+          "b": 0.397,
+          "diff": 0.095,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.064,
+          "b": 0.001,
+          "diff": -0.063,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.406,
+          "b": 0.375,
+          "diff": -0.031,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.124,
+          "b": 0.074,
+          "diff": -0.05,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.748,
+          "b": 0.605,
+          "diff": -0.143,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.04,
+          "diff": 0.04,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.333,
+          "diff": 0.124,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.021,
+          "diff": 0.021,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [
+        "green"
+      ],
+      "evidence": [
+        "soci-09",
+        "soci-17"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

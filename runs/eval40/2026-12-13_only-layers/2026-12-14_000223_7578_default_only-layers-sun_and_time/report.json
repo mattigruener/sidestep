@@ -1,0 +1,215 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "17:00",
+      "arrive": "17:27",
+      "extra_min": 5.0,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_703a0b7992",
+          "name": "Bench, Charles River Basin",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.357325,
+          "lon": -71.091589,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 1023.9,
+          "at": "17:04",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 22.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.0 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:27"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Charles River Basin: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.157,
+          "b": 0.119,
+          "diff": -0.038,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.4,
+          "diff": -0.028,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.347,
+          "diff": 0.123,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.366,
+          "diff": -0.015,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.548,
+          "diff": -0.158,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.164,
+          "diff": 0.037,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.237,
+          "diff": 0.223,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.679,
+          "b": 0.714,
+          "diff": 0.035,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.029,
+          "b": 0.023,
+          "diff": -0.006,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.354,
+          "b": 0.233,
+          "diff": -0.121,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.24,
+          "diff": 0.087,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.211,
+          "b": 0.124,
+          "diff": -0.087,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.177,
+          "diff": 0.018,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.373,
+          "diff": 0.19,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Ulrich, R. S., Simons, R. F., Losito, B. D., Fiorito, E., Miles, M. A., Zelson, M. (1991) Stress recovery during exposure to natural and urban environments. Journal of Environmental Psychology",
+          "doi": "10.1016/S0272-4944(05)80184-7",
+          "finding": "After a stressful film, people recovered faster, in heart-rate, muscle tension and self-reported mood, when shown natural scenes than urban scenes.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0272-4944(05)80184-7",
+            "title": "Stress recovery during exposure to natural and urban environments",
+            "year": 1991,
+            "authors": "Ulrich, Simons, Losito",
+            "journal": "Journal of Environmental Psychology"
+          }
+        },
+        {
+          "citation": "Berman, M. G., Jonides, J., Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "A short time with nature, or even pictures of it, improved attention and focus compared with an urban setting.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Zaccaro, A. et al. (2018) How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing. Frontiers in Human Neuroscience",
+          "doi": "10.3389/fnhum.2018.00353",
+          "finding": "Slow breathing is linked to more relaxation, comfort and alertness, and less anxiety, anger and tension.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.3389/fnhum.2018.00353",
+            "title": "How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing",
+            "year": 2018,
+            "authors": "Zaccaro, Piarulli, Laurino",
+            "journal": "Frontiers in Human Neuroscience"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

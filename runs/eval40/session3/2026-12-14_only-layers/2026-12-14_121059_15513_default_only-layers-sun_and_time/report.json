@@ -1,0 +1,168 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "08:19",
+      "arrive": "08:51",
+      "extra_min": 11.1,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.3,
+        "route": 32.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+11.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 08:51, after the fixed 08:44: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.267,
+          "b": 0.11,
+          "diff": -0.157
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.394,
+          "b": 0.461,
+          "diff": 0.067
+        },
+        "frontage": {
+          "a": 0.272,
+          "b": 0.389,
+          "diff": 0.117
+        },
+        "green": {
+          "a": 0.324,
+          "b": 0.423,
+          "diff": 0.099
+        },
+        "safety": {
+          "a": 0.756,
+          "b": 0.606,
+          "diff": -0.15
+        },
+        "sun": {
+          "a": 0.09,
+          "b": 0.118,
+          "diff": 0.028
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.476,
+          "diff": 0.462
+        },
+        "people": {
+          "a": 0.598,
+          "b": 0.595,
+          "diff": -0.003
+        },
+        "birdsong": {
+          "a": 0.102,
+          "b": 0.038,
+          "diff": -0.064
+        },
+        "air": {
+          "a": 0.402,
+          "b": 0.147,
+          "diff": -0.255
+        },
+        "history": {
+          "a": 0.234,
+          "b": 0.064,
+          "diff": -0.17
+        },
+        "dogs": {
+          "a": 0.309,
+          "b": 0.276,
+          "diff": -0.033
+        },
+        "culture": {
+          "a": 0.068,
+          "b": 0.082,
+          "diff": 0.014
+        },
+        "local": {
+          "a": 0.27,
+          "b": 0.171,
+          "diff": -0.099
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting lowered self-reported rumination, while a walk along a busy road did not.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Borkovec, Wilkinson, Folensbee, Lerman (1983) Stimulus control applications to the treatment of worry. Behaviour Research and Therapy",
+          "finding": "Postponing worry to a set time and place reduced how much people worried during the rest of the day.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1016/0005-7967(83)90206-1",
+              "title": "Stimulus control applications to the treatment of worry",
+              "year": 1983,
+              "authors": "Borkovec, Wilkinson, Folensbee",
+              "journal": "Behaviour Research and Therapy"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

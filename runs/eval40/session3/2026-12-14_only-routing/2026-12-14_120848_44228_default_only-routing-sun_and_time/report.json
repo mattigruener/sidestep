@@ -1,0 +1,376 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "18:00",
+      "arrive": "18:27",
+      "extra_min": 8.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park",
+            "pt": [
+              42.3707,
+              -71.0775
+            ]
+          },
+          "match": "places",
+          "off_m": 90,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 4,
+          "at_min": 1095.7910956198593,
+          "at": "18:16",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 27.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:27"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.376,
+          "b": 0.138,
+          "diff": -0.238,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.248,
+          "diff": -0.148,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.296,
+          "diff": 0.135,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.276,
+          "diff": -0.032,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.697,
+          "diff": -0.116,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.066,
+          "b": 0.063,
+          "diff": -0.003,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.245,
+          "diff": 0.034,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.667,
+          "diff": -0.004,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.038,
+          "b": 0.017,
+          "diff": -0.021,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.507,
+          "b": 0.283,
+          "diff": -0.224,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.152,
+          "diff": 0.069,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.175,
+          "b": 0.206,
+          "diff": 0.031,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.093,
+          "diff": 0.088,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.158,
+          "diff": 0.083,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bandura, A. (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Confidence in your own abilities grows most from your own successful experiences of doing things, so small manageable successes build it.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-295x.84.2.191",
+            "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+            "year": 1977,
+            "authors": "Bandura",
+            "journal": "Psychological Review"
+          }
+        },
+        {
+          "citation": "Craske, M. G., et al. (2014) Maximizing exposure therapy: An inhibitory learning approach. Behaviour Research and Therapy",
+          "doi": "10.1016/j.brat.2014.04.006",
+          "finding": "Approaching feared or avoided situations step by step lets people learn that they can cope, which reduces avoidance.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.brat.2014.04.006",
+            "title": "Maximizing exposure therapy: An inhibitory learning approach",
+            "year": 2014,
+            "authors": "Craske, Treanor, Conway",
+            "journal": "Behaviour Research and Therapy"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "06:55",
+      "arrive": "07:17",
+      "extra_min": 3.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Kendall/MIT T station entrance",
+            "pt": [
+              42.3628,
+              -71.0868
+            ]
+          },
+          "match": "osm",
+          "off_m": 105,
+          "id": null,
+          "name": "Kendall/MIT Station - Outbound",
+          "category": null,
+          "subcategory": "highway=bus_stop",
+          "lat": 42.362471,
+          "lon": -71.085607,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 64,
+          "at_min": 430.3579983425193,
+          "at": "07:10",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 22.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:55, arrive 07:17"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Kendall/MIT Station - Outbound: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.378,
+          "b": 0.405,
+          "diff": 0.027,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.421,
+          "diff": 0.025,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.3,
+          "diff": 0.139,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.365,
+          "diff": 0.057,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.762,
+          "diff": -0.051,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.174,
+          "b": 0.267,
+          "diff": 0.093,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.125,
+          "diff": -0.086,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.658,
+          "b": 0.67,
+          "diff": 0.012,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.075,
+          "b": 0.135,
+          "diff": 0.06,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.465,
+          "b": 0.504,
+          "diff": 0.039,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.099,
+          "diff": 0.016,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.147,
+          "diff": -0.048,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.14,
+          "diff": 0.135,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.162,
+          "diff": 0.087,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bandura, A. (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Mastery experiences are the strongest source of self-efficacy.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-295x.84.2.191",
+            "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+            "year": 1977,
+            "authors": "Bandura",
+            "journal": "Psychological Review"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

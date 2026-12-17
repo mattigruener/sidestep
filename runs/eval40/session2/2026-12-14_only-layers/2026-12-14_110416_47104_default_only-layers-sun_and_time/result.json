@@ -1,0 +1,81 @@
+{
+  "status": "submitted",
+  "pid": 47104,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.372108,
+          -71.115169
+        ],
+        [
+          42.369073,
+          -71.110902
+        ]
+      ],
+      "depart": "16:30",
+      "stops": [
+        {
+          "place_id": "p_8ce110bb03",
+          "minutes": 5
+        }
+      ],
+      "change": "Leaving work at 4:30, walk your usual way past Quincy Square, then turn toward the Green Street Neighbourhood Garden and take five minutes on a bench there. Spend them however you like: sit, read, text no one, or walk on early if you don't feel like it.",
+      "why": "Your days are set by meetings and the kids' schedules, so this is a small slot that nobody else has claimed. The stop is a deliberate five minutes, and you decide each week whether to use it and what to do with it. It costs about 2 extra walking minutes plus 5 on the bench, so roughly 7 of your 10 spare minutes. You'd be home about 17:03 instead of 16:56. The garden area is leafy (canopy about 0.56, green about 0.37), and Mass Ave nearby has people about (about 0.6), which suits a short pause. The walk is in daylight (sunset 18:37). Benches are many, so you can pick a seat.",
+      "evidence": [
+        {
+          "citation": "Ryan, R. M. & Deci, E. L. (2000) Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist",
+          "doi": "10.1037/0003-066X.55.1.68",
+          "finding": "Feeling that your actions are self-chosen (autonomy) is a basic psychological need linked to well-being."
+        },
+        {
+          "citation": "Berman, M. G., Jonides, J. & Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Brief time in natural settings improved attention and mood compared with urban settings."
+        }
+      ],
+      "scores": {},
+      "when": "After work, leaving 4:30 pm, with a 5-minute pause on a bench around 4:50",
+      "caveats": "Extra time is my estimate; the system measures it after routing. If your kids need you home at a set time, shorten the pause or skip it. Bench hours are assumed (24/7). The garden's scores are modelled and I did not score the whole new route. Evidence is from general adult samples, not specifically busy parents.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "17:02",
+      "extra_min": 5.8,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_8ce110bb03",
+          "name": "Bench, Green Street Neighbhorhood Garden",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.369073,
+          "lon": -71.110902,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1006.0999999999999,
+          "at": "16:46",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Here is one small thing to try. When you leave work at 4:30, go via Quincy Square as usual, then stop for about five minutes on a bench in the Green Street garden before heading home. There's no agenda for those minutes. Use them how you like, and on days you don't want them, just walk on. It adds roughly 7 minutes, and it's a little time that is yours to choose, with no meeting or school run attached.",
+  "considered": "Morning walk: arrival at 08:41 is fixed and mornings are set by the kids, so I left it alone. Cafes and food places on Mass Ave: many are closed or are meals, and a bench needs no spending or schedule. Parks like Hoyt Field and Corporal Burns Park: too far off the route for the 10-minute budget.",
+  "stats": {
+    "steps": 5,
+    "tool_calls": 11,
+    "input_tokens": 98122,
+    "output_tokens": 4913,
+    "cost_usd": 0.1142,
+    "seconds": 40.1
+  },
+  "error": null
+}

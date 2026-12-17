@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:45",
+      "arrive": "16:59",
+      "extra_min": 10.8,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park",
+            "pt": [
+              42.3703,
+              -71.0763
+            ]
+          },
+          "match": "places",
+          "off_m": 42,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 41,
+          "at_min": 1010.8,
+          "at": "16:51",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 3.0,
+        "route": 10.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+10.8 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 16:59"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.432,
+          "b": 0.279,
+          "diff": -0.153,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.498,
+          "b": 0.437,
+          "diff": -0.061,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.057,
+          "b": 0.126,
+          "diff": 0.069,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.404,
+          "b": 0.378,
+          "diff": -0.026,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.884,
+          "b": 0.842,
+          "diff": -0.042,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.002,
+          "b": 0.119,
+          "diff": 0.117,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.171,
+          "diff": 0.157,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.562,
+          "b": 0.648,
+          "diff": 0.086,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.066,
+          "b": 0.05,
+          "diff": -0.016,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.422,
+          "b": 0.327,
+          "diff": -0.095,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.014,
+          "diff": 0.014,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.641,
+          "b": 0.359,
+          "diff": -0.282,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.037,
+          "diff": 0.037,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.029,
+          "diff": 0.029,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Lally, van Jaarsveld, Potts & Wardle (2010) How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology",
+          "doi": "10.1002/ejsp.674",
+          "finding": "Repeating a simple behaviour in a consistent context made it automatic, taking about two months on average.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1002/ejsp.674",
+            "title": "How are habits formed: Modelling habit formation in the real world",
+            "year": 2009,
+            "authors": "Lally, van Jaarsveld, Potts",
+            "journal": "European Journal of Social Psychology"
+          }
+        },
+        {
+          "citation": "Paluch et al. (2022) Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. The Lancet Public Health",
+          "doi": "10.1016/S2468-2667(21)00302-9",
+          "finding": "Risk of death fell as daily steps rose, with benefits well below 10,000 steps, so small step increases are worthwhile.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s2468-2667(21)00302-9",
+            "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
+            "year": 2022,
+            "authors": "Paluch, Bajpai, Bassett",
+            "journal": "The Lancet Public Health"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.2,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

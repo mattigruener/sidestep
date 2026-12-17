@@ -1,0 +1,193 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "09:33",
+      "arrive": "09:58",
+      "extra_min": 5.7,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_e1b5f23192",
+          "name": "Little free library, Henri A. Termeer Square",
+          "category": "culture",
+          "subcategory": "public_bookcase",
+          "lat": 42.365271,
+          "lon": -71.082776,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 587.8,
+          "at": "09:48",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 18.9,
+        "route": 21.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.7 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:33, arrive 09:58"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Little free library, Henri A. Termeer Square: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.343,
+          "b": 0.359,
+          "diff": 0.016,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.41,
+          "b": 0.381,
+          "diff": -0.029,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.327,
+          "b": 0.271,
+          "diff": -0.056,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.36,
+          "b": 0.346,
+          "diff": -0.014,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.794,
+          "b": 0.792,
+          "diff": -0.002,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.137,
+          "diff": -0.005,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.005,
+          "diff": -0.001,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.59,
+          "b": 0.581,
+          "diff": -0.009,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.089,
+          "b": 0.093,
+          "diff": 0.004,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.441,
+          "b": 0.465,
+          "diff": 0.024,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.286,
+          "b": 0.243,
+          "diff": -0.043,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.218,
+          "diff": -0.011,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.071,
+          "b": 0.157,
+          "diff": 0.086,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.344,
+          "b": 0.182,
+          "diff": -0.162,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Park, D. C., Lodi-Smith, J., Drew, L., et al. (2014) The impact of sustained engagement on cognitive function in older adults: The Synapse Project. Psychological Science",
+          "doi": "10.1177/0956797613499592",
+          "finding": "Older adults who spent weeks learning demanding new skills (e.g. digital photography, quilting) improved memory more than those doing familiar or social-only activities.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797613499592",
+            "title": "The Impact of Sustained Engagement on Cognitive Function in Older Adults",
+            "year": 2013,
+            "authors": "Park, Lodi-Smith, Drew",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Hultsch, D. F., Hertzog, C., Small, B. J., & Dixon, R. A. (1999) Use it or lose it: Engaged lifestyle as a buffer of cognitive decline in aging? Psychology and Aging",
+          "doi": "10.1037/0882-7974.14.2.245",
+          "finding": "A more intellectually engaged lifestyle in later adulthood was associated with better maintained cognitive functioning.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0882-7974.14.2.245",
+            "title": "Use it or lose it: Engaged lifestyle as a buffer of cognitive decline in aging?",
+            "year": 1999,
+            "authors": "Hultsch, Hertzog, Small",
+            "journal": "Psychology and Aging"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

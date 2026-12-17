@@ -1,0 +1,213 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "05:45",
+      "arrive": "06:13",
+      "extra_min": 2.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Square",
+            "pt": [
+              42.3733,
+              -71.1189
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_9e9c2c6c63",
+          "name": "Harvard Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.3735,
+          "lon": -71.118981,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 17,
+          "at_min": 361.83954213299376,
+          "at": "06:02",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Central Square",
+            "pt": [
+              42.3655,
+              -71.1037
+            ]
+          },
+          "match": "osm",
+          "off_m": 25,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.365509,
+          "lon": -71.104001,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 19,
+          "at_min": 368.9846880673755,
+          "at": "06:09",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 25.5,
+        "route": 28.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 06:13, after the fixed 06:10: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Central Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 23.5,
+        "route": 26.4
+      },
+      "scores": {
+        "noise": {
+          "a": 0.325,
+          "b": 0.288,
+          "diff": -0.037,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.954,
+          "b": 0.979,
+          "diff": 0.025,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.506,
+          "b": 0.407,
+          "diff": -0.099,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.177,
+          "b": 0.339,
+          "diff": 0.162,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.429,
+          "b": 0.363,
+          "diff": -0.066,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.729,
+          "b": 0.601,
+          "diff": -0.128,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.063,
+          "diff": 0.063,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.354,
+          "b": 0.43,
+          "diff": 0.076,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.25,
+          "b": 0.188,
+          "diff": -0.062,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.577,
+          "b": 0.462,
+          "diff": -0.115,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.296,
+          "b": 0.263,
+          "diff": -0.033,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.277,
+          "b": 0.192,
+          "diff": -0.085,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.141,
+          "b": 0.113,
+          "diff": -0.028,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.107,
+          "b": 0.397,
+          "diff": 0.29,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Painter, K. (1996) The influence of street lighting improvements on crime, fear and pedestrian street use, after dark. Landscape and Urban Planning, 35(2-3), 193-201",
+          "doi": "10.1016/0169-2046(96)00311-8",
+          "finding": "Better street lighting increased pedestrian use after dark and reduced fear of crime, most for people who were otherwise anxious.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0169-2046(96)00311-8",
+            "title": "The influence of street lighting improvements on crime, fear and pedestrian street use, after dark",
+            "year": 1996,
+            "authors": "Painter",
+            "journal": "Landscape and Urban Planning"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.6,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

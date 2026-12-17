@@ -1,0 +1,194 @@
+{
+  "status": "submitted",
+  "pid": 35845,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.37123,
+          -71.10163
+        ],
+        [
+          42.370845,
+          -71.101815
+        ]
+      ],
+      "depart": "06:55",
+      "stops": [
+        {
+          "place_id": "p_8db3ac2f47",
+          "minutes": 3
+        }
+      ],
+      "change": "Leave 5 minutes earlier and walk through Paine Park on the way. Stop for about 3 minutes under the trees, pick one thing to notice (a bird, the mural, the light), then carry on to work.",
+      "why": "You want something bigger pulling you forward. The evidence suggests small doses of green, scenery and deliberate noticing lift positive feeling and hope. Paine Park is almost on your normal line, so the walk is only about 0.5 min longer. With the 3-min pause it comes to about 4 extra minutes, well inside your 10. Leaving at 06:55 still gets you to work by 07:09. Around the park, green is about 0.45 against 0.37 on your usual route, and canopy about 0.55 against 0.40. Morning birdsong is also higher there (about 0.33 around the park early on). I chose higher for green, canopy and birdsong because every linked finding favours them. Noticing one thing per walk is the practice from the savoring and noticing-nature studies. It also gives the day a small ritual of its own.",
+      "evidence": [
+        "spir-04",
+        "spir-06",
+        "spir-11",
+        "spir-02"
+      ],
+      "scores": {
+        "green": [
+          0.371,
+          0.445
+        ],
+        "canopy": [
+          0.4,
+          0.548
+        ]
+      },
+      "when": "Morning walk to work, leaving 6:55 am",
+      "caveats": "The green and canopy values are for the area around Paine Park, not for the whole new route, which I could not route here. Scores are modelled. Birdsong is modelled from a May-June curve, so late September will be quieter. The evidence comes mostly from students and a small older-adult trial, and the effects are modest.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "07:11",
+      "extra_min": 6.5,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_8db3ac2f47",
+          "name": "Paine Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.371004,
+          "lon": -71.101475,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 421.8,
+          "at": "07:02",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.370845,
+          -71.101815
+        ],
+        [
+          42.370989,
+          -71.101161
+        ],
+        [
+          42.371025,
+          -71.099936
+        ],
+        [
+          42.37185,
+          -71.099397
+        ]
+      ],
+      "depart": "18:00",
+      "stops": [
+        {
+          "place_id": "p_8db3ac2f47",
+          "minutes": 5
+        },
+        {
+          "place_id": "p_0c4772db73",
+          "minutes": 0
+        },
+        {
+          "place_id": "p_03ff750cb2",
+          "minutes": 0
+        }
+      ],
+      "change": "Leave at 18:00 and walk home through Paine Park. Sit or stand there for about 5 minutes, then go past Hondar House and the Clement G. Morgan marker on Prospect Street before heading up to Cambridge Street.",
+      "why": "This is a different way home each week: a green pocket park with a mural, then a short stretch of Cambridge's history. The Morgan marker honours a Black Cambridge lawyer and civil-rights leader, so you could read it and think about what people committed their lives to. Awe and scenery studies in older adults used short walks to somewhere new, with attention on what you see. The park area has green about 0.45 and canopy about 0.55. History is about 0.35 there against 0.40 on your usual route. The detour adds only about 120 m (about 1.5 min) plus the 5-min stop, so roughly 6.5 extra minutes. It is still daylight (sunset 18:37). You can leave work at 18:00 as normal.",
+      "evidence": [
+        "spir-00",
+        "spir-04",
+        "spir-02",
+        "spir-06"
+      ],
+      "scores": {
+        "green": [
+          0.371,
+          0.445
+        ],
+        "canopy": [
+          0.4,
+          0.548
+        ]
+      },
+      "when": "Walk home after work, 6:00 pm",
+      "caveats": "Park scores are for the surrounding area, not the whole route. The history and culture markers come from mapped data with assumed 24/7 hours, and they are outdoor markers you view from the street. Extra time is my estimate, since I could not route here. Awe studies involved prescribed weekly walks, so how much a single stop helps is uncertain.",
+      "index": 1,
+      "route_id": "r4",
+      "arrive": "18:18",
+      "extra_min": 9.1,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_8db3ac2f47",
+          "name": "Paine Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.371004,
+          "lon": -71.101475,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1084.2,
+          "at": "18:04",
+          "open": true
+        },
+        {
+          "id": "p_0c4772db73",
+          "name": "Hondar House",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.371025,
+          "lon": -71.099936,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1087.2,
+          "at": "18:12",
+          "open": true
+        },
+        {
+          "id": "p_03ff750cb2",
+          "name": "Clement G. Morgan",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.37185,
+          "lon": -71.099397,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1088.6000000000001,
+          "at": "18:14",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "David, here are two small changes to your walks. In the morning, leave at 6:55 and cut through Paine Park. Take a few minutes there to notice one thing: the trees, a bird, the mural. After work, walk home through the park again. Sit for a few minutes, then wander past the old houses and the plaque for Clement G. Morgan on Prospect Street. Each one adds about 4 to 7 minutes, and you still start work on time and leave at 18:00. The idea is to give your day a small, regular moment of looking at something good and thinking about what people have given their lives to. That can be a gentle way to start finding what pulls you forward.",
+  "considered": "I looked at Maple Avenue Park, Vellucci Plaza and the Maria Baldwin houses on Prospect Street. Maple Avenue Park is smaller and sits further off the line to work. Vellucci Plaza is busier and has less canopy. The Baldwin houses would mean doubling back. I did not suggest a longer river walk because the 10-minute budget and the 7:09 start rule it out. Churches near home are only open Sundays by assumed hours, so I dropped them.",
+  "stats": {
+    "steps": 5,
+    "tool_calls": 12,
+    "input_tokens": 83474,
+    "output_tokens": 4919,
+    "cost_usd": 0.1053,
+    "seconds": 41.5
+  },
+  "error": null
+}

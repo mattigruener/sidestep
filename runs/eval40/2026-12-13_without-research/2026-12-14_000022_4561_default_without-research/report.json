@@ -1,0 +1,323 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r8",
+      "depart": "10:43",
+      "arrive": "11:04",
+      "extra_min": 0.9,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 20.3,
+        "route": 21.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 10:43, arrive 11:04"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.054,
+          "b": 0.427,
+          "diff": 0.373
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.33,
+          "b": 0.608,
+          "diff": 0.278
+        },
+        "frontage": {
+          "a": 0.398,
+          "b": 0.142,
+          "diff": -0.256
+        },
+        "green": {
+          "a": 0.298,
+          "b": 0.491,
+          "diff": 0.193
+        },
+        "safety": {
+          "a": 0.497,
+          "b": 0.823,
+          "diff": 0.326
+        },
+        "sun": {
+          "a": 0.208,
+          "b": 0.242,
+          "diff": 0.034
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.682,
+          "b": 0.551,
+          "diff": -0.131
+        },
+        "birdsong": {
+          "a": 0.016,
+          "b": 0.075,
+          "diff": 0.059
+        },
+        "air": {
+          "a": 0.287,
+          "b": 0.596,
+          "diff": 0.309
+        },
+        "history": {
+          "a": 0.166,
+          "b": 0.223,
+          "diff": 0.057
+        },
+        "dogs": {
+          "a": 0.09,
+          "b": 0.125,
+          "diff": 0.035
+        },
+        "culture": {
+          "a": 0.041,
+          "b": 0.204,
+          "diff": 0.163
+        },
+        "local": {
+          "a": 0.362,
+          "b": 0.115,
+          "diff": -0.247
+        }
+      },
+      "cited_scores": [
+        "air",
+        "canopy",
+        "green",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Qaseem A, Wilt TJ, McLean RM, Forciea MA (2017) Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians. Annals of Internal Medicine",
+          "doi": "10.7326/M16-2367",
+          "finding": "Guidelines for low back pain recommend staying active, including walking, as first-line care.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.7326/m16-2367",
+            "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians",
+            "year": 2017,
+            "authors": "Qaseem, Wilt, McLean",
+            "journal": "Annals of Internal Medicine"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 3,
+      "route_id": "r7",
+      "depart": "17:25",
+      "arrive": "17:57",
+      "extra_min": 3.5,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_8da0d3f2ac",
+          "name": "Bench, Sennott Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.36821,
+          "lon": -71.099335,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 54,
+          "at_min": 1057.7304966209354,
+          "at": "17:38",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 28.4,
+        "route": 28.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.5 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:25, arrive 17:57"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Sennott Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.409,
+          "b": 0.417,
+          "diff": 0.008,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.442,
+          "b": 0.5,
+          "diff": 0.058,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.192,
+          "b": 0.159,
+          "diff": -0.033,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.397,
+          "b": 0.45,
+          "diff": 0.053,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.796,
+          "b": 0.8,
+          "diff": 0.004,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.068,
+          "b": 0.09,
+          "diff": 0.022,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.566,
+          "b": 0.561,
+          "diff": -0.005,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.067,
+          "b": 0.069,
+          "diff": 0.002,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.594,
+          "b": 0.597,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.381,
+          "b": 0.364,
+          "diff": -0.017,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.242,
+          "b": 0.258,
+          "diff": 0.016,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.164,
+          "diff": 0.013,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.215,
+          "b": 0.172,
+          "diff": -0.043,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        {
+          "citation": "Hartvigsen J, Hancock MJ, Kongsted A, et al. (2018) What low back pain is and why we need to pay attention. The Lancet",
+          "doi": "10.1016/S0140-6736(18)30480-X",
+          "finding": "Staying active and avoiding long spells in one position are central to managing low back pain.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(18)30480-x",
+            "title": "What low back pain is and why we need to pay attention",
+            "year": 2018,
+            "authors": "Hartvigsen, Hancock, Kongsted",
+            "journal": "The Lancet"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

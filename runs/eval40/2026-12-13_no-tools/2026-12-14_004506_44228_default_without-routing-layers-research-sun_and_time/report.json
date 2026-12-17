@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:00",
+      "arrive": "18:26",
+      "extra_min": 6.7,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Broad Canal Walkway",
+            "pt": [
+              42.3626,
+              -71.0796
+            ]
+          },
+          "match": "places",
+          "off_m": 18,
+          "id": "p_cd510c171c",
+          "name": "Broad Canal Walkway",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.362672,
+          "lon": -71.081838,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1085.9757378410673,
+          "at": "18:06",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 22.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.7 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:26"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.376,
+          "b": 0.367,
+          "diff": -0.009,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.308,
+          "diff": -0.088,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.166,
+          "diff": 0.005,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.3,
+          "diff": -0.008,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.813,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.066,
+          "b": 0.077,
+          "diff": 0.011,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.461,
+          "diff": 0.25,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.697,
+          "diff": 0.026,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.038,
+          "b": 0.031,
+          "diff": -0.007,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.507,
+          "b": 0.42,
+          "diff": -0.087,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.109,
+          "diff": 0.026,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.175,
+          "b": 0.259,
+          "diff": 0.084,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.059,
+          "diff": 0.054,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.154,
+          "diff": 0.079,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bandura, A. (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Self-efficacy grows mainly from mastery experiences, meaning successfully handling manageable challenges.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-295x.84.2.191",
+            "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+            "year": 1977,
+            "authors": "Bandura",
+            "journal": "Psychological Review"
+          }
+        },
+        {
+          "citation": "Craske, M. G., et al. (2014) Maximizing exposure therapy: An inhibitory learning approach. Behaviour Research and Therapy",
+          "doi": "10.1016/j.brat.2014.04.006",
+          "finding": "Repeated, graded exposure to feared or unfamiliar situations reduces avoidance and builds confidence that she can cope.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.brat.2014.04.006",
+            "title": "Maximizing exposure therapy: An inhibitory learning approach",
+            "year": 2014,
+            "authors": "Craske, Treanor, Conway",
+            "journal": "Behaviour Research and Therapy"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "06:35",
+      "arrive": "07:11",
+      "extra_min": 16.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Riverside Press Park",
+            "pt": [
+              42.3697,
+              -71.1128
+            ]
+          },
+          "match": "places",
+          "off_m": 772,
+          "id": "p_cafb4dd434",
+          "name": "Riverside Press Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.362223,
+          "lon": -71.115228,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 550,
+          "at_min": 424.09999999999997,
+          "at": "07:04",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Charles River path (Memorial Drive, near Western Ave)",
+            "pt": [
+              42.3677,
+              -71.1165
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path (Memorial Drive, near Western Ave)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3677,
+          "lon": -71.1165,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 424.09999999999997,
+          "at": "07:04",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 20.2,
+        "route": 36.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+16.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 07:11, after the fixed 07:05: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Riverside Press Park is 550 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "5 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.636,
+          "b": 0.422,
+          "diff": -0.214,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.58,
+          "b": 0.574,
+          "diff": -0.006,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.127,
+          "diff": -0.097,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.402,
+          "b": 0.525,
+          "diff": 0.123,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.834,
+          "b": 0.758,
+          "diff": -0.076,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": 0.219,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.206,
+          "diff": 0.204,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.565,
+          "b": 0.468,
+          "diff": -0.097,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.27,
+          "b": 0.304,
+          "diff": 0.034,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.755,
+          "b": 0.627,
+          "diff": -0.128,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.284,
+          "b": 0.214,
+          "diff": -0.07,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.213,
+          "b": 0.254,
+          "diff": 0.041,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.155,
+          "b": 0.085,
+          "diff": -0.07,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.134,
+          "b": 0.062,
+          "diff": -0.072,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-06",
+        "psyc-06",
+        "psyc-07",
+        "feat-20",
+        "feat-11"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "16:45",
+      "arrive": "17:21",
+      "extra_min": 16.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path (Memorial Drive, near Western Ave)",
+            "pt": [
+              42.3677,
+              -71.1165
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path (Memorial Drive, near Western Ave)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3677,
+          "lon": -71.1165,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1012.1,
+          "at": "16:52",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Riverside Press Park",
+            "pt": [
+              42.3697,
+              -71.1128
+            ]
+          },
+          "match": "places",
+          "off_m": 772,
+          "id": "p_cafb4dd434",
+          "name": "Riverside Press Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.362223,
+          "lon": -71.115228,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 550,
+          "at_min": 1012.1,
+          "at": "16:52",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 20.2,
+        "route": 36.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+16.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 17:21"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Riverside Press Park is 550 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.487,
+          "b": 0.304,
+          "diff": -0.183,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.58,
+          "b": 0.574,
+          "diff": -0.006,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.127,
+          "diff": -0.097,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.402,
+          "b": 0.525,
+          "diff": 0.123,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.834,
+          "b": 0.758,
+          "diff": -0.076,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.08,
+          "b": 0.136,
+          "diff": 0.056,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.206,
+          "diff": 0.204,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.573,
+          "diff": -0.119,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.071,
+          "b": 0.077,
+          "diff": 0.006,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.63,
+          "b": 0.528,
+          "diff": -0.102,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.284,
+          "b": 0.214,
+          "diff": -0.07,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.246,
+          "diff": 0.037,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.155,
+          "b": 0.085,
+          "diff": -0.07,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.134,
+          "b": 0.062,
+          "diff": -0.072,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-06",
+        "psyc-06",
+        "feat-00",
+        "psyc-21"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

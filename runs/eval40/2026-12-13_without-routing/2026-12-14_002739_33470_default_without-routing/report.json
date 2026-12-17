@@ -1,0 +1,171 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "08:55",
+      "arrive": "09:16",
+      "extra_min": 6.9,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 547.1,
+          "at": "09:07",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.7,
+        "route": 18.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.9 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 09:16, after the fixed 09:14: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.243,
+          "b": 0.124,
+          "diff": -0.119,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.522,
+          "b": 0.43,
+          "diff": -0.092,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.317,
+          "b": 0.287,
+          "diff": -0.03,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.385,
+          "b": 0.45,
+          "diff": 0.065,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.612,
+          "b": 0.607,
+          "diff": -0.005,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.088,
+          "b": 0.181,
+          "diff": 0.093,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.047,
+          "diff": -0.023,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.818,
+          "b": 0.78,
+          "diff": -0.038,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.091,
+          "b": 0.065,
+          "diff": -0.026,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.192,
+          "b": 0.16,
+          "diff": -0.032,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.432,
+          "b": 0.458,
+          "diff": 0.026,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.263,
+          "b": 0.322,
+          "diff": 0.059,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.191,
+          "b": 0.218,
+          "diff": 0.027,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.317,
+          "b": 0.243,
+          "diff": -0.074,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "sun"
+      ],
+      "evidence": [
+        "phys-05",
+        "phys-07",
+        "feat-20",
+        "phys-10"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r8",
+      "depart": "08:55",
+      "arrive": "09:12",
+      "extra_min": 2.8,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Waypoint on the walk to Harvard Square, near Mount Auburn St (approx.)",
+            "pt": [
+              42.3703,
+              -71.1175
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Waypoint on the walk to Harvard Square, near Mount Auburn St (approx.)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3703,
+          "lon": -71.1175,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 540.3,
+          "at": "09:00",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.7,
+        "route": 16.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.8 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 08:55, arrive 09:12"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Waypoint on the walk to Harvard Square, near Mount Auburn St (approx.): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.243,
+          "b": 0.37,
+          "diff": 0.127,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.522,
+          "b": 0.585,
+          "diff": 0.063,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.317,
+          "b": 0.194,
+          "diff": -0.123,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.385,
+          "b": 0.465,
+          "diff": 0.08,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.612,
+          "b": 0.787,
+          "diff": 0.175,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.088,
+          "b": 0.153,
+          "diff": 0.065,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.218,
+          "diff": 0.148,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.818,
+          "b": 0.731,
+          "diff": -0.087,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.091,
+          "b": 0.11,
+          "diff": 0.019,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.192,
+          "b": 0.358,
+          "diff": 0.166,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.432,
+          "b": 0.291,
+          "diff": -0.141,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.263,
+          "b": 0.238,
+          "diff": -0.025,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.191,
+          "b": 0.177,
+          "diff": -0.014,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.317,
+          "b": 0.159,
+          "diff": -0.158,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "phys-07",
+        "feat-20",
+        "phys-05"
+      ]
+    },
+    {
+      "trip_seq": 3,
+      "route_id": "r9",
+      "depart": "23:00",
+      "arrive": "23:11",
+      "extra_min": 4.5,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Waypoint on a quieter side street near the river (approx.)",
+            "pt": [
+              42.3698,
+              -71.1185
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Waypoint on a quieter side street near the river (approx.)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3698,
+          "lon": -71.1185,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1387.3,
+          "at": "23:07",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 6.4,
+        "route": 10.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.5 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 23:00, arrive 23:11"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Waypoint on a quieter side street near the river (approx.): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 6.4,
+        "route": 10.9
+      },
+      "scores": {
+        "noise": {
+          "a": 0.368,
+          "b": 0.394,
+          "diff": 0.026,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.981,
+          "b": 0.822,
+          "diff": -0.159,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.543,
+          "b": 0.605,
+          "diff": 0.062,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.361,
+          "b": 0.284,
+          "diff": -0.077,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.444,
+          "b": 0.501,
+          "diff": 0.057,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.596,
+          "b": 0.607,
+          "diff": 0.011,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.157,
+          "b": 0.363,
+          "diff": 0.206,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.323,
+          "b": 0.264,
+          "diff": -0.059,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.009,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.557,
+          "b": 0.688,
+          "diff": 0.131,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.303,
+          "diff": -0.04,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.015,
+          "b": 0.013,
+          "diff": -0.002,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.24,
+          "b": 0.004,
+          "diff": -0.236,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.412,
+          "b": 0.321,
+          "diff": -0.091,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-12",
+        "phys-09",
+        "phys-18"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

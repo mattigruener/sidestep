@@ -1,0 +1,218 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "18:05",
+      "arrive": "18:39",
+      "extra_min": 8.0,
+      "stop_min": 9.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Square plaza by the Red Line entrance (quick coffee or walk-and-talk with a friend)",
+            "pt": [
+              42.3734,
+              -71.119
+            ]
+          },
+          "match": "places",
+          "off_m": 16,
+          "id": "p_842ea05258",
+          "name": "Untitled (Harvard Square Plaza Scrim)",
+          "category": "culture",
+          "subcategory": "mural",
+          "lat": 42.373516,
+          "lon": -71.11911,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 9.0,
+          "dist_m": 128,
+          "at_min": 1095.9491192805854,
+          "at": "18:16",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 25.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.0 min incl. 9 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:05, arrive 18:39"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Untitled (Harvard Square Plaza Scrim) is 128 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.124,
+          "diff": -0.091,
+          "stop_min": 9.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.343,
+          "b": 0.269,
+          "diff": -0.074,
+          "stop_min": 9.0
+        },
+        "frontage": {
+          "a": 0.466,
+          "b": 0.482,
+          "diff": 0.016,
+          "stop_min": 9.0
+        },
+        "green": {
+          "a": 0.31,
+          "b": 0.287,
+          "diff": -0.023,
+          "stop_min": 9.0
+        },
+        "safety": {
+          "a": 0.63,
+          "b": 0.527,
+          "diff": -0.103,
+          "stop_min": 9.0
+        },
+        "sun": {
+          "a": 0.109,
+          "b": 0.156,
+          "diff": 0.047,
+          "stop_min": 9.0
+        },
+        "water": {
+          "a": 0.01,
+          "b": 0.004,
+          "diff": -0.006,
+          "stop_min": 9.0
+        },
+        "people": {
+          "a": 0.747,
+          "b": 0.793,
+          "diff": 0.046,
+          "stop_min": 9.0
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.018,
+          "diff": -0.004,
+          "stop_min": 9.0
+        },
+        "air": {
+          "a": 0.361,
+          "b": 0.242,
+          "diff": -0.119,
+          "stop_min": 9.0
+        },
+        "history": {
+          "a": 0.228,
+          "b": 0.365,
+          "diff": 0.137,
+          "stop_min": 9.0
+        },
+        "dogs": {
+          "a": 0.182,
+          "b": 0.296,
+          "diff": 0.114,
+          "stop_min": 9.0
+        },
+        "culture": {
+          "a": 0.13,
+          "b": 0.16,
+          "diff": 0.03,
+          "stop_min": 9.0
+        },
+        "local": {
+          "a": 0.509,
+          "b": 0.49,
+          "diff": -0.019,
+          "stop_min": 9.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M., & Dunn, E. W. (2014) Social Interactions and Well-Being: The Surprising Power of Weak Ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214549322",
+          "finding": "Even brief everyday social interactions raised people's well-being and sense of belonging.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "title"
+          },
+          "crossref": {
+            "verdict": "doi_other_paper",
+            "doi_points_to": {
+              "doi": "10.1177/0146167214549322",
+              "title": "You Didn’t Have to Do That",
+              "year": 2014,
+              "authors": "MacKenzie, Vohs, Baumeister",
+              "journal": "Personality and Social Psychology Bulletin"
+            },
+            "search": {
+              "verdict": "found",
+              "title_match": 1.0,
+              "match": {
+                "doi": "10.1177/0146167214529799",
+                "title": "Social Interactions and Well-Being",
+                "year": 2014,
+                "authors": "Sandstrom, Dunn",
+                "journal": "Personality and Social Psychology Bulletin"
+              }
+            }
+          }
+        },
+        {
+          "citation": "Holt-Lunstad, J., Smith, T. B., & Layton, J. B. (2010) Social Relationships and Mortality Risk: A Meta-analytic Review. PLoS Medicine",
+          "doi": "10.1371/journal.pmed.1000316",
+          "finding": "Stronger social relationships were linked to a substantially higher chance of survival across studies.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1371/journal.pmed.1000316",
+            "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+            "year": 2010,
+            "authors": "Holt-Lunstad, Smith, Layton",
+            "journal": "PLoS Medicine"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

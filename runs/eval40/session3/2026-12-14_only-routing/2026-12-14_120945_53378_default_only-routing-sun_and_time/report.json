@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "09:30",
+      "arrive": "09:57",
+      "extra_min": 8.2,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "MIT Coop (Kendall Square)",
+            "pt": [
+              42.3626,
+              -71.0867
+            ]
+          },
+          "match": "places",
+          "off_m": 106,
+          "id": "p_032f923be6",
+          "name": "MIT Coop",
+          "category": "culture",
+          "subcategory": "bookshop",
+          "lat": 42.363547,
+          "lon": -71.08686,
+          "hours": "Mo-Sa 10:00-21:00; Su 11:00-19:00",
+          "hours_source": "assumed",
+          "stop_min": 4.0,
+          "dist_m": 106,
+          "at_min": 589.1,
+          "at": "09:49",
+          "open": false
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 18.9,
+        "route": 23.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.2 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:30, arrive 09:57"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "MIT Coop is 106 m from the route; MIT Coop is closed at 09:49 (Mo-Sa 10:00-21:00; Su 11:00-19:00)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.343,
+          "b": 0.287,
+          "diff": -0.056,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.41,
+          "b": 0.41,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.327,
+          "b": 0.363,
+          "diff": 0.036,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.36,
+          "b": 0.369,
+          "diff": 0.009,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.794,
+          "b": 0.76,
+          "diff": -0.034,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.226,
+          "diff": 0.084,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.004,
+          "diff": -0.002,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.59,
+          "b": 0.696,
+          "diff": 0.106,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.089,
+          "b": 0.073,
+          "diff": -0.016,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.441,
+          "b": 0.411,
+          "diff": -0.03,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.286,
+          "b": 0.227,
+          "diff": -0.059,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.18,
+          "diff": -0.049,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.071,
+          "b": 0.14,
+          "diff": 0.069,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.344,
+          "b": 0.368,
+          "diff": 0.024,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Ryff, C. D., & Keyes, C. L. M. (1995) The structure of psychological well-being revisited. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.69.4.719",
+          "finding": "Purpose in life and personal growth are core parts of psychological well-being.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.69.4.719",
+            "title": "The structure of psychological well-being revisited.",
+            "year": 1995,
+            "authors": "Ryff, Keyes",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        },
+        {
+          "citation": "Levy, B. R., Slade, M. D., Kunkel, S. R., & Kasl, S. V. (2002) Longevity increased by positive self-perceptions of aging. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.83.2.261",
+          "finding": "Older adults with more positive views of ageing lived longer, so the worry about being too old to start something matters for health too.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.83.2.261",
+            "title": "Longevity increased by positive self-perceptions of aging.",
+            "year": 2002,
+            "authors": "Levy, Slade, Kunkel",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

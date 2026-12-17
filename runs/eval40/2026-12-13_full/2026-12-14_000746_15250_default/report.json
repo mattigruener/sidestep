@@ -1,0 +1,172 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "16:00",
+      "arrive": "16:23",
+      "extra_min": 7.8,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_9fe77e6f46",
+          "name": "Bench, Cambridge Common",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.37644,
+          "lon": -71.120088,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 6.0,
+          "dist_m": 17,
+          "at_min": 968.5372020121758,
+          "at": "16:09",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 15.6,
+        "route": 17.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.8 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:00, arrive 16:23"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Cambridge Common: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "5 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.41,
+          "b": 0.4,
+          "diff": -0.01,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.42,
+          "b": 0.57,
+          "diff": 0.15,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.206,
+          "b": 0.138,
+          "diff": -0.068,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.39,
+          "b": 0.574,
+          "diff": 0.184,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.827,
+          "b": 0.855,
+          "diff": 0.028,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.182,
+          "b": 0.168,
+          "diff": -0.014,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.026,
+          "b": 0.017,
+          "diff": -0.009,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.68,
+          "b": 0.681,
+          "diff": 0.001,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.066,
+          "b": 0.077,
+          "diff": 0.011,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.522,
+          "b": 0.477,
+          "diff": -0.045,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.327,
+          "b": 0.412,
+          "diff": 0.085,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.255,
+          "b": 0.344,
+          "diff": 0.089,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.252,
+          "b": 0.155,
+          "diff": -0.097,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.155,
+          "b": 0.098,
+          "diff": -0.057,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "safety"
+      ],
+      "evidence": [
+        "feat-00",
+        "feat-05",
+        "psyc-09",
+        "psyc-13",
+        "psyc-14"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

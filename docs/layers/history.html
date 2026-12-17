@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History · data layer</title>
+<!-- layers-style:start, written by build_layout.py -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Shared look of the data-layer pages, written by build_layout.py: edit it there, not here.
+   Matches docs/guide and docs/outcomes/viewer.html: Inter, #fafafa ground, white cards, one blue. Light only. */
+:root{color-scheme:light;--bg:#fafafa;--panel:#fff;--fg:#111827;--ink:#111827;--body:#374151;--muted:#6b7280;--faint:#9ca3af;
+  --line:#e5e7eb;--band:#f3f4f6;--soft:#f3f4f6;--accent:#1d8bc0;--accent-ink:#0f6a96;--pale:#eef7fb;
+  --shadow:0 1px 2px rgba(17,24,39,.06);--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* top bar: breadcrumb and version stamp */
+.bar{position:sticky;top:0;z-index:5;background:var(--band);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:2px;
+  padding:8px clamp(12px,3vw,28px);font-size:13.5px;flex-wrap:wrap}
+.bar a{color:var(--muted);text-decoration:none;padding:3px 8px;border-radius:8px}.bar a:hover{background:#e7e9ec;color:var(--ink)}
+.bar .sep{color:var(--faint);padding:0 1px}.bar b{font-weight:600;padding:3px 8px}
+.bar .ver{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+main{max-width:1120px;margin:0 auto;padding:clamp(18px,3vw,32px) clamp(16px,3vw,28px) 72px}
+/* page header: meaning first, how to read the scale beside it */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px 32px;align-items:start}
+.eyebrow{margin:0 0 6px;font-size:13px;font-weight:500;color:var(--muted)}
+.eyebrow code{background:none;padding:0}
+h1{font-size:clamp(26px,3.2vw,34px);line-height:1.12;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+h1 small{font-size:15px;color:var(--muted);font-weight:400;letter-spacing:0}
+.lede{font-size:16.5px;line-height:1.6;color:var(--body);max-width:70ch;margin:0}
+.lede b{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:12.5px;color:var(--body)}
+.fact:first-child{background:var(--pale);border-color:#d3e9f4;color:var(--accent-ink);font-weight:500}
+.scale{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.scale h2{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 10px;letter-spacing:0}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;margin-bottom:6px}
+.ends span:last-child{text-align:right}.ends small{font-weight:500;color:var(--muted);font-size:12px}
+.ramp{height:12px;border-radius:4px}
+.ticks{position:relative;height:18px;margin-top:4px;font-size:12px;color:var(--muted)}
+.ticks span{position:absolute;top:0;white-space:nowrap;transform:translateX(-50%)}
+.ticks span.l{transform:none}.ticks span.r{transform:translateX(-100%)}
+.scale p{font-size:13.5px;line-height:1.5;margin:10px 0 0;color:var(--body)}
+.scale .when{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.when b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}
+  .scale{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 22px;align-items:start;padding:14px 16px}
+  .scale h2{grid-column:1/-1}.scale>p{grid-column:2;grid-row:2/4;margin:0}.scale>p.when{grid-row:4/6;align-self:end;border:0;padding:0;margin-top:8px}
+  .scale>.ends,.scale>.ramp,.scale>.ticks{grid-column:1}}
+@media(max-width:560px){.scale{display:block}.scale>p{margin:10px 0 0}.scale>p.when{border-top:1px solid var(--line);padding-top:10px}}
+/* common type */
+h2{font-size:20px;letter-spacing:-.01em;margin:40px 0 14px;font-weight:700;scroll-margin-top:64px}
+h3{font-size:15.5px;margin:26px 0 6px;color:var(--ink);font-weight:600}
+p{max-width:75ch}
+.muted{color:var(--muted)}
+.mono,code{font-family:var(--mono);font-size:.86em}
+code{background:var(--band);border-radius:5px;padding:1px 5px}
+pre code{background:none;padding:0}
+/* details tab */
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;font-size:13px}
+.toc a{color:var(--body);text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
+.toc a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:14px;margin:0 0 8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.cards .card{margin:0}
+.card h4{margin:0 0 3px;font-size:15.5px;font-weight:600;line-height:1.35}
+.card .who{font-size:12.5px;color:var(--muted);line-height:1.45}
+.card p{font-size:14px;margin:10px 0 0;color:var(--body)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:12px 0;box-shadow:var(--shadow)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;margin:12px 0}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--band);font-size:12.5px;color:var(--muted);font-weight:600}
+details.code{margin:10px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.code>summary{cursor:pointer;padding:9px 14px;color:var(--accent-ink);font-size:13.5px;font-weight:500}
+details.code>summary:hover{background:var(--pale)}
+details.code pre{margin:0;padding:12px 16px;overflow:auto;font:12.5px/1.55 var(--mono);background:#f9fafb;border-top:1px solid var(--line)}
+.caveat{background:#fdf6e7;border:1px solid #f1e0b5;border-left:4px solid #c98a12;border-radius:12px;padding:14px 18px;color:#3d3420;max-width:none}
+.caveat li{margin:4px 0}.caveat b{color:#5f4106}
+/* pipeline diagrams: drawn white-on-black, shown here as ink on a white card */
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;overflow-x:auto;box-shadow:var(--shadow)}
+.diagram svg{display:block;width:100%;height:auto;min-width:900px}
+.diagram svg>rect[fill="#000"]{fill:#fff}
+.diagram svg text{fill:#111827}
+.diagram svg .e,.diagram svg .h{fill:#6b7280}
+.diagram svg .box{fill:#fff;stroke:#4b5563}
+.diagram svg .ln,.diagram svg .bus{stroke:#4b5563}
+.diagram svg .dash,.diagram svg [stroke="#b5b5b5"]{stroke:#9ca3af}
+.diagram svg [fill="#fff"]{fill:#4b5563}
+.diagram svg a text{fill:#0f6a96}
+</style>
+<!-- layers-style:end -->
+</head>
+<body>
+<!-- layers-bar:start -->
+<header class="bar"><nav aria-label="Breadcrumb"><a href="../agent-architecture.html">Agent architecture</a><span class="sep">/</span><a href="index.html">Data layers</a><span class="sep">/</span><b>History</b></nav><span class="ver">restyle v1.1</span></header>
+<!-- layers-bar:end -->
+<main>
+<header class="hero"><div class="hero-main">
+<p class="eyebrow">Data layer · score id <code>history</code> · version 0.1</p>
+<h1>History</h1>
+<p class="lede">How much history you walk past: named historic buildings and sites beside the sidewalk, and how many of the buildings along it are old. 0 = no named site and no old buildings nearby; 1 = a street rich in both.</p>
+<div class="facts"><span class="fact">static (does not change by time of day)</span><span class="fact">1 = more historic sites and old buildings</span><span class="fact">4 datasets</span><span class="fact">60% named sites + 40% old buildings</span></div>
+</div>
+<!-- layers-scale:start -->
+<aside class="scale" aria-label="How to read the score"><h2>How to read the score</h2><div class="ends"><span><small>0 ·</small> Newer</span><span>Historic <small>· 1</small></span></div><div class="ramp" style="background:linear-gradient(90deg,#e8e2d6 0%,#d6c3a0 25%,#bf9a64 50%,#9a6b35 75%,#6b4218 100%)" role="img" aria-label="Map colours from Newer (0) to Historic (1)"></div><div class="ticks" aria-hidden="true"><span class="l" style="left:0%">none</span><span style="left:50%">some</span><span class="r" style="left:100%">rich</span></div><p>60% named sites (full at 4) + 40% share of buildings built before 1900</p><p class="when"><b>One value per segment</b>, the same all day.</p></aside>
+<!-- layers-scale:end -->
+</header>
+<!-- summary:start, written by build_summaries.py -->
+<style>
+/* Summary tab, written by build_summaries.py (the rest of the page look is in build_layout.py) */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:30px 0 0}
+.tabs button{font:inherit;font-size:14.5px;font-weight:600;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;margin-bottom:-1px;cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--accent)}
+.sum{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px 28px 20px;margin:20px 0;box-shadow:var(--shadow)}
+.sum .k{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .idea{font-size:17px;line-height:1.55;margin:0 0 18px;max-width:72ch;color:var(--ink)}
+.sum .step{display:grid;grid-template-columns:28px minmax(0,5fr) minmax(0,8fr);gap:8px 22px;padding:20px 0;border-top:1px solid var(--line)}
+.sum .num{width:28px;height:28px;border-radius:50%;background:var(--pale);color:var(--accent-ink);font-weight:700;font-size:13px;display:grid;place-items:center}
+.sum .step h3{margin:2px 0 4px;font-size:15.5px;color:var(--ink)}
+.sum .step p{margin:0;color:var(--body);font-size:14.5px}
+.sum .f{overflow-x:auto;overflow-y:hidden;background:#f9fafb;border:1px solid #eef0f2;border-radius:10px;padding:12px 16px}
+.sum math{font-size:1.1em;font-family:"STIX Two Math","Cambria Math","Latin Modern Math",math}.sum math[display=block]{font-size:1.2em;text-align:left;margin:4px 0;width:max-content}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sum .cases mtd{padding:.2em .9em .2em .2em}
+.sum .where{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.sum .nums{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:1px solid var(--line);padding-top:20px}
+.sum .nums>div{background:#f9fafb;border-radius:12px;padding:14px 16px}
+.sum .nums h3{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .nums table{font-size:13.5px;background:none;border:0;border-radius:0;margin:0}.sum .nums td{padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
+.sum .nums tr:last-child td{border-bottom:0}.sum .nums td:first-child{width:42%;color:var(--muted)}
+.sum .foot{font-size:12.5px;color:var(--muted);margin:16px 0 0;max-width:none}
+@media(max-width:820px){.sum .step{grid-template-columns:28px minmax(0,1fr)}.sum .step>div:last-child{grid-column:2}.sum .nums{grid-template-columns:minmax(0,1fr)}.sum{padding:18px 16px}}
+</style>
+<div class="tabs" role="tablist" aria-label="Page view"><button role="tab" id="tab-summary" aria-controls="summary" aria-selected="true">Summary</button><button role="tab" id="tab-details" aria-controls="details" aria-selected="false">Details and code</button></div>
+<section id="summary" role="tabpanel" aria-labelledby="tab-summary">
+<div class="sum">
+<p class="k">How the score is worked out</p>
+<p class="idea">Mostly named historic sites beside the sidewalk, plus how many of the buildings around are old.</p>
+<div class="step"><div class="num" aria-hidden="true">1</div><div><h3><span class="sr">1. </span>Named sites</h3><p>Count sites within 30 m. Officially designated ones count double.</p></div><div><div class="f"><math display="block"><mrow><mi>S</mi><mo>=</mo><munder><mo movablelimits="false">∑</mo><mrow><msub><mi>d</mi><mi>j</mi></msub><mo>≤</mo><mn>30</mn></mrow></munder><msub><mi>w</mi><mi>j</mi></msub></mrow></math></div><p class="where"><math><mrow><msub><mi>w</mi><mi>j</mi></msub></mrow></math> = 2 if designated (National Register, historic district, landmark), else 1.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">2</div><div><h3><span class="sr">2. </span>Old buildings</h3><p>The share of buildings within 30 m built before 1900.</p></div><div><div class="f"><math display="block"><mrow><mi>O</mi><mo>=</mo><mrow><mo stretchy="true">{</mo><mtable class="cases"><mtr><mtd style="text-align:left"><mrow><msub><mi>n</mi><mrow><mtext>old</mtext></mrow></msub><mo>/</mo><mi>n</mi></mrow></mtd><mtd style="text-align:left"><mrow><mi>n</mi><mo>≥</mo><mn>3</mn></mrow></mtd></mtr><mtr><mtd style="text-align:left"><mrow><mn>0</mn></mrow></mtd><mtd style="text-align:left"><mrow><mi>n</mi><mo>&lt;</mo><mn>3</mn></mrow></mtd></mtr></mtable></mrow></mrow></math></div><p class="where"><math><mrow><mi>n</mi></mrow></math> buildings within 30 m with a known year.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">3</div><div><h3><span class="sr">3. </span>Score</h3><p>60% sites, 40% old buildings.</p></div><div><div class="f"><math display="block"><mrow><mi>v</mi><mo>=</mo><mn>0.6</mn><mo lspace="0.17em" rspace="0" movablelimits="false">min</mo><mrow><mo stretchy="true">(</mo><mrow><mfrac><mrow><mi>S</mi></mrow><mrow><mn>4</mn></mrow></mfrac><mo>,</mo><mn>1</mn></mrow><mo stretchy="true">)</mo></mrow><mo>+</mo><mn>0.4</mn><mspace width="0.17em"/><mi>O</mi></mrow></math></div></div></div>
+<div class="nums"><div><h3>Numbers we chose</h3><table><tr><td>Split</td><td>0.6 sites, 0.4 old buildings</td></tr><tr><td>Full score for sites</td><td>4</td></tr><tr><td>Old means</td><td>before 1900</td></tr><tr><td>Designated</td><td>counts 2</td></tr><tr><td>Search distance</td><td>30 m</td></tr></table></div><div><h3>What comes from data</h3><table><tr><td>Sites</td><td>state historic inventory and city markers (1,529)</td></tr><tr><td>Year built</td><td>city property database</td></tr></table></div></div>
+<p class="foot">Checked: redoing the last step from the stored values gives the published score on all 20,720 segments (largest difference 0.01, from rounding). The earlier steps were copied from the code, not recomputed.</p>
+</div>
+</section>
+<!-- summary:end -->
+<section id="details" role="tabpanel" aria-labelledby="tab-details">
+<!-- layers-toc:start -->
+<nav class="toc" aria-label="On this tab"><a href="#d-how-it-is-made">How it is made</a><a href="#d-datasets">Datasets</a><a href="#d-the-model-step-by-step">The model, step by step</a><a href="#d-what-it-can-t-tell-you">What it can't tell you</a></nav>
+<!-- layers-toc:end -->
+
+<h2 id="d-how-it-is-made">How it is made</h2>
+<div class="diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1586 800" role="img">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#fff"/>
+    </marker>
+    <style>
+      text { font-family: 'Neue Haas Grotesk Display Pro', 'Neue Haas Grotesk Text Pro', 'Neue Haas Grotesk', 'Helvetica Neue', sans-serif; fill: #fff; }
+      .t { font-size: 22px; font-weight: 500; text-anchor: middle; dominant-baseline: middle; }
+      .s { font-size: 22px; font-weight: 500; dominant-baseline: middle; }
+      .d { font-size: 17px; font-weight: 300; text-anchor: middle; dominant-baseline: middle; }
+      .dl { font-size: 17px; font-weight: 300; dominant-baseline: middle; }
+      .e { font-size: 15px; font-weight: 400; fill: #b5b5b5; dominant-baseline: middle; }
+      .h { font-size: 15px; font-weight: 500; fill: #b5b5b5; letter-spacing: 1.5px; dominant-baseline: middle; }
+      .box { fill: #000; stroke: #fff; stroke-width: 1.6; }
+      .ln { fill: none; stroke: #fff; stroke-width: 1.6; }
+      .bus { fill: none; stroke: #fff; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#000"/>
+  <text class="h" x="530" y="50">STEPS</text>
+  <text class="h" x="40" y="346">DATASETS</text>
+  <text class="e" x="152" y="346">●  used in that step</text>
+  <path class="bus" d="M622.0,518.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M830.0,618.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1038.0,718.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M460,418.0 H622.0"/>
+  <circle cx="622.0" cy="418.0" r="5" fill="#fff"/>
+  <path class="bus" d="M460,518.0 H622.0"/>
+  <circle cx="622.0" cy="518.0" r="5" fill="#fff"/>
+  <path class="bus" d="M460,618.0 H830.0"/>
+  <circle cx="830.0" cy="618.0" r="5" fill="#fff"/>
+  <path class="bus" d="M460,718.0 H1038.0"/>
+  <circle cx="1038.0" cy="718.0" r="5" fill="#fff"/>
+  <path class="ln" d="M714,132 H736" marker-end="url(#a)"/>
+  <path class="ln" d="M922,132 H944" marker-end="url(#a)"/>
+  <path class="ln" d="M1130,132 H1152" marker-end="url(#a)"/>
+  <path class="ln" d="M1338,132 H1360" marker-end="url(#a)"/>
+  <rect class="box" x="530" y="80" width="184" height="196"/>
+  <text class="e" x="541" y="98">1</text>
+  <text class="t" x="622.0" y="132">Named sites</text>
+  <text class="d" x="622.0" y="177">Drop demolished;</text>
+  <text class="d" x="622.0" y="201">designated count 2,</text>
+  <text class="d" x="622.0" y="225">the rest count 1</text>
+  <text class="e" x="622.0" y="256" text-anchor="middle">1,529 sites</text>
+  <rect class="box" x="738" y="80" width="184" height="196"/>
+  <text class="e" x="749" y="98">2</text>
+  <text class="t" x="830.0" y="132">Old buildings</text>
+  <text class="d" x="830.0" y="177">One row per building;</text>
+  <text class="d" x="830.0" y="201">built before 1900?</text>
+  <text class="e" x="830.0" y="256" text-anchor="middle">4,201 of 10,549 old</text>
+  <rect class="box" x="946" y="80" width="184" height="196"/>
+  <text class="e" x="957" y="98">3</text>
+  <text class="t" x="1038.0" y="132">Near the path</text>
+  <text class="d" x="1038.0" y="177">Sites within 30 m;</text>
+  <text class="d" x="1038.0" y="201">share of buildings</text>
+  <text class="d" x="1038.0" y="225">within 30 m that are old</text>
+  <rect class="box" x="1154" y="80" width="184" height="196"/>
+  <text class="e" x="1165" y="98">4</text>
+  <text class="t" x="1246.0" y="132">Combine</text>
+  <text class="d" x="1246.0" y="177">60% sites (full at 4)</text>
+  <text class="d" x="1246.0" y="201">+ 40% old share</text>
+  <rect class="box" x="1362" y="80" width="184" height="196" stroke-width="3"/>
+  <text class="t" x="1454.0" y="132">History</text>
+  <text class="d" x="1454.0" y="177">0 = newer</text>
+  <text class="d" x="1454.0" y="201">1 = historic</text>
+  <text class="d" x="1454.0" y="225">per segment</text>
+  <text class="e" x="1454.0" y="256" text-anchor="middle">20,720 segments</text>
+  <rect class="box" x="40" y="376" width="420" height="84"/>
+  <text class="s" x="56" y="398">MHC Inventory</text>
+  <text class="e" x="444" y="399" text-anchor="end">Mass. Historical Commission</text>
+  <text class="dl" x="56" y="425">State survey of historic buildings,</text>
+  <text class="dl" x="56" y="446">with year and style</text>
+  <rect class="box" x="40" y="476" width="420" height="84"/>
+  <text class="s" x="56" y="498">Historical Markers</text>
+  <text class="e" x="444" y="499" text-anchor="end">Cambridge Hist. Commission</text>
+  <text class="dl" x="56" y="525">Plaques at historic sites</text>
+  <rect class="box" x="40" y="576" width="420" height="84"/>
+  <text class="s" x="56" y="598">Property Database</text>
+  <text class="e" x="444" y="599" text-anchor="end">Cambridge Assessing</text>
+  <text class="dl" x="56" y="625">Every building, with the year</text>
+  <text class="dl" x="56" y="646">it was built</text>
+  <rect class="box" x="40" y="676" width="420" height="84"/>
+  <text class="s" x="56" y="698">Walking segments</text>
+  <text class="e" x="444" y="699" text-anchor="end">this project</text>
+  <text class="dl" x="56" y="725">~50 m pieces of every sidewalk and path</text>
+  <text class="dl" x="56" y="746">(city sidewalks + OSM paths)</text>
+</svg>
+</div>
+
+<h2 id="d-datasets">Datasets</h2>
+<div class="cards">
+<div class="card"><h4>Massachusetts Historical Commission Inventory (MACRIS points)</h4><div class="who">Massachusetts Historical Commission via MassGIS · state · public, credit the MHC</div><p>Every building, structure and object the state has surveyed in Cambridge, as points, with historic name, construction year, architectural style and designation (National Register, local historic district, preservation restriction...). <b>Used for:</b> the named sites. Demolished entries are dropped, leaving 1,325 standing points. A point whose designation is anything other than "Inventoried Property" counts 2, the rest 1. In practice almost all of them are designated (1,192 of 1,325), so nearly every MHC site counts 2. The nearest named site is also kept with the score, e.g. "Margaret Fuller House, 1806, Federal".</p></div>
+<div class="card"><h4>Historical Markers</h4><div class="who">Cambridge Historical Commission via City of Cambridge GIS · city · PDDL 1.0</div><p>The city's historical plaques, as points (204). <b>Used for:</b> named sites, each counting 1.</p></div>
+<div class="card"><h4>Cambridge Property Database FY2026</h4><div class="who">Cambridge Assessing Department · city · Cambridge Open Data</div><p>Every assessed property with coordinates and the assessor's year built. One row per unit, so condos repeat; the layer keeps one row per building (<code>gisid</code> + <code>bldgnum</code>) and drops rows with no plausible year (1600 or earlier, or missing). That leaves 10,549 buildings, 4,201 of them built before 1900. <b>Used for:</b> the "old fabric" share.</p></div>
+<div class="card"><h4>Walking segments</h4><div class="who">Built by this project (<code>scores/segments.py</code>) from the city's Sidewalk Centerlines and OpenStreetMap paths</div><p>The city's sidewalks and crosswalks, plus OpenStreetMap paths the city layer lacks (park and river paths, pedestrian streets), cut into pieces of about 50 m. Every layer gives one value per piece (20,720 of them). This layer measures distances from each piece.</p></div>
+</div>
+
+<h2 id="d-the-model-step-by-step">The model, step by step</h2>
+<ol>
+<li><b>Collect named sites.</b> Standing MHC points and the city's historical markers: 1,529 in all. Designated MHC sites
+count 2, other MHC points and all markers count 1.</li>
+<li><b>Collect old buildings.</b> One point per building from the property database, each marked old if built before 1900.</li>
+<li><b>Look around each segment.</b> Add up the weighted sites within 30 m of the segment. Separately, take all buildings
+within 30 m and work out the share built before 1900. If there are fewer than 3 buildings nearby (parks, river paths), the
+old share is set to 0 rather than guessed.</li>
+<li><b>Combine.</b> <code>v = 0.6 × min(weighted sites / 4, 1) + 0.4 × old share</code>. Four weighted sites (in practice
+two designated buildings) fill the site part.</li>
+</ol>
+<table>
+<tr><th>Constant</th><th>Value</th><th>Why</th></tr>
+<tr><td><code>SITE_R</code></td><td>30 m</td><td>A site has to be beside the sidewalk to be seen from it (the design in <code>place_data/docs/SIGNALS.md</code> says ~30 m).</td></tr>
+<tr><td><code>OLD_R</code></td><td>30 m</td><td>Buildings counted for the old share: the ones lining the street.</td></tr>
+<tr><td><code>OLD_YEAR</code></td><td>1900</td><td>"Old" means built before 1900 (the design also mentions 1940 as an option).</td></tr>
+<tr><td><code>FULL_SITES</code></td><td>4</td><td>Weighted sites that give the full site part. A judgement call.</td></tr>
+<tr><td><code>W_SITES</code></td><td>0.6</td><td>Named sites weigh more than old buildings: the design treats old fabric as a mild signal and named sites as a stronger one. The split itself is a judgement call.</td></tr>
+<tr><td><code>MIN_BLDG</code></td><td>3</td><td>With fewer than 3 buildings nearby the share is too noisy; it counts as 0.</td></tr>
+<tr><td>designated weight</td><td>2 (else 1)</td><td>Designated buildings are the notable ones. Note that about 90% of standing MHC points are designated.</td></tr>
+</table>
+<details class="code"><summary>Code: named sites, weighted and counted within 30 m</summary><pre># Named sites
+mhc = [f for f in read_geojson(need(RAW / &quot;mhc_historic_inventory.geojson&quot;, &quot;Fetch mhc_historic_inventory.&quot;))
+       if f[&quot;geometry&quot;] and f[&quot;properties&quot;][&quot;DEMOLISHED&quot;].strip().lower() != &quot;y&quot;]
+marks = read_geojson(need(RAW / &quot;historical_markers.geojson&quot;, &quot;Fetch historical_markers.&quot;))
+site_ll = np.array([f[&quot;geometry&quot;][&quot;coordinates&quot;][:2] for f in mhc + marks])
+site_w = [2 if f[&quot;properties&quot;][&quot;LEGEND&quot;] != &quot;Inventoried Property&quot; else 1 for f in mhc] + [1] * len(marks)
+site_name = [label(f[&quot;properties&quot;]) for f in mhc] + [f[&quot;properties&quot;][&quot;Name&quot;] for f in marks]
+sites = near_sum(lines, site_ll, SITE_R, site_w)
+n_sites = near_sum(lines, site_ll, SITE_R)</pre></details>
+<details class="code"><summary>Code: old-building share and the final score</summary><pre># Old fabric
+pdb = pd.read_csv(need(RAW / &quot;cambridge_property_database.csv&quot;, &quot;Fetch cambridge_property_database.&quot;))
+pdb = pdb.dropna(subset=[&quot;latitude&quot;, &quot;longitude&quot;]).drop_duplicates([&quot;gisid&quot;, &quot;bldgnum&quot;])
+year = pd.to_numeric(pdb.condition_yearbuilt, errors=&quot;coerce&quot;)
+pdb = pdb[year &gt; 1600]
+bll = pdb[[&quot;longitude&quot;, &quot;latitude&quot;]].to_numpy(float)
+n_bldg = near_sum(lines, bll, OLD_R)
+n_old = near_sum(lines, bll, OLD_R, (year[year &gt; 1600] &lt; OLD_YEAR).to_numpy())
+old = np.where(n_bldg &gt;= MIN_BLDG, n_old / np.maximum(n_bldg, 1), 0)
+
+v = W_SITES * np.minimum(sites / FULL_SITES, 1) + (1 - W_SITES) * old</pre></details>
+<p class="muted">Result: 26% of segments have a named site within 30 m; mean v is 0.17 (from <code>history_report.json</code>).</p>
+
+<h2 id="d-what-it-can-t-tell-you">What it can't tell you</h2>
+<div class="caveat"><ul><li>The state survey favours famous and designated buildings; many old buildings were never surveyed, so the site part says little about ordinary old streets.</li><li>Old is not always charming. The old-building share is a mild signal; named sites are the stronger one.</li><li>Year built is the assessor's estimate.</li><li>Historic and conservation districts, National Register polygons and wall type (clapboard, brick vs. vinyl siding) are in the design (<code>SIGNALS.md</code>) but not used yet.</li><li>Paths with fewer than 3 buildings nearby (parks, the river) score 0 on the old part even if the setting is historic.</li></ul></div>
+
+<p class="muted" style="margin-top:40px">Built by <code>scores/build_history.py</code> · output <code>data/out/scores/history.json</code></p>
+</section><!-- details:end -->
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button')),ids=['summary','details'];
+  function show(id,focus){ids.forEach(function(x,i){var on=x===id;document.getElementById(x).hidden=!on;
+    tabs[i].setAttribute('aria-selected',on);tabs[i].tabIndex=on?0:-1;if(on&&focus)tabs[i].focus()})}
+  function fromHash(){var h=location.hash.slice(1),el=h&&document.getElementById(h);
+    show(h==='tab=details'||el&&document.getElementById('details').contains(el)?'details':'summary');
+    if(el)el.scrollIntoView()}
+  tabs.forEach(function(b,i){b.onclick=function(){show(ids[i]);history.replaceState(null,'','#tab='+ids[i])};
+    b.onkeydown=function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){show(ids[1-i],true);history.replaceState(null,'','#tab='+ids[1-i])}}});
+  window.addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>
+</main>
+</body>
+</html>

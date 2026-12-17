@@ -1,0 +1,83 @@
+{
+  "status": "submitted",
+  "pid": 44228,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "18:00",
+      "stops": [
+        {
+          "place_id": "p_8b82849e3d",
+          "minutes": 6
+        }
+      ],
+      "change": "Walk home via Third Street and stop in at PRB Boulangerie (295 Third St). Order something small, such as a pastry or coffee, from the counter, then carry on home. Try a different item or ask a question about the menu each week.",
+      "why": "You have started avoiding unfamiliar things, and that makes them feel bigger. A bakery counter is a small, low-stakes new thing you can finish in about 6 minutes. Each time you order and it goes fine, that is a small success of your own, and those build confidence. The route is almost the same length (19.9 min vs 19.1 min walking, so +0.8). With 6 minutes at the counter the total extra is about 6.8 minutes, inside your 10-minute budget. You leave at 18:00 as usual. The bakery is open until 19:00, and you would be there around 18:10. The street is livelier and has more local businesses (shopfront score 0.16 to 0.37, local businesses 0.08 to 0.30). Traffic safety is about the same (0.81 vs 0.79) and people-about is similar. It is daylight, so it is easy to dip in and out.",
+      "evidence": [
+        {
+          "citation": "Bandura, A. (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Confidence in one's abilities grows mainly through personal mastery experiences, meaning doing the thing and seeing it work."
+        },
+        {
+          "citation": "Sandstrom, G. M., & Dunn, E. W. (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "Brief interactions with people such as baristas are linked to a stronger sense of belonging and better mood."
+        }
+      ],
+      "scores": {
+        "frontage": [
+          0.161,
+          0.366
+        ],
+        "local": [
+          0.075,
+          0.298
+        ],
+        "safety": [
+          0.813,
+          0.79
+        ]
+      },
+      "when": "After work, leaving 18:00, stopping around 18:10 for about 6 minutes",
+      "caveats": "Opening hours come from OSM, not checked directly, so check the bakery is open before you go. Stock may be low late in the day. The scores are modelled, not measured. The studies are about people in general, not newcomers to the city specifically. If you are tired, skip the stop and just walk the route; it still costs under a minute extra. Other cafes are on the same street (Tatte until 20:00) if you want a change.",
+      "index": 0,
+      "arrive": "18:26",
+      "extra_min": 6.8,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_8b82849e3d",
+          "name": "PRB Boulangerie",
+          "category": "food",
+          "subcategory": "bakery",
+          "lat": 42.364392,
+          "lon": -71.083318,
+          "hours": "Mo-Su 07:00-19:00",
+          "hours_source": "osm",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "at_min": 1089.8,
+          "at": "18:10",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Here's one small thing to try on your way home. Walk down Third Street and pop into PRB Boulangerie around 6:10 pm. Order one small thing from the counter, and next time try something a bit different or ask a question. It's a tiny, safe way to practise the \"unfamiliar\" and see that you can handle it. It adds under 7 minutes to your evening, and you still leave work at 6:00 as usual. Small wins like this add up.",
+  "considered": "I routed a waterfront walk for the morning (r6) and a longer local-shops route (r3, r4, r7). I dropped them. The morning walk would mean leaving earlier and has no clear link to building confidence. The longer routes cost more time without giving a concrete new thing to do. I picked the bakery stop because it is an active, low-stakes mastery experience within budget.",
+  "stats": {
+    "steps": 8,
+    "tool_calls": 19,
+    "input_tokens": 166687,
+    "output_tokens": 5910,
+    "cost_usd": 0.1236,
+    "seconds": 50.2
+  },
+  "error": null
+}

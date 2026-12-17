@@ -1,0 +1,195 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r5",
+      "depart": "18:30",
+      "arrive": "19:04",
+      "extra_min": 6.8,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_009907aa5e",
+          "name": "Brothers Marketplace",
+          "category": "groceries",
+          "subcategory": "supermarket",
+          "lat": 42.362493,
+          "lon": -71.083428,
+          "hours": "Mo-Sa 07:00-20:00; Su 08:00-20:00",
+          "hours_source": "osm",
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "at_min": 1120.0,
+          "at": "18:40",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 27.4,
+        "route": 30.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.8 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:30, arrive 19:04"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 27.4,
+        "route": 20.2
+      },
+      "scores": {
+        "noise": {
+          "a": 0.262,
+          "b": 0.192,
+          "diff": -0.07,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": 0.958,
+          "b": 0.882,
+          "diff": -0.076,
+          "stop_min": 4.0
+        },
+        "canopy": {
+          "a": 0.34,
+          "b": 0.235,
+          "diff": -0.105,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.23,
+          "b": 0.348,
+          "diff": 0.118,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.275,
+          "diff": -0.047,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.798,
+          "b": 0.699,
+          "diff": -0.099,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.181,
+          "diff": 0.054,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.04,
+          "b": 0.06,
+          "diff": 0.02,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.684,
+          "b": 0.739,
+          "diff": 0.055,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.032,
+          "b": 0.021,
+          "diff": -0.011,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.44,
+          "b": 0.373,
+          "diff": -0.067,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.149,
+          "b": 0.093,
+          "diff": -0.056,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.231,
+          "b": 0.2,
+          "diff": -0.031,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.046,
+          "b": 0.11,
+          "diff": 0.064,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.21,
+          "b": 0.305,
+          "diff": 0.095,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Hamermesh & Lee (2007) Stressed Out on Four Continents: Time Crunch or Yuppie Kvetch? Review of Economics and Statistics",
+          "doi": "10.1162/rest.89.2.374",
+          "finding": "Feeling time-pressured is common and is strongly tied to household demands, with lone parents and parents of young children among those most affected.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1162/rest.89.2.374",
+            "title": "Stressed Out on Four Continents: Time Crunch or Yuppie Kvetch?",
+            "year": 2007,
+            "authors": "Hamermesh, Lee",
+            "journal": "Review of Economics and Statistics"
+          }
+        },
+        {
+          "citation": "Giurge, Whillans & West (2020) Why time poverty matters for individuals, organisations and nations. Nature Human Behaviour",
+          "doi": "10.1038/s41562-020-0920-z",
+          "finding": "Chronic time scarcity lowers wellbeing and productivity, and combining tasks to save time is a way to ease it.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1038/s41562-020-0920-z",
+            "title": "Why time poverty matters for individuals, organisations and nations",
+            "year": 2020,
+            "authors": "Giurge, Whillans, West",
+            "journal": "Nature Human Behaviour"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.2,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

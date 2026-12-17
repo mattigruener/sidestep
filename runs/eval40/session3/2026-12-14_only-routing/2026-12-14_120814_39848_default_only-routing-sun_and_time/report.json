@@ -1,0 +1,222 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:20",
+      "arrive": "07:54",
+      "extra_min": 7.3,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Weeks Footbridge, Charles River",
+            "pt": [
+              42.3705,
+              -71.115
+            ]
+          },
+          "match": "osm",
+          "off_m": 289,
+          "id": null,
+          "name": "Weeks Footbridge",
+          "category": null,
+          "subcategory": "highway=footway",
+          "lat": 42.368863,
+          "lon": -71.117728,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 4.0,
+          "dist_m": 272,
+          "lock_min": 1.0,
+          "at_min": 456.3491892582027,
+          "at": "07:36",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.2,
+        "route": 29.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.3 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:20, arrive 07:54"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Weeks Footbridge is 272 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.274,
+          "b": 0.099,
+          "diff": -0.175,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.457,
+          "b": 0.38,
+          "diff": -0.077,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.231,
+          "b": 0.301,
+          "diff": 0.07,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.349,
+          "b": 0.369,
+          "diff": 0.02,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.636,
+          "b": 0.639,
+          "diff": 0.003,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.239,
+          "b": 0.242,
+          "diff": 0.003,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.125,
+          "diff": 0.125,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.533,
+          "b": 0.649,
+          "diff": 0.116,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.113,
+          "b": 0.045,
+          "diff": -0.068,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.265,
+          "b": 0.272,
+          "diff": 0.007,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.152,
+          "b": 0.26,
+          "diff": 0.108,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.273,
+          "b": 0.26,
+          "diff": -0.013,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.127,
+          "b": 0.114,
+          "diff": -0.013,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.267,
+          "b": 0.298,
+          "diff": 0.031,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Kaplan, S. (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Time in natural settings helps restore attention and mental energy.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        },
+        {
+          "citation": "Sonnentag, S. (2012) Psychological detachment from work during leisure time: The benefits of mentally disengaging from work. Current Directions in Psychological Science",
+          "doi": "10.1177/0963721411434979",
+          "finding": "Mentally switching off from work in non-work time is linked to better well-being and recovery.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0963721411434979",
+            "title": "Psychological Detachment From Work During Leisure Time",
+            "year": 2012,
+            "authors": "Sonnentag",
+            "journal": "Current Directions in Psychological Science"
+          }
+        },
+        {
+          "citation": "Bratman, G. N. et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A walk in nature lowered rumination, compared with a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

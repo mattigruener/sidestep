@@ -1,0 +1,212 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "18:45",
+      "arrive": "19:00",
+      "extra_min": 3.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Square, Massachusetts Ave (cafes and shops)",
+            "pt": [
+              42.3654,
+              -71.1038
+            ]
+          },
+          "match": "osm",
+          "off_m": 21,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.365509,
+          "lon": -71.104001,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 9,
+          "at_min": 1128.4036024235302,
+          "at": "18:48",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 15.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:45, arrive 19:00"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Central Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.1,
+        "route": 15.3
+      },
+      "scores": {
+        "noise": {
+          "a": 0.42,
+          "b": 0.037,
+          "diff": -0.383,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.975,
+          "b": 0.991,
+          "diff": 0.016,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.346,
+          "diff": -0.091,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.433,
+          "diff": 0.288,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.317,
+          "diff": -0.082,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.469,
+          "diff": -0.301,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.104,
+          "b": 0.115,
+          "diff": 0.011,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.57,
+          "b": 0.754,
+          "diff": 0.184,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.06,
+          "b": 0.01,
+          "diff": -0.05,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.57,
+          "b": 0.223,
+          "diff": -0.347,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.318,
+          "diff": -0.087,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.166,
+          "b": 0.142,
+          "diff": -0.024,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.079,
+          "diff": -0.061,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.441,
+          "diff": 0.227,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M., & Dunn, E. W. (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief interactions with weak ties (acquaintances, familiar vendors) felt a greater sense of belonging and happiness.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley, N., & Schroeder, J. (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "People expect talking to strangers to be unpleasant, but it is more enjoyable than they predict.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

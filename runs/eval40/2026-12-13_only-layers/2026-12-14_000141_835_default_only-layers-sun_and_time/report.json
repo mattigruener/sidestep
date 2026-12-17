@@ -1,0 +1,213 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r4",
+      "depart": "21:00",
+      "arrive": "21:18",
+      "extra_min": 4.9,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_54749ce294",
+          "name": "Hovey, Phineas Building",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.364072,
+          "lon": -71.101917,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 3,
+          "at_min": 1265.1,
+          "at": "21:05",
+          "open": true
+        },
+        {
+          "id": "p_204c9b1988",
+          "name": "Urban Rowhouses",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.363723,
+          "lon": -71.103352,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 1.0,
+          "dist_m": 9,
+          "at_min": 1267.6,
+          "at": "21:08",
+          "open": true
+        },
+        {
+          "id": "p_2e62ee6d1f",
+          "name": "Central Square Library - Celebrating the Marshland Mosaic",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.363768,
+          "lon": -71.103738,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 4,
+          "at_min": 1268.0819670062597,
+          "at": "21:09",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 12.7,
+        "route": 13.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.9 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 21:00, arrive 21:18"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "3 places on the route and open (unsure: Hovey, Phineas Building: hours assumed; Urban Rowhouses: hours assumed; Central Square Library - Celebrating the Marshland Mosaic: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.7,
+        "route": 13.6
+      },
+      "scores": {
+        "noise": {
+          "a": 0.156,
+          "b": 0.303,
+          "diff": 0.147,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": 0.907,
+          "b": 0.901,
+          "diff": -0.006,
+          "stop_min": 4.0
+        },
+        "canopy": {
+          "a": 0.238,
+          "b": 0.238,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.563,
+          "b": 0.442,
+          "diff": -0.121,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.21,
+          "b": 0.225,
+          "diff": 0.015,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.438,
+          "b": 0.597,
+          "diff": 0.159,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.598,
+          "diff": -0.094,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.013,
+          "b": 0.027,
+          "diff": 0.014,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.291,
+          "b": 0.426,
+          "diff": 0.135,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.495,
+          "b": 0.473,
+          "diff": -0.022,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.201,
+          "diff": 0.006,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.25,
+          "b": 0.513,
+          "diff": 0.263,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.733,
+          "b": 0.416,
+          "diff": -0.317,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "lighting"
+      ],
+      "evidence": [
+        {
+          "citation": "Lewicka, M. (2011) Place attachment: How far have we come in the last 40 years? Journal of Environmental Psychology",
+          "doi": "10.1016/j.jenvp.2010.10.001",
+          "finding": "Knowing a place's history and having everyday contact with it is linked to stronger attachment and interest in the place.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.jenvp.2010.10.001",
+            "title": "Place attachment: How far have we come in the last 40 years?",
+            "year": 2011,
+            "authors": "Lewicka",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

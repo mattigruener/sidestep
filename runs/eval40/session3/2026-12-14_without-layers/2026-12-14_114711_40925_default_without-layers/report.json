@@ -1,0 +1,134 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "07:50",
+      "arrive": "07:57",
+      "extra_min": 5.8,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 1.5,
+        "route": 7.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.8 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:50, arrive 07:57"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.158,
+          "b": 0.309,
+          "diff": 0.151
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.364,
+          "b": 0.235,
+          "diff": -0.129
+        },
+        "frontage": {
+          "a": 0.415,
+          "b": 0.204,
+          "diff": -0.211
+        },
+        "green": {
+          "a": 0.415,
+          "b": 0.298,
+          "diff": -0.117
+        },
+        "safety": {
+          "a": 0.656,
+          "b": 0.828,
+          "diff": 0.172
+        },
+        "sun": {
+          "a": 0.12,
+          "b": 0.13,
+          "diff": 0.01
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.555,
+          "b": 0.507,
+          "diff": -0.048
+        },
+        "birdsong": {
+          "a": 0.04,
+          "b": 0.087,
+          "diff": 0.047
+        },
+        "air": {
+          "a": 0.301,
+          "b": 0.43,
+          "diff": 0.129
+        },
+        "history": {
+          "a": 0.21,
+          "b": 0.13,
+          "diff": -0.08
+        },
+        "dogs": {
+          "a": 0.165,
+          "b": 0.253,
+          "diff": 0.088
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.083,
+          "diff": 0.083
+        },
+        "local": {
+          "a": 0.693,
+          "b": 0.118,
+          "diff": -0.575
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "phys-16"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "06:44",
+      "arrive": "07:25",
+      "extra_min": 5.4,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_8b82849e3d",
+          "name": "PRB Boulangerie",
+          "category": "food",
+          "subcategory": "bakery",
+          "lat": 42.364392,
+          "lon": -71.083318,
+          "hours": "Mo-Su 07:00-19:00",
+          "hours_source": "osm",
+          "stop_min": 3.0,
+          "dist_m": 2,
+          "at_min": 438.2169617098187,
+          "at": "07:18",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 35.9,
+        "route": 38.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.4 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:44, arrive 07:25"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.175,
+          "b": 0.348,
+          "diff": 0.173,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.497,
+          "b": 0.482,
+          "diff": -0.015,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.223,
+          "diff": 0.028,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.401,
+          "b": 0.354,
+          "diff": -0.047,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.797,
+          "diff": 0.074,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.153,
+          "b": 0.156,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.012,
+          "b": 0.01,
+          "diff": -0.002,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.675,
+          "b": 0.653,
+          "diff": -0.022,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.056,
+          "b": 0.079,
+          "diff": 0.023,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.347,
+          "b": 0.447,
+          "diff": 0.1,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.125,
+          "b": 0.1,
+          "diff": -0.025,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.249,
+          "b": 0.249,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.148,
+          "b": 0.075,
+          "diff": -0.073,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.141,
+          "b": 0.135,
+          "diff": -0.006,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "birdsong",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Basner M. et al. (2014) Auditory and non-auditory effects of noise on health. The Lancet",
+          "doi": "10.1016/S0140-6736(13)61613-X",
+          "finding": "Environmental noise causes annoyance and stress reactions, so quieter streets lessen these effects.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(13)61613-x",
+            "title": "Auditory and non-auditory effects of noise on health",
+            "year": 2014,
+            "authors": "Basner, Babisch, Davis",
+            "journal": "The Lancet"
+          }
+        },
+        {
+          "citation": "Bratman G.N. et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, unlike a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "15:50",
+      "arrive": "16:26",
+      "extra_min": 0.6,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 35.9,
+        "route": 36.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.6 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:50, arrive 16:26"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.177,
+          "b": 0.278,
+          "diff": 0.101
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.497,
+          "b": 0.44,
+          "diff": -0.057
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.188,
+          "diff": -0.007
+        },
+        "green": {
+          "a": 0.401,
+          "b": 0.362,
+          "diff": -0.039
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.77,
+          "diff": 0.047
+        },
+        "sun": {
+          "a": 0.04,
+          "b": 0.051,
+          "diff": 0.011
+        },
+        "water": {
+          "a": 0.012,
+          "b": 0.012,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.694,
+          "b": 0.675,
+          "diff": -0.019
+        },
+        "birdsong": {
+          "a": 0.028,
+          "b": 0.031,
+          "diff": 0.003
+        },
+        "air": {
+          "a": 0.407,
+          "b": 0.466,
+          "diff": 0.059
+        },
+        "history": {
+          "a": 0.125,
+          "b": 0.116,
+          "diff": -0.009
+        },
+        "dogs": {
+          "a": 0.223,
+          "b": 0.236,
+          "diff": 0.013
+        },
+        "culture": {
+          "a": 0.148,
+          "b": 0.138,
+          "diff": -0.01
+        },
+        "local": {
+          "a": 0.141,
+          "b": 0.114,
+          "diff": -0.027
+        }
+      },
+      "cited_scores": [
+        "air",
+        "green",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Basner M. et al. (2014) Auditory and non-auditory effects of noise on health. The Lancet",
+          "doi": "10.1016/S0140-6736(13)61613-X",
+          "finding": "Environmental noise causes annoyance and stress reactions.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(13)61613-x",
+            "title": "Auditory and non-auditory effects of noise on health",
+            "year": 2014,
+            "authors": "Basner, Babisch, Davis",
+            "journal": "The Lancet"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

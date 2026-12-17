@@ -1,0 +1,97 @@
+{
+  "pid": 40925,
+  "name": "John Reyes",
+  "age_band": "55_or_older",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.368434,
+    "lon": -71.09789,
+    "hood": "The Port"
+  },
+  "work": {
+    "lat": 42.368316,
+    "lon": -71.098892,
+    "hood": "The Port"
+  },
+  "outcome": {
+    "id": "O03",
+    "area": "Physical",
+    "outcome": "Gets around independently",
+    "subgoal": "I want to get myself where I need to go without asking for a lift.",
+    "scenario": "The user is in their late sixties, gave up driving last year after eye surgery, and now takes the bus to a part-time job at a library. They're proud of managing on their own, but lose confidence when a stop is closed or a connection is missed, and have started asking their daughter for rides.",
+    "fit": "55+ with no car in the household",
+    "edits": "Work is a 2-minute walk: move the bus trips to the rest of the week (errands, appointments)"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:02 (trip 0)",
+    "work end 18:45 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "08:00",
+      "arrive": "08:02",
+      "minutes": 1.5,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.368434,
+        -71.09789
+      ],
+      "to_pt": [
+        42.368316,
+        -71.098892
+      ],
+      "km": 0.08,
+      "limits": {
+        "arrive_by": "08:02",
+        "next_depart": "18:45"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 1.5,
+          "metres": 118
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:45",
+      "arrive": "18:46",
+      "minutes": 1.5,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.368316,
+        -71.098892
+      ],
+      "to_pt": [
+        42.368434,
+        -71.09789
+      ],
+      "km": 0.08,
+      "limits": {
+        "depart_not_before": "18:45"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 1.5,
+          "metres": 118
+        }
+      ]
+    }
+  ]
+}

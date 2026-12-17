@@ -1,0 +1,78 @@
+{
+  "status": "submitted",
+  "pid": 15250,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "16:00",
+      "stops": [
+        {
+          "place_id": "p_9fe77e6f46",
+          "minutes": 6
+        }
+      ],
+      "change": "Walk home through Cambridge Common instead of the direct streets, and sit on a bench there for about 6 minutes before you carry on home.",
+      "why": "You want to feel more settled and content day to day. Short doses of green and trees are the best-supported small lever for that: 5 to 30 minutes of nature contact lifts mood and lowers stress. This route is only 1.8 min longer than your usual walk. With a 6-minute bench stop it adds 7.8 min, within your 10-minute budget. Green rises from 0.39 to 0.57 and tree canopy from 0.42 to 0.57. Traffic safety improves slightly (0.83 to 0.86). It is in daylight, and you are free to leave at 16:00. It also gives you a different way home than the one you usually take. Variety in daily routes goes with better mood, and a pause in the middle of the day gives your restless mind something other than 'I need a big change'.",
+      "evidence": [
+        "feat-00",
+        "feat-05",
+        "psyc-09",
+        "psyc-13",
+        "psyc-14"
+      ],
+      "scores": {
+        "green": [
+          0.39,
+          0.574
+        ],
+        "canopy": [
+          0.42,
+          0.57
+        ],
+        "safety": [
+          0.827,
+          0.855
+        ]
+      },
+      "when": "After work, leaving at 4:00 pm",
+      "caveats": "Scores are modelled, not measured. The studies are mostly short-term and observational, so effects on you may differ. Bench hours are assumed (24/7). The park is dawn-to-dusk and sunset is 6:37 pm, so it is fine at this hour. Birdsong in late September is low. The route runs about 1.8 min longer, so shorten the sit if you need to hurry home to your child.",
+      "index": 0,
+      "arrive": "16:23",
+      "extra_min": 7.8,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_9fe77e6f46",
+          "name": "Bench, Cambridge Common",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.37644,
+          "lon": -71.120088,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 6.0,
+          "dist_m": 17,
+          "at_min": 968.5372020121758,
+          "at": "16:09",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "On the way home, try walking through Cambridge Common instead of the straight streets, and sit on a bench there for a few minutes. The walk is only about 2 minutes longer, and the bench makes it about 8 in all. There are more trees and grass on this way, and it's a bit calmer. A short green pause like this is a small, repeatable way to feel more settled, without changing anything big in your life. Your morning walk starts in the dark at 6:00, so I'd leave that one as it is.",
+  "considered": "I tried a greener and leafier direct route (r3, +1.5 min). It improved the scores but gave no real pause or park contact. I also tried routes through Cambridge Common and Mary Conlan Park, which came to +3.7 min. It was noisier and less safe, so I dropped it. A riverside walk would take more than the 10-minute budget. The morning trip is in the dark with a fixed 06:16 arrival, so I did not suggest a park route for it.",
+  "stats": {
+    "steps": 8,
+    "tool_calls": 16,
+    "input_tokens": 165918,
+    "output_tokens": 3824,
+    "cost_usd": 0.1226,
+    "seconds": 39.7
+  },
+  "error": null
+}

@@ -1,0 +1,235 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "07:20",
+      "arrive": "07:53",
+      "extra_min": 6.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank at Memorial Drive near Weeks Footbridge / Harvard",
+            "pt": [
+              42.3703,
+              -71.116
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank at Memorial Drive near Weeks Footbridge / Harvard",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3703,
+          "lon": -71.116,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 456.9,
+          "at": "07:37",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Memorial Drive by MIT Killian Court",
+            "pt": [
+              42.3585,
+              -71.0935
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Memorial Drive by MIT Killian Court",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3585,
+          "lon": -71.0935,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 467.9,
+          "at": "07:48",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.2,
+        "route": 33.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:20, arrive 07:53"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Charles River bank at Memorial Drive near Weeks Footbridge / Harvard: hours unknown; Memorial Drive by MIT Killian Court: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.274,
+          "b": 0.105,
+          "diff": -0.169,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.457,
+          "b": 0.403,
+          "diff": -0.054,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.231,
+          "b": 0.321,
+          "diff": 0.09,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.349,
+          "b": 0.316,
+          "diff": -0.033,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.636,
+          "b": 0.586,
+          "diff": -0.05,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.239,
+          "b": 0.201,
+          "diff": -0.038,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.066,
+          "diff": 0.066,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.533,
+          "b": 0.667,
+          "diff": 0.134,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.113,
+          "b": 0.045,
+          "diff": -0.068,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.265,
+          "b": 0.25,
+          "diff": -0.015,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.152,
+          "b": 0.267,
+          "diff": 0.115,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.273,
+          "b": 0.211,
+          "diff": -0.062,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.127,
+          "b": 0.113,
+          "diff": -0.014,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.267,
+          "b": 0.298,
+          "diff": 0.031,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination compared with a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Sonnentag (2012) Psychological detachment from work during leisure time: the benefits of mentally disengaging from work. Current Directions in Psychological Science",
+          "doi": "10.1177/0963721411414963",
+          "finding": "Mentally detaching from work outside work hours is linked to better well-being and recovery.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_not_found",
+            "search": {
+              "verdict": "found",
+              "title_match": 1.0,
+              "match": {
+                "doi": "10.1177/0963721411434979",
+                "title": "Psychological Detachment From Work During Leisure Time",
+                "year": 2012,
+                "authors": "Sonnentag",
+                "journal": "Current Directions in Psychological Science"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

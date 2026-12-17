@@ -1,0 +1,221 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:00",
+      "arrive": "18:31",
+      "extra_min": 6.7,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Broad Canal Walk (Broad Canal, Kendall Square)",
+            "pt": [
+              42.3643,
+              -71.0836
+            ]
+          },
+          "match": "osm",
+          "off_m": 405,
+          "id": null,
+          "name": "Broad Canal Walk",
+          "category": null,
+          "subcategory": "highway=footway",
+          "lat": 42.362637,
+          "lon": -71.079226,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 4.0,
+          "dist_m": 383,
+          "at_min": 1088.8101231898409,
+          "at": "18:09",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 24.0,
+        "route": 26.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.7 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:31"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Broad Canal Walk is 383 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.246,
+          "b": 0.267,
+          "diff": 0.021,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.383,
+          "b": 0.325,
+          "diff": -0.058,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.273,
+          "b": 0.3,
+          "diff": 0.027,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.328,
+          "b": 0.279,
+          "diff": -0.049,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.784,
+          "b": 0.778,
+          "diff": -0.006,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.086,
+          "diff": -0.056,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.015,
+          "b": 0.145,
+          "diff": 0.13,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.66,
+          "b": 0.669,
+          "diff": 0.009,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.028,
+          "b": 0.025,
+          "diff": -0.003,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.379,
+          "b": 0.357,
+          "diff": -0.022,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.168,
+          "b": 0.178,
+          "diff": 0.01,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.195,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.051,
+          "b": 0.043,
+          "diff": -0.008,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.284,
+          "b": 0.27,
+          "diff": -0.014,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Emmons, R. A., & McCullough, M. E. (2003) Counting blessings versus burdens: an experimental investigation of gratitude and subjective well-being in daily life. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.84.2.377",
+          "finding": "People who regularly noted things they were grateful for reported higher well-being than control groups.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.84.2.377",
+            "title": "Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life.",
+            "year": 2003,
+            "authors": "Emmons, McCullough",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        },
+        {
+          "citation": "Bratman, G. N., et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination compared with an urban walk.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006) The Meaning in Life Questionnaire. Journal of Counseling Psychology",
+          "doi": "10.1037/0022-0167.53.1.80",
+          "finding": "Reflecting on meaning in life, with a sense of purpose, is linked to higher well-being.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-0167.53.1.80",
+            "title": "The meaning in life questionnaire: Assessing the presence of and search for meaning in life.",
+            "year": 2006,
+            "authors": "Steger, Frazier, Oishi",
+            "journal": "Journal of Counseling Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "15:30",
+      "arrive": "15:43",
+      "extra_min": 9.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Waypoint on the loop south-east of work (local frontage and shops; exact venues not verified)",
+            "pt": [
+              42.3877,
+              -71.1295
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Waypoint on the loop south-east of work (local frontage and shops; exact venues not verified)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3877,
+          "lon": -71.1295,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 935.0,
+          "at": "15:35",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 4.1,
+        "route": 13.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:43"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Waypoint on the loop south-east of work (local frontage and shops; exact venues not verified): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.603,
+          "b": 0.534,
+          "diff": -0.069,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.558,
+          "b": 0.478,
+          "diff": -0.08,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.129,
+          "diff": -0.066,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.411,
+          "b": 0.349,
+          "diff": -0.062,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.911,
+          "b": 0.877,
+          "diff": -0.034,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.302,
+          "b": 0.505,
+          "diff": 0.203,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.064,
+          "b": 0.001,
+          "diff": -0.063,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.406,
+          "b": 0.379,
+          "diff": -0.027,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.124,
+          "b": 0.09,
+          "diff": -0.034,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.748,
+          "b": 0.783,
+          "diff": 0.035,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.007,
+          "diff": 0.007,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.204,
+          "diff": -0.005,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "gaps-time-03",
+        "soci-17",
+        "soci-05"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

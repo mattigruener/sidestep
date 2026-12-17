@@ -1,0 +1,101 @@
+{
+  "pid": 7578,
+  "name": "Justin Martinez",
+  "age_band": "30_to_54",
+  "kids": "under6",
+  "vehicles": "1",
+  "usual_mode": "bike",
+  "home": {
+    "lat": 42.383007,
+    "lon": -71.122367,
+    "hood": "Neighborhood Nine"
+  },
+  "work": {
+    "lat": 42.359155,
+    "lon": -71.087976,
+    "hood": "Area 2/MIT"
+  },
+  "outcome": {
+    "id": "O37",
+    "area": "Spiritual",
+    "outcome": "Can stay calm when things are hard",
+    "subgoal": "I want to stay steady when things pile up.",
+    "scenario": "The user is going through a divorce while keeping up a demanding job, and small setbacks, a delayed train or a curt email, now tip them into panic or anger. They want to handle stress better but feel they have no reserves left to work on it.",
+    "fit": "Young child plus a full-time job",
+    "edits": "Delayed train → a flat tyre or close pass"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:42 (trip 0)",
+    "work end 17:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:20",
+      "arrive": "07:42",
+      "minutes": 21.9,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.383007,
+        -71.122367
+      ],
+      "to_pt": [
+        42.359155,
+        -71.087976
+      ],
+      "km": 3.87,
+      "limits": {
+        "arrive_by": "07:42",
+        "next_depart": "17:00"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 19.9,
+          "metres": 4639,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "17:00",
+      "arrive": "17:22",
+      "minutes": 21.9,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.359155,
+        -71.087976
+      ],
+      "to_pt": [
+        42.383007,
+        -71.122367
+      ],
+      "km": 3.87,
+      "limits": {
+        "depart_not_before": "17:00"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 19.9,
+          "metres": 4639,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    }
+  ]
+}

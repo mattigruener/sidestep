@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "12:30",
+      "arrive": "13:14",
+      "extra_min": 9.5,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Public Library, Main Branch (449 Broadway)",
+            "pt": [
+              42.3731,
+              -71.1113
+            ]
+          },
+          "match": "places",
+          "off_m": 106,
+          "id": "p_20d2f1bfc2",
+          "name": "Cambridge Public Library",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.374032,
+          "lon": -71.111044,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 6.0,
+          "dist_m": 59,
+          "at_min": 757.1307762545867,
+          "at": "12:37",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 34.8,
+        "route": 38.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.5 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:30, arrive 13:14"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Cambridge Public Library: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.093,
+          "b": 0.212,
+          "diff": 0.119,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.311,
+          "b": 0.354,
+          "diff": 0.043,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.403,
+          "b": 0.334,
+          "diff": -0.069,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.296,
+          "b": 0.395,
+          "diff": 0.099,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.609,
+          "b": 0.678,
+          "diff": 0.069,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.373,
+          "b": 0.287,
+          "diff": -0.086,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.638,
+          "b": 0.635,
+          "diff": -0.003,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.018,
+          "b": 0.039,
+          "diff": 0.021,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.351,
+          "b": 0.432,
+          "diff": 0.081,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.144,
+          "b": 0.142,
+          "diff": -0.002,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.138,
+          "b": 0.18,
+          "diff": 0.042,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.269,
+          "b": 0.227,
+          "diff": -0.042,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.377,
+          "b": 0.299,
+          "diff": -0.078,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Kahneman, D., Krueger, A. B., Schkade, D. A., Schwarz, N., & Stone, A. A. (2004) A Survey Method for Characterizing Daily Life Experience: The Day Reconstruction Method. Science",
+          "doi": "10.1126/science.1103572",
+          "finding": "People rate their enjoyment of leisure activities such as socializing and relaxing higher than that of many obligatory activities, which suggests that how daily time is allocated shapes how good the day feels.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1126/science.1103572",
+            "title": "A Survey Method for Characterizing Daily Life Experience: The Day Reconstruction Method",
+            "year": 2004,
+            "authors": "Kahneman, Krueger, Schkade",
+            "journal": "Science"
+          }
+        },
+        {
+          "citation": "Gollwitzer, P. M. (1999) Implementation intentions: Strong effects of simple plans. American Psychologist",
+          "doi": "10.1037/0003-066X.54.7.493",
+          "finding": "A specific plan that ties an action to a time and place ('after work, at the library') makes people much more likely to follow through.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.54.7.493",
+            "title": "Implementation intentions: Strong effects of simple plans.",
+            "year": 1999,
+            "authors": "Gollwitzer",
+            "journal": "American Psychologist"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

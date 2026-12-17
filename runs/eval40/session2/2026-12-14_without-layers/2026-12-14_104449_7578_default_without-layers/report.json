@@ -1,0 +1,387 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "07:15",
+      "arrive": "07:40",
+      "extra_min": 2.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank near Harvard (Anderson Bridge / Weld Boathouse)",
+            "pt": [
+              42.3672,
+              -71.1118
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank near Harvard (Anderson Bridge / Weld Boathouse)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3672,
+          "lon": -71.1118,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 448.2,
+          "at": "07:28",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Memorial Drive riverside at MIT",
+            "pt": [
+              42.3573,
+              -71.0925
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Memorial Drive riverside at MIT",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3573,
+          "lon": -71.0925,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 457.59999999999997,
+          "at": "07:38",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 24.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:15, arrive 07:40"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Charles River bank near Harvard (Anderson Bridge / Weld Boathouse): hours unknown; Memorial Drive riverside at MIT: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.153,
+          "b": 0.224,
+          "diff": 0.071,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.407,
+          "diff": -0.021,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.231,
+          "diff": 0.007,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.333,
+          "diff": -0.048,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.647,
+          "diff": -0.059,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.183,
+          "b": 0.227,
+          "diff": 0.044,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.078,
+          "diff": 0.064,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.68,
+          "b": 0.678,
+          "diff": -0.002,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.057,
+          "b": 0.078,
+          "diff": 0.021,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.29,
+          "b": 0.292,
+          "diff": 0.002,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.249,
+          "diff": 0.096,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.234,
+          "b": 0.234,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.07,
+          "diff": -0.089,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.164,
+          "diff": -0.019,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "psyc-06",
+        "psyc-08",
+        "spir-00",
+        "spir-04"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "17:00",
+      "arrive": "17:25",
+      "extra_min": 2.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Memorial Drive riverside at MIT",
+            "pt": [
+              42.3573,
+              -71.0925
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Memorial Drive riverside at MIT",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3573,
+          "lon": -71.0925,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1024.0,
+          "at": "17:04",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Charles River bank near Harvard (Anderson Bridge / Weld Boathouse)",
+            "pt": [
+              42.3672,
+              -71.1118
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank near Harvard (Anderson Bridge / Weld Boathouse)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3672,
+          "lon": -71.1118,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1033.4,
+          "at": "17:13",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 24.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:25"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Memorial Drive riverside at MIT: hours unknown; Charles River bank near Harvard (Anderson Bridge / Weld Boathouse): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.157,
+          "b": 0.225,
+          "diff": 0.068,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.407,
+          "diff": -0.021,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.231,
+          "diff": 0.007,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.333,
+          "diff": -0.048,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.647,
+          "diff": -0.059,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.084,
+          "diff": -0.043,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.078,
+          "diff": 0.064,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.679,
+          "b": 0.68,
+          "diff": 0.001,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.029,
+          "b": 0.039,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.354,
+          "b": 0.349,
+          "diff": -0.005,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.249,
+          "diff": 0.096,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.211,
+          "b": 0.211,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.07,
+          "diff": -0.089,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.164,
+          "diff": -0.019,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "psyc-06",
+        "psyc-08",
+        "spir-00",
+        "feat-09"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

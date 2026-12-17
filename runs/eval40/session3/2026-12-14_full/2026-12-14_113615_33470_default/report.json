@@ -1,0 +1,267 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "08:58",
+      "arrive": "09:12",
+      "extra_min": 0.3,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.7,
+        "route": 14.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 08:58, arrive 09:12"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.243,
+          "b": 0.365,
+          "diff": 0.122
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.522,
+          "b": 0.619,
+          "diff": 0.097
+        },
+        "frontage": {
+          "a": 0.317,
+          "b": 0.274,
+          "diff": -0.043
+        },
+        "green": {
+          "a": 0.385,
+          "b": 0.478,
+          "diff": 0.093
+        },
+        "safety": {
+          "a": 0.612,
+          "b": 0.773,
+          "diff": 0.161
+        },
+        "sun": {
+          "a": 0.088,
+          "b": 0.151,
+          "diff": 0.063
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.185,
+          "diff": 0.115
+        },
+        "people": {
+          "a": 0.818,
+          "b": 0.759,
+          "diff": -0.059
+        },
+        "birdsong": {
+          "a": 0.091,
+          "b": 0.112,
+          "diff": 0.021
+        },
+        "air": {
+          "a": 0.192,
+          "b": 0.319,
+          "diff": 0.127
+        },
+        "history": {
+          "a": 0.432,
+          "b": 0.362,
+          "diff": -0.07
+        },
+        "dogs": {
+          "a": 0.263,
+          "b": 0.235,
+          "diff": -0.028
+        },
+        "culture": {
+          "a": 0.191,
+          "b": 0.034,
+          "diff": -0.157
+        },
+        "local": {
+          "a": 0.317,
+          "b": 0.182,
+          "diff": -0.135
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "sun"
+      ],
+      "evidence": [
+        "feat-20",
+        "phys-05",
+        "phys-07"
+      ]
+    },
+    {
+      "trip_seq": 3,
+      "route_id": "r7",
+      "depart": "23:00",
+      "arrive": "23:07",
+      "extra_min": 0.6,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 6.4,
+        "route": 7.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.6 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 23:00, arrive 23:07"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 6.4,
+        "route": 7.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.368,
+          "b": 0.512,
+          "diff": 0.144
+        },
+        "lighting": {
+          "a": 0.981,
+          "b": 0.898,
+          "diff": -0.083
+        },
+        "canopy": {
+          "a": 0.543,
+          "b": 0.788,
+          "diff": 0.245
+        },
+        "frontage": {
+          "a": 0.361,
+          "b": 0.248,
+          "diff": -0.113
+        },
+        "green": {
+          "a": 0.444,
+          "b": 0.701,
+          "diff": 0.257
+        },
+        "safety": {
+          "a": 0.596,
+          "b": 0.813,
+          "diff": 0.217
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null
+        },
+        "water": {
+          "a": 0.157,
+          "b": 0.279,
+          "diff": 0.122
+        },
+        "people": {
+          "a": 0.323,
+          "b": 0.253,
+          "diff": -0.07
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.012,
+          "diff": 0.002
+        },
+        "air": {
+          "a": 0.557,
+          "b": 0.67,
+          "diff": 0.113
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.098,
+          "diff": -0.245
+        },
+        "dogs": {
+          "a": 0.015,
+          "b": 0.033,
+          "diff": 0.018
+        },
+        "culture": {
+          "a": 0.24,
+          "b": 0.103,
+          "diff": -0.137
+        },
+        "local": {
+          "a": 0.412,
+          "b": 0.156,
+          "diff": -0.256
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        "phys-10",
+        "feat-12"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

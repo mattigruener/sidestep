@@ -1,0 +1,82 @@
+{
+  "status": "submitted",
+  "pid": 35701,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.3806,
+          -71.1409
+        ]
+      ],
+      "depart": "09:30",
+      "stops": [
+        {
+          "name": "Huron Village cafe (Formaggio Kitchen, Huron Ave)",
+          "pt": [
+            42.3806,
+            -71.1409
+          ],
+          "minutes": 6
+        }
+      ],
+      "change": "Leave 10 minutes earlier, at 09:30. Walk down Huron Ave and stop for a coffee or pastry at the same Huron Village cafe. Say good morning to whoever is serving, then walk on to work.",
+      "why": "You want easy, unplanned company, but you feel shy about reaching out. A short friendly chat with a barista raised feelings of belonging in a field experiment. Going to the same place at the same time most days builds familiar faces, and days with more of these small contacts felt happier. Huron Village is already on your way, so the detour adds about 2 minutes, plus about 6 at the counter. That is under 9 extra in total. Leaving at 09:30 still gets you to work by 10:13.",
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03"
+      ],
+      "when": "Morning walk to work, leaving 09:30",
+      "caveats": "I could not check the cafe's exact location or opening hours. I assumed it is open by about 09:45, so swap in any independent cafe on Huron Ave if it is shut. The evidence comes from short field experiments, not from people grieving. It is moderate in strength and partly correlational. If the cafe is busy, skip the sit-down and just buy something to go.",
+      "index": 0,
+      "route_id": "r4",
+      "arrive": "10:11",
+      "extra_min": 7.8,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "given": {
+            "name": "Huron Village cafe (Formaggio Kitchen, Huron Ave)",
+            "pt": [
+              42.3806,
+              -71.1409
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Huron Village cafe (Formaggio Kitchen, Huron Ave)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3806,
+          "lon": -71.1409,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "at_min": 590.0,
+          "at": "09:50",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Margaret, here is one small change for your morning walk. Leave at 09:30, ten minutes earlier than usual, and stop at a small cafe in Huron Village on the way to work. Buy something, make eye contact and say a few words to the person serving. Try going at about the same time each week. Familiar faces turn into small, easy moments of company, and you don't have to be the one to reach out first. You'll still get to work by 10:13. I left your evening trips alone. The walk to dinner has to end exactly at 17:58, and the walk home is in the dark.",
+  "considered": "Trip 1 (work to dinner) has no spare time: you leave at 17:30 and must arrive by 17:58, so any detour would make you late. Trip 2 (walking home after dark): I thought about routing through Porter Square for livelier, lit streets, but I could not check the walking route or whether anything is open at 20:30. A library stop was dropped because libraries are closed by then. I also dropped community gardens, because the evidence is about ongoing programmes and not a single visit. Dog-related stops were dropped because the profile does not say you like dogs.",
+  "stats": {
+    "steps": 3,
+    "tool_calls": 4,
+    "input_tokens": 23798,
+    "output_tokens": 3490,
+    "cost_usd": 0.0571,
+    "seconds": 29.4
+  },
+  "error": null
+}

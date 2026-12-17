@@ -1,0 +1,171 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "07:31",
+      "arrive": "08:31",
+      "extra_min": 14.0,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 45.9,
+        "route": 59.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+14.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 08:31, after the fixed 08:26: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.267,
+          "b": 0.159,
+          "diff": -0.108
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.383,
+          "b": 0.352,
+          "diff": -0.031
+        },
+        "frontage": {
+          "a": 0.28,
+          "b": 0.299,
+          "diff": 0.019
+        },
+        "green": {
+          "a": 0.354,
+          "b": 0.336,
+          "diff": -0.018
+        },
+        "safety": {
+          "a": 0.678,
+          "b": 0.644,
+          "diff": -0.034
+        },
+        "sun": {
+          "a": 0.236,
+          "b": 0.267,
+          "diff": 0.031
+        },
+        "water": {
+          "a": 0.363,
+          "b": 0.193,
+          "diff": -0.17
+        },
+        "people": {
+          "a": 0.685,
+          "b": 0.635,
+          "diff": -0.05
+        },
+        "birdsong": {
+          "a": 0.119,
+          "b": 0.076,
+          "diff": -0.043
+        },
+        "air": {
+          "a": 0.32,
+          "b": 0.28,
+          "diff": -0.04
+        },
+        "history": {
+          "a": 0.186,
+          "b": 0.237,
+          "diff": 0.051
+        },
+        "dogs": {
+          "a": 0.432,
+          "b": 0.36,
+          "diff": -0.072
+        },
+        "culture": {
+          "a": 0.236,
+          "b": 0.191,
+          "diff": -0.045
+        },
+        "local": {
+          "a": 0.335,
+          "b": 0.38,
+          "diff": 0.045
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Oppezzo & Schwartz (2014) Give your ideas some legs: The positive effect of walking on creative thinking. Journal of Experimental Psychology: Learning, Memory, and Cognition",
+          "doi": "10.1037/a0036577",
+          "finding": "Walking, indoors or outdoors, raised divergent creative thinking compared with sitting.",
+          "sweep": {
+            "paper": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "year": 2014,
+            "authors": "Oppezzo, Schwartz",
+            "journal": "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+          }
+        },
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced self-reported rumination, unlike a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

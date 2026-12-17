@@ -1,0 +1,171 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "18:00",
+      "arrive": "18:16",
+      "extra_min": 6.4,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_c832a7be87",
+          "name": "The Foundry",
+          "category": "social",
+          "subcategory": "community_centre",
+          "lat": 42.366615,
+          "lon": -71.082764,
+          "hours": "Mo-Tu,Th 10:00-20:00; We 14:00-20:00; Fr-Sa 09:00-22:00",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 1084.3,
+          "at": "18:04",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.2,
+        "route": 9.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.4 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:16"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.386,
+          "b": 0.517,
+          "diff": 0.131,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.351,
+          "b": 0.235,
+          "diff": -0.116,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.221,
+          "b": 0.295,
+          "diff": 0.074,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.302,
+          "b": 0.279,
+          "diff": -0.023,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.808,
+          "b": 0.838,
+          "diff": 0.03,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.097,
+          "b": 0.052,
+          "diff": -0.045,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.025,
+          "b": 0.016,
+          "diff": -0.009,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.596,
+          "b": 0.633,
+          "diff": 0.037,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.046,
+          "b": 0.039,
+          "diff": -0.007,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.601,
+          "b": 0.613,
+          "diff": 0.012,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.211,
+          "b": 0.24,
+          "diff": 0.029,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.208,
+          "diff": -0.021,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.186,
+          "b": 0.228,
+          "diff": 0.042,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.164,
+          "b": 0.331,
+          "diff": 0.167,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "people"
+      ],
+      "evidence": [
+        "soci-05",
+        "soci-19",
+        "feat-27"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

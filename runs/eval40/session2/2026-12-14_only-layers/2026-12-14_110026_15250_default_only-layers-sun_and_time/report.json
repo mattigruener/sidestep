@@ -1,0 +1,200 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:00",
+      "arrive": "16:28",
+      "extra_min": 12.3,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_b414880f36",
+          "name": "Bench, Cambridge Common",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.376244,
+          "lon": -71.120108,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "at_min": 971.8,
+          "at": "16:12",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 15.6,
+        "route": 21.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+12.3 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:00, arrive 16:28"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Cambridge Common: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.41,
+          "b": 0.333,
+          "diff": -0.077,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.42,
+          "b": 0.508,
+          "diff": 0.088,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.206,
+          "b": 0.159,
+          "diff": -0.047,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.39,
+          "b": 0.582,
+          "diff": 0.192,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.827,
+          "b": 0.799,
+          "diff": -0.028,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.182,
+          "b": 0.175,
+          "diff": -0.007,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.026,
+          "b": 0.014,
+          "diff": -0.012,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.68,
+          "b": 0.697,
+          "diff": 0.017,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.066,
+          "b": 0.069,
+          "diff": 0.003,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.522,
+          "b": 0.443,
+          "diff": -0.079,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.327,
+          "b": 0.406,
+          "diff": 0.079,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.255,
+          "b": 0.363,
+          "diff": 0.108,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.252,
+          "b": 0.121,
+          "diff": -0.131,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.155,
+          "b": 0.084,
+          "diff": -0.071,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in nature, but not along a busy road, reduced rumination and its neural correlate.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Bratman, Daily, Levy, Gross (2015) The benefits of nature experience: Improved affect and cognition. Landscape and Urban Planning",
+          "doi": "10.1016/j.landurbplan.2015.02.005",
+          "finding": "Reviews evidence that brief nature contact improves mood and reduces negative affect.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.landurbplan.2015.02.005",
+            "title": "The benefits of nature experience: Improved affect and cognition",
+            "year": 2015,
+            "authors": "Bratman, Daily, Levy",
+            "journal": "Landscape and Urban Planning"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

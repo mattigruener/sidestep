@@ -1,0 +1,14 @@
+# the agent
+smolagents[litellm]==1.26.0
+litellm==1.112.2
+jinja2
+numpy>=1.24
+pandas>=2.0
+pyproj>=3.4
+shapely>=2.0
+scipy>=1.11
+# rebuilding the data (scores/, agent/citydb/places.py, place_data/)
+geopandas>=1.0
+pyogrio>=0.9
+pyyaml>=6.0
+requests>=2.31

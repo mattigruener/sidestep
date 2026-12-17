@@ -1,0 +1,146 @@
+{
+  "status": "submitted",
+  "pid": 35701,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.381121,
+          -71.138538
+        ]
+      ],
+      "depart": "09:30",
+      "stops": [
+        {
+          "place_id": "p_50b12121e4",
+          "minutes": 5
+        }
+      ],
+      "change": "Leave 10 minutes earlier, at 9:30. Walk down Huron Ave and stop for a coffee at kismet coffee (358 Huron Ave). Then carry on to work.",
+      "why": "You miss easy, unplanned company, and a short chat at a cafe counter is a small, low-pressure way to get it. A brief friendly exchange with a barista raised belonging in field experiments. Going to the same cafe at the same time each week helps familiar faces build up. The stop is 5 minutes plus about 2 minutes of detour, so about 7 extra minutes, inside your 10. Leaving at 9:30 keeps your 10:13 start. Local businesses along the route score 0.13 with the stop, against 0.005 on your usual walk. Shopfront activity goes from 0.09 to 0.18.",
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03"
+      ],
+      "scores": {
+        "local": [
+          0.005,
+          0.134
+        ],
+        "frontage": [
+          0.088,
+          0.181
+        ],
+        "people": [
+          0.404,
+          0.409
+        ]
+      },
+      "when": "Walk to work, leaving 9:30 am",
+      "caveats": "Scores are modelled. The extra walking time is my estimate, since I could not time the route. Hours come from the city listing. Whether the staff chat is up to the day. The stop is a coffee, and you can make it shorter if you are running late.",
+      "index": 0,
+      "route_id": "r4",
+      "arrive": "10:09",
+      "extra_min": 6.2,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_50b12121e4",
+          "name": "kismet coffee",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.381121,
+          "lon": -71.138538,
+          "hours": "Mo-Su 07:00-22:00",
+          "hours_source": "city",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 590.9,
+          "at": "09:51",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 2,
+      "mode": "walk",
+      "via": [
+        [
+          42.383199,
+          -71.119797
+        ]
+      ],
+      "depart": "20:30",
+      "stops": [
+        {
+          "place_id": "p_5d57b0b829",
+          "minutes": 5
+        }
+      ],
+      "change": "After dinner, walk a few doors south on Mass Ave to Honeycomb Creamery (1702 Mass Ave). Have a small treat there for about 5 minutes, then walk home as usual.",
+      "why": "The walk home is quiet, and dinner out is already your social moment. Adding a small shared-space stop in a lively spot lets you share a small moment with the staff and others. Mass Ave in the evening has more shopfronts and independent businesses than your usual route (local 0.16 vs 0.05, shopfronts 0.17 vs 0.11). It costs about 5 minutes at the counter plus about 3 minutes of detour, so about 8 extra minutes. You leave at 8:30 as usual.",
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03"
+      ],
+      "scores": {
+        "local": [
+          0.047,
+          0.16
+        ],
+        "frontage": [
+          0.108,
+          0.173
+        ],
+        "people": [
+          0.328,
+          0.352
+        ]
+      },
+      "when": "Walk home after the meal, leaving 8:30 pm",
+      "caveats": "Honeycomb is listed as open until 10 pm, but OSM hours may be out of date. It is dark by then, and your usual route scores well for lighting (0.96). I have not checked lighting on the short stretch to the creamery, though it is on Mass Ave. The extra time is an estimate. The gain in people about is small.",
+      "index": 1,
+      "route_id": "r5",
+      "arrive": "21:16",
+      "extra_min": 6.9,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_5d57b0b829",
+          "name": "Honeycomb Creamery",
+          "category": "food",
+          "subcategory": "ice_cream",
+          "lat": 42.383199,
+          "lon": -71.119797,
+          "hours": "Su-Th 12:00-22:00; Fr,Sa 12:00-23:00",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1231.9,
+          "at": "20:32",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Two small tries for the days you walk. On the way to work, leave at 9:30 and stop for 5 minutes at kismet coffee on Huron Ave. Going to the same spot at the same time each week lets you become a familiar face, and a short hello with the barista can lift your mood. After dinner, pop into Honeycomb Creamery on Mass Ave for a small treat before the walk home. Both fit inside your time, and neither needs you to reach out to anyone. Walking home from work to dinner has no spare time, so I left it as it is.",
+  "considered": "The walk from work to the meal has no slack: you leave at 5:30 and must arrive by 5:58, and the walk takes 28 minutes. I did not change it. I considered Fresh Pond and the park routes for awe and green space. The evidence for them is weaker for companionship, and the evening walk is in the dark. I also considered other cafes (Hi-Rise, Pebbles Studio). I chose kismet and Honeycomb because they sit closest to the route and are open when you pass.",
+  "stats": {
+    "steps": 7,
+    "tool_calls": 18,
+    "input_tokens": 173780,
+    "output_tokens": 7798,
+    "cost_usd": 0.1711,
+    "seconds": 62.3
+  },
+  "error": null
+}

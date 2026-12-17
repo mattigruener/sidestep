@@ -1,0 +1,167 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "07:55",
+      "arrive": "08:01",
+      "extra_min": 4.6,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_8da0d3f2ac",
+          "name": "Bench, Sennott Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.36821,
+          "lon": -71.099335,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 477.2,
+          "at": "07:57",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 1.5,
+        "route": 3.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.6 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:55, arrive 08:01"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Sennott Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.158,
+          "b": 0.227,
+          "diff": 0.069,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.364,
+          "b": 0.462,
+          "diff": 0.098,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.415,
+          "b": 0.209,
+          "diff": -0.206,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.415,
+          "b": 0.529,
+          "diff": 0.114,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.656,
+          "b": 0.703,
+          "diff": 0.047,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.12,
+          "b": 0.149,
+          "diff": 0.029,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.555,
+          "b": 0.53,
+          "diff": -0.025,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.04,
+          "b": 0.088,
+          "diff": 0.048,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.301,
+          "b": 0.365,
+          "diff": 0.064,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.21,
+          "b": 0.063,
+          "diff": -0.147,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.165,
+          "b": 0.373,
+          "diff": 0.208,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.043,
+          "diff": 0.043,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.693,
+          "b": 0.122,
+          "diff": -0.571,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "safety"
+      ],
+      "evidence": [
+        "phys-15",
+        "phys-16"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r11",
+      "depart": "07:35",
+      "arrive": "08:05",
+      "extra_min": 8.0,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.6,
+        "route": 29.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:35, arrive 08:05"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.089,
+          "b": 0.105,
+          "diff": 0.016
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.318,
+          "b": 0.264,
+          "diff": -0.054
+        },
+        "frontage": {
+          "a": 0.213,
+          "b": 0.515,
+          "diff": 0.302
+        },
+        "green": {
+          "a": 0.393,
+          "b": 0.274,
+          "diff": -0.119
+        },
+        "safety": {
+          "a": 0.612,
+          "b": 0.613,
+          "diff": 0.001
+        },
+        "sun": {
+          "a": 0.257,
+          "b": 0.112,
+          "diff": -0.145
+        },
+        "water": {
+          "a": 0.053,
+          "b": 0.041,
+          "diff": -0.012
+        },
+        "people": {
+          "a": 0.762,
+          "b": 0.724,
+          "diff": -0.038
+        },
+        "birdsong": {
+          "a": 0.042,
+          "b": 0.03,
+          "diff": -0.012
+        },
+        "air": {
+          "a": 0.151,
+          "b": 0.181,
+          "diff": 0.03
+        },
+        "history": {
+          "a": 0.224,
+          "b": 0.099,
+          "diff": -0.125
+        },
+        "dogs": {
+          "a": 0.348,
+          "b": 0.164,
+          "diff": -0.184
+        },
+        "culture": {
+          "a": 0.047,
+          "b": 0.157,
+          "diff": 0.11
+        },
+        "local": {
+          "a": 0.071,
+          "b": 0.555,
+          "diff": 0.484
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting lowered rumination, unlike a walk along a busy road. Walks in less green places may help less, and this one is much shorter.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Kross et al. (2013) Facebook Use Predicts Declines in Subjective Well-Being in Young Adults. PLoS ONE",
+          "doi": "10.1371/journal.pone.0069841",
+          "finding": "More time on Facebook predicted lower moment-to-moment well-being in young adults.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1371/journal.pone.0069841",
+            "title": "Facebook Use Predicts Declines in Subjective Well-Being in Young Adults",
+            "year": 2013,
+            "authors": "Kross, Verduyn, Demiralp",
+            "journal": "PLoS ONE"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r13",
+      "depart": "18:10",
+      "arrive": "18:39",
+      "extra_min": 7.5,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.7,
+        "route": 29.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.5 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:10, arrive 18:39"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.113,
+          "b": 0.112,
+          "diff": -0.001
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.297,
+          "b": 0.264,
+          "diff": -0.033
+        },
+        "frontage": {
+          "a": 0.403,
+          "b": 0.515,
+          "diff": 0.112
+        },
+        "green": {
+          "a": 0.303,
+          "b": 0.274,
+          "diff": -0.029
+        },
+        "safety": {
+          "a": 0.565,
+          "b": 0.613,
+          "diff": 0.048
+        },
+        "sun": {
+          "a": 0.177,
+          "b": 0.24,
+          "diff": 0.063
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.041,
+          "diff": -0.029
+        },
+        "people": {
+          "a": 0.806,
+          "b": 0.756,
+          "diff": -0.05
+        },
+        "birdsong": {
+          "a": 0.017,
+          "b": 0.016,
+          "diff": -0.001
+        },
+        "air": {
+          "a": 0.233,
+          "b": 0.249,
+          "diff": 0.016
+        },
+        "history": {
+          "a": 0.144,
+          "b": 0.099,
+          "diff": -0.045
+        },
+        "dogs": {
+          "a": 0.151,
+          "b": 0.148,
+          "diff": -0.003
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.157,
+          "diff": 0.017
+        },
+        "local": {
+          "a": 0.211,
+          "b": 0.555,
+          "diff": 0.344
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A walk in a natural setting reduced rumination, a process linked to feeling bad about yourself.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

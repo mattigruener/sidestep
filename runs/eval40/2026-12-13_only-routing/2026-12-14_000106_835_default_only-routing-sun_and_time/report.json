@@ -1,0 +1,365 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r9",
+      "depart": "07:38",
+      "arrive": "08:10",
+      "extra_min": 4.8,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Historical Commission, 831 Mass Ave (plaques and old buildings on the Mass Ave stretch)",
+            "pt": [
+              42.3668,
+              -71.1055
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Cambridge Historical Commission, 831 Mass Ave (plaques and old buildings on the Mass Ave stretch)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3668,
+          "lon": -71.1055,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "at_min": 462.9,
+          "at": "07:43",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.7,
+        "route": 28.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.8 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:38, arrive 08:10"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Cambridge Historical Commission, 831 Mass Ave (plaques and old buildings on the Mass Ave stretch): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.378,
+          "b": 0.162,
+          "diff": -0.216,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.355,
+          "b": 0.342,
+          "diff": -0.013,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.241,
+          "b": 0.363,
+          "diff": 0.122,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.373,
+          "b": 0.313,
+          "diff": -0.06,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.658,
+          "diff": -0.117,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.156,
+          "b": 0.113,
+          "diff": -0.043,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.593,
+          "b": 0.607,
+          "diff": 0.014,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.122,
+          "b": 0.058,
+          "diff": -0.064,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.46,
+          "b": 0.302,
+          "diff": -0.158,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.253,
+          "b": 0.294,
+          "diff": 0.041,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.319,
+          "b": 0.266,
+          "diff": -0.053,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.184,
+          "b": 0.098,
+          "diff": -0.086,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.18,
+          "b": 0.395,
+          "diff": 0.215,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Jenkins, A. & Mostafa, T. (2015) The effects of learning on wellbeing for older adults in England. Ageing & Society",
+          "finding": "Taking part in learning, including informal learning, was linked to higher wellbeing. The sample was older adults, so it may not transfer fully to you.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "not_found",
+            "title_match": 1.0,
+            "closest": {
+              "doi": "10.1017/s0144686x14000762",
+              "title": "The effects of learning on wellbeing for older adults in England",
+              "year": 2014,
+              "authors": "JENKINS, MOSTAFA",
+              "journal": "Ageing and Society"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 2,
+      "route_id": "r7",
+      "depart": "21:00",
+      "arrive": "21:18",
+      "extra_min": 5.3,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Square, Mass Ave (City Hall area)",
+            "pt": [
+              42.3654,
+              -71.1038
+            ]
+          },
+          "match": "osm",
+          "off_m": 21,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.365509,
+          "lon": -71.104001,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 5.0,
+          "dist_m": 10,
+          "at_min": 1268.1514100786262,
+          "at": "21:08",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 12.7,
+        "route": 13.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.3 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 21:00, arrive 21:18"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Central Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.7,
+        "route": 13.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.156,
+          "b": 0.136,
+          "diff": -0.02,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": 0.907,
+          "b": 0.937,
+          "diff": 0.03,
+          "stop_min": 5.0
+        },
+        "canopy": {
+          "a": 0.238,
+          "b": 0.173,
+          "diff": -0.065,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.563,
+          "b": 0.615,
+          "diff": 0.052,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.21,
+          "b": 0.178,
+          "diff": -0.032,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.438,
+          "b": 0.442,
+          "diff": 0.004,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.74,
+          "diff": 0.048,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.013,
+          "b": 0.01,
+          "diff": -0.003,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.291,
+          "b": 0.252,
+          "diff": -0.039,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.495,
+          "b": 0.508,
+          "diff": 0.013,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.192,
+          "diff": -0.003,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.25,
+          "b": 0.178,
+          "diff": -0.072,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.733,
+          "b": 0.807,
+          "diff": 0.074,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Jenkins, A. & Mostafa, T. (2015) The effects of learning on wellbeing for older adults in England. Ageing & Society",
+          "finding": "Learning activity was associated with better wellbeing. The study was of older adults.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "not_found",
+            "title_match": 1.0,
+            "closest": {
+              "doi": "10.1017/s0144686x14000762",
+              "title": "The effects of learning on wellbeing for older adults in England",
+              "year": 2014,
+              "authors": "JENKINS, MOSTAFA",
+              "journal": "Ageing and Society"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

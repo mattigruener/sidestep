@@ -1,0 +1,118 @@
+{
+  "status": "submitted",
+  "pid": 47104,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.374945,
+          -71.109423
+        ]
+      ],
+      "depart": "08:05",
+      "stops": [
+        {
+          "place_id": "p_f2f297342e",
+          "minutes": 5
+        }
+      ],
+      "change": "Leave at 08:05 and walk up toward Cambridge Street instead of Mass Ave. Pick up a coffee or pastry at Asaro Bakery & Cafe (about 5 minutes), then cut across to work.",
+      "why": "This is a small stretch of the day that you choose, and nobody else's schedule decides it. You pick the route, the stop and what to order. The evidence says a route that differs from your usual one, and a small choice of detour, support a sense of control and better mood (psyc-14, psyc-20). I estimate about 5 extra minutes, mostly the stop. The walk itself is about the same length, so leaving at 08:05 keeps the 08:41 start safe.",
+      "evidence": [
+        "psyc-14",
+        "psyc-20"
+      ],
+      "scores": {},
+      "when": "Morning walk to work, leaving 08:05 instead of 08:15",
+      "caveats": "The evidence is correlational and not about commutes in particular. I could not route or score this path, so the walking time is my estimate. Asaro's hours (07:00-16:00) come from OSM, not the city. The cafe stop is optional: skip it if the morning is tight and you still arrive on time.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "08:40",
+      "extra_min": 9.3,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_f2f297342e",
+          "name": "Asaro Bakery & Cafe",
+          "category": "food",
+          "subcategory": "bakery",
+          "lat": 42.374945,
+          "lon": -71.109423,
+          "hours": "Mo-Su 07:00-16:00",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 506.0,
+          "at": "08:26",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    },
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.373644,
+          -71.110244
+        ]
+      ],
+      "depart": "16:30",
+      "stops": [
+        {
+          "place_id": "p_0c04b5a120",
+          "minutes": 3
+        }
+      ],
+      "change": "Leaving work at 16:30, walk east through Joan Lorentz Park and sit on a bench for about 3 minutes. Then carry on south to Riverside by whichever streets you like.",
+      "why": "This is a few minutes of the day that are yours: you decide whether to pause and which way to go home. It is a different route from the Mass Ave one (psyc-14, psyc-20). The park is green and has benches, and the walk is about the same length, so the extra time is mostly the pause, roughly 3 to 5 minutes. You would be home at about 17:00 instead of 16:56. That is later than your 4:30 target, which the baseline walk already misses.",
+      "evidence": [
+        "psyc-14",
+        "psyc-20"
+      ],
+      "scores": {},
+      "when": "Walk home after work, 16:30",
+      "caveats": "I could not route or score this path, so the walking time is my estimate. The bench hours are assumed (24/7) and the park is open dawn-dusk. It is daylight at 16:30, with sunset at 18:37. If the kids need you home sooner, skip the bench and just walk through the park.",
+      "index": 1,
+      "route_id": "r4",
+      "arrive": "17:01",
+      "extra_min": 5.6,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_0c04b5a120",
+          "name": "Bench, Joan Lorentz Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.373644,
+          "lon": -71.110244,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1000.2,
+          "at": "16:40",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Here are two small things you could try, and both are yours to decide. In the morning, leave about ten minutes earlier and walk up to Asaro Bakery on Cambridge Street for a coffee before work. On the way home, cut through Joan Lorentz Park and take a few minutes on a bench. Neither adds much time, and you can drop either one whenever the day needs it. Choosing a different way, even a small one, is a simple way to have a bit of the day be your own.",
+  "considered": "I looked at Quincy Square and Guffey Park, which are already on your usual route, so they wouldn't count as a change. I also looked at cafes near Mass Ave (Faro, Blue Bottle, Tatte) and the Charles riverside. They are either on the usual route or too far out of the way for the 10-minute budget. I had no tool to route or score the new paths, so I kept the detours short.",
+  "stats": {
+    "steps": 7,
+    "tool_calls": 15,
+    "input_tokens": 132878,
+    "output_tokens": 6217,
+    "cost_usd": 0.1331,
+    "seconds": 52.2
+  },
+  "error": null
+}

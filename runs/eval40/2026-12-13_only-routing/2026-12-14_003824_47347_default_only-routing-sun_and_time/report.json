@@ -1,0 +1,384 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "06:38",
+      "arrive": "07:04",
+      "extra_min": 5.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank near Memorial Drive",
+            "pt": [
+              42.3695,
+              -71.117
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank near Memorial Drive",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3695,
+          "lon": -71.117,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 418.6,
+          "at": "06:59",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 20.2,
+        "route": 25.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:38, arrive 07:04"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank near Memorial Drive: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.636,
+          "b": 0.474,
+          "diff": -0.162,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.58,
+          "b": 0.463,
+          "diff": -0.117,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.2,
+          "diff": -0.024,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.402,
+          "b": 0.382,
+          "diff": -0.02,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.834,
+          "b": 0.833,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": 0.114,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.054,
+          "diff": 0.052,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.565,
+          "b": 0.536,
+          "diff": -0.029,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.27,
+          "b": 0.188,
+          "diff": -0.082,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.755,
+          "b": 0.625,
+          "diff": -0.13,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.284,
+          "b": 0.267,
+          "diff": -0.017,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.213,
+          "b": 0.22,
+          "diff": 0.007,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.155,
+          "b": 0.382,
+          "diff": 0.227,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.134,
+          "b": 0.097,
+          "diff": -0.037,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Golden et al. (2005) The efficacy of light therapy in the treatment of mood disorders: a review and meta-analysis of the evidence. American Journal of Psychiatry",
+          "doi": "10.1176/appi.ajp.162.4.656",
+          "finding": "Bright-light exposure, especially in the morning, reduced depressive symptoms in seasonal and non-seasonal depression.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1176/appi.ajp.162.4.656",
+            "title": "The Efficacy of Light Therapy in the Treatment of Mood Disorders: A Review and Meta-Analysis of the Evidence",
+            "year": 2005,
+            "authors": "Golden, Gaynes, Ekstrom",
+            "journal": "American Journal of Psychiatry"
+          }
+        },
+        {
+          "citation": "Bratman et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting lowered rumination, a risk factor for low mood, compared with an urban walk.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "16:45",
+      "arrive": "17:12",
+      "extra_min": 7.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common (west edge, Garden St)",
+            "pt": [
+              42.378,
+              -71.1222
+            ]
+          },
+          "match": "places",
+          "off_m": 63,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1012.5545868382198,
+          "at": "16:53",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 20.2,
+        "route": 27.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 17:12"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.487,
+          "b": 0.295,
+          "diff": -0.192,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.58,
+          "b": 0.464,
+          "diff": -0.116,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.242,
+          "diff": 0.018,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.402,
+          "b": 0.465,
+          "diff": 0.063,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.834,
+          "b": 0.73,
+          "diff": -0.104,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.08,
+          "b": 0.112,
+          "diff": 0.032,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.0,
+          "diff": -0.002,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.661,
+          "diff": -0.031,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.071,
+          "b": 0.052,
+          "diff": -0.019,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.63,
+          "b": 0.425,
+          "diff": -0.205,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.284,
+          "b": 0.371,
+          "diff": 0.087,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.323,
+          "diff": 0.114,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.155,
+          "b": 0.12,
+          "diff": -0.035,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.134,
+          "b": 0.178,
+          "diff": 0.044,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "Walking in green natural settings reduced rumination compared with walking in an urban setting.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

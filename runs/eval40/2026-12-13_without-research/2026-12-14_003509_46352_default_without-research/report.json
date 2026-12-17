@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "15:30",
+      "arrive": "15:42",
+      "extra_min": 8.1,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_8271098b37",
+          "name": "Bench, Danehy Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.388661,
+          "lon": -71.133396,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 9,
+          "at_min": 933.0,
+          "at": "15:33",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 4.1,
+        "route": 7.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.1 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:42"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Danehy Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.603,
+          "b": 0.598,
+          "diff": -0.005,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.558,
+          "b": 0.807,
+          "diff": 0.249,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.105,
+          "diff": -0.09,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.411,
+          "b": 0.785,
+          "diff": 0.374,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.911,
+          "b": 0.928,
+          "diff": 0.017,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.302,
+          "b": 0.299,
+          "diff": -0.003,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.064,
+          "b": 0.209,
+          "diff": 0.145,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.406,
+          "b": 0.405,
+          "diff": -0.001,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.124,
+          "b": 0.194,
+          "diff": 0.07,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.748,
+          "b": 0.807,
+          "diff": 0.059,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.322,
+          "diff": 0.113,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "birdsong",
+        "canopy",
+        "green",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Kaplan, S. (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Brief contact with green settings restores attention and mental energy, supporting a feeling of being refreshed rather than drained.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        },
+        {
+          "citation": "Thompson Coon, J. et al. (2011) Does participating in physical activity in outdoor natural environments have a greater effect on physical and mental wellbeing than physical activity indoors? Environmental Science & Technology",
+          "doi": "10.1021/es102947t",
+          "finding": "Activity outdoors in natural settings was linked to more energy and positive engagement and less tension than the same activity indoors.",
+          "sweep": {
+            "paper": "10.1021/es102947t",
+            "title": "Does Participating in Physical Activity in Outdoor Natural Environments Have a Greater Effect on Physical and Mental Wellbeing than Physical Activity Indoors? A Systematic Review",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1021/es102947t",
+            "title": "Does Participating in Physical Activity in Outdoor Natural Environments Have a Greater Effect on Physical and Mental Wellbeing than Physical Activity Indoors? A Systematic Review",
+            "year": 2011,
+            "authors": "Thompson Coon, Boddy, Stein",
+            "journal": "Environmental Science &amp; Technology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

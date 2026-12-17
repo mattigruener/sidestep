@@ -1,0 +1,378 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "06:50",
+      "arrive": "07:16",
+      "extra_min": 6.7,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_6f9ee1f65e",
+          "name": "Tatte Bakery & Cafe",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.364936,
+          "lon": -71.082691,
+          "hours": "Mo-Sa 07:00-20:00; Su 08:00-19:00",
+          "hours_source": "osm",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "at_min": 419.3,
+          "at": "06:59",
+          "open": false
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 19.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.7 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:50, arrive 07:16"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Tatte Bakery & Cafe is closed at 06:59 (Mo-Sa 07:00-20:00; Su 08:00-19:00)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.378,
+          "b": 0.415,
+          "diff": 0.037,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.317,
+          "diff": -0.079,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.252,
+          "diff": 0.091,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.277,
+          "diff": -0.031,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.772,
+          "diff": -0.041,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.174,
+          "b": 0.194,
+          "diff": 0.02,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.154,
+          "diff": -0.057,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.658,
+          "b": 0.582,
+          "diff": -0.076,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.075,
+          "b": 0.111,
+          "diff": 0.036,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.465,
+          "b": 0.557,
+          "diff": 0.092,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.099,
+          "diff": 0.016,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.187,
+          "diff": -0.008,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.082,
+          "diff": 0.077,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.193,
+          "diff": 0.118,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Bandura (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Confidence in your own abilities grows mainly from mastery experiences: succeeding at manageable tasks.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-295x.84.2.191",
+            "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+            "year": 1977,
+            "authors": "Bandura",
+            "journal": "Psychological Review"
+          }
+        },
+        {
+          "citation": "Craske, Treanor, Conway, Zbozinek & Vervliet (2014) Maximizing exposure therapy: An inhibitory learning approach. Behaviour Research and Therapy",
+          "doi": "10.1016/j.brat.2014.04.006",
+          "finding": "Repeated, graded contact with feared or avoided situations teaches people that they can cope, and that learning lasts longer when the situations vary.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.brat.2014.04.006",
+            "title": "Maximizing exposure therapy: An inhibitory learning approach",
+            "year": 2014,
+            "authors": "Craske, Treanor, Conway",
+            "journal": "Behaviour Research and Therapy"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "18:00",
+      "arrive": "18:28",
+      "extra_min": 8.4,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_e2f10278f5",
+          "name": "O'Connell Branch Library",
+          "category": "culture",
+          "subcategory": "library",
+          "lat": 42.370441,
+          "lon": -71.084823,
+          "hours": "Mo,Fr 10:00-18:00; Tu-Th 10:00-20:00",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1100.2,
+          "at": "18:20",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 22.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.4 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:28"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.376,
+          "b": 0.365,
+          "diff": -0.011,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.419,
+          "diff": 0.023,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.14,
+          "diff": -0.021,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.339,
+          "diff": 0.031,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.847,
+          "diff": 0.034,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.066,
+          "b": 0.086,
+          "diff": 0.02,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.146,
+          "diff": -0.065,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.618,
+          "diff": -0.053,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.038,
+          "b": 0.047,
+          "diff": 0.009,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.507,
+          "b": 0.544,
+          "diff": 0.037,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.218,
+          "diff": 0.135,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.175,
+          "b": 0.192,
+          "diff": 0.017,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.185,
+          "diff": 0.18,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.052,
+          "diff": -0.023,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Bandura (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Mastering manageable tasks is the strongest source of confidence in your own abilities.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-295x.84.2.191",
+            "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+            "year": 1977,
+            "authors": "Bandura",
+            "journal": "Psychological Review"
+          }
+        },
+        {
+          "citation": "Craske, Treanor, Conway, Zbozinek & Vervliet (2014) Maximizing exposure therapy: An inhibitory learning approach. Behaviour Research and Therapy",
+          "doi": "10.1016/j.brat.2014.04.006",
+          "finding": "Approaching avoided situations step by step, and varying them, builds a lasting sense that you can cope.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.brat.2014.04.006",
+            "title": "Maximizing exposure therapy: An inhibitory learning approach",
+            "year": 2014,
+            "authors": "Craske, Treanor, Conway",
+            "journal": "Behaviour Research and Therapy"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

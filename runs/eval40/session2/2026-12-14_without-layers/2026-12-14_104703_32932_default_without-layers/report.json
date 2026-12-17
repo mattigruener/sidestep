@@ -1,0 +1,338 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "08:05",
+      "arrive": "08:24",
+      "extra_min": 6.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common (east edge, by Mass Ave)",
+            "pt": [
+              42.379,
+              -71.1197
+            ]
+          },
+          "match": "places",
+          "off_m": 156,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 122,
+          "at_min": 490.4405770689832,
+          "at": "08:10",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.3,
+        "route": 19.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 08:05, arrive 08:24"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Cambridge Common is 122 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.564,
+          "b": 0.527,
+          "diff": -0.037,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.678,
+          "b": 0.493,
+          "diff": -0.185,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.094,
+          "b": 0.208,
+          "diff": 0.114,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.504,
+          "b": 0.396,
+          "diff": -0.108,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.902,
+          "b": 0.866,
+          "diff": -0.036,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.188,
+          "b": 0.116,
+          "diff": -0.072,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.511,
+          "b": 0.62,
+          "diff": 0.109,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.233,
+          "b": 0.162,
+          "diff": -0.071,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.814,
+          "b": 0.649,
+          "diff": -0.165,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.308,
+          "b": 0.18,
+          "diff": -0.128,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.204,
+          "diff": -0.022,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.087,
+          "b": 0.123,
+          "diff": 0.036,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.066,
+          "diff": 0.066,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "psyc-06",
+        "spir-09",
+        "gaps-psych-04"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "17:00",
+      "arrive": "17:19",
+      "extra_min": 5.6,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Science Center Plaza / edge of Harvard Yard",
+            "pt": [
+              42.3775,
+              -71.1167
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Harvard Science Center Plaza / edge of Harvard Yard",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3775,
+          "lon": -71.1167,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1030.4,
+          "at": "17:10",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 13.3,
+        "route": 18.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.6 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:19"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Harvard Science Center Plaza / edge of Harvard Yard: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.557,
+          "b": 0.292,
+          "diff": -0.265,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.678,
+          "b": 0.514,
+          "diff": -0.164,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.094,
+          "b": 0.127,
+          "diff": 0.033,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.504,
+          "b": 0.41,
+          "diff": -0.094,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.902,
+          "b": 0.766,
+          "diff": -0.136,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.138,
+          "b": 0.11,
+          "diff": -0.028,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.478,
+          "b": 0.637,
+          "diff": 0.159,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.114,
+          "b": 0.05,
+          "diff": -0.064,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.844,
+          "b": 0.564,
+          "diff": -0.28,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.308,
+          "b": 0.184,
+          "diff": -0.124,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.202,
+          "b": 0.202,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.087,
+          "b": 0.241,
+          "diff": 0.154,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "psyc-15",
+        "gaps-psych-01",
+        "envi-20",
+        "spir-03"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

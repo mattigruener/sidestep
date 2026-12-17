@@ -1,0 +1,332 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "16:45",
+      "arrive": "17:15",
+      "extra_min": 9.4,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_55fcfd21cb",
+          "name": "Riverbend Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368492,
+          "lon": -71.117086,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1010.1,
+          "at": "16:50",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 20.2,
+        "route": 26.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.4 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 17:15"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "6 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.487,
+          "b": 0.273,
+          "diff": -0.214,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.58,
+          "b": 0.512,
+          "diff": -0.068,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.159,
+          "diff": -0.065,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.402,
+          "b": 0.46,
+          "diff": 0.058,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.834,
+          "b": 0.777,
+          "diff": -0.057,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.08,
+          "b": 0.166,
+          "diff": 0.086,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.214,
+          "diff": 0.212,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.634,
+          "diff": -0.058,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.071,
+          "b": 0.041,
+          "diff": -0.03,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.63,
+          "b": 0.467,
+          "diff": -0.163,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.284,
+          "b": 0.196,
+          "diff": -0.088,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.223,
+          "diff": 0.014,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.155,
+          "b": 0.356,
+          "diff": 0.201,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.134,
+          "b": 0.083,
+          "diff": -0.051,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "sun",
+        "water"
+      ],
+      "evidence": [
+        "feat-00",
+        "feat-06",
+        "psyc-06",
+        "psyc-07",
+        "psyc-21",
+        "psyc-09"
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r9",
+      "depart": "06:37",
+      "arrive": "07:04",
+      "extra_min": 6.4,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_55fcfd21cb",
+          "name": "Riverbend Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368492,
+          "lon": -71.117086,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 418.5,
+          "at": "06:58",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 20.2,
+        "route": 26.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:37, arrive 07:04"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.636,
+          "b": 0.414,
+          "diff": -0.222,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.58,
+          "b": 0.513,
+          "diff": -0.067,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.169,
+          "diff": -0.055,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.402,
+          "b": 0.448,
+          "diff": 0.046,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.834,
+          "b": 0.792,
+          "diff": -0.042,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": 0.237,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.143,
+          "diff": 0.141,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.565,
+          "b": 0.536,
+          "diff": -0.029,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.27,
+          "b": 0.173,
+          "diff": -0.097,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.755,
+          "b": 0.582,
+          "diff": -0.173,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.284,
+          "b": 0.219,
+          "diff": -0.065,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.213,
+          "b": 0.227,
+          "diff": 0.014,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.155,
+          "b": 0.368,
+          "diff": 0.213,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.134,
+          "b": 0.093,
+          "diff": -0.041,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "sun",
+        "water"
+      ],
+      "evidence": [
+        "feat-20",
+        "feat-06",
+        "psyc-06",
+        "feat-00"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

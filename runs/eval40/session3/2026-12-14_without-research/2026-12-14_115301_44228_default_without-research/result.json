@@ -1,0 +1,145 @@
+{
+  "status": "submitted",
+  "pid": 44228,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:00",
+      "stops": [
+        {
+          "place_id": "p_f0361d8c05",
+          "minutes": 8
+        }
+      ],
+      "change": "Walk home via Main St and stop at Bakey (238 Main St) for about 8 minutes. Order something you haven't tried and chat with the person at the counter, then carry on home.",
+      "why": "You want to trust that you can handle new things, and you've started avoiding the unfamiliar. A small, low-stakes new thing (a new place, ordering, a few words with a stranger) is a way to prove to yourself that you can cope. It's a short stop right after work, in daylight (sunset 18:37), so it's easy to keep up as a weekly habit. The route is 0.6 min longer to walk, plus 8 min at the cafe, so about 8.6 extra minutes, within your 10. This stretch is livelier: shopfronts 0.16 to 0.36, people about 0.67 to 0.72, culture 0.005 to 0.11. The cost is a busier, noisier, less traffic-calm street (traffic safety 0.81 to 0.68, quietness 0.38 to 0.27). Bakey is open 06:30-21:00 (hours from OSM).",
+      "evidence": [
+        {
+          "citation": "Bandura, A. (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Confidence in one's abilities grows mainly from personally succeeding at manageable tasks (mastery experiences), so small successes with the unfamiliar build self-efficacy."
+        },
+        {
+          "citation": "Kashdan, T.B. & Rottenberg, J. (2010) Psychological flexibility as a fundamental aspect of health. Clinical Psychology Review",
+          "doi": "10.1016/j.cpr.2010.03.005",
+          "finding": "Engaging with new and uncertain situations rather than avoiding them is linked to better psychological health."
+        }
+      ],
+      "scores": {
+        "people": [
+          0.671,
+          0.716
+        ],
+        "frontage": [
+          0.161,
+          0.363
+        ],
+        "culture": [
+          0.005,
+          0.109
+        ],
+        "safety": [
+          0.813,
+          0.675
+        ]
+      },
+      "when": "After work, leaving at 18:00",
+      "caveats": "Scores are modelled, not measured. The street is busier and has more crashes per km. Bakey's hours come from OSM and may change. Cafe wait times are unknown; skip the stop if you're short on time. Take it a step at a time, there is no pressure to chat.",
+      "index": 0,
+      "arrive": "18:28",
+      "extra_min": 8.6,
+      "stop_min": 8.0,
+      "places": [
+        {
+          "id": "p_f0361d8c05",
+          "name": "Bakey",
+          "category": "food",
+          "subcategory": "bakery",
+          "lat": 42.362136,
+          "lon": -71.084563,
+          "hours": "Mo-Su 06:30-21:00",
+          "hours_source": "osm",
+          "stop_min": 8.0,
+          "dist_m": 0,
+          "at_min": 1086.4,
+          "at": "18:06",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "06:58",
+      "stops": [
+        {
+          "place_id": "p_6f9ffb9035",
+          "minutes": 0
+        }
+      ],
+      "change": "Leave 2 minutes earlier and go via Ed Walsh's Way, along Kendall Street past the Nerve Center artwork, rather than your usual streets. Treat it as a small exploration.",
+      "why": "Choosing a slightly different street gives you a tiny, safe dose of unfamiliarity that you control. It's the kind of step that shows you can handle new things. It adds about 1.1 min, so leaving at 06:58 still gets you in by 07:19. Scores are almost unchanged (safety 0.81 to 0.82, quietness 0.38 to 0.39), so it costs you nothing in comfort.",
+      "evidence": [
+        {
+          "citation": "Bandura, A. (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Mastery experiences with manageable challenges are the strongest source of self-efficacy."
+        }
+      ],
+      "scores": {
+        "culture": [
+          0.005,
+          0.015
+        ],
+        "safety": [
+          0.813,
+          0.817
+        ],
+        "noise": [
+          0.378,
+          0.391
+        ]
+      },
+      "when": "Morning walk to work, leaving 06:58",
+      "caveats": "The change is modest, and the data can't tell how new the street feels to you. Work starts at 07:19, so the extra 1.1 min is covered by leaving 2 min earlier.",
+      "index": 1,
+      "arrive": "07:18",
+      "extra_min": 1.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_6f9ffb9035",
+          "name": "Ed Walsh's Way",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.363011,
+          "lon": -71.081998,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 431.0,
+          "at": "07:11",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Here are two small things to try. On the way home, pop into Bakey on Main Street for a few minutes. Order something you haven't had, and say hello to whoever serves you. It's a small new thing, done in daylight, and each time it goes fine it makes the unfamiliar feel a bit smaller. In the morning, leave 2 minutes earlier and go past Ed Walsh's Way and the street art. It's a different street, but just as easy, so you can get used to choosing something new. Neither takes you past your time limit.",
+  "considered": "I also tried a longer evening detour to the Broad Canal (+2.1 min) and a morning route via a cafe. I dropped them because they were less social and less of a clear 'new thing' to try than the cafe stop. I didn't suggest a library because none is open on the route at the right hours.",
+  "stats": {
+    "steps": 6,
+    "tool_calls": 16,
+    "input_tokens": 108514,
+    "output_tokens": 5472,
+    "cost_usd": 0.108,
+    "seconds": 45.7
+  },
+  "error": null
+}

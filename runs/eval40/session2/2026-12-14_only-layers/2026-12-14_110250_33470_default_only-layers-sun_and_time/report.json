@@ -1,0 +1,217 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r5",
+      "depart": "23:00",
+      "arrive": "23:14",
+      "extra_min": 7.8,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_90920b7413",
+          "name": "Bench on South Street",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.371325,
+          "lon": -71.120662,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1385.0,
+          "at": "23:05",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 6.4,
+        "route": 9.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.8 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 23:00, arrive 23:14"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench on South Street: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 6.4,
+        "route": 9.2
+      },
+      "scores": {
+        "noise": {
+          "a": 0.368,
+          "b": 0.607,
+          "diff": 0.239,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": 0.981,
+          "b": 0.764,
+          "diff": -0.217,
+          "stop_min": 5.0
+        },
+        "canopy": {
+          "a": 0.543,
+          "b": 0.471,
+          "diff": -0.072,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.361,
+          "b": 0.295,
+          "diff": -0.066,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.444,
+          "b": 0.36,
+          "diff": -0.084,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.596,
+          "b": 0.636,
+          "diff": 0.04,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.157,
+          "b": 0.078,
+          "diff": -0.079,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.323,
+          "b": 0.289,
+          "diff": -0.034,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.008,
+          "diff": -0.002,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.557,
+          "b": 0.658,
+          "diff": 0.101,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.42,
+          "diff": 0.077,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.015,
+          "b": 0.014,
+          "diff": -0.001,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.24,
+          "b": 0.151,
+          "diff": -0.089,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.412,
+          "b": 0.323,
+          "diff": -0.089,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "lighting",
+        "noise"
+      ],
+      "evidence": [
+        {
+          "citation": "Chang, Aeschbach, Duffy, Czeisler (2015) Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS",
+          "doi": "10.1073/pnas.1418490112",
+          "finding": "Reading on a light-emitting screen before bed delayed sleep onset and the body clock compared with reading a printed book.",
+          "sweep": {
+            "paper": "10.1073/pnas.1418490112",
+            "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1418490112",
+            "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+            "year": 2014,
+            "authors": "Chang, Aeschbach, Duffy",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Exelmans & Van den Bulck (2016) Bedtime mobile phone use and sleep in adults. Social Science & Medicine",
+          "doi": "10.1016/j.socscimed.2015.11.037",
+          "finding": "Using a phone in bed was linked to poorer sleep quality and more trouble falling asleep.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.socscimed.2015.11.037",
+            "title": "Bedtime mobile phone use and sleep in adults",
+            "year": 2016,
+            "authors": "Exelmans, Van den Bulck",
+            "journal": "Social Science &amp; Medicine"
+          }
+        },
+        {
+          "citation": "Basner et al. (2014) Auditory and non-auditory effects of noise on health. The Lancet",
+          "doi": "10.1016/S0140-6736(13)61613-X",
+          "finding": "Environmental noise raises arousal and disturbs sleep, so a quieter evening setting is the better one to wind down in.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(13)61613-x",
+            "title": "Auditory and non-auditory effects of noise on health",
+            "year": 2014,
+            "authors": "Basner, Babisch, Davis",
+            "journal": "The Lancet"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

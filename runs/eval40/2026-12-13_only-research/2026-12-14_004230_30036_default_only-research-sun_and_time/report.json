@@ -1,0 +1,432 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "06:44",
+      "arrive": "07:27",
+      "extra_min": 7.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Square",
+            "pt": [
+              42.3654,
+              -71.1038
+            ]
+          },
+          "match": "osm",
+          "off_m": 21,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.365509,
+          "lon": -71.104001,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 10,
+          "at_min": 415.980647532276,
+          "at": "06:56",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Main St at Ames St (Kendall)",
+            "pt": [
+              42.3625,
+              -71.0877
+            ]
+          },
+          "match": "places",
+          "off_m": 74,
+          "id": "p_f5c7f9742c",
+          "name": "Ames St @ Main St",
+          "category": "transit",
+          "subcategory": "bus_stop",
+          "lat": 42.363061,
+          "lon": -71.088174,
+          "hours": "Mo-Su 05:00-01:00",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 40,
+          "at_min": 434.13265730599096,
+          "at": "07:14",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Broad Canal Way",
+            "pt": [
+              42.3624,
+              -71.0835
+            ]
+          },
+          "match": "osm",
+          "off_m": 94,
+          "id": null,
+          "name": "Broad Canal Way",
+          "category": null,
+          "subcategory": "highway=residential",
+          "lat": 42.363229734698365,
+          "lon": -71.08328457192415,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 5,
+          "at_min": 442.8018336034208,
+          "at": "07:23",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 35.9,
+        "route": 43.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 07:27, after the fixed 07:26: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "3 places on the route and open (unsure: Central Square: hours unknown; Ames St @ Main St: hours assumed; Broad Canal Way: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.175,
+          "b": 0.262,
+          "diff": 0.087,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.497,
+          "b": 0.228,
+          "diff": -0.269,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.461,
+          "diff": 0.266,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.401,
+          "b": 0.207,
+          "diff": -0.194,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.63,
+          "diff": -0.093,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.153,
+          "b": 0.206,
+          "diff": 0.053,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.012,
+          "b": 0.067,
+          "diff": 0.055,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.675,
+          "b": 0.718,
+          "diff": 0.043,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.056,
+          "b": 0.066,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.347,
+          "b": 0.397,
+          "diff": 0.05,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.125,
+          "b": 0.278,
+          "diff": 0.153,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.249,
+          "b": 0.188,
+          "diff": -0.061,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.148,
+          "b": 0.184,
+          "diff": 0.036,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.141,
+          "b": 0.477,
+          "diff": 0.336,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "envi-12",
+        "feat-25",
+        "envi-11"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "15:50",
+      "arrive": "16:33",
+      "extra_min": 7.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Broad Canal Way",
+            "pt": [
+              42.3624,
+              -71.0835
+            ]
+          },
+          "match": "osm",
+          "off_m": 94,
+          "id": null,
+          "name": "Broad Canal Way",
+          "category": null,
+          "subcategory": "highway=residential",
+          "lat": 42.363229734698365,
+          "lon": -71.08328457192415,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 5,
+          "at_min": 954.2981674941801,
+          "at": "15:54",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Main St at Ames St (Kendall)",
+            "pt": [
+              42.3625,
+              -71.0877
+            ]
+          },
+          "match": "places",
+          "off_m": 74,
+          "id": "p_f5c7f9742c",
+          "name": "Ames St @ Main St",
+          "category": "transit",
+          "subcategory": "bus_stop",
+          "lat": 42.363061,
+          "lon": -71.088174,
+          "hours": "Mo-Su 05:00-01:00",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 40,
+          "at_min": 962.9673400535885,
+          "at": "16:03",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Central Square",
+            "pt": [
+              42.3654,
+              -71.1038
+            ]
+          },
+          "match": "osm",
+          "off_m": 21,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.365509,
+          "lon": -71.104001,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 10,
+          "at_min": 981.1194129478599,
+          "at": "16:21",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 35.9,
+        "route": 43.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:50, arrive 16:33"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "3 places on the route and open (unsure: Broad Canal Way: hours unknown; Ames St @ Main St: hours assumed; Central Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.177,
+          "b": 0.221,
+          "diff": 0.044,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.497,
+          "b": 0.228,
+          "diff": -0.269,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.461,
+          "diff": 0.266,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.401,
+          "b": 0.207,
+          "diff": -0.194,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.63,
+          "diff": -0.093,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.04,
+          "b": 0.133,
+          "diff": 0.093,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.012,
+          "b": 0.067,
+          "diff": 0.055,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.694,
+          "b": 0.772,
+          "diff": 0.078,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.028,
+          "b": 0.02,
+          "diff": -0.008,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.407,
+          "b": 0.401,
+          "diff": -0.006,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.125,
+          "b": 0.278,
+          "diff": 0.153,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.223,
+          "b": 0.148,
+          "diff": -0.075,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.148,
+          "b": 0.184,
+          "diff": 0.036,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.141,
+          "b": 0.477,
+          "diff": 0.336,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "envi-12",
+        "feat-25"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

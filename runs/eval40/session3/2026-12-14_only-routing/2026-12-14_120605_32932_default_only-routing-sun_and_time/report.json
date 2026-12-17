@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "17:00",
+      "arrive": "17:21",
+      "extra_min": 7.6,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Oxford Street, by the Harvard Museum of Natural History (a bench or the sidewalk edge)",
+            "pt": [
+              42.3792,
+              -71.116
+            ]
+          },
+          "match": "osm",
+          "off_m": 47,
+          "id": null,
+          "name": "Oxford Street",
+          "category": null,
+          "subcategory": "highway=tertiary",
+          "lat": 42.379259816771786,
+          "lon": -71.11656345262708,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 5.0,
+          "dist_m": 18,
+          "at_min": 1032.8362400702088,
+          "at": "17:13",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 13.3,
+        "route": 15.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.6 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:21"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Oxford Street: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.557,
+          "b": 0.491,
+          "diff": -0.066,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.678,
+          "b": 0.504,
+          "diff": -0.174,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.094,
+          "b": 0.118,
+          "diff": 0.024,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.504,
+          "b": 0.382,
+          "diff": -0.122,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.902,
+          "b": 0.835,
+          "diff": -0.067,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.138,
+          "b": 0.085,
+          "diff": -0.053,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.478,
+          "b": 0.591,
+          "diff": 0.113,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.114,
+          "b": 0.08,
+          "diff": -0.034,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.844,
+          "b": 0.763,
+          "diff": -0.081,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.308,
+          "b": 0.183,
+          "diff": -0.125,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.202,
+          "b": 0.206,
+          "diff": 0.004,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.087,
+          "b": 0.176,
+          "diff": 0.089,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.002,
+          "diff": 0.002,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Emmons, R. A., & McCullough, M. E. (2003) Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life. Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.84.2.377",
+          "finding": "People who regularly wrote down things they were grateful for reported better well-being than control groups.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-3514.84.2.377",
+            "title": "Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life.",
+            "year": 2003,
+            "authors": "Emmons, McCullough",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        },
+        {
+          "citation": "Seligman, M. E. P., Steen, T. A., Park, N., & Peterson, C. (2005) Positive psychology progress: Empirical validation of interventions. American Psychologist",
+          "doi": "10.1037/0003-066X.60.5.410",
+          "finding": "Writing down three good things each day raised happiness and lowered depressive symptoms for up to six months.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.60.5.410",
+            "title": "Positive Psychology Progress: Empirical Validation of Interventions.",
+            "year": 2005,
+            "authors": "Seligman, Steen, Park",
+            "journal": "American Psychologist"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r27",
+      "depart": "07:21",
+      "arrive": "08:16",
+      "extra_min": 9.0,
+      "stop_min": 9.0,
+      "places": [
+        {
+          "id": "p_00b9f5e530",
+          "name": "Kendall Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.362691,
+          "lon": -71.085905,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 9.0,
+          "dist_m": 9,
+          "at_min": 475.0466130991111,
+          "at": "07:55",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 45.9,
+        "route": 45.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.0 min incl. 9 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:21, arrive 08:16"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.267,
+          "b": 0.23,
+          "diff": -0.037,
+          "stop_min": 9.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.383,
+          "b": 0.327,
+          "diff": -0.056,
+          "stop_min": 9.0
+        },
+        "frontage": {
+          "a": 0.28,
+          "b": 0.3,
+          "diff": 0.02,
+          "stop_min": 9.0
+        },
+        "green": {
+          "a": 0.354,
+          "b": 0.33,
+          "diff": -0.024,
+          "stop_min": 9.0
+        },
+        "safety": {
+          "a": 0.678,
+          "b": 0.737,
+          "diff": 0.059,
+          "stop_min": 9.0
+        },
+        "sun": {
+          "a": 0.236,
+          "b": 0.219,
+          "diff": -0.017,
+          "stop_min": 9.0
+        },
+        "water": {
+          "a": 0.363,
+          "b": 0.25,
+          "diff": -0.113,
+          "stop_min": 9.0
+        },
+        "people": {
+          "a": 0.685,
+          "b": 0.787,
+          "diff": 0.102,
+          "stop_min": 9.0
+        },
+        "birdsong": {
+          "a": 0.119,
+          "b": 0.094,
+          "diff": -0.025,
+          "stop_min": 9.0
+        },
+        "air": {
+          "a": 0.32,
+          "b": 0.353,
+          "diff": 0.033,
+          "stop_min": 9.0
+        },
+        "history": {
+          "a": 0.186,
+          "b": 0.084,
+          "diff": -0.102,
+          "stop_min": 9.0
+        },
+        "dogs": {
+          "a": 0.432,
+          "b": 0.297,
+          "diff": -0.135,
+          "stop_min": 9.0
+        },
+        "culture": {
+          "a": 0.236,
+          "b": 0.221,
+          "diff": -0.015,
+          "stop_min": 9.0
+        },
+        "local": {
+          "a": 0.335,
+          "b": 0.288,
+          "diff": -0.047,
+          "stop_min": 9.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise",
+        "people",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Oppezzo & Schwartz (2014) Give your ideas some legs: The positive effect of walking on creative thinking. Journal of Experimental Psychology: Learning, Memory, and Cognition",
+          "doi": "10.1037/a0036577",
+          "finding": "Walking, indoors or outdoors, raised creative idea generation compared with sitting, so the short walks on both sides of the ride may help you think.",
+          "sweep": {
+            "paper": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "year": 2014,
+            "authors": "Oppezzo, Schwartz",
+            "journal": "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+          }
+        },
+        {
+          "citation": "Watkins (2008) Constructive and unconstructive repetitive thought. Psychological Bulletin",
+          "doi": "10.1037/0033-2909.134.2.163",
+          "finding": "Repetitive thought turns unhelpful when it stays abstract and circular. Concrete, specific, process-focused thinking is more constructive and helps problem solving.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-2909.134.2.163",
+            "title": "Constructive and unconstructive repetitive thought.",
+            "year": 2008,
+            "authors": "Watkins",
+            "journal": "Psychological Bulletin"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r23",
+      "depart": "15:10",
+      "arrive": "16:07",
+      "extra_min": 0.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_00b9f5e530",
+          "name": "Kendall Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.362691,
+          "lon": -71.085905,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 9,
+          "at_min": 921.8351067553766,
+          "at": "15:22",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 57.1,
+        "route": 57.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:10, arrive 16:07"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.277,
+          "b": 0.229,
+          "diff": -0.048,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.368,
+          "b": 0.411,
+          "diff": 0.043,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.314,
+          "b": 0.205,
+          "diff": -0.109,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.349,
+          "b": 0.398,
+          "diff": 0.049,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.69,
+          "b": 0.764,
+          "diff": 0.074,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.298,
+          "b": 0.217,
+          "diff": -0.081,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.363,
+          "b": 0.344,
+          "diff": -0.019,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.717,
+          "diff": 0.018,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.061,
+          "b": 0.061,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.39,
+          "b": 0.42,
+          "diff": 0.03,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.191,
+          "b": 0.06,
+          "diff": -0.131,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.352,
+          "b": 0.33,
+          "diff": -0.022,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.228,
+          "b": 0.172,
+          "diff": -0.056,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.365,
+          "b": 0.173,
+          "diff": -0.192,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise",
+        "people",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Kaplan & Berman (2010) Directed attention as a common resource for executive functioning and self-regulation. Perspectives on Psychological Science",
+          "doi": "10.1177/1745691609356784",
+          "finding": "Directed attention is a limited resource that supports decision-making and self-control, and restorative breaks can help replenish it.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/1745691609356784",
+            "title": "Directed Attention as a Common Resource for Executive Functioning and Self-Regulation",
+            "year": 2010,
+            "authors": "Kaplan, Berman",
+            "journal": "Perspectives on Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

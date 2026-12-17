@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:45",
+      "arrive": "18:56",
+      "extra_min": 9.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Pearl St / Franklin St corner (Central Square side of the Port)",
+            "pt": [
+              42.3668,
+              -71.1015
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Pearl St / Franklin St corner (Central Square side of the Port)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3668,
+          "lon": -71.1015,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1129.7,
+          "at": "18:50",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 1.5,
+        "route": 10.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:45, arrive 18:56"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Pearl St / Franklin St corner (Central Square side of the Port): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 1.5,
+        "route": 10.7
+      },
+      "scores": {
+        "noise": {
+          "a": 0.159,
+          "b": 0.277,
+          "diff": 0.118,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 1.0,
+          "b": 1.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.364,
+          "b": 0.301,
+          "diff": -0.063,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.415,
+          "b": 0.209,
+          "diff": -0.206,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.415,
+          "b": 0.321,
+          "diff": -0.094,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.656,
+          "b": 0.806,
+          "diff": 0.15,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.038,
+          "b": 0.073,
+          "diff": 0.035,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.603,
+          "b": 0.587,
+          "diff": -0.016,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.047,
+          "diff": 0.025,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.36,
+          "b": 0.464,
+          "diff": 0.104,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.21,
+          "b": 0.202,
+          "diff": -0.008,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.147,
+          "b": 0.198,
+          "diff": 0.051,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.309,
+          "diff": 0.309,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.693,
+          "b": 0.065,
+          "diff": -0.628,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Marottoli, R. A., et al. (2000) Driving cessation and increased depressive symptoms: prospective evidence from the New Haven EPESE. Journal of the American Geriatrics Society",
+          "finding": "Older adults who stopped driving had more depressive symptoms, which suggests that keeping other independent ways of getting around matters.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "not_found",
+            "title_match": 1.0,
+            "closest": {
+              "doi": "10.1111/j.1532-5415.1997.tb04508.x",
+              "title": "Driving Cessation and Increased Depressive Symptoms: Prospective Evidence from the New Haven EPESE",
+              "year": 1997,
+              "authors": "Marottoli, de Leon, Glass",
+              "journal": "Journal of the American Geriatrics Society"
+            }
+          }
+        },
+        {
+          "citation": "Spinney, J. E. L., Scott, D. M., Newbold, K. B. (2009) Transport mobility benefits and quality of life: A time-use perspective of elderly Canadians. Transport Policy",
+          "finding": "Mobility that older adults control themselves is linked to better quality of life.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1016/j.tranpol.2009.01.002",
+              "title": "Transport mobility benefits and quality of life: A time-use perspective of elderly Canadians",
+              "year": 2009,
+              "authors": "Spinney, Scott, Newbold",
+              "journal": "Transport Policy"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

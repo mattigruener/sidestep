@@ -1,0 +1,176 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "07:48",
+      "arrive": "08:08",
+      "extra_min": 8.0,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "1369 Coffee House (Central Square)",
+            "pt": [
+              42.36388,
+              -71.10068
+            ]
+          },
+          "match": "places",
+          "off_m": 482,
+          "id": "p_d31082ebdd",
+          "name": "1369 Coffee House",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.366543,
+          "lon": -71.105304,
+          "hours": "Mo-Fr 07:00-15:00; Sa-Su 08:00-16:00; Nov Th[4] off; Dec 25 off",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 367,
+          "at_min": 478.3195331404345,
+          "at": "07:58",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 15.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.0 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:48, arrive 08:08"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "1369 Coffee House is 367 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.423,
+          "b": 0.306,
+          "diff": -0.117,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.38,
+          "diff": -0.057,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.37,
+          "diff": 0.225,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.329,
+          "diff": -0.07,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.706,
+          "diff": -0.064,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.117,
+          "b": 0.128,
+          "diff": 0.011,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.532,
+          "b": 0.605,
+          "diff": 0.073,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.122,
+          "b": 0.084,
+          "diff": -0.038,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.516,
+          "b": 0.389,
+          "diff": -0.127,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.432,
+          "diff": 0.027,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.186,
+          "b": 0.17,
+          "diff": -0.016,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.139,
+          "diff": -0.001,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.494,
+          "diff": 0.28,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03",
+        "soci-00"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

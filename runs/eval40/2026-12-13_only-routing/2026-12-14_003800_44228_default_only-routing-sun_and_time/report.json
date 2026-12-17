@@ -1,0 +1,380 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r7",
+      "depart": "18:00",
+      "arrive": "18:28",
+      "extra_min": 9.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park",
+            "pt": [
+              42.3704,
+              -71.0765
+            ]
+          },
+          "match": "places",
+          "off_m": 50,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 6,
+          "at_min": 1098.4013795318206,
+          "at": "18:18",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 28.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:28"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.376,
+          "b": 0.184,
+          "diff": -0.192,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.251,
+          "diff": -0.145,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.246,
+          "diff": 0.085,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.289,
+          "diff": -0.019,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.751,
+          "diff": -0.062,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.066,
+          "b": 0.079,
+          "diff": 0.013,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.268,
+          "diff": 0.057,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.655,
+          "diff": -0.016,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.038,
+          "b": 0.022,
+          "diff": -0.016,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.507,
+          "b": 0.332,
+          "diff": -0.175,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.101,
+          "diff": 0.018,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.175,
+          "b": 0.23,
+          "diff": 0.055,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.1,
+          "diff": 0.095,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.115,
+          "diff": 0.04,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bandura (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Confidence in your own abilities grows mainly from mastery experiences, meaning successfully doing things you were unsure about.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-295x.84.2.191",
+            "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+            "year": 1977,
+            "authors": "Bandura",
+            "journal": "Psychological Review"
+          }
+        },
+        {
+          "citation": "Berman, Jonides & Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "A short walk among nature settings improved attention and mental performance compared with a walk on urban streets.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r8",
+      "depart": "06:56",
+      "arrive": "07:17",
+      "extra_min": 2.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Third Street near Binney Street, Kendall Square",
+            "pt": [
+              42.366,
+              -71.08
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Third Street near Binney Street, Kendall Square",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.366,
+          "lon": -71.08,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 425.7,
+          "at": "07:06",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 21.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:56, arrive 07:17"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Third Street near Binney Street, Kendall Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.378,
+          "b": 0.271,
+          "diff": -0.107,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.3,
+          "diff": -0.096,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.142,
+          "diff": -0.019,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.347,
+          "diff": 0.039,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.763,
+          "diff": -0.05,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.174,
+          "b": 0.234,
+          "diff": 0.06,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.255,
+          "diff": 0.044,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.658,
+          "b": 0.611,
+          "diff": -0.047,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.075,
+          "b": 0.065,
+          "diff": -0.01,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.465,
+          "b": 0.35,
+          "diff": -0.115,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.1,
+          "diff": 0.017,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.249,
+          "diff": 0.054,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.047,
+          "diff": 0.042,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.072,
+          "diff": -0.003,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Lally, van Jaarsveld, Potts & Wardle (2010) How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology",
+          "doi": "10.1002/ejsp.674",
+          "finding": "New behaviours become automatic after repeated practice in the same setting. Small repeated changes to a daily routine can stick.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1002/ejsp.674",
+            "title": "How are habits formed: Modelling habit formation in the real world",
+            "year": 2009,
+            "authors": "Lally, van Jaarsveld, Potts",
+            "journal": "European Journal of Social Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

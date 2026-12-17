@@ -1,0 +1,218 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r10",
+      "depart": "16:35",
+      "arrive": "17:11",
+      "extra_min": 8.8,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park (bench by the park, Norfolk St/Broadway)",
+            "pt": [
+              42.3687,
+              -71.0975
+            ]
+          },
+          "match": "places",
+          "off_m": 136,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 6.0,
+          "dist_m": 18,
+          "at_min": 1010.1552316557536,
+          "at": "16:50",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.8,
+        "route": 29.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:35, arrive 17:11"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.283,
+          "b": 0.363,
+          "diff": 0.08,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.401,
+          "b": 0.476,
+          "diff": 0.075,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.366,
+          "b": 0.163,
+          "diff": -0.203,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.316,
+          "b": 0.454,
+          "diff": 0.138,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.664,
+          "b": 0.783,
+          "diff": 0.119,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.032,
+          "b": 0.084,
+          "diff": 0.052,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.612,
+          "b": 0.578,
+          "diff": -0.034,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.047,
+          "b": 0.062,
+          "diff": 0.015,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.489,
+          "b": 0.548,
+          "diff": 0.059,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.222,
+          "b": 0.155,
+          "diff": -0.067,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.281,
+          "b": 0.297,
+          "diff": 0.016,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.208,
+          "diff": 0.057,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.337,
+          "b": 0.094,
+          "diff": -0.243,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Pressman, S. D., Matthews, K. A., Cohen, S., et al. (2009) Association of enjoyable leisure activities with psychological and physical well-being. Psychosomatic Medicine",
+          "doi": "10.1097/PSY.0b013e3181a2515c",
+          "finding": "People who took part in more enjoyable leisure activities reported better mood and less stress, even when the activities were brief.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_other_paper",
+            "doi_points_to": {
+              "doi": "10.1097/psy.0b013e3181a2515c",
+              "title": "Embodiment of Sadness and Depression—Gait Patterns Associated With Dysphoric Mood",
+              "year": 2009,
+              "authors": "Michalak, Troje, Fischer",
+              "journal": "Psychosomatic Medicine"
+            },
+            "search": {
+              "verdict": "found",
+              "title_match": 1.0,
+              "match": {
+                "doi": "10.1097/psy.0b013e3181ad7978",
+                "title": "Association of Enjoyable Leisure Activities With Psychological and Physical Well-Being",
+                "year": 2009,
+                "authors": "Pressman, Matthews, Cohen",
+                "journal": "Psychosomatic Medicine"
+              }
+            }
+          }
+        },
+        {
+          "citation": "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C., Gross, J. J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A walk in a green setting reduced rumination more than a walk in an urban setting.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

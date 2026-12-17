@@ -1,0 +1,204 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r8",
+      "depart": "08:15",
+      "arrive": "08:43",
+      "extra_min": 7.0,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_b924410ea8",
+          "name": "Bench, Charles River Basin",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.359068,
+          "lon": -71.115157,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 4.0,
+          "dist_m": 12,
+          "at_min": 496.3792918671681,
+          "at": "08:16",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.3,
+        "route": 24.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.0 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 08:15, arrive 08:43"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Charles River Basin: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.267,
+          "b": 0.083,
+          "diff": -0.184,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.394,
+          "b": 0.419,
+          "diff": 0.025,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.272,
+          "b": 0.377,
+          "diff": 0.105,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.324,
+          "b": 0.373,
+          "diff": 0.049,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.756,
+          "b": 0.651,
+          "diff": -0.105,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.09,
+          "b": 0.084,
+          "diff": -0.006,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.516,
+          "diff": 0.502,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.598,
+          "b": 0.549,
+          "diff": -0.049,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.102,
+          "b": 0.035,
+          "diff": -0.067,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.402,
+          "b": 0.124,
+          "diff": -0.278,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.234,
+          "b": 0.079,
+          "diff": -0.155,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.309,
+          "b": 0.344,
+          "diff": 0.035,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.068,
+          "b": 0.055,
+          "diff": -0.013,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.27,
+          "b": 0.204,
+          "diff": -0.066,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced self-reported rumination and related brain activity, while a walk in an urban setting did not.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Berman, Jonides, Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Brief interaction with nature improved attention and mental restoration compared with urban settings.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

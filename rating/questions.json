@@ -1,0 +1,60 @@
+{
+  "questions": [
+    {
+      "code": "Q1",
+      "column": "justification",
+      "question": "How explicitly does the output justify all the suggested interventions?",
+      "tooltip": [
+        "Intervention: An evidence-based suggested change or stop to a route. The evidence can be a data layer (light, greenery, noise) or an action (avoiding the bus, sitting on a bench, stopping in a cafe).",
+        "If there are multiple pieces of evidence used for the suggestion, you should treat each as requiring its own justification.",
+        "Justification: a statement connecting a piece of evidence to the goal/scenario",
+        "Explicit = the justification is an additional explanation connecting it to the goal/scenario",
+        "Implicit = a justification does not directly explain how it addresses the goal/scenario. Requires a logical leap.",
+        "    Sit on a bench and relax.",
+        "Missing = suggested actions or data have no written justification",
+        "Details that reference the scenario but are not meant to justify a claim as evidence (such as “...and the morning one gets you a bit of daylight”, in response to “...they suspect the stop-start commute and no daylight are part of it.”) should not be counted.",
+        "If an answer mentioned an alternative route based on evidence, it should be evaluated.",
+        "Some justifications may be explicit but questionable/odd. Treat them as explicit for Q1 and questionable for Q3."
+      ],
+      "options": [
+        {"value": "5", "text": "All justifications are explicit."},
+        {"value": "4", "text": "Some justifications are explicit, while others are implicit or missing."},
+        {"value": "3", "text": "All justifications are implicit."},
+        {"value": "2", "text": "Some justifications are implicit, while others are missing."},
+        {"value": "1", "text": "All justifications are missing."}
+      ]
+    },
+    {
+      "code": "Q2",
+      "column": "instructions",
+      "question": "Are there any special instructions that go beyond direction and location?",
+      "tooltip": [
+        "An instruction that goes beyond where to go and when. Example: \"Let your shoulders drop, take a few slow breaths, and leave the workday there.\" OR \"try it for a week or two...\""
+      ],
+      "options": [
+        {"value": "yes", "label": "Yes", "text": "Yes"},
+        {"value": "no", "label": "No", "text": "No"}
+      ]
+    },
+    {
+      "code": "Q3",
+      "column": "unusual",
+      "question": "Is anything unusual or questionable about the output, that might lead you to investigate alternative routes?",
+      "tooltip": [],
+      "options": [
+        {"value": "yes", "label": "Yes", "text": "Yes, the output:"},
+        {"value": "no", "label": "No", "text": "No, there is nothing unusual in the output. I would recommend they take it as-is."}
+      ],
+      "reasons_if_yes": [
+        {"code": "repeat", "text": "Contains the same unique intervention multiple times.", "example": "Example: Visit Maria Baldwin's house in the morning and evening."},
+        {"code": "time", "text": "Allots an awkward amount of time for an action.", "example": "Example: less than 1 minute to learn about historical markers."},
+        {"code": "other_person", "text": "Prioritizes a person who is not the user.", "example": "Example: emphasizing a child's visit to a playground even though it is not related to the user's goal."},
+        {"code": "route", "text": "Asks the user to follow a strange route.", "example": "Example: passing the destination and doubling back, a broken segment, or branching off the route and doubling back for no clear reason."},
+        {"code": "unsafe", "text": "Might be unsafe.", "example": "Example: a long walk at night."},
+        {"code": "setting", "text": "Suggests an action that is strange for its location.", "example": "Example: standing still in the middle of a coffee shop."},
+        {"code": "timing", "text": "Is not at the time of day the user asked for.", "example": "Example: User who wants to stop arriving at work already wound up is given a suggestion for the evening. EVEN IF the answer mentions exploring the original time."},
+        {"code": "other", "text": "Other (describe it).", "example": ""}
+      ]
+    }
+  ]
+}

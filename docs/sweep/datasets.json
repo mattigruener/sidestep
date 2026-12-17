@@ -1,0 +1,4062 @@
+{
+ "about": "Relations between place datasets and the review's feature groups and outcomes. Catalog datasets come from place_data/catalog/datasets.yaml on the place-data branch; 'sweep' datasets were found by a follow-up search and are not in that catalog yet.",
+ "datasets": {
+  "sidewalk_centerlines": {
+   "id": "sidewalk_centerlines",
+   "name": "Sidewalk Centerlines",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Trans/TRANS_SidewalkCenterlines",
+   "signals": [
+    "routing_base",
+    "accessibility"
+   ],
+   "description": "Pedestrian network lines. The best base graph for walking routes; street centerlines are a fallback. Score each segment, then route on the scores.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Route novelty & choice",
+    "Travel training & wayfinding",
+    "Step goals & feedback",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O03",
+    "O31"
+   ]
+  },
+  "street_centerlines": {
+   "id": "street_centerlines",
+   "name": "Street Centerlines",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Trans/TRANS_Centerlines",
+   "signals": [
+    "routing_base"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Route novelty & choice"
+   ],
+   "outcomes": []
+  },
+  "public_footpaths": {
+   "id": "public_footpaths",
+   "name": "Public Footpaths",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Basemap/BASEMAP_PublicFootpaths",
+   "signals": [
+    "routing_base",
+    "nature"
+   ],
+   "description": "Paths through parks and plazas that sidewalk/street layers miss.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Mindful & savouring walks",
+    "Parks & green space",
+    "Route novelty & choice"
+   ],
+   "outcomes": []
+  },
+  "intersections_master": {
+   "id": "intersections_master",
+   "name": "Master Intersections List",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge",
+   "page": "https://data.cambridgema.gov/d/7g3f-rtpe",
+   "signals": [
+    "routing_base"
+   ],
+   "description": "Join key for Miovision counts, which identify intersections by name only.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Route novelty & choice"
+   ],
+   "outcomes": []
+  },
+  "public_art_points": {
+   "id": "public_art_points",
+   "name": "Public Art (map layer)",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS / Cambridge Arts",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Landmark/LANDMARK_PublicArt",
+   "signals": [
+    "art"
+   ],
+   "description": "300+ works, typed as sculpture, mural, mosaic, stained glass, landscape design, or electronic. Includes indoor works; filter to outdoor/visible from the street. Join to public_art_master for titles, descriptions, links.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Public art & murals"
+   ],
+   "outcomes": []
+  },
+  "public_art_master": {
+   "id": "public_art_master",
+   "name": "Public Art Master Sheet",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Arts",
+   "page": "https://data.cambridgema.gov/d/4f7v-hjxa",
+   "signals": [
+    "art"
+   ],
+   "description": "Artist, title, year, short_description, condition_indicator, featured flag, tour card / video URLs. No coordinates — join to public_art_points via objectid/accession number. `featured` and `short_description` are useful for the agent's \"why this stop is worth it\" copy.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Public art & murals",
+    "Libraries, museums & learning"
+   ],
+   "outcomes": []
+  },
+  "public_art_conservation": {
+   "id": "public_art_conservation",
+   "name": "Public Art Conservation and Maintenance",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Arts",
+   "page": "https://data.cambridgema.gov/d/taa9-avfg",
+   "signals": [
+    "art"
+   ],
+   "description": "Numeric condition scores per piece — a \"is it worth stopping for right now\" quality signal.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Public art & murals"
+   ],
+   "outcomes": []
+  },
+  "sidewalk_poetry": {
+   "id": "sidewalk_poetry",
+   "name": "Public Art — Sidewalk Poetry",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Arts",
+   "page": "https://data.cambridgema.gov/d/a68d-rnzz",
+   "signals": [
+    "art"
+   ],
+   "description": "Full poem text, author (incl. age), lat/long, condition. Exactly the kind of small, quietly delightful detail Sidestep wants. The agent can quote them.",
+   "license": "PDDL 1.0",
+   "updated": "yearly (new poems each year)",
+   "groups": [
+    "Mindful & savouring walks",
+    "Public art & murals"
+   ],
+   "outcomes": []
+  },
+  "memorial_poles": {
+   "id": "memorial_poles",
+   "name": "Memorial Poles",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Landmark/LANDMARK_MemorialPoles",
+   "signals": [
+    "art",
+    "history"
+   ],
+   "description": "Street-corner dedication signs honoring residents — small human stories along the way.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Mindful & savouring walks",
+    "Public art & murals",
+    "Heritage & historic buildings"
+   ],
+   "outcomes": []
+  },
+  "art_organizations": {
+   "id": "art_organizations",
+   "name": "Art Organizations in Cambridge",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Arts",
+   "page": "https://data.cambridgema.gov/d/b2gz-4dd7",
+   "signals": [
+    "art",
+    "liveliness"
+   ],
+   "description": "Galleries, studios, venues. Last updated mid-2024 — check for closures.",
+   "license": "PDDL 1.0",
+   "updated": "last 2024",
+   "groups": [
+    "Street performers & events",
+    "Libraries, museums & learning",
+    "Group & community activity"
+   ],
+   "outcomes": []
+  },
+  "billboards": {
+   "id": "billboards",
+   "name": "Billboards",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Infra/INFRA_Billboards",
+   "signals": [
+    "art"
+   ],
+   "description": "Negative visual signal (commercial clutter) — useful for penalizing segments.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Facades & streetscape",
+    "Public art & murals"
+   ],
+   "outcomes": []
+  },
+  "historical_markers": {
+   "id": "historical_markers",
+   "name": "Historical Markers",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Historical Commission via City GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Historical/HISTORICAL_HistoricalMarkers",
+   "signals": [
+    "history",
+    "art"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Heritage & historic buildings",
+    "Libraries, museums & learning"
+   ],
+   "outcomes": []
+  },
+  "historic_districts": {
+   "id": "historic_districts",
+   "name": "Historic Districts",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Historical Commission via City GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Historical/HISTORICAL_HistoricDistricts",
+   "signals": [
+    "history"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "rarely",
+   "groups": [
+    "Facades & streetscape",
+    "Heritage & historic buildings"
+   ],
+   "outcomes": []
+  },
+  "neighborhood_conservation_districts": {
+   "id": "neighborhood_conservation_districts",
+   "name": "Neighborhood Conservation Districts",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Historical Commission via City GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Historical/HISTORICAL_NhoodConservationDist",
+   "signals": [
+    "history"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "rarely",
+   "groups": [
+    "Heritage & historic buildings"
+   ],
+   "outcomes": []
+  },
+  "national_register_places": {
+   "id": "national_register_places",
+   "name": "National Register of Historic Places",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Historical/HISTORICAL_NationalRegisterHistoricPlaces",
+   "signals": [
+    "history"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "rarely",
+   "groups": [
+    "Heritage & historic buildings"
+   ],
+   "outcomes": []
+  },
+  "landmarks_easements": {
+   "id": "landmarks_easements",
+   "name": "Historical Landmarks and Easements",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Historical Commission via City GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Historical/HISTORICAL_LandmarksEasements",
+   "signals": [
+    "history"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Heritage & historic buildings"
+   ],
+   "outcomes": []
+  },
+  "street_trees": {
+   "id": "street_trees",
+   "name": "Street Trees",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge DPW Urban Forestry via City GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Environmental/ENVIRONMENTAL_StreetTrees",
+   "signals": [
+    "trees",
+    "nature",
+    "sunlight"
+   ],
+   "description": "Every city/DCR street tree and planting site: species, common name, trunk diameter, plant date, memorial-tree flag. Filter out empty planting sites and removed trees. Species + diameter supports \"big old trees\" and \"flowering trees\" ideas. Also on the portal as 82zb-7qc9.",
+   "license": "PDDL 1.0",
+   "updated": "continuous (DPW Cartegraph sync)",
+   "groups": [
+    "Street trees & canopy"
+   ],
+   "outcomes": []
+  },
+  "tree_canopy_2024": {
+   "id": "tree_canopy_2024",
+   "name": "Tree Canopy 2024",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Environmental",
+   "signals": [
+    "trees",
+    "nature",
+    "sunlight"
+   ],
+   "description": "Canopy polygons from aerial imagery — includes private trees, unlike street_trees. Best single layer for \"% of segment under canopy\" (shade + green).",
+   "license": "PDDL 1.0",
+   "updated": "every few years (2009, 2014, 2018, 2024)",
+   "groups": [
+    "Birdsong & natural sound",
+    "Morning & outdoor daylight",
+    "Street trees & canopy"
+   ],
+   "outcomes": []
+  },
+  "tree_canopy_2018": {
+   "id": "tree_canopy_2018",
+   "name": "Tree Canopy 2018",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Environmental/ENVIRONMENTAL_TreeCanopy2018",
+   "signals": [
+    "trees"
+   ],
+   "description": "Only needed for change analysis; 2024 supersedes it.",
+   "license": "PDDL 1.0",
+   "updated": "static",
+   "groups": [
+    "Street trees & canopy"
+   ],
+   "outcomes": []
+  },
+  "open_space": {
+   "id": "open_space",
+   "name": "Open Space",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Recreation/RECREATION_OpenSpace",
+   "signals": [
+    "nature",
+    "liveliness"
+   ],
+   "description": "Parks, plazas, cemeteries, reservations. Check the type field — not every open space is green.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Birdsong & natural sound",
+    "Views, vistas & awe",
+    "Parks & green space",
+    "Markets, plazas & benches",
+    "Dogs & pets"
+   ],
+   "outcomes": []
+  },
+  "community_gardens": {
+   "id": "community_gardens",
+   "name": "Community Gardens",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Recreation/RECREATION_CommunityGardens",
+   "signals": [
+    "nature"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Community gardens",
+    "Group & community activity"
+   ],
+   "outcomes": []
+  },
+  "vegetation": {
+   "id": "vegetation",
+   "name": "Vegetation (basemap)",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Basemap/BASEMAP_Vegetation",
+   "signals": [
+    "nature"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Parks & green space"
+   ],
+   "outcomes": []
+  },
+  "cemeteries": {
+   "id": "cemeteries",
+   "name": "Cemeteries",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Basemap/BASEMAP_Cemeteries",
+   "signals": [
+    "nature",
+    "quiet",
+    "history"
+   ],
+   "description": "Mount Auburn and Cambridge Cemetery are among the quietest, greenest places in the city. Check gate hours.",
+   "license": "PDDL 1.0",
+   "updated": "rarely",
+   "groups": [
+    "Birdsong & natural sound",
+    "Traffic noise & quiet streets",
+    "Mindful & savouring walks",
+    "Parks & green space",
+    "Places of worship & quiet rooms"
+   ],
+   "outcomes": []
+  },
+  "water_bodies": {
+   "id": "water_bodies",
+   "name": "Water Bodies",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Hydro/HYDRO_WaterBodies",
+   "signals": [
+    "water",
+    "nature"
+   ],
+   "description": "Charles River, Fresh Pond, Alewife Brook, etc. Use distance-to-water per segment.",
+   "license": "PDDL 1.0",
+   "updated": "rarely",
+   "groups": [
+    "Birdsong & natural sound",
+    "Blue space & the river",
+    "Views, vistas & awe"
+   ],
+   "outcomes": []
+  },
+  "wetlands": {
+   "id": "wetlands",
+   "name": "Wetlands",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Hydro/HYDRO_Wetlands",
+   "signals": [
+    "water",
+    "nature"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "rarely",
+   "groups": [
+    "Birdsong & natural sound",
+    "Blue space & the river"
+   ],
+   "outcomes": []
+  },
+  "docks": {
+   "id": "docks",
+   "name": "Docks",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Basemap/BASEMAP_Docks",
+   "signals": [
+    "water"
+   ],
+   "description": "Points where you can actually get to the water's edge.",
+   "license": "PDDL 1.0",
+   "updated": "rarely",
+   "groups": [
+    "Blue space & the river"
+   ],
+   "outcomes": []
+  },
+  "waterplay": {
+   "id": "waterplay",
+   "name": "Waterplay (spray parks)",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Recreation/RECREATION_Waterplay",
+   "signals": [
+    "water",
+    "liveliness"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Blue space & the river"
+   ],
+   "outcomes": []
+  },
+  "bts_noise_map": {
+   "id": "bts_noise_map",
+   "name": "National Transportation Noise Map (road + aviation + rail)",
+   "origin": "catalog",
+   "tier": "federal",
+   "publisher": "U.S. DOT Bureau of Transportation Statistics",
+   "page": "https://www.bts.gov/geospatial/national-transportation-noise-map",
+   "signals": [
+    "quiet"
+   ],
+   "description": "Modeled, not measured; BTS says to use it for trends, not impact assessment. Coarse at block level but the only official noise surface.",
+   "license": "Public domain (U.S. Government)",
+   "updated": "every ~2 years (2016, 2018, 2020; 2022 listed on data.gov)",
+   "groups": [
+    "Traffic noise & quiet streets"
+   ],
+   "outcomes": []
+  },
+  "miovision_hourly_volumes": {
+   "id": "miovision_hourly_volumes",
+   "name": "Miovision Traffic Volumes — hourly profile, last 90 days (aggregated)",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Traffic, Parking & Transportation",
+   "page": "https://data.cambridgema.gov/d/jwtp-n65u",
+   "signals": [
+    "quiet",
+    "air_smell",
+    "time_of_day",
+    "liveliness"
+   ],
+   "description": "The raw table has 55M+ rows (15-min bins since 2020) — never download it whole. This query returns total counts by intersection × vehicle class × day of week × hour over the last 90 days; divide by ~13 for a typical-week average. Classes: Light, MotorizedVehicle, SingleUnitTruck, ArticulatedTruck, Bus, Bicycle, Pedestrian. Trucks + buses → noise and diesel; Pedestrian → liveliness. Intersections are names only: join to intersections_master to get coordinates.",
+   "license": "PDDL 1.0",
+   "updated": "daily",
+   "groups": [
+    "Air pollution by route",
+    "Traffic noise & quiet streets",
+    "Crowding & pedestrian density"
+   ],
+   "outcomes": []
+  },
+  "miovision_daily_pedestrians": {
+   "id": "miovision_daily_pedestrians",
+   "name": "Miovision Daily Pedestrian Counts",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Traffic, Parking & Transportation",
+   "page": "https://data.cambridgema.gov/d/7zcp-kyfg",
+   "signals": [
+    "liveliness",
+    "quiet"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "daily",
+   "groups": [
+    "Crowding & pedestrian density",
+    "Talking to strangers & weak ties"
+   ],
+   "outcomes": []
+  },
+  "avg_daily_traffic_historical": {
+   "id": "avg_daily_traffic_historical",
+   "name": "Average Daily Traffic Counts 1972–2017",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Traffic, Parking & Transportation",
+   "page": "https://data.cambridgema.gov/d/v43b-kqeq",
+   "signals": [
+    "quiet"
+   ],
+   "description": "Much wider street coverage than Miovision, but old. Use the most recent year per street as a baseline.",
+   "license": "PDDL 1.0",
+   "updated": "static (historical)",
+   "groups": [
+    "Air pollution by route",
+    "Traffic noise & quiet streets"
+   ],
+   "outcomes": []
+  },
+  "speed_studies": {
+   "id": "speed_studies",
+   "name": "Traffic Speed Studies",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Traffic, Parking & Transportation",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Traffic/TRAFFIC_SpeedStudies",
+   "signals": [
+    "quiet",
+    "safety"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "historical",
+   "groups": [
+    "Traffic noise & quiet streets",
+    "Safety features (lighting, lanes, lots)"
+   ],
+   "outcomes": []
+  },
+  "major_roads": {
+   "id": "major_roads",
+   "name": "Major Roads",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Trans/TRANS_MajorRoads",
+   "signals": [
+    "quiet",
+    "air_smell"
+   ],
+   "description": "Simple, robust proxy — distance from a major road correlates with both noise and air quality.",
+   "license": "PDDL 1.0",
+   "updated": "rarely",
+   "groups": [
+    "Air pollution by route",
+    "Traffic noise & quiet streets"
+   ],
+   "outcomes": []
+  },
+  "rail_lines": {
+   "id": "rail_lines",
+   "name": "Rail (surface)",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Trans/TRANS_Rail",
+   "signals": [
+    "quiet",
+    "air_smell"
+   ],
+   "description": "Commuter rail and freight lines (Fitchburg line, Grand Junction). Diesel noise + exhaust.",
+   "license": "PDDL 1.0",
+   "updated": "rarely",
+   "groups": [
+    "Air pollution by route",
+    "Traffic noise & quiet streets"
+   ],
+   "outcomes": []
+  },
+  "noise_variances": {
+   "id": "noise_variances",
+   "name": "Special Noise Variances 2018–present",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Inspectional Services / Licensing",
+   "page": "https://data.cambridgema.gov/d/bdwz-zbau",
+   "signals": [
+    "quiet",
+    "time_of_day"
+   ],
+   "description": "Permitted after-hours construction noise with start/end dates and dB limits — a time-bound \"avoid here\" signal.",
+   "license": "PDDL 1.0",
+   "updated": "daily",
+   "groups": [
+    "Traffic noise & quiet streets"
+   ],
+   "outcomes": []
+  },
+  "leaf_blower_permits": {
+   "id": "leaf_blower_permits",
+   "name": "Leaf Blower Permits 2018–present",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge License Commission",
+   "page": "https://data.cambridgema.gov/d/c5zn-mn8i",
+   "signals": [
+    "quiet"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "daily",
+   "groups": [
+    "Traffic noise & quiet streets"
+   ],
+   "outcomes": []
+  },
+  "service_requests_311": {
+   "id": "service_requests_311",
+   "name": "Commonwealth Connect (311) Service Requests — slim",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge (SeeClickFix Open311)",
+   "page": "https://data.cambridgema.gov/d/2z9k-mv9g",
+   "signals": [
+    "quiet",
+    "air_smell",
+    "accessibility",
+    "art",
+    "time_of_day"
+   ],
+   "description": "~160k resident reports. Useful issue_types: Construction Complaint, Leaf Blower Complaint (noise); Rodent Sighting, Overflowing Public Trash, Dumping (smell); Sidewalk Defect, Icy or Unshoveled Sidewalk, Botanical Obstruction (accessibility); Streetlight Defect (night safety); Graffiti (ambiguous — vandalism, not murals). Reflects who reports as much as conditions — normalize by area and treat as a weak signal.",
+   "license": "not stated on portal (city-published)",
+   "updated": "daily",
+   "groups": [
+    "Traffic noise & quiet streets"
+   ],
+   "outcomes": [
+    "O03"
+   ]
+  },
+  "buildings": {
+   "id": "buildings",
+   "name": "Buildings (footprints with heights)",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Basemap/BASEMAP_Buildings",
+   "signals": [
+    "sunlight"
+   ],
+   "description": "Footprints with height fields. With a sun-position library (e.g. pvlib or suncalc) you can cast shadows onto sidewalk segments for a given time of day. Combine with tree_canopy_2024 for total shade.",
+   "license": "PDDL 1.0",
+   "updated": "photogrammetric updates (latest 2021 imagery)",
+   "groups": [
+    "Morning & outdoor daylight",
+    "Facades & streetscape"
+   ],
+   "outcomes": []
+  },
+  "buildings_3d": {
+   "id": "buildings_3d",
+   "name": "3D Buildings (tiled models)",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/3D/3ddata",
+   "signals": [
+    "sunlight"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "2010 base, updates through 2021",
+   "groups": [
+    "Morning & outdoor daylight",
+    "Views, vistas & awe"
+   ],
+   "outcomes": []
+  },
+  "street_lights": {
+   "id": "street_lights",
+   "name": "Street Lights (city-owned)",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Infra/INFRA_StreetLights",
+   "signals": [
+    "time_of_day",
+    "safety"
+   ],
+   "description": "After-dark comfort. Combine with street_lights_private and park_lights.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Safety features (lighting, lanes, lots)"
+   ],
+   "outcomes": [
+    "O26"
+   ]
+  },
+  "street_lights_private": {
+   "id": "street_lights_private",
+   "name": "Street Lights (not city-owned)",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Infra/INFRA_StreetLightsNotCityOwned",
+   "signals": [
+    "time_of_day",
+    "safety"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Safety features (lighting, lanes, lots)"
+   ],
+   "outcomes": []
+  },
+  "park_lights": {
+   "id": "park_lights",
+   "name": "Park Lights",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Infra/INFRA_ParkLights",
+   "signals": [
+    "time_of_day",
+    "safety"
+   ],
+   "description": "Unlit parks are lovely at noon and uninviting at 9pm — key for time-of-day routing.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Safety features (lighting, lanes, lots)",
+    "Parks & green space"
+   ],
+   "outcomes": [
+    "O26"
+   ]
+  },
+  "mbta_gtfs": {
+   "id": "mbta_gtfs",
+   "name": "MBTA GTFS schedule feed",
+   "origin": "catalog",
+   "tier": "state",
+   "publisher": "Massachusetts Bay Transportation Authority",
+   "page": "https://www.mbta.com/developers/gtfs",
+   "signals": [
+    "time_of_day",
+    "air_smell",
+    "quiet"
+   ],
+   "description": "Pinned to the same archived feed synth/fetch.py uses, so place data and the synthetic trips agree; synth/fetch.py's data/raw/transit/MBTA_GTFS.zip is the same file if you already have it. shapes.txt gives bus route geometry; stop_times.txt gives buses per hour on each street — more buses = more diesel/noise, but also a way home. Also gives transit service hours for time-of-day planning. (MassGIS's bus-route shapefile is from 2017, before the Bus Network Redesign, so GTFS is the source to use for routes.)",
+   "license": "MBTA Developer License Agreement (see page)",
+   "updated": "pinned (Fall 2026, 2026-10-27 version D, archived)",
+   "groups": [
+    "Air pollution by route",
+    "Crowding & pedestrian density",
+    "Travel training & wayfinding",
+    "Step goals & feedback",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O31"
+   ]
+  },
+  "food_establishments": {
+   "id": "food_establishments",
+   "name": "Food Establishment Permits",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Inspectional Services",
+   "page": "https://data.cambridgema.gov/d/iect-ma2e",
+   "signals": [
+    "liveliness",
+    "local_business",
+    "air_smell",
+    "time_of_day"
+   ],
+   "description": "Every café, restaurant, bakery, grocery: business_name, dba, permit_type, number_of_seats, lat/long. Contains historical permits — keep the latest issue_date per address+name. The best official list of \"places to stop\". No hours and no ownership; see osm_pois and docs/GAPS.md.",
+   "license": "PDDL 1.0",
+   "updated": "daily",
+   "groups": [
+    "Cafés & third places",
+    "Talking to strangers & weak ties"
+   ],
+   "outcomes": []
+  },
+  "business_diversity_directory": {
+   "id": "business_diversity_directory",
+   "name": "Cambridge Business Diversity Directory",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Community Development Dept.",
+   "page": "https://data.cambridgema.gov/d/2b3j-9kdn",
+   "signals": [
+    "local_business"
+   ],
+   "description": "Self-listed, locally rooted businesses owned by women, people of color, veterans, LGBTQ+ owners, people with disabilities. Has year_opened, category, description, website, lat/long. Not a complete list of independents, but every entry is a strong \"local\" signal.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Cafés & third places"
+   ],
+   "outcomes": []
+  },
+  "vacant_storefronts": {
+   "id": "vacant_storefronts",
+   "name": "Retail Vacant Storefronts — current",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Community Development Dept.",
+   "page": "https://data.cambridgema.gov/d/exmr-dxma",
+   "signals": [
+    "liveliness"
+   ],
+   "description": "Dead frontage. Also has former_tenant — a hint at churn.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Facades & streetscape"
+   ],
+   "outcomes": []
+  },
+  "land_use": {
+   "id": "land_use",
+   "name": "Land Use (FY2027)",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Community Development Dept.",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/CDD/CDD_LandUse",
+   "signals": [
+    "liveliness",
+    "quiet"
+   ],
+   "description": "Parcel-level use (residential, retail, office, institutional…). Retail frontage = lively; residential side streets = calm.",
+   "license": "PDDL 1.0",
+   "updated": "yearly",
+   "groups": [
+    "Traffic noise & quiet streets",
+    "Facades & streetscape"
+   ],
+   "outcomes": []
+  },
+  "commercial_districts": {
+   "id": "commercial_districts",
+   "name": "Commercial Districts",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Community Development Dept.",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/CDD/CDD_CommercialDistricts",
+   "signals": [
+    "liveliness"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "rarely",
+   "groups": [
+    "Facades & streetscape"
+   ],
+   "outcomes": []
+  },
+  "park_events_future": {
+   "id": "park_events_future",
+   "name": "Park Permits — Future Events",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge",
+   "page": "https://data.cambridgema.gov/d/wsde-3xia",
+   "signals": [
+    "liveliness",
+    "time_of_day"
+   ],
+   "description": "Scheduled events in parks. Time-bound liveliness (or crowds, depending on the user's need).",
+   "license": "PDDL 1.0",
+   "updated": "daily",
+   "groups": [
+    "Street performers & events",
+    "Crowding & pedestrian density",
+    "Group & community activity"
+   ],
+   "outcomes": []
+  },
+  "block_parties": {
+   "id": "block_parties",
+   "name": "Block Party Permits",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge",
+   "page": "https://data.cambridgema.gov/d/i2em-9w6g",
+   "signals": [
+    "liveliness",
+    "time_of_day"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "daily",
+   "groups": [
+    "Street performers & events",
+    "Group & community activity"
+   ],
+   "outcomes": []
+  },
+  "farmers_markets": {
+   "id": "farmers_markets",
+   "name": "Farmer's Market Permits",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge",
+   "page": "https://data.cambridgema.gov/d/kkbh-kxre",
+   "signals": [
+    "liveliness",
+    "local_business",
+    "time_of_day"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "daily",
+   "groups": [
+    "Street performers & events",
+    "Markets, plazas & benches",
+    "Talking to strangers & weak ties"
+   ],
+   "outcomes": []
+  },
+  "libraries": {
+   "id": "libraries",
+   "name": "Cambridge Public Library Locations",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Public Library",
+   "page": "https://data.cambridgema.gov/d/d4vz-292e",
+   "signals": [
+    "liveliness",
+    "quiet"
+   ],
+   "description": "A quiet indoor refuge; hours from the library website or osm_pois.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Libraries, museums & learning",
+    "Places of worship & quiet rooms",
+    "Talking to strangers & weak ties",
+    "Group & community activity"
+   ],
+   "outcomes": []
+  },
+  "bluebikes_summary": {
+   "id": "bluebikes_summary",
+   "name": "Bluebikes Data (Summarized)",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge",
+   "page": "https://data.cambridgema.gov/d/cc2f-bntg",
+   "signals": [
+    "liveliness"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "monthly",
+   "groups": [
+    "Crowding & pedestrian density",
+    "Commute mode & walking"
+   ],
+   "outcomes": []
+  },
+  "epa_air_quality": {
+   "id": "epa_air_quality",
+   "name": "EPA Air Quality Data — Pollutants (regional monitors)",
+   "origin": "catalog",
+   "tier": "federal",
+   "publisher": "U.S. EPA AQS, republished by City of Cambridge",
+   "page": "https://data.cambridgema.gov/d/43k6-pjtt",
+   "signals": [
+    "air_smell",
+    "time_of_day"
+   ],
+   "description": "Daily values from monitors around Cambridge (Kenmore, Roxbury, Von Hillern, Chelsea). Not street-level — use for \"is today a bad air day?\" rather than to score segments. For segments, use major_roads, rail_lines, and truck/bus counts in miovision_hourly_volumes as exposure proxies.",
+   "license": "Public domain (U.S. Government)",
+   "updated": "periodic",
+   "groups": [
+    "Air pollution by route"
+   ],
+   "outcomes": []
+  },
+  "smart_rat_boxes": {
+   "id": "smart_rat_boxes",
+   "name": "Smart Rat Boxes",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Inspectional Services",
+   "page": "https://data.cambridgema.gov/d/78bs-b5ig",
+   "signals": [
+    "air_smell"
+   ],
+   "description": "Locations of rodent-control boxes — a weak proxy for trash/rodent hotspots.",
+   "license": "PDDL 1.0",
+   "updated": "daily",
+   "groups": [
+    "Facades & streetscape"
+   ],
+   "outcomes": []
+  },
+  "litter_barrels": {
+   "id": "litter_barrels",
+   "name": "Litter Barrels",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge DPW",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/DPW/DPW_LitterBarrels",
+   "signals": [
+    "air_smell",
+    "accessibility"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Facades & streetscape"
+   ],
+   "outcomes": []
+  },
+  "pedestrian_ramps": {
+   "id": "pedestrian_ramps",
+   "name": "Pedestrian (Curb) Ramps",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge DPW",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/DPW/DPW_PedestrianRamps",
+   "signals": [
+    "accessibility"
+   ],
+   "description": "Essential if routing wheelchair users — missing ramps break a route.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Travel training & wayfinding"
+   ],
+   "outcomes": [
+    "O03",
+    "O31"
+   ]
+  },
+  "stairs": {
+   "id": "stairs",
+   "name": "Stairs (basemap)",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Basemap/BASEMAP_Stairs",
+   "signals": [
+    "accessibility"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Travel training & wayfinding"
+   ],
+   "outcomes": [
+    "O03"
+   ]
+  },
+  "park_benches": {
+   "id": "park_benches",
+   "name": "Park Benches",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Infra/INFRA_ParkBenches",
+   "signals": [
+    "accessibility",
+    "liveliness"
+   ],
+   "description": "Places to rest — matters for older walkers and anyone wanting to linger.",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Markets, plazas & benches",
+    "Talking to strangers & weak ties"
+   ],
+   "outcomes": [
+    "O03",
+    "O05"
+   ]
+  },
+  "bus_shelters": {
+   "id": "bus_shelters",
+   "name": "Bus Shelters",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Trans/TRANS_BusShelters",
+   "signals": [
+    "accessibility"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Markets, plazas & benches",
+    "Travel training & wayfinding"
+   ],
+   "outcomes": [
+    "O05"
+   ]
+  },
+  "bike_facilities": {
+   "id": "bike_facilities",
+   "name": "Bike Facilities",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Recreation/RECREATION_BikeFacilities",
+   "signals": [
+    "safety"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Safety features (lighting, lanes, lots)",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O26"
+   ]
+  },
+  "crashes": {
+   "id": "crashes",
+   "name": "Police Department Crash Data (updated)",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "Cambridge Police Department",
+   "page": "https://data.cambridgema.gov/d/gb5w-yva3",
+   "signals": [
+    "safety"
+   ],
+   "description": "Filter to pedestrian/bicycle-involved crashes for walking/cycling risk.",
+   "license": "PDDL 1.0",
+   "updated": "daily",
+   "groups": [
+    "Safety features (lighting, lanes, lots)",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O26"
+   ]
+  },
+  "traffic_signals": {
+   "id": "traffic_signals",
+   "name": "Traffic Signals",
+   "origin": "catalog",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Traffic/TRAFFIC_Signals",
+   "signals": [
+    "safety",
+    "routing_base"
+   ],
+   "description": "",
+   "license": "PDDL 1.0",
+   "updated": "periodic",
+   "groups": [
+    "Safety features (lighting, lanes, lots)"
+   ],
+   "outcomes": [
+    "O26"
+   ]
+  },
+  "osm_pois": {
+   "id": "osm_pois",
+   "name": "OpenStreetMap places — shops, cafés, amenities, artwork (with hours & brand tags)",
+   "origin": "catalog",
+   "tier": "crowdsourced",
+   "publisher": "OpenStreetMap contributors (via Overpass API)",
+   "page": "https://wiki.openstreetmap.org/wiki/Overpass_API",
+   "signals": [
+    "local_business",
+    "time_of_day",
+    "art",
+    "accessibility",
+    "water",
+    "liveliness"
+   ],
+   "description": "Fills the official gaps: opening_hours (time-of-day), brand / brand:wikidata (chain detection — an entry with a brand tag is almost certainly a chain), tourism=artwork with artwork_type=mural (crowdsourced mural locations), drinking water, public toilets. Coverage of hours is incomplete; verify a sample by hand. Q49111 = Cambridge, Massachusetts on Wikidata.",
+   "license": "ODbL 1.0 — attribution required; derived databases must stay ODbL",
+   "updated": "continuous",
+   "groups": [
+    "Public art & murals",
+    "Libraries, museums & learning",
+    "Places of worship & quiet rooms",
+    "Cafés & third places",
+    "Dogs & pets"
+   ],
+   "outcomes": [
+    "O05"
+   ]
+  },
+  "name_suggestion_index": {
+   "id": "name_suggestion_index",
+   "name": "Name Suggestion Index (canonical chain/brand list)",
+   "origin": "catalog",
+   "tier": "crowdsourced",
+   "publisher": "osmlab / OpenStreetMap community",
+   "page": "https://github.com/osmlab/name-suggestion-index",
+   "signals": [
+    "local_business"
+   ],
+   "description": "Pinned to release 9.0.20261121 for reproducibility; bump the version in the URL to refresh. Thousands of known chain brands with name variants. Match business names from food_establishments against it to flag chains even when OSM lacks a brand tag. Anything not matched is a candidate independent (not proof).",
+   "license": "BSD-3-Clause",
+   "updated": "frequent",
+   "groups": [
+    "Cafés & third places"
+   ],
+   "outcomes": []
+  },
+  "cambridge_local_first_guide": {
+   "id": "cambridge_local_first_guide",
+   "name": "Cambridge Local First — Small Business Shopping Guide (Summer 2026)",
+   "origin": "catalog",
+   "tier": "nonprofit",
+   "publisher": "Cambridge Local First (independent business alliance)",
+   "page": "https://cambridgelocalfirst.org/shop-local/member-directory",
+   "signals": [
+    "local_business",
+    "liveliness",
+    "art"
+   ],
+   "description": "174 member listings extracted from the printed guide by scripts/extract_clf_booklet.py: name, category, neighborhood (from the guide's color code), address, website, Black Business Network membership, and the guide's own description. Every listing is a self-identified independent, locally owned business — the strongest \"not a chain\" signal we have. Only members who chose to appear in this guide are listed (CLF has 450+ members), so absence means nothing. See curated/README.md for columns.",
+   "license": "Printed guide handed to the team by Cambridge Local First. Fine for use inside this private class repo; ask CLF before publishing the descriptions anywhere public.\n",
+   "updated": "static (Issue 02, Summer 2026)",
+   "groups": [
+    "Cafés & third places"
+   ],
+   "outcomes": []
+  },
+  "cambridge_local_first_locations": {
+   "id": "cambridge_local_first_locations",
+   "name": "Cambridge Local First guide — one row per physical location, with lat/lon",
+   "origin": "catalog",
+   "tier": "nonprofit",
+   "publisher": "Derived from cambridge_local_first_guide + address_points",
+   "page": "https://cambridgelocalfirst.org/shop-local/member-directory",
+   "signals": [
+    "local_business",
+    "liveliness"
+   ],
+   "description": "Same listings, split so multi-location businesses (e.g. Flour's three cafés) get a row each, geocoded against the city's address points by scripts/geocode.py. geocode_match says how: exact (120), nearest_number (4), not_found (8; mostly outside Cambridge), no_address (45; online or service businesses). Use this file for maps and routing.",
+   "license": "as cambridge_local_first_guide",
+   "updated": "static",
+   "groups": [
+    "Cafés & third places",
+    "Talking to strangers & weak ties"
+   ],
+   "outcomes": []
+  },
+  "cambridge_local_first_full_list": {
+   "id": "cambridge_local_first_full_list",
+   "name": "Cambridge Local First — full member list",
+   "origin": "catalog",
+   "tier": "nonprofit",
+   "publisher": "Cambridge Local First",
+   "page": "https://cambridgelocalfirst.org/shop-local/member-directory",
+   "signals": [
+    "local_business"
+   ],
+   "description": "",
+   "license": "ask the publisher",
+   "updated": "n/a",
+   "groups": [],
+   "outcomes": []
+  },
+  "community_insights": {
+   "id": "community_insights",
+   "name": "Team & community observations (walks, notes, verifications)",
+   "origin": "catalog",
+   "tier": "team",
+   "publisher": "This project's team",
+   "page": "community/README.md",
+   "signals": [
+    "art",
+    "nature",
+    "quiet",
+    "water",
+    "liveliness",
+    "air_smell",
+    "local_business",
+    "accessibility",
+    "safety",
+    "time_of_day"
+   ],
+   "description": "Hand-added knowledge no dataset has: a mural on a side street, a café confirmed family-owned by asking, a noisy block, a lovely shortcut. One row per observation with who/when/how sure. Starts empty; see community/README.md and docs/FIELDWORK.md.",
+   "license": "project team (CC BY 4.0 suggested)",
+   "updated": "as the team adds rows",
+   "groups": [
+    "Group & community activity"
+   ],
+   "outcomes": []
+  },
+  "sensor_community_air": {
+   "id": "sensor_community_air",
+   "name": "Sensor.Community / PurpleAir low-cost PM2.5 sensors",
+   "origin": "catalog",
+   "tier": "crowdsourced",
+   "publisher": "Volunteer sensor networks",
+   "page": "https://sensor.community/en/",
+   "signals": [
+    "air_smell",
+    "time_of_day"
+   ],
+   "description": "",
+   "license": "Sensor.Community data is ODbL; PurpleAir has its own terms",
+   "updated": "real-time",
+   "groups": [
+    "Air pollution by route"
+   ],
+   "outcomes": []
+  },
+  "inaturalist_observations": {
+   "id": "inaturalist_observations",
+   "name": "iNaturalist observations (birds, plants, sounds, flowering)",
+   "origin": "sweep",
+   "tier": "crowdsourced",
+   "publisher": "iNaturalist / California Academy of Sciences & National Geographic",
+   "page": "https://api.inaturalist.org/v1/docs/",
+   "signals": [],
+   "description": "Geotagged wildlife and plant sightings with photos or sound recordings, and optional annotations such as flowering or fruiting.",
+   "use": "Count bird and wildlife sightings (and recorded bird sounds) within about 100 m of each segment, by season, as a proxy for birdsong and nature richness. Flowering annotations give a bloom-season layer.",
+   "access": "Open REST API, no key for reads: https://api.inaturalist.org/v1/observations?lat=42.3736&lng=-71.1097&radius=3&iconic_taxa=Aves&sounds=true . Bulk CSV export needs a free account (inaturalist.org/observations/export). Page 200 per_page max.",
+   "license": "Per observation: CC0, CC-BY, CC-BY-NC or all rights reserved. Check license_code before reuse.",
+   "coverage": "Cambridge and nearby, point observations, about 2008 to now. Within 3 km of Harvard Square: 16,744 bird observations, 668 with sound, 4,842 plant observations annotated as flowering.",
+   "caveats": "Observer bias: more records near parks, campuses and where people live. Locations can be obscured for sensitive species. Counts reflect effort, not bird density. Sound files are not a measure of ambient loudness.",
+   "verified": true,
+   "groups": [
+    "Birdsong & natural sound",
+    "Mindful & savouring walks",
+    "Views, vistas & awe",
+    "Parks & green space"
+   ],
+   "outcomes": [
+    "O28",
+    "O34",
+    "O35",
+    "O36"
+   ]
+  },
+  "gbif_ebird_occurrences": {
+   "id": "gbif_ebird_occurrences",
+   "name": "eBird Observation Dataset via GBIF (Cambridge bird records)",
+   "origin": "sweep",
+   "tier": "research",
+   "publisher": "Cornell Lab of Ornithology, served by GBIF",
+   "page": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+   "signals": [],
+   "description": "Bird checklist records from eBird, including species, count, date and time, aggregated and open through GBIF without needing the eBird data request form.",
+   "use": "Build species richness and morning-chorus activity by season and time of day for each park, hotspot or segment buffer. Use it as a birdsong potential score.",
+   "access": "Search API with no key: https://api.gbif.org/v1/occurrence/search?datasetKey=4fa7b334-ce0d-4e88-aaae-2e0c138d049e&decimalLatitude=42.35,42.40&decimalLongitude=-71.16,-71.06 . Full downloads (CSV/Darwin Core) need a free GBIF account via the download API.",
+   "license": "CC0 or CC-BY depending on record and download (eBird data in GBIF is CC BY 4.0 by default).",
+   "coverage": "Cambridge bounding box and wider; checklist records with date and time, point locations (some snapped to hotspots). The same box holds about 1.3 million GBIF bird occurrences (all datasets).",
+   "caveats": "Locations are checklist or hotspot points, not exact routes. Heavy bias to birding hotspots such as Fresh Pond and Mount Auburn Cemetery. GBIF copy lags eBird by months. Check for overlap with iNaturalist, which GBIF also carries.",
+   "verified": true,
+   "groups": [
+    "Birdsong & natural sound",
+    "Blue space & the river",
+    "Parks & green space"
+   ],
+   "outcomes": [
+    "O28",
+    "O34",
+    "O35",
+    "O36"
+   ]
+  },
+  "ebird_api_hotspots": {
+   "id": "ebird_api_hotspots",
+   "name": "eBird API 2.0 (hotspots, recent sightings, checklists)",
+   "origin": "sweep",
+   "tier": "research",
+   "publisher": "Cornell Lab of Ornithology (eBird)",
+   "page": "https://documenter.getpostman.com/view/664302/S1ENwy59",
+   "signals": [],
+   "description": "Official eBird interface for hotspot lists and near-real-time species sightings by location.",
+   "use": "Get the list of eBird hotspots and score segments by distance to a hotspot and its recent species count. Gives a fresher signal than the GBIF copy.",
+   "access": "REST API at https://api.ebird.org/v2/ , free API key from ebird.org/api/keygen (account needed). Example: /ref/hotspot/geo?lat=42.37&lng=-71.11&dist=5 . The Basic Dataset (full history) needs a data request form.",
+   "license": "eBird Terms of Use and API Terms. Free for non-commercial use with attribution. Do not redistribute raw data.",
+   "coverage": "Global; Cambridge hotspots (for example Fresh Pond, Mount Auburn Cemetery, Charles River) with recent observations in the last 30 days.",
+   "caveats": "Key needed. Only the last 30 days of recent sightings via the API. Overlaps with gbif_ebird_occurrences, so use one as the main source.",
+   "verified": true,
+   "groups": [
+    "Birdsong & natural sound",
+    "Parks & green space"
+   ],
+   "outcomes": [
+    "O28",
+    "O35",
+    "O36"
+   ]
+  },
+  "ebird_status_trends": {
+   "id": "ebird_status_trends",
+   "name": "eBird Status and Trends (weekly abundance surfaces)",
+   "origin": "sweep",
+   "tier": "research",
+   "publisher": "Cornell Lab of Ornithology",
+   "page": "https://science.ebird.org/en/status-and-trends/download-data",
+   "signals": [],
+   "description": "Modelled relative abundance of each bird species by week of the year.",
+   "use": "Sum modelled songbird abundance in the cell for each week to say when birdsong is strongest, such as the May dawn chorus. Applies to a time-of-year weight, not to a street.",
+   "access": "Download through the R package ebirdst with a free access key (request form on the page). GeoTIFF rasters, 2.96 km cells, one per species per week.",
+   "license": "eBird Status and Trends Data Products Terms of Use; non-commercial, attribution.",
+   "coverage": "Contiguous US including Cambridge; 52 weekly layers per species; 3 km resolution; latest release year.",
+   "caveats": "3 km cells, so all of Cambridge is only a few cells. Seasonal weights, not route-level. Key needed.",
+   "verified": true,
+   "groups": [
+    "Birdsong & natural sound",
+    "Mindful & savouring walks"
+   ],
+   "outcomes": [
+    "O28",
+    "O35",
+    "O36"
+   ]
+  },
+  "boston_smartphone_noise": {
+   "id": "boston_smartphone_noise",
+   "name": "Smartphone sound-level maps at Harvard Square and other Boston sites (2017, 2020, 2021)",
+   "origin": "sweep",
+   "tier": "research",
+   "publisher": "Zenodo / Dryad, Boston University research team",
+   "page": "https://zenodo.org/records/10874734",
+   "signals": [],
+   "description": "Measured noise levels from many short smartphone recordings around Harvard Square, before and during the 2020 COVID lockdown.",
+   "use": "Calibrate or validate modelled road noise (bts_noise_map) in Harvard Square streets; use measured dB as a ground-truth score for those blocks.",
+   "access": "Direct download of CSV and KML files from Zenodo, no account: https://zenodo.org/api/records/10874734 (Harvard2020.csv, Harvard2021.csv, and others). Also on Dryad: https://datadryad.org/dataset/doi:10.5061/dryad.ncjsxkt35",
+   "license": "CC0 (Zenodo record lists cc-zero).",
+   "coverage": "Four small Boston-area sites; one is Harvard Square in Cambridge. Fall 2020 and 2021 (Harvard), median dB(A) per spot from short recordings. Files are 20-30 kB each.",
+   "caveats": "Harvard Square only, and the 2020 data is lockdown-quiet. Not a citywide map. Small sample.",
+   "verified": true,
+   "groups": [
+    "Birdsong & natural sound",
+    "Traffic noise & quiet streets"
+   ],
+   "outcomes": [
+    "O28",
+    "O36",
+    "O17",
+    "O04"
+   ]
+  },
+  "caces_air_pollution": {
+   "id": "caces_air_pollution",
+   "name": "CACES land-use regression air pollution surfaces (NO2, PM2.5, UFP, black carbon)",
+   "origin": "sweep",
+   "tier": "research",
+   "publisher": "Center for Air, Climate and Energy Solutions (CACES), Univ. of Washington / Carnegie Mellon / Univ. of Minnesota",
+   "page": "https://www.caces.us/data",
+   "signals": [],
+   "description": "Modelled annual-average pollution (NO2, PM2.5, PM10, ozone, CO, SO2) from regulatory monitors, satellites and land-use data, built to resolve neighbourhood-scale differences.",
+   "use": "Assign each segment the NO2 and PM2.5 value of its census block group, then add a traffic-proximity adjustment. Shows which parts of a route are on higher-pollution corridors.",
+   "access": "Free download from the page by county, census tract, or block group (CSV); gridded 'Caces' model estimates also available. No key. Registration not required for the downloads on the page.",
+   "license": "Free for research with citation (Kim et al. 2020); check page for terms.",
+   "coverage": "Contiguous US including Cambridge; annual averages 1979 to 2015 (NO2 to 2020, PM2.5 1999-2020, CO and others); census block group, plus a 2017 ultrafine particle and black carbon layer.",
+   "caveats": "Annual averages, no time-of-day. Block-group resolution is coarser than a street. Newest year is 2020 for the main pollutants.",
+   "verified": true,
+   "groups": [
+    "Air pollution by route",
+    "Traffic noise & quiet streets"
+   ],
+   "outcomes": [
+    "O27",
+    "O01",
+    "O02",
+    "O16"
+   ]
+  },
+  "landsat_surface_temperature": {
+   "id": "landsat_surface_temperature",
+   "name": "Landsat Collection 2 Level-2 land surface temperature (30 m)",
+   "origin": "sweep",
+   "tier": "federal",
+   "publisher": "USGS / NASA, via Microsoft Planetary Computer STAC",
+   "page": "https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2",
+   "signals": [],
+   "description": "Satellite surface temperature maps that show which blocks are hot in summer, such as asphalt and roofs, and which are cool, such as river and tree canopy.",
+   "use": "Average a clear-day summer surface temperature along a segment (for example the median of several July and August scenes) as a heat-exposure score. Cool segments score better on hot days.",
+   "access": "STAC search with no key: POST https://planetarycomputer.microsoft.com/api/stac/v1/search (collection landsat-c2-l2). Reading the GeoTIFF asset (lwir11) needs a free anonymous SAS token from the same API. Also on USGS EarthExplorer (free account).",
+   "license": "Public domain (USGS Landsat data policy).",
+   "coverage": "Global; Cambridge scene path 12 row 31; revisit every 8 days with Landsat 8 and 9; 2013 to now; resampled to 30 m from 100 m thermal.",
+   "caveats": "Surface, not air temperature. Cloud-free daytime scenes only (about 10:30 am). Needs raster processing. Heat of a street canyon is smoothed at 30 m.",
+   "verified": true,
+   "groups": [
+    "Blue space & the river",
+    "Street trees & canopy",
+    "Parks & green space",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O31",
+    "O28",
+    "O27",
+    "O02"
+   ]
+  },
+  "wicked_hot_boston_2019": {
+   "id": "wicked_hot_boston_2019",
+   "name": "Wicked Hot Boston 2019 heat maps (3 pm air temperature, heat index, 3 pm minus 6 am)",
+   "origin": "sweep",
+   "tier": "research",
+   "publisher": "Museum of Science, Boston with CAPA Strategies, NOAA and Northeastern University",
+   "page": "https://www.mos.org/case-study/wicked-hot-boston",
+   "signals": [],
+   "description": "Modelled street-level air temperature built from sensors that volunteers drove along routes during a July 2019 heat wave. Cambridge peak was 96.3 F on Broadway.",
+   "use": "Read the 3 pm temperature and the 3 pm minus 6 am layer along each segment to rank hot and cool blocks, and cross-check the Landsat surface temperatures with measured air temperatures.",
+   "access": "ArcGIS layer package linked from the Museum of Science page (download for the interactive map). Raw traverse points are not posted; CAPA Strategies may share on request. No key stated.",
+   "license": "Not stated on the page. Treat as research use with credit to the Museum of Science and CAPA Strategies.",
+   "coverage": "Boston, Cambridge and Brookline; 10 volunteer routes on 3 days in July 2019 at 6 am, 3 pm and 7 pm; modelled map at about 100 m (not confirmed).",
+   "caveats": "One heat wave in 2019. Layer package access unconfirmed. Resolution unclear. Does not show winter cold.",
+   "verified": true,
+   "groups": [
+    "Blue space & the river",
+    "Street trees & canopy",
+    "Parks & green space",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O28",
+    "O27",
+    "O02"
+   ]
+  },
+  "massgis_lidar_terrain": {
+   "id": "massgis_lidar_terrain",
+   "name": "MassGIS lidar terrain and surface models (USGS 3DEP, 2021 Central/Eastern MA)",
+   "origin": "sweep",
+   "tier": "state",
+   "publisher": "MassGIS (Commonwealth of Massachusetts) / USGS 3DEP",
+   "page": "https://www.mass.gov/info-details/massgis-data-lidar-terrain-data",
+   "signals": [],
+   "description": "High-resolution elevation and surface models from airborne lidar, including heights of buildings and trees.",
+   "use": "Compute sky view factor and sunlit hours at each point for shade and daylight, and run viewsheds toward the river and skyline for the vistas score. Also find hills and rises for open views.",
+   "access": "Free direct download of tiled DEM/DSM rasters and LAZ point clouds from the S3 bucket listed on the page (no key); index of latest and best tiles: https://www.mass.gov/doc/latest-and-best-quality-lidar-terrain-data-index/download",
+   "license": "Public; MassGIS data policy, no restrictions on use.",
+   "coverage": "All of Massachusetts including Cambridge; collected in 2021 for the central and eastern region; about 1 m rasters; point clouds about 8 points per square metre or better.",
+   "caveats": "Big files; needs raster processing. Cambridge is flat, so views come from buildings and trees rather than terrain. Existing buildings_3d may suffice for building shade; lidar adds tree crowns.",
+   "verified": true,
+   "groups": [
+    "Morning & outdoor daylight",
+    "Blue space & the river",
+    "Views, vistas & awe",
+    "Street trees & canopy"
+   ],
+   "outcomes": [
+    "O28",
+    "O34",
+    "O35",
+    "O04"
+   ]
+  },
+  "cambridge_impervious_surface": {
+   "id": "cambridge_impervious_surface",
+   "name": "Impervious Surface (city GIS)",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Environmental/ENVIRONMENTAL_ImperviousSurface",
+   "signals": [],
+   "description": "Polygons of surfaces that do not let water through: roads, roofs, parking and paving.",
+   "use": "Share of impervious surface within 50 m of a segment as a fine-grained heat and 'hard surroundings' proxy that is easy to compute and available at street scale.",
+   "access": "Direct download: https://raw.githubusercontent.com/cambridgegis/cambridgegis_data/main/Environmental/Impervious_Surface/ENVIRONMENTAL_ImperviousSurface.topojson (17 MB). No key.",
+   "license": "Open data, City of Cambridge GIS terms (see repo LICENSE.md).",
+   "coverage": "Citywide polygons of paved and roofed surfaces, from high-resolution land-cover mapping.",
+   "caveats": "Complements the existing tree canopy and vegetation layers, so partly redundant; its value is as one simple heat proxy. Land-cover year not confirmed.",
+   "verified": true,
+   "groups": [
+    "Street trees & canopy",
+    "Facades & streetscape",
+    "Parks & green space"
+   ],
+   "outcomes": [
+    "O28",
+    "O27",
+    "O02"
+   ]
+  },
+  "cambridge_tree_canopy_change": {
+   "id": "cambridge_tree_canopy_change",
+   "name": "Tree Canopy 2009 and 2014, and Canopy Change layers (2009-14, 2014-18, 2018-24)",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS / Urban Forestry",
+   "page": "https://www.cambridgema.gov/gis/gisdatadictionary/environmental/environmental_treecanopychange_2018_2024",
+   "signals": [],
+   "description": "Change-detection maps of tree canopy gain and loss between survey years.",
+   "use": "Flag segments where canopy has been lost recently (a worse stretch than the static 2024 canopy suggests) or gained (maturing greener streets).",
+   "access": "2009 and 2014 canopy and the earlier change layers are in https://github.com/cambridgegis/cambridgegis_data/tree/main/Environmental . The 2018-2024 change file is too large for GitHub; download it from the data dictionary page. No key.",
+   "license": "Open data, City of Cambridge GIS terms.",
+   "coverage": "Citywide, four periods 2009, 2014, 2018, 2024; high-resolution polygons.",
+   "caveats": "The existing catalog already has tree canopy 2018 and 2024; this adds history and change only. Useful but second priority.",
+   "verified": true,
+   "groups": [
+    "Street trees & canopy",
+    "Parks & green space"
+   ],
+   "outcomes": [
+    "O28",
+    "O35",
+    "O27"
+   ]
+  },
+  "fresh_pond_usership": {
+   "id": "fresh_pond_usership",
+   "name": "Fresh Pond Reservation Usership (people counters)",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "Cambridge Water Department",
+   "page": "https://data.cambridgema.gov/d/6xy8-cstb",
+   "signals": [],
+   "description": "Hourly counts of people using the Fresh Pond Reservation trails, from sensors at the perimeter road and entrances.",
+   "use": "Gives season and time-of-day demand at Fresh Pond, the largest nature stop in the city. Use it to weight how much a route toward Fresh Pond is used, and when it is quiet.",
+   "access": "Socrata API, no key: https://data.cambridgema.gov/resource/6xy8-cstb.json?$limit=50000",
+   "license": "PDDL (Open Data Commons Public Domain Dedication and License).",
+   "coverage": "Fresh Pond perimeter road and entrances; hourly counts, 2011-01-08 to 2024-12-31 (122,568 rows); some counters split walkers and cyclists.",
+   "caveats": "One site only. Counters are fixed points, not trails. Last updated Jan 2025.",
+   "verified": true,
+   "groups": [
+    "Mindful & savouring walks",
+    "Blue space & the river",
+    "Parks & green space",
+    "Crowding & pedestrian density"
+   ],
+   "outcomes": [
+    "O28",
+    "O36",
+    "O23",
+    "O30"
+   ]
+  },
+  "crwa_flagging_api": {
+   "id": "crwa_flagging_api",
+   "name": "CRWA Charles River Flagging Program (daily model, E. coli flag)",
+   "origin": "sweep",
+   "tier": "nonprofit",
+   "publisher": "Charles River Watershed Association (code by Code for Boston)",
+   "page": "https://crwa-flagging.herokuapp.com/",
+   "signals": [],
+   "description": "A daily forecast of whether the lower Charles is safe for boating and swimming, based on predicted E. coli, rain and overflow events.",
+   "use": "On a given day, mark river-edge segments (Memorial Drive, Esplanade-side paths) as blue-flag good or red-flag poor, so a river route score is not just distance to water.",
+   "access": "Public JSON API, no key: https://crwa-flagging.herokuapp.com/api/v1/model (hourly predicted E. coli for the lower basin reaches, with a safe flag). Docs at https://crwa-flagging.herokuapp.com/api . Code: https://github.com/codeforboston/flagging",
+   "license": "Not stated; open-source code on GitHub (codeforboston/flagging). Ask CRWA before bulk reuse.",
+   "coverage": "Lower Charles River basin from Boston to Watertown, boating season roughly April to October; hourly predictions. Boathouse flags at Community Boating, Harvard and MIT.",
+   "caveats": "Only in boating season. Flag is about contact water quality, not the view. The service may be unmaintained (stale data warning). Reach-level, not street-level.",
+   "verified": true,
+   "groups": [
+    "Blue space & the river"
+   ],
+   "outcomes": [
+    "O28",
+    "O35",
+    "O36"
+   ]
+  },
+  "noaa_ncei_boston_weather": {
+   "id": "noaa_ncei_boston_weather",
+   "name": "NOAA Boston Logan daily weather (GHCN-Daily) and NWS forecast API",
+   "origin": "sweep",
+   "tier": "federal",
+   "publisher": "NOAA National Centers for Environmental Information / National Weather Service",
+   "page": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries",
+   "signals": [],
+   "description": "Official daily weather history for Boston, plus live forecasts for Cambridge.",
+   "use": "Attach the day's temperature, rain and snow to a walk so heat and cold effects can be separated from route features, and trigger shade or river-wind scoring on hot or windy days.",
+   "access": "No key: https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00014739&startDate=2024-07-01&endDate=2024-07-02&format=json&dataTypes=TMAX,TMIN . Forecast at https://api.weather.gov/points/42.3736,-71.1097 (send a User-Agent).",
+   "license": "Public domain (US government).",
+   "coverage": "Boston Logan station USW00014739, 1936 to now, daily max and min temperature, precipitation, snow; hourly data via the same service. About 6 km from Cambridge.",
+   "caveats": "One airport station by the harbour, so it misses Cambridge street-level heat. Use as context, not as a route score. Sunshine hours are not in this station.",
+   "verified": true,
+   "groups": [
+    "Morning & outdoor daylight",
+    "Street trees & canopy",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O31",
+    "O04",
+    "O27",
+    "O02"
+   ]
+  },
+  "usa_npn_phenology": {
+   "id": "usa_npn_phenology",
+   "name": "USA National Phenology Network (Nature's Notebook) observations",
+   "origin": "sweep",
+   "tier": "research",
+   "publisher": "USA National Phenology Network, University of Arizona",
+   "page": "https://www.usanpn.org/data/observational",
+   "signals": [],
+   "description": "Dated records of leaf-out, flowering and fruiting for individual plants.",
+   "use": "Estimate the typical bloom and leaf-out week in greater Boston to time the seasonal 'flowering' layer, and combine with street tree species to say which streets bloom when.",
+   "access": "Open REST portal, no key but a request_src name is required: https://services.usanpn.org/npn_portal/observations/getObservations.json?request_src=yourname&state=MA&species_id=3&start_date=2023-04-01&end_date=2023-06-01 . Bulk data via the Data Download Tool.",
+   "license": "CC0 (USA-NPN data policy: open, cite the dataset).",
+   "coverage": "Volunteer sites across the US; Massachusetts has sites, including near Cambridge; individual plants, leaf-out and flowering dates by year, 2009 to now.",
+   "caveats": "Few observation sites inside Cambridge itself. Better for a regional bloom calendar than street scores. Pair with street_trees species.",
+   "verified": true,
+   "groups": [
+    "Mindful & savouring walks",
+    "Street trees & canopy",
+    "Parks & green space"
+   ],
+   "outcomes": [
+    "O34",
+    "O35",
+    "O36"
+   ]
+  },
+  "mapillary_street_imagery": {
+   "id": "mapillary_street_imagery",
+   "name": "Mapillary street-level imagery and map features",
+   "origin": "sweep",
+   "tier": "crowdsourced",
+   "publisher": "Mapillary (Meta)",
+   "page": "https://www.mapillary.com/developer/api-documentation",
+   "signals": [],
+   "description": "Crowd-captured street photos with automatic detection of objects such as trees, benches, signs, and sky.",
+   "use": "Run a sky and vegetation segmentation on the images along each street to compute a sky view and a green view index, a visible-greenery score the canopy map cannot give from above.",
+   "access": "Graph API v4 at https://graph.mapillary.com/ ; free developer app and access token needed (mapillary.com/dashboard/developers). Images and detections by bounding box. Images and vector tiles are served over HTTPS.",
+   "license": "Images CC-BY-SA 4.0; map features CC-BY-SA.",
+   "coverage": "Cambridge streets are covered by crowd and dashcam capture; capture dates vary, many since 2015.",
+   "caveats": "Token needed. Coverage and capture date are uneven. Requires running a segmentation model. Image CC-BY-SA terms apply to derived products shown publicly.",
+   "verified": true,
+   "groups": [
+    "Morning & outdoor daylight",
+    "Views, vistas & awe",
+    "Street trees & canopy",
+    "Facades & streetscape"
+   ],
+   "outcomes": [
+    "O28",
+    "O34",
+    "O35"
+   ]
+  },
+  "find_it_events": {
+   "id": "find_it_events",
+   "name": "Find It Cambridge Events & Programs",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "Find It Cambridge / City of Cambridge",
+   "page": "https://data.cambridgema.gov/d/evap-ti2v",
+   "signals": [],
+   "description": "Calendar of public events and programs: library storytimes and classes, community centers, youth and senior programs, workshops.",
+   "use": "Score a stop or segment by how many free events and classes are held within a short walk, and when (start_time gives day and hour).",
+   "access": "Socrata API https://data.cambridgema.gov/resource/evap-ti2v.json (SoQL, no key for light use); CSV via /resource/evap-ti2v.csv?$limit=...",
+   "license": "Open data (Cambridge Open Data Portal terms, no key needed)",
+   "coverage": "Citywide, 2018-07 to 2026-09 (includes future events); about 151k event rows, about 132k with a location text (library branches, centers, parks). Text address only, needs geocoding.",
+   "caveats": "Stale: Om's GAPS.md notes updates paused in April 2025. Checked 4 Dec 2026: 67k events in 2024 but only 14k dated after April 2025, mostly repeats of older series. Good for where and what kinds of programs run, not for current listings. Location is free text, so geocode via address_points. Many recurring entries repeat. Not all events are free; check description.",
+   "verified": true,
+   "groups": [
+    "Street performers & events",
+    "Libraries, museums & learning",
+    "Group & community activity"
+   ],
+   "outcomes": [
+    "O30",
+    "O24",
+    "O29",
+    "O22",
+    "O13",
+    "O20",
+    "O21"
+   ]
+  },
+  "one_day_entertainment_licenses": {
+   "id": "one_day_entertainment_licenses",
+   "name": "One-Day Alcohol and/or Entertainment Licenses 2018-present",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "City of Cambridge License Commission",
+   "page": "https://data.cambridgema.gov/d/iwpg-n8qi",
+   "signals": [],
+   "description": "One-day licences for events with entertainment or alcohol (fundraisers, festivals, parties, performances) with host and location.",
+   "use": "Count licensed events near a segment as a signal of live music, festivals and street life; split by Public vs Private property.",
+   "access": "Socrata API https://data.cambridgema.gov/resource/iwpg-n8qi.json (SoQL, no key for light use); CSV via /resource/iwpg-n8qi.csv?$limit=...",
+   "license": "Open data (Cambridge Open Data Portal terms, no key needed)",
+   "coverage": "Citywide, 2018 to 2026-11, about 4,000 rows with lat/lon, event type, host, dates, public or private location.",
+   "caveats": "event_type is free text and noisy. Many are private parties. Not street busking (see gaps).",
+   "verified": true,
+   "groups": [
+    "Street performers & events",
+    "Group & community activity"
+   ],
+   "outcomes": [
+    "O30",
+    "O24",
+    "O22",
+    "O20",
+    "O06"
+   ]
+  },
+  "crime_reports": {
+   "id": "crime_reports",
+   "name": "Cambridge Police Crime Reports (with Daily Police Log)",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "Cambridge Police Department",
+   "page": "https://data.cambridgema.gov/d/xuad-73uj",
+   "signals": [],
+   "description": "Police-reported crimes by type, date/time, reporting area and neighborhood.",
+   "use": "Join to route by reporting area; compute rate of street crimes (robbery, assault, larceny) by area and hour for a perceived-safety layer. Use Daily Police Log for recent block-level text.",
+   "access": "Socrata API https://data.cambridgema.gov/resource/xuad-73uj.json (SoQL, no key for light use); CSV via /resource/xuad-73uj.csv?$limit=...",
+   "license": "Open data (Cambridge Open Data Portal terms, no key needed)",
+   "coverage": "Citywide, 2009 to 2026-10-31, about 102k reports. Located to reporting area centroid (about 27 areas x neighborhoods), not to the street. Companion Daily Police Log (3gki-wyrb, 2025-01 to 2026-12-02, about 13k rows, street-name locations, updated daily).",
+   "caveats": "Coarse spatial resolution (reporting area). Reported crime is not perceived safety. Existing crashes dataset covers traffic only.",
+   "verified": true,
+   "groups": [
+    "Safety features (lighting, lanes, lots)",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O03",
+    "O26",
+    "O17",
+    "O16"
+   ]
+  },
+  "police_walking_routes": {
+   "id": "police_walking_routes",
+   "name": "Police Walking (Foot Patrol) Routes",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "Cambridge Police Department via City GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/PublicSafety",
+   "signals": [],
+   "description": "Polygons where police run foot patrols.",
+   "use": "Flag segments inside a foot-patrol beat as having visible policing.",
+   "access": "https://raw.githubusercontent.com/cambridgegis/cambridgegis_data/main/Public_Safety/Police_Walking_Routes/PUBLICSAFETY_PoliceWalkingRoutes.geojson (no key); also Socrata aaqv-qhr2",
+   "license": "Open data (Cambridge Open Data Portal terms, no key needed)",
+   "coverage": "Citywide, static layer of foot-patrol beats.",
+   "caveats": "Beat boundaries only, no schedule. Probably date from about 2024.",
+   "verified": true,
+   "groups": [
+    "Safety features (lighting, lanes, lots)"
+   ],
+   "outcomes": [
+    "O26",
+    "O17"
+   ]
+  },
+  "handicap_parking": {
+   "id": "handicap_parking",
+   "name": "Public Handicap Parking Spaces",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "Cambridge Traffic, Parking & Transportation",
+   "page": "https://data.cambridgema.gov/d/q5yt-bvvn",
+   "signals": [],
+   "description": "Locations of public on-street accessible parking.",
+   "use": "Count accessible spaces near a stop or destination as an accessibility cue for people who drive or are dropped off.",
+   "access": "Socrata API https://data.cambridgema.gov/resource/q5yt-bvvn.json (SoQL, no key for light use); CSV via /resource/q5yt-bvvn.csv?$limit=...",
+   "license": "Open data (Cambridge Open Data Portal terms, no key needed)",
+   "coverage": "Citywide, 183 on-street accessible spaces with street, side and from/to block text, point geometry; edited 2024.",
+   "caveats": "Small, sparse; only a proxy. Pair with pedestrian_ramps and MBTA elevator data.",
+   "verified": true,
+   "groups": [
+    "Travel training & wayfinding",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O03",
+    "O31"
+   ]
+  },
+  "youth_centers": {
+   "id": "youth_centers",
+   "name": "Youth Centers",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "City of Cambridge (DHSP) via City GIS",
+   "page": "https://data.cambridgema.gov/d/yrt7-q34w",
+   "signals": [],
+   "description": "Locations of the city's youth centers.",
+   "use": "Mark youth-programme anchors near a route.",
+   "access": "Socrata API https://data.cambridgema.gov/resource/yrt7-q34w.json (SoQL, no key for light use); CSV via /resource/yrt7-q34w.csv?$limit=...",
+   "license": "Open data (Cambridge Open Data Portal terms, no key needed)",
+   "coverage": "6 points, static.",
+   "caveats": "Only 6 sites. Low value alone; combine with find_it_events. Elderly Facilities layer is senior housing, not senior centres.",
+   "verified": true,
+   "groups": [
+    "Group & community activity"
+   ],
+   "outcomes": [
+    "O24",
+    "O20"
+   ]
+  },
+  "dogs_of_cambridge": {
+   "id": "dogs_of_cambridge",
+   "name": "Dogs of Cambridge (licensed dogs, masked location)",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "City Clerk / City of Cambridge",
+   "page": "https://data.cambridgema.gov/d/sckh-3xyx",
+   "signals": [],
+   "description": "Dog licences with masked home location.",
+   "use": "Density of active dogs per segment as a proxy for dog walkers and dog encounters on a route.",
+   "access": "Socrata API https://data.cambridgema.gov/resource/sckh-3xyx.json (SoQL, no key for light use); CSV via /resource/sckh-3xyx.csv?$limit=...",
+   "license": "Open data (Cambridge Open Data Portal terms, no key needed)",
+   "coverage": "Citywide, about 28k records of licences, location masked to nearby point, neighborhood, breed, birth year, is_active flag.",
+   "caveats": "Locations are deliberately masked. Only licensed dogs. Dog parks/off-leash areas exist only as a map image, no layer found (see gaps).",
+   "verified": true,
+   "groups": [
+    "Talking to strangers & weak ties",
+    "Dogs & pets"
+   ],
+   "outcomes": [
+    "O23",
+    "O25",
+    "O18"
+   ]
+  },
+  "citywide_bicycle_counts": {
+   "id": "citywide_bicycle_counts",
+   "name": "Citywide Bicycle Counts (manual, 2002-2024) plus Eco-Totem Broadway counts (q8v9-mcfg)",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "Cambridge Traffic, Parking & Transportation",
+   "page": "https://data.cambridgema.gov/d/ijm6-q7em",
+   "signals": [],
+   "description": "Hand-counted cyclists at intersections, with movement and location, plus a continuous bike counter.",
+   "use": "Cyclist volume per intersection as a bike-use and crowding signal; sidewalk riding flags conflict.",
+   "access": "Socrata API https://data.cambridgema.gov/resource/ijm6-q7em.json (SoQL, no key for light use); CSV via /resource/ijm6-q7em.csv?$limit=...",
+   "license": "Open data (Cambridge Open Data Portal terms, no key needed)",
+   "coverage": "About 239k manual count rows at hundreds of intersections 2002-2024 (AM/PM, direction, sidewalk or street, weather). Eco-Totem (q8v9-mcfg): 15-minute counts at Broadway, 2015-06 to 2024-06, 306,854 rows.",
+   "caveats": "Counts not updated after 2024. Manual counts are sparse in time.",
+   "verified": true,
+   "groups": [
+    "Crowding & pedestrian density",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O26",
+    "O31",
+    "O23"
+   ]
+  },
+  "bluebikes_trips_cambridge": {
+   "id": "bluebikes_trips_cambridge",
+   "name": "Bluebikes Trip Records (trip-level, Cambridge-hosted and Bluebikes S3)",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "Bluebikes / Lyft, hosted by City of Cambridge",
+   "page": "https://data.cambridgema.gov/d/bdjh-g8un",
+   "signals": [],
+   "description": "Every Bluebikes trip with start and end station, time and rider type.",
+   "use": "Origin-destination flows and hourly demand between stations give a measure of how popular a corridor is for biking; station-level hourly demand.",
+   "access": "Socrata https://data.cambridgema.gov/resource/bdjh-g8un.json (no key); also monthly zips https://s3.amazonaws.com/hubway-data/YYYYMM-bluebikes-tripdata.zip and https://www.bluebikes.com/system-data",
+   "license": "Bluebikes data license agreement (public, attribution)",
+   "coverage": "Metro Boston stations, 2015 to 2026-09-30, about 15 million trips with start/end station id and lat/lng, times, member vs casual.",
+   "caveats": "Existing bluebikes_summary is aggregated; this is trip-level and very large, filter by start_station_location='Cambridge'. No rider ids. Route between stations is not recorded.",
+   "verified": true,
+   "groups": [
+    "Crowding & pedestrian density",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O03",
+    "O31",
+    "O23"
+   ]
+  },
+  "mbta_v3_api": {
+   "id": "mbta_v3_api",
+   "name": "MBTA V3 API: facilities (elevators, escalators), alerts, predictions, stops",
+   "origin": "sweep",
+   "tier": "state",
+   "publisher": "MBTA",
+   "page": "https://www.mbta.com/developers/v3-api",
+   "signals": [],
+   "description": "Live and reference data on elevator and escalator status, service alerts, predicted arrivals and stop accessibility.",
+   "use": "Join elevator facilities to Cambridge stations (Harvard, Central, Kendall, Porter, Alewife); log alerts over time to compute elevator outage rate and delay rate by stop.",
+   "access": "REST https://api-v3.mbta.com/{facilities,alerts,predictions,stops}; JSON:API; key optional (higher rate limit with free key from api-v3.mbta.com)",
+   "license": "MBTA developer license (free, attribution)",
+   "coverage": "Whole MBTA system, live. Facilities by stop, alerts with accessibility effect.",
+   "caveats": "Live only, no history; you must poll and store. Existing mbta_gtfs has schedules, not realtime or elevator status.",
+   "verified": true,
+   "groups": [
+    "Travel training & wayfinding",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O03",
+    "O05",
+    "O26",
+    "O31",
+    "O09"
+   ]
+  },
+  "mbta_lamp_subway_otp": {
+   "id": "mbta_lamp_subway_otp",
+   "name": "MBTA LAMP: Subway on-time performance and rail realtime archive",
+   "origin": "sweep",
+   "tier": "state",
+   "publisher": "MBTA Open Performance Management Initiative",
+   "page": "https://performancedata.mbta.com/",
+   "signals": [],
+   "description": "Per-trip, per-stop actual versus scheduled times for subway, plus archived GTFS and alerts.",
+   "use": "Compute headway and delay by station and hour for Red Line Cambridge stops; flag times when waits are long or erratic.",
+   "access": "Daily parquet: https://performancedata.mbta.com/lamp/subway-on-time-performance-v1/YYYY-MM-DD-subway-on-time-performance-v1.parquet; index https://performancedata.mbta.com/lamp/subway-on-time-performance-v1/index.csv; alerts parquet at /lamp/tableau/alerts/LAMP_RT_ALERTS.parquet (135 MB). No key.",
+   "license": "MBTA open data (free)",
+   "coverage": "Rapid transit, stop-level events per trip, daily up to yesterday; history in index.csv.",
+   "caveats": "Large files; needs pyarrow. Subway only (no bus here). Directory listing returns 403, use index.csv.",
+   "verified": true,
+   "groups": [
+    "Commute as transition",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O03",
+    "O05",
+    "O17",
+    "O09",
+    "O41"
+   ]
+  },
+  "mbta_ridership_by_stop": {
+   "id": "mbta_ridership_by_stop",
+   "name": "MBTA Rail and Bus Ridership by Hour/Time Period, Route and Stop",
+   "origin": "sweep",
+   "tier": "state",
+   "publisher": "MBTA / MassDOT Open Data",
+   "page": "https://mbta-massdot.opendata.arcgis.com/datasets/6494749a29c648018820d0e49636205c",
+   "signals": [],
+   "description": "Average boardings and alightings by stop, route, time period and season.",
+   "use": "Hourly boardings at Harvard, Central, Porter, Kendall and bus stops as a crowding and busyness score.",
+   "access": "ArcGIS hub CSV download; feature service query e.g. https://services1.arcgis.com/ceiitspzDAHrdGO1/arcgis/rest/services/Fall_2024_MBTA_Rail_Ridership_by_Hour_Route_Line_and_Stop/FeatureServer/0/query?where=1=1&f=json. Bus: https://mbta-massdot.opendata.arcgis.com/datasets/8daf4a33925a4df59183f860826d29ee. No key.",
+   "license": "MBTA open data",
+   "coverage": "All MBTA stops, per season (Fall 2023, 2024, 2025 rail by hour; bus by trip and season), average weekday/Saturday/Sunday.",
+   "caveats": "Estimates from farebox and APC, seasonal not daily. Dataset names change each season.",
+   "verified": true,
+   "groups": [
+    "Crowding & pedestrian density",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O05",
+    "O26",
+    "O17",
+    "O19"
+   ]
+  },
+  "mbta_gated_entries": {
+   "id": "mbta_gated_entries",
+   "name": "MBTA Gated Station Entries",
+   "origin": "sweep",
+   "tier": "state",
+   "publisher": "MBTA / MassDOT Open Data",
+   "page": "https://mbta-massdot.opendata.arcgis.com/datasets/001c177f07594e7c99f193dde32284c9",
+   "signals": [],
+   "description": "Counts of passengers entering gated stations by station and time.",
+   "use": "Compare station entries across time of day and month for crowding and seasonality at Cambridge Red Line stops.",
+   "access": "ArcGIS hub download (CSV/GeoJSON); historical 2014-present at https://mbta-massdot.opendata.arcgis.com/datasets/7859894afb5641ce91a2bb03599fdf5b. No key.",
+   "license": "MBTA open data",
+   "coverage": "All gated stations, daily-by-time-period entries, last two years (current) or 2014 onward (historical).",
+   "caveats": "Overlaps with ridership_by_stop; not by exact stop for bus. I did not download the data file itself.",
+   "verified": true,
+   "groups": [
+    "Crowding & pedestrian density",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O05",
+    "O17",
+    "O41"
+   ]
+  },
+  "epa_smart_location_database": {
+   "id": "epa_smart_location_database",
+   "name": "EPA Smart Location Database / National Walkability Index",
+   "origin": "sweep",
+   "tier": "federal",
+   "publisher": "U.S. EPA Office of Sustainable Communities",
+   "page": "https://www.epa.gov/smartgrowth/smart-location-mapping",
+   "signals": [],
+   "description": "Block-group measures of walkability: street connectivity, density, land-use mix and transit access.",
+   "use": "Assign each route segment its block group walkability score and transit frequency; use as a coarse baseline against the city's own layers.",
+   "access": "Direct CSV https://edg.epa.gov/EPADataCommons/public/OA/EPA_SmartLocationDatabase_V3_Jan_2021_Final.csv (about 200 MB); no key.",
+   "license": "U.S. public domain",
+   "coverage": "All US census block groups (2019 base), includes NatWalkInd 1-20, intersection density, transit frequency, jobs and housing mix, and commute stats.",
+   "caveats": "Block-group scale and 2019-2021 vintage. Could not confirm the separate Technical Documentation URL (404), use the landing page.",
+   "verified": true,
+   "groups": [
+    "Cafés & third places",
+    "Travel training & wayfinding",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O03",
+    "O31",
+    "O28",
+    "O23"
+   ]
+  },
+  "lehd_lodes": {
+   "id": "lehd_lodes",
+   "name": "LEHD LODES: where people live and work (origin-destination, workplace and residence area characteristics)",
+   "origin": "sweep",
+   "tier": "federal",
+   "publisher": "U.S. Census Bureau (LEHD)",
+   "page": "https://lehd.ces.census.gov/data/",
+   "signals": [],
+   "description": "Counts of jobs by home and work census block, with age, earnings and industry splits.",
+   "use": "Estimate typical commute flows and job density by block along a route; identify who works around a stop (industry mix).",
+   "access": "Direct gz CSV, e.g. https://lehd.ces.census.gov/data/lodes/LODES8/ma/od/ma_od_main_JT00_2021.csv.gz (16 MB), .../ma/wac/ma_wac_S000_JT00_2021.csv.gz, .../ma/ma_xwalk.csv.gz. No key.",
+   "license": "U.S. public domain",
+   "coverage": "Massachusetts, census block, annual through about 2021-2022; jobs by home and work block, earnings and industry bands.",
+   "caveats": "Noise-infused for privacy; lags 2-3 years. Cambridge also publishes commuting mode split by tract on the portal (8acn-zxjt, eae8-5e88, 2012-2016, weaker, older).",
+   "verified": true,
+   "groups": [
+    "Cafés & third places",
+    "Crowding & pedestrian density",
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O22",
+    "O13",
+    "O20",
+    "O41"
+   ]
+  },
+  "acs_cambridge_neighborhood": {
+   "id": "acs_cambridge_neighborhood",
+   "name": "ACS 5-Year Estimates by Cambridge Neighborhood (basic demographics, socio-economic, income, housing)",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "City of Cambridge Community Development Dept. (from U.S. Census ACS)",
+   "page": "https://data.cambridgema.gov/d/jabj-v7kz",
+   "signals": [],
+   "description": "Neighbourhood-level age, race, language, education, income, housing and related shares.",
+   "use": "Context layer: attach neighborhood demographics to each segment to see who lives along a route and to adjust for fit and belonging.",
+   "access": "Socrata: jabj-v7kz (basic), m9gy-vc6p (socio-economic: language, education, commute, disability), maef-iias (income), mayq-xm5d (housing); no key.",
+   "license": "Open data (derived from public ACS)",
+   "coverage": "13 neighborhoods plus citywide, ACS 5-year, updated 2026-02.",
+   "caveats": "Neighborhood scale only, margins of error not shown. Census tract ACS via api.census.gov was not verified (my test query returned a redirect), so I did not list it.",
+   "verified": true,
+   "groups": [
+    "Talking to strangers & weak ties",
+    "Group & community activity"
+   ],
+   "outcomes": [
+    "O20",
+    "O18",
+    "O19"
+   ]
+  },
+  "bike_racks": {
+   "id": "bike_racks",
+   "name": "Bike Racks",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Recreation/RECREATION_BikeRacks",
+   "signals": [],
+   "description": "Public bike parking locations.",
+   "use": "Count of bike parking near destinations along a route as a cue for easy cycling and arrival.",
+   "access": "Direct download https://raw.githubusercontent.com/cambridgegis/cambridgegis_data/main/Recreation/Bike_Racks/RECREATION_BikeRacks.geojson (no key)",
+   "license": "City of Cambridge GIS open data (public domain / PDDL)",
+   "coverage": "Citywide points, about 960 KB, with location name, capacity, rack count, owner and status.",
+   "caveats": "Existing bike_facilities covers lanes, not parking.",
+   "verified": true,
+   "groups": [
+    "Commute mode & walking"
+   ],
+   "outcomes": [
+    "O03",
+    "O31",
+    "O23"
+   ]
+  },
+  "athletic_facilities": {
+   "id": "athletic_facilities",
+   "name": "Athletic Facilities, Sports Areas and Public Pools",
+   "origin": "sweep",
+   "tier": "city",
+   "publisher": "City of Cambridge GIS",
+   "page": "https://www.cambridgema.gov/GIS/gisdatadictionary/Recreation/RECREATION_AthleticFacilities",
+   "signals": [],
+   "description": "Fields, courts, tracks and pools open to the public.",
+   "use": "Count sports and pool sites within a short walk as chances for leisure and movement on a commute.",
+   "access": "Direct download https://raw.githubusercontent.com/cambridgegis/cambridgegis_data/main/Recreation/Athletic_Facilities/RECREATION_AthleticFacilities.geojson (no key)",
+   "license": "City of Cambridge GIS open data (public domain / PDDL)",
+   "coverage": "Citywide points and polygons: athletics type (track, courts, fields), also Sports_Areas and Public_Pools layers in the same repo folder.",
+   "caveats": "Playgrounds layer (ejhd-uvcf, Socrata) also exists. Public access hours not included.",
+   "verified": true,
+   "groups": [
+    "Parks & green space",
+    "Group & community activity"
+   ],
+   "outcomes": [
+    "O23",
+    "O30",
+    "O22"
+   ]
+  }
+ },
+ "by_group": {
+  "Air pollution by route": [
+   {
+    "id": "major_roads",
+    "role": "proxy",
+    "why": "Distance from a major road tracks exposure to traffic exhaust."
+   },
+   {
+    "id": "miovision_hourly_volumes",
+    "role": "proxy",
+    "why": "Truck and bus counts by hour at about 30 intersections."
+   },
+   {
+    "id": "rail_lines",
+    "role": "proxy",
+    "why": "Diesel commuter and freight lines."
+   },
+   {
+    "id": "mbta_gtfs",
+    "role": "proxy",
+    "why": "Buses per hour on a street."
+   },
+   {
+    "id": "epa_air_quality",
+    "role": "measures",
+    "why": "Daily regional readings: flags bad-air days, not streets."
+   },
+   {
+    "id": "sensor_community_air",
+    "role": "measures",
+    "why": "Low-cost PM2.5 sensors, sparse and uncalibrated."
+   },
+   {
+    "id": "avg_daily_traffic_historical",
+    "role": "proxy",
+    "why": "Traffic volumes on more streets, last updated 2017."
+   },
+   {
+    "id": "caces_air_pollution",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Birdsong & natural sound": [
+   {
+    "id": "tree_canopy_2024",
+    "role": "proxy",
+    "why": "Canopy is bird habitat; no bird data in the catalog."
+   },
+   {
+    "id": "open_space",
+    "role": "proxy",
+    "why": "Parks and reservations where birds are heard."
+   },
+   {
+    "id": "water_bodies",
+    "role": "proxy",
+    "why": "Waterside habitat along the river and ponds."
+   },
+   {
+    "id": "wetlands",
+    "role": "proxy",
+    "why": "Wetland habitat."
+   },
+   {
+    "id": "cemeteries",
+    "role": "proxy",
+    "why": "Mount Auburn is a known birding spot."
+   },
+   {
+    "id": "inaturalist_observations",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "gbif_ebird_occurrences",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "ebird_api_hotspots",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "ebird_status_trends",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "boston_smartphone_noise",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Traffic noise & quiet streets": [
+   {
+    "id": "bts_noise_map",
+    "role": "measures",
+    "why": "Modeled road, rail and aviation noise in dB: the only noise surface."
+   },
+   {
+    "id": "major_roads",
+    "role": "proxy",
+    "why": "The closer to a major road, the louder."
+   },
+   {
+    "id": "miovision_hourly_volumes",
+    "role": "proxy",
+    "why": "Vehicles, trucks and buses by hour."
+   },
+   {
+    "id": "avg_daily_traffic_historical",
+    "role": "proxy",
+    "why": "Wider street coverage, but old."
+   },
+   {
+    "id": "rail_lines",
+    "role": "proxy",
+    "why": "Train noise."
+   },
+   {
+    "id": "land_use",
+    "role": "proxy",
+    "why": "Residential side streets are quieter than retail corridors."
+   },
+   {
+    "id": "speed_studies",
+    "role": "proxy",
+    "why": "Faster traffic is louder."
+   },
+   {
+    "id": "noise_variances",
+    "role": "measures",
+    "why": "Permitted after-hours construction noise, by date."
+   },
+   {
+    "id": "leaf_blower_permits",
+    "role": "measures",
+    "why": "Leaf blower permits."
+   },
+   {
+    "id": "service_requests_311",
+    "role": "measures",
+    "why": "Construction and leaf-blower complaints."
+   },
+   {
+    "id": "cemeteries",
+    "role": "proxy",
+    "why": "Among the quietest places in the city."
+   },
+   {
+    "id": "boston_smartphone_noise",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "caces_air_pollution",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Morning & outdoor daylight": [
+   {
+    "id": "buildings",
+    "role": "proxy",
+    "why": "Building heights to cast shadows for a time of day."
+   },
+   {
+    "id": "buildings_3d",
+    "role": "proxy",
+    "why": "3D models for finer shadow casting."
+   },
+   {
+    "id": "tree_canopy_2024",
+    "role": "proxy",
+    "why": "Canopy shade, to find sunny or shaded stretches."
+   },
+   {
+    "id": "massgis_lidar_terrain",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "noaa_ncei_boston_weather",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "mapillary_street_imagery",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Mindful & savouring walks": [
+   {
+    "id": "sidewalk_poetry",
+    "role": "measures",
+    "why": "Small details to notice: poems stamped in the sidewalk."
+   },
+   {
+    "id": "memorial_poles",
+    "role": "measures",
+    "why": "Street-corner dedications, small stories to notice."
+   },
+   {
+    "id": "cemeteries",
+    "role": "proxy",
+    "why": "Calm, green, slow places to walk."
+   },
+   {
+    "id": "public_footpaths",
+    "role": "proxy",
+    "why": "Paths through parks and plazas away from traffic."
+   },
+   {
+    "id": "inaturalist_observations",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "ebird_status_trends",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "fresh_pond_usership",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "usa_npn_phenology",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Blue space & the river": [
+   {
+    "id": "water_bodies",
+    "role": "measures",
+    "why": "Charles River, Fresh Pond, Alewife Brook."
+   },
+   {
+    "id": "wetlands",
+    "role": "measures",
+    "why": "Wetlands."
+   },
+   {
+    "id": "docks",
+    "role": "measures",
+    "why": "Points where you can reach the water's edge."
+   },
+   {
+    "id": "waterplay",
+    "role": "measures",
+    "why": "Spray parks."
+   },
+   {
+    "id": "gbif_ebird_occurrences",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "landsat_surface_temperature",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "wicked_hot_boston_2019",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "massgis_lidar_terrain",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "fresh_pond_usership",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "crwa_flagging_api",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Street performers & events": [
+   {
+    "id": "park_events_future",
+    "role": "measures",
+    "why": "Scheduled events in parks."
+   },
+   {
+    "id": "block_parties",
+    "role": "measures",
+    "why": "Block party permits."
+   },
+   {
+    "id": "farmers_markets",
+    "role": "measures",
+    "why": "Farmers' market permits with days and times."
+   },
+   {
+    "id": "art_organizations",
+    "role": "measures",
+    "why": "Galleries, studios and venues."
+   },
+   {
+    "id": "find_it_events",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "one_day_entertainment_licenses",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Community gardens": [
+   {
+    "id": "community_gardens",
+    "role": "measures",
+    "why": "The city's community gardens."
+   }
+  ],
+  "Views, vistas & awe": [
+   {
+    "id": "water_bodies",
+    "role": "proxy",
+    "why": "River and pond views, e.g. along Memorial Drive."
+   },
+   {
+    "id": "open_space",
+    "role": "proxy",
+    "why": "Open ground gives long views."
+   },
+   {
+    "id": "buildings_3d",
+    "role": "proxy",
+    "why": "Building massing, to estimate open sightlines."
+   },
+   {
+    "id": "inaturalist_observations",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "massgis_lidar_terrain",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "mapillary_street_imagery",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Street trees & canopy": [
+   {
+    "id": "tree_canopy_2024",
+    "role": "measures",
+    "why": "Share of a segment under canopy: the strongest single signal."
+   },
+   {
+    "id": "street_trees",
+    "role": "measures",
+    "why": "Every street tree: species, trunk size, flowering trees."
+   },
+   {
+    "id": "tree_canopy_2018",
+    "role": "measures",
+    "why": "For canopy change since 2018."
+   },
+   {
+    "id": "landsat_surface_temperature",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "wicked_hot_boston_2019",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "massgis_lidar_terrain",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "cambridge_impervious_surface",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "cambridge_tree_canopy_change",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "noaa_ncei_boston_weather",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "usa_npn_phenology",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "mapillary_street_imagery",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Safety features (lighting, lanes, lots)": [
+   {
+    "id": "street_lights",
+    "role": "measures",
+    "why": "City street lights."
+   },
+   {
+    "id": "street_lights_private",
+    "role": "measures",
+    "why": "Lights not owned by the city."
+   },
+   {
+    "id": "park_lights",
+    "role": "measures",
+    "why": "Lit and unlit park paths after dark."
+   },
+   {
+    "id": "crashes",
+    "role": "measures",
+    "why": "Pedestrian and bike crashes."
+   },
+   {
+    "id": "bike_facilities",
+    "role": "measures",
+    "why": "Bike lanes and paths."
+   },
+   {
+    "id": "traffic_signals",
+    "role": "measures",
+    "why": "Signalised crossings."
+   },
+   {
+    "id": "speed_studies",
+    "role": "proxy",
+    "why": "Traffic speeds."
+   },
+   {
+    "id": "crime_reports",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "police_walking_routes",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Facades & streetscape": [
+   {
+    "id": "land_use",
+    "role": "measures",
+    "why": "Ground-floor uses parcel by parcel."
+   },
+   {
+    "id": "vacant_storefronts",
+    "role": "measures",
+    "why": "Dead frontage (negative)."
+   },
+   {
+    "id": "commercial_districts",
+    "role": "measures",
+    "why": "Retail districts."
+   },
+   {
+    "id": "buildings",
+    "role": "proxy",
+    "why": "Footprints and heights: street enclosure."
+   },
+   {
+    "id": "billboards",
+    "role": "proxy",
+    "why": "Commercial clutter (negative)."
+   },
+   {
+    "id": "historic_districts",
+    "role": "proxy",
+    "why": "Areas with protected historic facades."
+   },
+   {
+    "id": "litter_barrels",
+    "role": "proxy",
+    "why": "Litter bins: cleaner streets, or where trash gathers."
+   },
+   {
+    "id": "smart_rat_boxes",
+    "role": "proxy",
+    "why": "Rodent-control boxes: a weak sign of trash hotspots (negative)."
+   },
+   {
+    "id": "cambridge_impervious_surface",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "mapillary_street_imagery",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Parks & green space": [
+   {
+    "id": "open_space",
+    "role": "measures",
+    "why": "Parks, plazas, cemeteries, reservations."
+   },
+   {
+    "id": "public_footpaths",
+    "role": "measures",
+    "why": "Paths through parks."
+   },
+   {
+    "id": "vegetation",
+    "role": "measures",
+    "why": "Vegetated ground in the basemap."
+   },
+   {
+    "id": "cemeteries",
+    "role": "measures",
+    "why": "Large green, quiet spaces."
+   },
+   {
+    "id": "park_lights",
+    "role": "proxy",
+    "why": "Whether a park path is usable after dark."
+   },
+   {
+    "id": "inaturalist_observations",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "gbif_ebird_occurrences",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "ebird_api_hotspots",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "landsat_surface_temperature",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "wicked_hot_boston_2019",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "cambridge_impervious_surface",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "cambridge_tree_canopy_change",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "fresh_pond_usership",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "usa_npn_phenology",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "athletic_facilities",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Public art & murals": [
+   {
+    "id": "public_art_points",
+    "role": "measures",
+    "why": "300+ city artworks with locations."
+   },
+   {
+    "id": "public_art_master",
+    "role": "measures",
+    "why": "Artist, title, description and tour cards."
+   },
+   {
+    "id": "public_art_conservation",
+    "role": "measures",
+    "why": "Condition scores: is it worth stopping for now."
+   },
+   {
+    "id": "sidewalk_poetry",
+    "role": "measures",
+    "why": "Poems in the sidewalk."
+   },
+   {
+    "id": "memorial_poles",
+    "role": "measures",
+    "why": "Memorial poles."
+   },
+   {
+    "id": "osm_pois",
+    "role": "measures",
+    "why": "Murals and artworks tagged in OpenStreetMap."
+   },
+   {
+    "id": "billboards",
+    "role": "proxy",
+    "why": "Commercial clutter (negative)."
+   }
+  ],
+  "Heritage & historic buildings": [
+   {
+    "id": "historical_markers",
+    "role": "measures",
+    "why": "Historical markers."
+   },
+   {
+    "id": "historic_districts",
+    "role": "measures",
+    "why": "Historic districts."
+   },
+   {
+    "id": "neighborhood_conservation_districts",
+    "role": "measures",
+    "why": "Conservation districts."
+   },
+   {
+    "id": "national_register_places",
+    "role": "measures",
+    "why": "National Register places."
+   },
+   {
+    "id": "landmarks_easements",
+    "role": "measures",
+    "why": "Landmarks and preservation easements."
+   },
+   {
+    "id": "memorial_poles",
+    "role": "measures",
+    "why": "Memorial poles."
+   }
+  ],
+  "Libraries, museums & learning": [
+   {
+    "id": "libraries",
+    "role": "measures",
+    "why": "Public library branches."
+   },
+   {
+    "id": "art_organizations",
+    "role": "measures",
+    "why": "Galleries and venues."
+   },
+   {
+    "id": "osm_pois",
+    "role": "measures",
+    "why": "Museums and other amenities in OpenStreetMap."
+   },
+   {
+    "id": "historical_markers",
+    "role": "proxy",
+    "why": "Something to learn on the way."
+   },
+   {
+    "id": "public_art_master",
+    "role": "proxy",
+    "why": "Artwork descriptions and tour cards."
+   },
+   {
+    "id": "find_it_events",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Places of worship & quiet rooms": [
+   {
+    "id": "osm_pois",
+    "role": "measures",
+    "why": "Places of worship in OpenStreetMap (amenity=place_of_worship)."
+   },
+   {
+    "id": "libraries",
+    "role": "proxy",
+    "why": "Quiet indoor rooms."
+   },
+   {
+    "id": "cemeteries",
+    "role": "proxy",
+    "why": "Quiet outdoor places."
+   }
+  ],
+  "Cafés & third places": [
+   {
+    "id": "food_establishments",
+    "role": "measures",
+    "why": "Every café and restaurant permit, with seat counts."
+   },
+   {
+    "id": "osm_pois",
+    "role": "measures",
+    "why": "Cafés with opening hours and chain tags."
+   },
+   {
+    "id": "cambridge_local_first_locations",
+    "role": "measures",
+    "why": "Independent local businesses, geocoded."
+   },
+   {
+    "id": "cambridge_local_first_guide",
+    "role": "measures",
+    "why": "Guide descriptions: why stop here."
+   },
+   {
+    "id": "business_diversity_directory",
+    "role": "measures",
+    "why": "Locally rooted businesses."
+   },
+   {
+    "id": "name_suggestion_index",
+    "role": "proxy",
+    "why": "Chain detection."
+   },
+   {
+    "id": "epa_smart_location_database",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "lehd_lodes",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Markets, plazas & benches": [
+   {
+    "id": "farmers_markets",
+    "role": "measures",
+    "why": "Farmers' markets."
+   },
+   {
+    "id": "park_benches",
+    "role": "measures",
+    "why": "Benches: places to rest and linger."
+   },
+   {
+    "id": "open_space",
+    "role": "measures",
+    "why": "Plazas are in the open-space layer."
+   },
+   {
+    "id": "bus_shelters",
+    "role": "measures",
+    "why": "Sheltered seating."
+   }
+  ],
+  "Crowding & pedestrian density": [
+   {
+    "id": "miovision_daily_pedestrians",
+    "role": "measures",
+    "why": "Pedestrian counts by day."
+   },
+   {
+    "id": "miovision_hourly_volumes",
+    "role": "measures",
+    "why": "Pedestrians by hour at intersections."
+   },
+   {
+    "id": "mbta_gtfs",
+    "role": "proxy",
+    "why": "Service frequency (not crowding itself)."
+   },
+   {
+    "id": "bluebikes_summary",
+    "role": "proxy",
+    "why": "Bike-share activity."
+   },
+   {
+    "id": "park_events_future",
+    "role": "proxy",
+    "why": "Events that draw crowds."
+   },
+   {
+    "id": "fresh_pond_usership",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "citywide_bicycle_counts",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "bluebikes_trips_cambridge",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "mbta_ridership_by_stop",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "mbta_gated_entries",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "lehd_lodes",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Talking to strangers & weak ties": [
+   {
+    "id": "food_establishments",
+    "role": "proxy",
+    "why": "Seated cafés where regulars meet."
+   },
+   {
+    "id": "cambridge_local_first_locations",
+    "role": "proxy",
+    "why": "Independent shops where staff know customers."
+   },
+   {
+    "id": "farmers_markets",
+    "role": "proxy",
+    "why": "Markets: chatty, repeat encounters."
+   },
+   {
+    "id": "park_benches",
+    "role": "proxy",
+    "why": "Places to stop near others."
+   },
+   {
+    "id": "libraries",
+    "role": "proxy",
+    "why": "Shared public rooms."
+   },
+   {
+    "id": "miovision_daily_pedestrians",
+    "role": "proxy",
+    "why": "How many people pass by."
+   },
+   {
+    "id": "dogs_of_cambridge",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "acs_cambridge_neighborhood",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Dogs & pets": [
+   {
+    "id": "osm_pois",
+    "role": "measures",
+    "why": "Dog parks (leisure=dog_park) in OpenStreetMap."
+   },
+   {
+    "id": "open_space",
+    "role": "proxy",
+    "why": "Parks where dogs are walked."
+   },
+   {
+    "id": "dogs_of_cambridge",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Group & community activity": [
+   {
+    "id": "park_events_future",
+    "role": "measures",
+    "why": "Scheduled events in parks."
+   },
+   {
+    "id": "block_parties",
+    "role": "measures",
+    "why": "Block parties."
+   },
+   {
+    "id": "community_gardens",
+    "role": "measures",
+    "why": "Gardens with shared plots."
+   },
+   {
+    "id": "libraries",
+    "role": "measures",
+    "why": "Library programs (hours and events from the library)."
+   },
+   {
+    "id": "art_organizations",
+    "role": "measures",
+    "why": "Arts venues with classes and events."
+   },
+   {
+    "id": "community_insights",
+    "role": "measures",
+    "why": "Team observations."
+   },
+   {
+    "id": "find_it_events",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "one_day_entertainment_licenses",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "youth_centers",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "acs_cambridge_neighborhood",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "athletic_facilities",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Route novelty & choice": [
+   {
+    "id": "sidewalk_centerlines",
+    "role": "measures",
+    "why": "The walking network, to generate alternative routes."
+   },
+   {
+    "id": "street_centerlines",
+    "role": "measures",
+    "why": "Fallback network."
+   },
+   {
+    "id": "public_footpaths",
+    "role": "measures",
+    "why": "Paths that streets miss."
+   },
+   {
+    "id": "intersections_master",
+    "role": "proxy",
+    "why": "Intersections, for counting route choices."
+   }
+  ],
+  "Commute as transition": [
+   {
+    "id": "mbta_lamp_subway_otp",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Travel training & wayfinding": [
+   {
+    "id": "mbta_gtfs",
+    "role": "measures",
+    "why": "Transit routes and schedules."
+   },
+   {
+    "id": "sidewalk_centerlines",
+    "role": "measures",
+    "why": "The walking network."
+   },
+   {
+    "id": "pedestrian_ramps",
+    "role": "measures",
+    "why": "Curb ramps."
+   },
+   {
+    "id": "stairs",
+    "role": "measures",
+    "why": "Stairs to avoid."
+   },
+   {
+    "id": "bus_shelters",
+    "role": "measures",
+    "why": "Bus stops with shelters."
+   },
+   {
+    "id": "handicap_parking",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "mbta_v3_api",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "epa_smart_location_database",
+    "role": "measures",
+    "why": ""
+   }
+  ],
+  "Step goals & feedback": [
+   {
+    "id": "sidewalk_centerlines",
+    "role": "measures",
+    "why": "Walking distance for a detour."
+   },
+   {
+    "id": "mbta_gtfs",
+    "role": "proxy",
+    "why": "Getting off a stop early."
+   }
+  ],
+  "Commute mode & walking": [
+   {
+    "id": "sidewalk_centerlines",
+    "role": "measures",
+    "why": "The walking network."
+   },
+   {
+    "id": "bike_facilities",
+    "role": "measures",
+    "why": "Bike lanes and paths."
+   },
+   {
+    "id": "bluebikes_summary",
+    "role": "measures",
+    "why": "Bike-share use."
+   },
+   {
+    "id": "mbta_gtfs",
+    "role": "measures",
+    "why": "Transit options."
+   },
+   {
+    "id": "crashes",
+    "role": "proxy",
+    "why": "Risk on each mode."
+   },
+   {
+    "id": "landsat_surface_temperature",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "wicked_hot_boston_2019",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "noaa_ncei_boston_weather",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "crime_reports",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "handicap_parking",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "citywide_bicycle_counts",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "bluebikes_trips_cambridge",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "mbta_v3_api",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "mbta_lamp_subway_otp",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "mbta_ridership_by_stop",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "mbta_gated_entries",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "epa_smart_location_database",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "lehd_lodes",
+    "role": "measures",
+    "why": ""
+   },
+   {
+    "id": "bike_racks",
+    "role": "measures",
+    "why": ""
+   }
+  ]
+ },
+ "by_outcome": {
+  "O03": [
+   {
+    "id": "pedestrian_ramps",
+    "why": "Missing curb ramps break a route for wheelchair users."
+   },
+   {
+    "id": "stairs",
+    "why": "Stairs rule a segment out for some walkers."
+   },
+   {
+    "id": "sidewalk_centerlines",
+    "why": "The network to route around barriers."
+   },
+   {
+    "id": "park_benches",
+    "why": "Rest stops make longer walks possible."
+   },
+   {
+    "id": "service_requests_311",
+    "why": "Sidewalk defects and icy sidewalks."
+   },
+   {
+    "id": "crime_reports",
+    "why": "Reported crime near the route is the standard objective input for feeling safe commuting."
+   },
+   {
+    "id": "handicap_parking",
+    "why": "Access points for people with limited mobility support independent travel."
+   },
+   {
+    "id": "bluebikes_trips_cambridge",
+    "why": "Trip flows show real bike commutes and give a way to rate corridors people choose."
+   },
+   {
+    "id": "mbta_v3_api",
+    "why": "Reliable, accessible transit supports independent, low-stress travel."
+   },
+   {
+    "id": "mbta_lamp_subway_otp",
+    "why": "Predictable transit lowers daily stress and time pressure and supports independence."
+   },
+   {
+    "id": "epa_smart_location_database",
+    "why": "Walkability predicts easy, pleasant and independent getting around."
+   },
+   {
+    "id": "bike_racks",
+    "why": "Places to lock a bike make independent, active travel practical."
+   }
+  ],
+  "O05": [
+   {
+    "id": "park_benches",
+    "why": "Rest stops for people with limited stamina."
+   },
+   {
+    "id": "bus_shelters",
+    "why": "Sheltered waiting."
+   },
+   {
+    "id": "osm_pois",
+    "why": "Toilets and drinking water."
+   },
+   {
+    "id": "mbta_v3_api",
+    "why": "Reliable, accessible transit supports independent, low-stress travel."
+   },
+   {
+    "id": "mbta_lamp_subway_otp",
+    "why": "Predictable transit lowers daily stress and time pressure and supports independence."
+   },
+   {
+    "id": "mbta_ridership_by_stop",
+    "why": "Crowding on stops and trains affects stress, ease and feeling comfortable among others."
+   },
+   {
+    "id": "mbta_gated_entries",
+    "why": "Busier stations mean more crowding and time pressure at the start and end of the commute."
+   }
+  ],
+  "O26": [
+   {
+    "id": "crashes",
+    "why": "Where pedestrians and cyclists are hit."
+   },
+   {
+    "id": "street_lights",
+    "why": "Lit streets after dark."
+   },
+   {
+    "id": "park_lights",
+    "why": "Unlit park paths after dark."
+   },
+   {
+    "id": "bike_facilities",
+    "why": "Separated bike lanes."
+   },
+   {
+    "id": "traffic_signals",
+    "why": "Signalised crossings."
+   },
+   {
+    "id": "crime_reports",
+    "why": "Reported crime near the route is the standard objective input for feeling safe commuting."
+   },
+   {
+    "id": "police_walking_routes",
+    "why": "Visible patrol presence is one safety cue on a walk."
+   },
+   {
+    "id": "citywide_bicycle_counts",
+    "why": "Shows where many people cycle, which is both a use signal and a safety signal for bike commuters."
+   },
+   {
+    "id": "mbta_v3_api",
+    "why": "Reliable, accessible transit supports independent, low-stress travel."
+   },
+   {
+    "id": "mbta_ridership_by_stop",
+    "why": "Crowding on stops and trains affects stress, ease and feeling comfortable among others."
+   }
+  ],
+  "O31": [
+   {
+    "id": "sidewalk_centerlines",
+    "why": "The walking network."
+   },
+   {
+    "id": "pedestrian_ramps",
+    "why": "Step-free crossings."
+   },
+   {
+    "id": "mbta_gtfs",
+    "why": "Transit connections."
+   },
+   {
+    "id": "landsat_surface_temperature",
+    "why": "Hot, treeless blocks make a walk less pleasant and more tiring in summer."
+   },
+   {
+    "id": "noaa_ncei_boston_weather",
+    "why": "Weather changes how pleasant and tiring a walk is, and who walks."
+   },
+   {
+    "id": "handicap_parking",
+    "why": "Access points for people with limited mobility support independent travel."
+   },
+   {
+    "id": "citywide_bicycle_counts",
+    "why": "Shows where many people cycle, which is both a use signal and a safety signal for bike commuters."
+   },
+   {
+    "id": "bluebikes_trips_cambridge",
+    "why": "Trip flows show real bike commutes and give a way to rate corridors people choose."
+   },
+   {
+    "id": "mbta_v3_api",
+    "why": "Reliable, accessible transit supports independent, low-stress travel."
+   },
+   {
+    "id": "epa_smart_location_database",
+    "why": "Walkability predicts easy, pleasant and independent getting around."
+   },
+   {
+    "id": "bike_racks",
+    "why": "Places to lock a bike make independent, active travel practical."
+   }
+  ],
+  "O28": [
+   {
+    "id": "inaturalist_observations",
+    "why": "Wildlife and bloom near a route are things a person can notice and enjoy on the way."
+   },
+   {
+    "id": "gbif_ebird_occurrences",
+    "why": "Bird presence tied to place and time is the best open proxy for hearing birdsong on a commute."
+   },
+   {
+    "id": "ebird_api_hotspots",
+    "why": "Hotspots mark places where birdlife is reliably rich."
+   },
+   {
+    "id": "ebird_status_trends",
+    "why": "Tells the router when a birdsong route is actually worth taking."
+   },
+   {
+    "id": "boston_smartphone_noise",
+    "why": "Measured street noise is what makes a walk feel calm or stressful."
+   },
+   {
+    "id": "landsat_surface_temperature",
+    "why": "Hot, treeless blocks make a walk less pleasant and more tiring in summer."
+   },
+   {
+    "id": "wicked_hot_boston_2019",
+    "why": "Measured block-level heat is what makes a summer commute draining or comfortable."
+   },
+   {
+    "id": "massgis_lidar_terrain",
+    "why": "Open sky and long views are what make a place feel spacious and awe-inspiring, and daylight exposure supports sleep."
+   },
+   {
+    "id": "cambridge_impervious_surface",
+    "why": "Hard, paved surroundings are hotter and less restorative than green ones."
+   },
+   {
+    "id": "cambridge_tree_canopy_change",
+    "why": "Recent tree loss changes how pleasant and shaded a familiar commute feels."
+   },
+   {
+    "id": "fresh_pond_usership",
+    "why": "Shows how people use the pond trail for movement and peace, and when it is crowded."
+   },
+   {
+    "id": "crwa_flagging_api",
+    "why": "River quality decides whether a walk beside the water feels inviting or unpleasant."
+   },
+   {
+    "id": "mapillary_street_imagery",
+    "why": "What a person actually sees at eye level shapes how pleasant a street feels."
+   },
+   {
+    "id": "epa_smart_location_database",
+    "why": "Walkability predicts easy, pleasant and independent getting around."
+   }
+  ],
+  "O34": [
+   {
+    "id": "inaturalist_observations",
+    "why": "Wildlife and bloom near a route are things a person can notice and enjoy on the way."
+   },
+   {
+    "id": "gbif_ebird_occurrences",
+    "why": "Bird presence tied to place and time is the best open proxy for hearing birdsong on a commute."
+   },
+   {
+    "id": "massgis_lidar_terrain",
+    "why": "Open sky and long views are what make a place feel spacious and awe-inspiring, and daylight exposure supports sleep."
+   },
+   {
+    "id": "usa_npn_phenology",
+    "why": "Seasonal bloom is a major moment of noticing beauty on a commute."
+   },
+   {
+    "id": "mapillary_street_imagery",
+    "why": "What a person actually sees at eye level shapes how pleasant a street feels."
+   }
+  ],
+  "O35": [
+   {
+    "id": "inaturalist_observations",
+    "why": "Wildlife and bloom near a route are things a person can notice and enjoy on the way."
+   },
+   {
+    "id": "gbif_ebird_occurrences",
+    "why": "Bird presence tied to place and time is the best open proxy for hearing birdsong on a commute."
+   },
+   {
+    "id": "ebird_api_hotspots",
+    "why": "Hotspots mark places where birdlife is reliably rich."
+   },
+   {
+    "id": "ebird_status_trends",
+    "why": "Tells the router when a birdsong route is actually worth taking."
+   },
+   {
+    "id": "massgis_lidar_terrain",
+    "why": "Open sky and long views are what make a place feel spacious and awe-inspiring, and daylight exposure supports sleep."
+   },
+   {
+    "id": "cambridge_tree_canopy_change",
+    "why": "Recent tree loss changes how pleasant and shaded a familiar commute feels."
+   },
+   {
+    "id": "crwa_flagging_api",
+    "why": "River quality decides whether a walk beside the water feels inviting or unpleasant."
+   },
+   {
+    "id": "usa_npn_phenology",
+    "why": "Seasonal bloom is a major moment of noticing beauty on a commute."
+   },
+   {
+    "id": "mapillary_street_imagery",
+    "why": "What a person actually sees at eye level shapes how pleasant a street feels."
+   }
+  ],
+  "O36": [
+   {
+    "id": "inaturalist_observations",
+    "why": "Wildlife and bloom near a route are things a person can notice and enjoy on the way."
+   },
+   {
+    "id": "gbif_ebird_occurrences",
+    "why": "Bird presence tied to place and time is the best open proxy for hearing birdsong on a commute."
+   },
+   {
+    "id": "ebird_api_hotspots",
+    "why": "Hotspots mark places where birdlife is reliably rich."
+   },
+   {
+    "id": "ebird_status_trends",
+    "why": "Tells the router when a birdsong route is actually worth taking."
+   },
+   {
+    "id": "boston_smartphone_noise",
+    "why": "Measured street noise is what makes a walk feel calm or stressful."
+   },
+   {
+    "id": "fresh_pond_usership",
+    "why": "Shows how people use the pond trail for movement and peace, and when it is crowded."
+   },
+   {
+    "id": "crwa_flagging_api",
+    "why": "River quality decides whether a walk beside the water feels inviting or unpleasant."
+   },
+   {
+    "id": "usa_npn_phenology",
+    "why": "Seasonal bloom is a major moment of noticing beauty on a commute."
+   }
+  ],
+  "O17": [
+   {
+    "id": "boston_smartphone_noise",
+    "why": "Measured street noise is what makes a walk feel calm or stressful."
+   },
+   {
+    "id": "crime_reports",
+    "why": "Reported crime near the route is the standard objective input for feeling safe commuting."
+   },
+   {
+    "id": "police_walking_routes",
+    "why": "Visible patrol presence is one safety cue on a walk."
+   },
+   {
+    "id": "mbta_lamp_subway_otp",
+    "why": "Predictable transit lowers daily stress and time pressure and supports independence."
+   },
+   {
+    "id": "mbta_ridership_by_stop",
+    "why": "Crowding on stops and trains affects stress, ease and feeling comfortable among others."
+   },
+   {
+    "id": "mbta_gated_entries",
+    "why": "Busier stations mean more crowding and time pressure at the start and end of the commute."
+   }
+  ],
+  "O04": [
+   {
+    "id": "boston_smartphone_noise",
+    "why": "Measured street noise is what makes a walk feel calm or stressful."
+   },
+   {
+    "id": "massgis_lidar_terrain",
+    "why": "Open sky and long views are what make a place feel spacious and awe-inspiring, and daylight exposure supports sleep."
+   },
+   {
+    "id": "noaa_ncei_boston_weather",
+    "why": "Weather changes how pleasant and tiring a walk is, and who walks."
+   }
+  ],
+  "O27": [
+   {
+    "id": "caces_air_pollution",
+    "why": "Cleaner air is the direct measure behind a healthy-surroundings outcome and links to energy and mood."
+   },
+   {
+    "id": "landsat_surface_temperature",
+    "why": "Hot, treeless blocks make a walk less pleasant and more tiring in summer."
+   },
+   {
+    "id": "wicked_hot_boston_2019",
+    "why": "Measured block-level heat is what makes a summer commute draining or comfortable."
+   },
+   {
+    "id": "cambridge_impervious_surface",
+    "why": "Hard, paved surroundings are hotter and less restorative than green ones."
+   },
+   {
+    "id": "cambridge_tree_canopy_change",
+    "why": "Recent tree loss changes how pleasant and shaded a familiar commute feels."
+   },
+   {
+    "id": "noaa_ncei_boston_weather",
+    "why": "Weather changes how pleasant and tiring a walk is, and who walks."
+   }
+  ],
+  "O01": [
+   {
+    "id": "caces_air_pollution",
+    "why": "Cleaner air is the direct measure behind a healthy-surroundings outcome and links to energy and mood."
+   }
+  ],
+  "O02": [
+   {
+    "id": "caces_air_pollution",
+    "why": "Cleaner air is the direct measure behind a healthy-surroundings outcome and links to energy and mood."
+   },
+   {
+    "id": "landsat_surface_temperature",
+    "why": "Hot, treeless blocks make a walk less pleasant and more tiring in summer."
+   },
+   {
+    "id": "wicked_hot_boston_2019",
+    "why": "Measured block-level heat is what makes a summer commute draining or comfortable."
+   },
+   {
+    "id": "cambridge_impervious_surface",
+    "why": "Hard, paved surroundings are hotter and less restorative than green ones."
+   },
+   {
+    "id": "noaa_ncei_boston_weather",
+    "why": "Weather changes how pleasant and tiring a walk is, and who walks."
+   }
+  ],
+  "O16": [
+   {
+    "id": "caces_air_pollution",
+    "why": "Cleaner air is the direct measure behind a healthy-surroundings outcome and links to energy and mood."
+   },
+   {
+    "id": "crime_reports",
+    "why": "Reported crime near the route is the standard objective input for feeling safe commuting."
+   }
+  ],
+  "O23": [
+   {
+    "id": "fresh_pond_usership",
+    "why": "Shows how people use the pond trail for movement and peace, and when it is crowded."
+   },
+   {
+    "id": "dogs_of_cambridge",
+    "why": "Dog walkers create chances for casual contact and companionship."
+   },
+   {
+    "id": "citywide_bicycle_counts",
+    "why": "Shows where many people cycle, which is both a use signal and a safety signal for bike commuters."
+   },
+   {
+    "id": "bluebikes_trips_cambridge",
+    "why": "Trip flows show real bike commutes and give a way to rate corridors people choose."
+   },
+   {
+    "id": "epa_smart_location_database",
+    "why": "Walkability predicts easy, pleasant and independent getting around."
+   },
+   {
+    "id": "bike_racks",
+    "why": "Places to lock a bike make independent, active travel practical."
+   },
+   {
+    "id": "athletic_facilities",
+    "why": "Nearby places to play sport widen leisure and activity options."
+   }
+  ],
+  "O30": [
+   {
+    "id": "fresh_pond_usership",
+    "why": "Shows how people use the pond trail for movement and peace, and when it is crowded."
+   },
+   {
+    "id": "find_it_events",
+    "why": "Counts of nearby classes, talks and community events are the direct supply side of learning, leisure and taking part."
+   },
+   {
+    "id": "one_day_entertainment_licenses",
+    "why": "Shows where lively public gatherings happen, which supports leisure and community participation."
+   },
+   {
+    "id": "athletic_facilities",
+    "why": "Nearby places to play sport widen leisure and activity options."
+   }
+  ],
+  "O24": [
+   {
+    "id": "find_it_events",
+    "why": "Counts of nearby classes, talks and community events are the direct supply side of learning, leisure and taking part."
+   },
+   {
+    "id": "one_day_entertainment_licenses",
+    "why": "Shows where lively public gatherings happen, which supports leisure and community participation."
+   },
+   {
+    "id": "youth_centers",
+    "why": "Youth centers anchor community programming."
+   }
+  ],
+  "O29": [
+   {
+    "id": "find_it_events",
+    "why": "Counts of nearby classes, talks and community events are the direct supply side of learning, leisure and taking part."
+   }
+  ],
+  "O22": [
+   {
+    "id": "find_it_events",
+    "why": "Counts of nearby classes, talks and community events are the direct supply side of learning, leisure and taking part."
+   },
+   {
+    "id": "one_day_entertainment_licenses",
+    "why": "Shows where lively public gatherings happen, which supports leisure and community participation."
+   },
+   {
+    "id": "lehd_lodes",
+    "why": "Work and home locations frame commute length and how far work sits from home life."
+   },
+   {
+    "id": "athletic_facilities",
+    "why": "Nearby places to play sport widen leisure and activity options."
+   }
+  ],
+  "O13": [
+   {
+    "id": "find_it_events",
+    "why": "Counts of nearby classes, talks and community events are the direct supply side of learning, leisure and taking part."
+   },
+   {
+    "id": "lehd_lodes",
+    "why": "Work and home locations frame commute length and how far work sits from home life."
+   }
+  ],
+  "O20": [
+   {
+    "id": "find_it_events",
+    "why": "Counts of nearby classes, talks and community events are the direct supply side of learning, leisure and taking part."
+   },
+   {
+    "id": "one_day_entertainment_licenses",
+    "why": "Shows where lively public gatherings happen, which supports leisure and community participation."
+   },
+   {
+    "id": "youth_centers",
+    "why": "Youth centers anchor community programming."
+   },
+   {
+    "id": "lehd_lodes",
+    "why": "Work and home locations frame commute length and how far work sits from home life."
+   },
+   {
+    "id": "acs_cambridge_neighborhood",
+    "why": "Who lives nearby bears on feeling accepted and part of the community."
+   }
+  ],
+  "O21": [
+   {
+    "id": "find_it_events",
+    "why": "Counts of nearby classes, talks and community events are the direct supply side of learning, leisure and taking part."
+   }
+  ],
+  "O06": [
+   {
+    "id": "one_day_entertainment_licenses",
+    "why": "Shows where lively public gatherings happen, which supports leisure and community participation."
+   }
+  ],
+  "O25": [
+   {
+    "id": "dogs_of_cambridge",
+    "why": "Dog walkers create chances for casual contact and companionship."
+   }
+  ],
+  "O18": [
+   {
+    "id": "dogs_of_cambridge",
+    "why": "Dog walkers create chances for casual contact and companionship."
+   },
+   {
+    "id": "acs_cambridge_neighborhood",
+    "why": "Who lives nearby bears on feeling accepted and part of the community."
+   }
+  ],
+  "O09": [
+   {
+    "id": "mbta_v3_api",
+    "why": "Reliable, accessible transit supports independent, low-stress travel."
+   },
+   {
+    "id": "mbta_lamp_subway_otp",
+    "why": "Predictable transit lowers daily stress and time pressure and supports independence."
+   }
+  ],
+  "O41": [
+   {
+    "id": "mbta_lamp_subway_otp",
+    "why": "Predictable transit lowers daily stress and time pressure and supports independence."
+   },
+   {
+    "id": "mbta_gated_entries",
+    "why": "Busier stations mean more crowding and time pressure at the start and end of the commute."
+   },
+   {
+    "id": "lehd_lodes",
+    "why": "Work and home locations frame commute length and how far work sits from home life."
+   }
+  ],
+  "O19": [
+   {
+    "id": "mbta_ridership_by_stop",
+    "why": "Crowding on stops and trains affects stress, ease and feeling comfortable among others."
+   },
+   {
+    "id": "acs_cambridge_neighborhood",
+    "why": "Who lives nearby bears on feeling accepted and part of the community."
+   }
+  ]
+ },
+ "gaps": [
+  "Treepedia green view index (MIT Senseable City Lab): site up (http://senseable.mit.edu/treepedia, 200) but no confirmed downloadable Cambridge or Boston layer; computing it from Mapillary is the practical route.",
+  "Place Pulse 1.0/2.0 perception scores (MIT): pulse.media.mit.edu/data/ returned 404 and the figshare mirror returned 202; Boston/Cambridge coverage could not be confirmed. Skipped.",
+  "Measured citywide noise for Cambridge: none found beyond the Harvard Square smartphone data. No open city noise-sensor network. Massport/Logan noise results are reports, not downloadable data; BTS noise map is already listed.",
+  "Street-level street-view soundscape models (ualsg/Visual-soundscapes): not a Cambridge dataset. Skipped.",
+  "BirdWeather acoustic station network: the public stations API returned an empty list for the Cambridge box; no stations found. Xeno-canto API v3 needs a key and is a species sound library with very few Cambridge recordings. Skipped.",
+  "Cambridge urban heat island: city climate vulnerability report and NASA DEVELOP study describe LST work but no downloadable Cambridge heat layer was found on the city GIS or open data portal. Wicked Hot Boston (unconfirmed access) and Landsat are the substitutes. Boston Heat Map Explorer (ArcGIS item) is Boston-only.",
+  "Satellite NO2 (Sentinel-5P TROPOMI): reachable on Planetary Computer and Earth Engine but 3.5 x 5.5 km pixels cover Cambridge in one or two cells, so it cannot separate routes. CACES is the better air layer. Skipped.",
+  "Hyperlocal air sensors: EPA AQS, PurpleAir and Sensor.Community are already listed; OpenAQ v3 needs an API key and only republishes the same monitors. No Cambridge or university sensor network found.",
+  "Night-sky brightness and VIIRS nightlights: only 500 m to 1 km resolution, so uniformly bright across Cambridge; city street_lights are already listed. Skipped for sleep (O04).",
+  "Scenic viewpoints and vistas: no open Cambridge dataset of designated views; use lidar (massgis_lidar_terrain) and OSM tourism=viewpoint tags (already via osm_pois).",
+  "Daylight and sunshine hours: no station-level open dataset for Cambridge; compute from lidar or buildings_3d with a sun-position library. Logan weather gives temperature and rain only.",
+  "Charles River water temperature and cyanobacteria bloom feeds: only inside the CRWA flagging model; USGS water data pages returned 403 to curl and were not confirmed.",
+  "Pain and mobility outcomes (O01, O03): nothing in my area beyond slopes in lidar and the existing pedestrian ramps and stairs layers.",
+  "Street performer permits: city only publishes annual totals 2000-2016 (x55n-q9yc, 17 rows, no location); nothing spatial. Use osm_pois and event licences instead.",
+  "Community, senior and youth centers: only 6 youth centers and senior housing layers; no senior center layer or program rosters found.",
+  "Places of worship: no city or MassGIS layer found; only OSM amenity=place_of_worship (already via osm_pois).",
+  "Public restrooms: no layer found (2014 city page about public toilets only).",
+  "Dog parks / off-leash areas: city has a map image only, no downloadable layer found.",
+  "Volunteering opportunities: no open data found for Cambridge.",
+  "MIT/Harvard public events and museum free days: no open feeds found (calendars only, scraping needed).",
+  "Wayfinding signage: none found; Infra/Overhead_Signs is highway signs.",
+  "Cambridge Public Library event calendar itself: only the LibCal web calendar; Find It Cambridge events is the open substitute.",
+  "Pedestrian counts beyond Miovision, and Open Streets data: none found separately.",
+  "Census tract ACS via api.census.gov: query returned a redirect, not verified, so not listed.",
+  "Perceived safety (surveys of feeling safe): none open; only reported crime."
+ ]
+}

@@ -1,0 +1,171 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "16:35",
+      "arrive": "16:53",
+      "extra_min": 6.3,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_bf5099d5fb",
+          "name": "Pavement Coffeehouse",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.381842,
+          "lon": -71.119461,
+          "hours": "Mo-Su 07:00-18:00",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1001.4,
+          "at": "16:41",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 13.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.3 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:35, arrive 16:53"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.275,
+          "b": 0.223,
+          "diff": -0.052,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.454,
+          "b": 0.397,
+          "diff": -0.057,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.081,
+          "b": 0.381,
+          "diff": 0.3,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.446,
+          "b": 0.363,
+          "diff": -0.083,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.791,
+          "b": 0.729,
+          "diff": -0.062,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.155,
+          "b": 0.099,
+          "diff": -0.056,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.594,
+          "b": 0.652,
+          "diff": 0.058,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.053,
+          "b": 0.034,
+          "diff": -0.019,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.433,
+          "b": 0.392,
+          "diff": -0.041,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.318,
+          "b": 0.158,
+          "diff": -0.16,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.346,
+          "b": 0.203,
+          "diff": -0.143,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.259,
+          "b": 0.061,
+          "diff": -0.198,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.025,
+          "b": 0.32,
+          "diff": 0.295,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "people"
+      ],
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03",
+        "feat-17"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

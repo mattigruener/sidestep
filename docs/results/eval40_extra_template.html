@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>eval40, three sessions: primary scores, trade-offs, papers</title>
+<style>
+:root{--ink:#17202b;--mute:#5b6675;--line:#e2e6eb;--card:#fff;--bg:#f6f7f9;--blue:#257de0;--orange:#f47230;--grey:#9aa3ae}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:28px 24px 80px}h1{font-size:24px;margin:0 0 6px}h2{font-size:19px;margin:44px 0 6px;padding-top:14px;border-top:1px solid var(--line)}
+h3{font-size:14.5px;margin:0 0 4px}.lead{color:var(--mute);margin:0 0 14px;max-width:880px}.note{color:var(--mute);font-size:12.5px;margin:8px 0 0}
+nav{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);z-index:5;font-size:13px}nav a{color:var(--blue);text-decoration:none;margin-right:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:0 0 16px;overflow-x:auto}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+table{border-collapse:separate;border-spacing:2px;font-size:12.5px}th{font-weight:600;text-align:left;padding:3px 6px;color:var(--mute);vertical-align:bottom}
+td{padding:4px 7px;border-radius:4px;white-space:nowrap}td.c{text-align:center;min-width:74px;font-variant-numeric:tabular-nums}td small,th small{color:inherit;opacity:.72;font-weight:400}
+td.name{font-weight:600}td.empty{color:#b9c0c9;text-align:center}
+.bars{display:grid;grid-template-columns:max-content 1fr max-content;gap:5px 10px;align-items:center;font-size:12.5px}
+.bar{height:14px;border-radius:0 4px 4px 0;background:var(--blue);min-width:2px}.bar.o{background:var(--orange)}.bar.g{background:var(--grey)}
+.two{display:flex;flex-direction:column;gap:2px}.num{font-variant-numeric:tabular-nums;color:var(--mute)}
+.legend{display:flex;gap:16px;font-size:12.5px;color:var(--mute);margin:0 0 10px;flex-wrap:wrap}.sw{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.pick{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}.pick button{font:inherit;font-size:12.5px;padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.pick button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.stack{display:flex;height:16px;gap:2px;min-width:260px}.stack i{display:block;border-radius:3px}
+.mini{display:inline-flex;gap:2px}.mini i{width:13px;height:13px;border-radius:3px;display:block;background:#eef0f3}
+details{margin:6px 0}summary{cursor:pointer;font-weight:600}details ul{margin:6px 0 10px;padding-left:20px}details li{margin:3px 0}.tag{font-size:11px;border:1px solid var(--line);border-radius:999px;padding:0 6px;color:var(--mute);margin-left:5px}
+input[type=search]{font:inherit;padding:5px 10px;border:1px solid var(--line);border-radius:8px;width:240px}
+#ver{position:fixed;right:12px;bottom:10px;font:11px ui-monospace,Menlo,monospace;color:var(--mute);background:#fff;border:1px solid var(--line);border-radius:6px;padding:2px 7px}
+#tip{position:fixed;pointer-events:none;background:#17202b;color:#fff;font-size:12px;padding:6px 9px;border-radius:6px;max-width:360px;display:none;z-index:20;line-height:1.4}
+</style></head><body><main>
+<h1>eval40, three sessions: primary scores, trade-offs, papers</h1>
+<p class="lead">Extra views of the same runs as the comparison page: 40 people × 8 setups × 3 sessions (960 runs). Everything here is recounted from the data inside <code>runs/eval40/compare-all-sessions.html</code>; nothing was re-run and no model was involved. <span id="src"></span></p>
+<nav><a href="#primary">1. Primary scores</a><a href="#common">1b. Every score, comparable</a><a href="#asked">1c. Asked for vs achieved</a><a href="#trade">2. Trade-offs</a><a href="#papers">3. Papers</a></nav>
+
+<h2 id="primary">1. Primary scores</h2>
+<p class="lead">Each person is judged on one "primary" score. The agent does not choose it: the analysis script assigns it from the person's outcome (the score on the strongest evidence link). So the first chart is a fact about the 40 people and is the same in every setup.</p>
+<div class="grid2"><div class="card"><h3>How many people are judged on each score</h3><div id="pPeople" class="bars"></div><p class="note" id="pNone"></p></div>
+<div class="card"><h3>How to read the two tables below</h3><p class="lead" style="margin:0">Rows are primary scores, columns are setups. A cell pools that setup's suggestions over the three sessions, for the people judged on that score. The small number is how many suggestions it rests on. Rows with one or two people are anecdotes: hover a cell for the three sessions apart.</p></div></div>
+<div class="card"><h3>Share of suggestions that moved the primary score the right way (by 0.05 or more)</h3><div id="pRight"></div></div>
+<div class="card"><h3>Mean change in the primary score (0 to 1 scale; + is the better direction for that person)</h3>
+<div class="legend"><span><span class="sw" style="background:#f47230"></span>worse</span><span><span class="sw" style="background:#e9ebee"></span>no change</span><span><span class="sw" style="background:#257de0"></span>better</span></div><div id="pMean"></div></div>
+
+<div class="card"><h3>The same means, made comparable: one value per person, with a range, and shrunk toward the overall mean</h3>
+<p class="lead" style="margin-bottom:10px">Each person counts once (their own mean change over all their suggestions in the three sessions), so a score judged on one person is one value, not six. <b>Filled dot and line</b>: the plain mean and its 95% range. <b>Open diamond</b>: the same mean "shrunk", that is pulled toward the all-score mean (the dashed line), strongly when few people stand behind it and hardly at all when many do. Read the diamonds when comparing scores with each other; read the lines to see how much each one could be off.</p>
+<div class="pick" id="fPick"></div><div id="fChart"></div><p class="note" id="fNote"></p></div>
+
+<h2 id="common">1b. Every score that matters to a person, on a common footing</h2>
+<p class="lead">Section 1 looks only at each person's one primary score. Here every score the evidence links to a person's outcome (with a single direction) counts, so green rests on 35 people, not 17. Each person counts once. Three ways to compare scores with each other:</p>
+<div class="card"><p class="lead" style="margin:0 0 10px"><b>In spreads</b>: the change divided by how much that score differs between the 40 people's ordinary trips (its standard deviation over 75 everyday routes). +1.0 means "as big as the usual difference between two everyday trips"; it makes a score that hardly varies in Cambridge comparable with one that varies a lot. <b>Per extra minute</b>: change bought per minute of detour. <b>Share of what was reachable</b> (full agent only): the change against the best any single preference route reached within the time budget, on plain walking suggestions without stops.</p>
+<div class="pick" id="cPick"></div><div id="cChart"></div><div id="cTable" style="margin-top:14px"></div><p class="note" id="cNote"></p></div>
+
+<h2 id="asked">1c. What the agent asked for, and what moved</h2>
+<p class="lead">A route gets greener mostly because the agent told the router to favour green. The router itself is fixed: the same request always gives the same route. What varies is which scores the agent asks for. Left: how often each score was named in a route request (a request can name several). Right: how much that score then changed across everyone it matters to, in spreads (from 1b). A long left bar with a short right bar means asking did not deliver; a short left bar with a long right bar means a lot was gained cheaply.</p>
+<div class="card"><div class="pick" id="aPick"></div><div id="aChart"></div><p class="note" id="aNote"></p></div>
+
+<h2 id="trade">2. Trade-offs</h2>
+<p class="lead">A suggestion has a trade-off when a score that matters for the person (another score the evidence links to their outcome, or traffic safety) got worse by 0.05 or more. That is the comparison page's own rule, and the counts here match its trade-off flag exactly. "Gained" is any outcome score, the primary one included, that got better by 0.05 or more in the same suggestion. These are measured after the run: the agent may or may not have been aware of the trade.</p>
+<div class="pick" id="tPick"></div>
+<div class="card"><h3 id="tHead"></h3><div class="legend"><span><span class="sw" style="background:#f47230"></span>given up (got worse)</span><span><span class="sw" style="background:#257de0"></span>gained in a suggestion that gave something up</span></div><div id="tBars" class="bars"></div></div>
+<div class="grid2"><div class="card"><h3>Most common pairs: gained → given up</h3><div id="tTop" class="bars"></div></div>
+<div class="card"><h3>Least common pairs (that happened at least once)</h3><div id="tLow" class="bars"></div><p class="note" id="tLowNote"></p></div></div>
+<div class="card"><h3>Every pair that happened: rows gained, columns given up</h3><div id="tMatrix"></div><p class="note">Blank cells never happened and are left out of the lists above. One suggestion can count in several cells (it may gain two scores and give up two).</p></div>
+
+<h2 id="papers">3. Papers</h2>
+<p class="lead">Which papers were cited, and how repeatable that is. A "run" is one person in one session of one setup. Setups with the research tools cite from our collection; the others cite from the model's memory, and only citations that could be matched to a real paper are counted here.</p>
+<div class="card"><h3>Does a setup cite the same papers again when it is run again?</h3>
+<div class="legend"><span><span class="sw" style="background:#257de0"></span>cited in all 3 sessions</span><span><span class="sw" style="background:#8db8ee"></span>in 2 sessions</span><span><span class="sw" style="background:#f47230"></span>in only 1 session</span></div><div id="uStack"></div></div>
+<div class="card"><h3>Runs that cited a paper nobody else did</h3><div id="uTable"></div>
+<p class="note">"In its own batch": no other of the 40 runs of that setup in that session cited the paper. "Across the three sessions": no other of that setup's 120 runs did. "Anywhere": no other of all 960 runs did.</p></div>
+<div class="card"><h3>Which runs, and which papers (unique across the setup's three sessions)</h3><div id="uList"></div></div>
+<div class="card"><h3>Paper by setup: who pulled what</h3>
+<div class="pick" id="mPick"></div><p style="margin:0 0 10px"><input type="search" id="mSearch" placeholder="Filter by title…"> <span class="note" id="mCount"></span></p>
+<div class="legend"><span>Each cell: three squares = sessions 1, 2, 3, darker = more runs citing it</span><span><span class="sw" style="background:#257de0"></span>setup with the research tools</span><span><span class="sw" style="background:#f47230"></span>setup citing from memory</span><span><span class="tag" style="margin:0">ours</span> = in our research collection</span></div><div id="mTable"></div></div>
+</main><div id="ver">extra charts __VERSION__</div><div id="tip"></div>
+<script>
+const D = __DATA__;
+const $ = id => document.getElementById(id), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const O = D.order, L = D.label, pct = (a, b) => b ? Math.round(100 * a / b) + '%' : '–';
+$('src').textContent = 'Source: ' + D.source + '.';
+// one tooltip for everything with data-tip
+const tip = $('tip'); document.addEventListener('mousemove', e => { const t = e.target.closest('[data-tip]'); if (!t) { tip.style.display = 'none'; return; }
+  tip.innerHTML = t.dataset.tip; tip.style.display = 'block'; const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.min(innerWidth - w - 8, e.clientX + 14) + 'px'; tip.style.top = (e.clientY + 18 + h > innerHeight ? e.clientY - h - 10 : e.clientY + 18) + 'px'; });
+const mix = (a, b, t) => 'rgb(' + a.map((v, i) => Math.round(v + (b[i] - v) * t)).join(',') + ')';
+const BLUE = [37, 125, 224], ORANGE = [244, 114, 48], MID = [233, 235, 238], PALE = [234, 242, 252];
+const ink = t => t > .55 ? '#fff' : '#17202b';
+const bars = (el, rows, max) => { el.innerHTML = rows.map(r => `<span>${esc(r.label)}</span><div class="two">${r.vals.map(v => `<div class="bar ${v.cls || ''}" style="width:${100 * v.n / max}%" data-tip="${esc(v.tip)}"></div>`).join('')}</div><span class="num">${r.text}</span>`).join(''); };
+
+// ---------- 1. primary ----------
+{ const P = D.primary, mx = Math.max(...P.people.map(p => p[1]));
+  bars($('pPeople'), P.people.map(([k, n]) => ({ label: k, vals: [{ n, tip: `${n} of ${P.total} people are judged on ${k}` }], text: n })), mx);
+  $('pNone').textContent = `${P.none} of the ${P.total} people have no primary score (no score with a single direction for their outcome).`;
+  const head = '<tr><th>Primary score</th><th>People</th>' + O.map(s => `<th>${esc(L[s])}</th>`).join('') + '</tr>';
+  const table = cellFn => '<table>' + head + P.people.map(([k, n]) => `<tr><td class="name">${k}</td><td class="num">${n}</td>` + O.map(s => { const c = P.cells[s][k]; return c ? cellFn(c, s, k) : '<td class="empty">–</td>'; }).join('') + '</tr>').join('') + '</table>';
+  const ses = c => ['1', '2', '3'].map(x => `session ${x}: ${c.by_session[x][0]}/${c.by_session[x][1]}`).join('<br>');
+  $('pRight').innerHTML = table((c, s, k) => { const t = c.right / c.n; return `<td class="c" style="background:${mix(PALE, BLUE, t)};color:${ink(t)}" data-tip="<b>${esc(L[s])} · ${k}</b><br>${c.right} of ${c.n} suggestions moved it the right way<br>${ses(c)}">${pct(c.right, c.n)} <small>${c.n}</small></td>`; });
+  $('pMean').innerHTML = table((c, s, k) => { const t = Math.max(-1, Math.min(1, c.mean / .25)), bg = t >= 0 ? mix(MID, BLUE, t) : mix(MID, ORANGE, -t);
+    return `<td class="c" style="background:${bg};color:${ink(Math.abs(t))}" data-tip="<b>${esc(L[s])} · ${k}</b><br>mean change ${c.mean > 0 ? '+' : ''}${c.mean.toFixed(3)} over ${c.n} suggestions">${c.mean > 0 ? '+' : ''}${c.mean.toFixed(2)} <small>${c.n}</small></td>`; }); }
+
+// ---------- 1b. per-person means with ranges, and shrunk ----------
+let fSel = 'full';
+function drawFair() { const F = D.primary.fair[fSel], R = F.rows, W = 1080, LEFT = 150, RIGHT = 250, rowH = 30, top = 26, H = top + R.length * rowH + 34;
+  const lo = Math.min(-.1, ...R.map(r => r.lo)), hi = Math.max(.3, ...R.map(r => r.hi)), x = v => LEFT + (v - lo) / (hi - lo) * (W - LEFT - RIGHT);
+  const ticks = []; for (let t = Math.ceil(lo * 10) / 10; t <= hi + 1e-9; t += .1) ticks.push(+t.toFixed(1));
+  const f = v => (v > 0 ? '+' : '') + v.toFixed(2);
+  $('fChart').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px;font:12.5px -apple-system,Helvetica,Arial,sans-serif" role="img" aria-label="Mean change per primary score with ranges">` +
+    ticks.map(t => `<line x1="${x(t)}" x2="${x(t)}" y1="${top - 6}" y2="${H - 30}" stroke="${t === 0 ? '#9aa3ae' : '#e9ecef'}"/><text x="${x(t)}" y="${H - 14}" text-anchor="middle" fill="#5b6675">${t > 0 ? '+' : ''}${t.toFixed(1)}</text>`).join('') +
+    `<line x1="${x(F.mu)}" x2="${x(F.mu)}" y1="${top - 6}" y2="${H - 30}" stroke="#17202b" stroke-dasharray="4 4"/><text x="${x(F.mu)}" y="${top - 12}" text-anchor="middle" fill="#17202b">all scores ${f(F.mu)}</text>` +
+    `<text x="${W - RIGHT + 14}" y="${top - 12}" fill="#5b6675">plain mean (95% range) → shrunk</text>` +
+    R.map((r, i) => { const y = top + i * rowH + rowH / 2, sx = x(r.shrunk);
+      return `<g data-tip="<b>${r.score}</b>: ${r.people} ${r.people === 1 ? 'person' : 'people'}<br>plain mean ${f(r.mean)}, 95% range ${f(r.lo)} to ${f(r.hi)}<br>shrunk ${f(r.shrunk)} (range ${f(r.slo)} to ${f(r.shi)})<br>keeps ${Math.round(r.keep * 100)}% of its own distance from the overall mean"><rect x="0" y="${y - rowH / 2}" width="${W}" height="${rowH}" fill="transparent"/>` +
+        `<text x="${LEFT - 12}" y="${y + 4}" text-anchor="end" fill="#17202b" font-weight="600">${r.score}</text><text x="6" y="${y + 4}" fill="#5b6675">${r.people} ${r.people === 1 ? 'person' : 'people'}</text>` +
+        `<line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${y}" y2="${y}" stroke="#257de0" stroke-width="2" stroke-linecap="round" opacity="${r.people < 3 ? .35 : 1}"/><circle cx="${x(r.mean)}" cy="${y}" r="5" fill="#257de0" stroke="#fff" stroke-width="2" opacity="${r.people < 3 ? .5 : 1}"/>` +
+        `<path d="M${sx},${y - 7} l7,7 l-7,7 l-7,-7 z" fill="#fff" stroke="#f47230" stroke-width="2"/>` +
+        `<text x="${W - RIGHT + 14}" y="${y + 4}" fill="#17202b">${f(r.mean)} (${f(r.lo)} to ${f(r.hi)}) → <tspan font-weight="600">${f(r.shrunk)}</tspan></text></g>`; }).join('') + '</svg>';
+  $('fNote').innerHTML = `${esc(L[fSel])}: ${F.people} people with a primary score. People differ from one another by about ${F.sd.toFixed(2)} (standard deviation within a score); the scores themselves differ by about ${F.tau.toFixed(2)} once that noise is taken out` +
+    (F.tau < .01 ? ', which is close to nothing: in this setup the data cannot tell the scores apart, so every diamond sits on the overall mean.' : '.') + ' Faded lines rest on one or two people. The range uses the spread between people pooled over all scores, so a one-person score still gets one.';
+  document.querySelectorAll('#fPick button').forEach(b => b.classList.toggle('on', b.dataset.s === fSel)); }
+$('fPick').innerHTML = O.map(s => `<button data-s="${s}">${esc(L[s])}</button>`).join('');
+$('fPick').onclick = e => { const b = e.target.closest('button'); if (b) { fSel = b.dataset.s; drawFair(); } }; drawFair();
+
+// ---------- 1c. every linked score, in spreads ----------
+let cSel = 'full';
+function drawCommon() { if (!D.common) { $('cChart').textContent = 'Not computed (run analysis/headroom_eval40.py).'; return; }
+  const R = D.common.setups[cSel], W = 1080, LEFT = 150, RIGHT = 80, rowH = 28, top = 22, H = top + R.length * rowH + 34, z = r => r.mean / r.sd, zh = r => r.half == null ? null : r.half / r.sd;
+  const lo = Math.min(-1, ...R.map(r => z(r) - (zh(r) || 0))), hi = Math.max(1.5, ...R.map(r => z(r) + (zh(r) || 0))), x = v => LEFT + (v - lo) / (hi - lo) * (W - LEFT - RIGHT);
+  const ticks = []; for (let t = Math.ceil(lo * 2) / 2; t <= hi + 1e-9; t += .5) ticks.push(t); const f = (v, d = 2) => (v > 0 ? '+' : '') + v.toFixed(d);
+  $('cChart').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px;font:12.5px -apple-system,Helvetica,Arial,sans-serif" role="img" aria-label="Mean change per score in spreads">` +
+    ticks.map(t => `<line x1="${x(t)}" x2="${x(t)}" y1="${top - 6}" y2="${H - 30}" stroke="${t === 0 ? '#9aa3ae' : '#e9ecef'}"/><text x="${x(t)}" y="${H - 14}" text-anchor="middle" fill="#5b6675">${f(t, 1)}</text>`).join('') +
+    `<text x="${x(hi)}" y="${top - 10}" text-anchor="end" fill="#5b6675">mean change, in spreads (line: 95% range, 3 or more people)</text>` +
+    R.map((r, i) => { const y = top + i * rowH + rowH / 2, h = zh(r), few = r.people < 5;
+      return `<g data-tip="<b>${r.score}</b>: ${r.people} people, ${r.sug} suggestions<br>mean change ${f(r.mean, 3)} = ${f(z(r))} spreads (one spread = ${r.sd.toFixed(2)})${h == null ? '' : '<br>95% range ' + f(z(r) - h) + ' to ' + f(z(r) + h) + ' spreads'}"><rect x="0" y="${y - rowH / 2}" width="${W}" height="${rowH}" fill="transparent"/>` +
+        `<text x="${LEFT - 12}" y="${y + 4}" text-anchor="end" fill="#17202b" font-weight="600">${r.score}</text><text x="6" y="${y + 4}" fill="#5b6675">${r.people} ${r.people === 1 ? 'person' : 'people'}</text>` +
+        (h == null ? '' : `<line x1="${x(z(r) - h)}" x2="${x(z(r) + h)}" y1="${y}" y2="${y}" stroke="#257de0" stroke-width="2" stroke-linecap="round" opacity="${few ? .35 : 1}"/>`) +
+        `<circle cx="${x(z(r))}" cy="${y}" r="5" fill="#257de0" stroke="#fff" stroke-width="2" opacity="${few ? .5 : 1}"/><text x="${x(z(r) + (h || 0)) + 10}" y="${y + 4}" fill="#17202b">${f(z(r))}</text></g>`; }).join('') + '</svg>';
+  const mx = Math.max(...R.map(r => Math.abs(r.per_min || 0)));
+  $('cTable').innerHTML = '<table><tr><th>Score</th><th>People</th><th>Suggestions</th><th>Mean change<br>(0 to 1 scale)</th><th>One spread</th><th>In spreads</th><th>Per extra minute</th>' + (cSel === 'full' ? '<th>Share of what<br>was reachable</th>' : '') + '</tr>' +
+    R.map(r => { const t = Math.min(1, Math.abs(r.per_min || 0) / mx); return `<tr><td class="name">${r.score}</td><td class="num">${r.people}</td><td class="num">${r.sug}</td><td class="c">${f(r.mean, 3)}</td><td class="c">${r.sd.toFixed(2)}</td><td class="c"><b>${f(z(r))}</b></td>` +
+      `<td class="c" style="background:${(r.per_min || 0) >= 0 ? mix(MID, BLUE, t * .8) : mix(MID, ORANGE, t * .8)};color:${ink(t * .8)}">${r.per_min == null ? '–' : f(r.per_min, 4)}</td>` +
+      (cSel === 'full' ? (r.head_share == null ? `<td class="empty" data-tip="${r.head_n} plain walking suggestions: too few to say">–</td>` : `<td class="c" data-tip="${r.head_n} plain walking suggestions with something to gain">${Math.round(r.head_share * 100)}% <small>${r.head_n}</small></td>`) : '') + '</tr>'; }).join('') + '</table>';
+  $('cNote').innerHTML = `${esc(L[cSel])}. Faded dots rest on fewer than 5 people. ` + (cSel === 'full' ? `"Share of what was reachable" is approximate and thin: it only covers walking trips where the suggestion was a walk with no stop, it compares against preference routes only (a route through a chosen point can beat them), and it was computed on this computer's copy of the walking network, which lacks about 2,700 street crossings that the runs' network had (the usual-route score agreed within 0.02 in ${D.common.agree[0]} of ${D.common.agree[1]} checks). Treat it as a rough indication.` : 'The reachable share is only shown for the full agent: the other setups have almost no plain walking suggestions to measure it on.');
+  document.querySelectorAll('#cPick button').forEach(b => b.classList.toggle('on', b.dataset.s === cSel)); }
+$('cPick').innerHTML = O.map(s => `<button data-s="${s}">${esc(L[s])}</button>`).join('');
+$('cPick').onclick = e => { const b = e.target.closest('button'); if (b) { cSel = b.dataset.s; drawCommon(); } }; drawCommon();
+
+// ---------- 1d. asked for vs achieved ----------
+let aSel = 'full';
+function drawAsked() { if (!D.asked || !D.common) { $('aChart').textContent = 'Not computed (run analysis/asked_eval40.py and headroom_eval40.py).'; return; }
+  const A = D.asked[aSel], C = Object.fromEntries(D.common.setups[aSel].map(r => [r.score, r])), ks = [...new Set([...Object.keys(A.asked), ...Object.keys(C)])].sort((a, b) => (A.asked[b] || 0) - (A.asked[a] || 0) || (C[b]?.people || 0) - (C[a]?.people || 0));
+  const W = 1080, rowH = 26, top = 34, H = top + ks.length * rowH + 30, L0 = 110, L1 = 470, R0 = 640, R1 = 940, zmax = Math.max(1.3, ...ks.map(k => C[k] ? Math.abs(C[k].mean / C[k].sd) : 0)), zx = v => R0 + (R1 - R0) * (.25 + .75 * v / zmax) , zero = zx(0);
+  $('aChart').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px;font:12.5px Inter,-apple-system,Helvetica,Arial,sans-serif" role="img" aria-label="Asked for versus achieved, per score">` +
+    `<text x="${L0}" y="14" fill="#5b6675" font-weight="600">Asked for: share of the ${A.requests} route requests that named it</text><text x="${R0}" y="14" fill="#5b6675" font-weight="600">Achieved: mean change, in spreads</text><line x1="${zero}" x2="${zero}" y1="${top - 8}" y2="${H - 26}" stroke="#9aa3ae"/>` +
+    ks.map((k, i) => { const y = top + i * rowH, n = A.asked[k] || 0, sh = n / A.requests, c = C[k], z = c ? c.mean / c.sd : null, few = c && c.people < 5;
+      return `<g data-tip="<b>${k}</b><br>named in ${n} of ${A.requests} route requests (${Math.round(sh * 100)}%), by ${A.runs_asking[k] || 0} of ${A.runs} runs; in ${A.in_submitted[k] || 0} of the ${A.submitted} submitted routes<br>${c ? 'achieved ' + (z > 0 ? '+' : '') + z.toFixed(2) + ' spreads over ' + c.people + ' people' : 'matters to nobody in the set (no linked outcome)'}"><rect x="0" y="${y}" width="${W}" height="${rowH}" fill="transparent"/>` +
+        `<text x="${L0 - 10}" y="${y + 17}" text-anchor="end" font-weight="600" fill="#17202b">${k}</text><path d="M${L0},${y + 5} h${Math.max(1, (L1 - L0) * sh - 4)} q4,0 4,4 v6 q0,4 -4,4 h${-Math.max(1, (L1 - L0) * sh - 4)} z" fill="#257de0"/><text x="${L0 + (L1 - L0) * sh + 8}" y="${y + 17}" fill="#17202b">${Math.round(sh * 100)}%</text>` +
+        (z == null ? `<text x="${zero + 8}" y="${y + 17}" fill="#9aa3ae">not linked to anyone's outcome</text>` : `<rect x="${Math.min(zero, zx(z))}" y="${y + 5}" width="${Math.max(1, Math.abs(zx(z) - zero))}" height="14" rx="3" fill="${z >= 0 ? '#0f9d74' : '#f47230'}" opacity="${few ? .4 : 1}"/><text x="${z >= 0 ? zx(z) + 8 : zero + 8}" y="${y + 17}" fill="#17202b">${z > 0 ? '+' : ''}${z.toFixed(2)} <tspan fill="#5b6675">(${c.people} ${c.people === 1 ? 'person' : 'people'})</tspan></text>`) + '</g>'; }).join('') + '</svg>';
+  $('aNote').textContent = `${L[aSel]}, three sessions, ${A.runs} runs. Only the two setups with both routing and the street scores can ask for a preference, so only they are shown. Faded bars rest on fewer than 5 people. "Achieved" counts every suggestion for the people the score matters to, whether or not that route asked for it.`;
+  document.querySelectorAll('#aPick button').forEach(b => b.classList.toggle('on', b.dataset.s === aSel)); }
+$('aPick').innerHTML = O.filter(s => D.asked && D.asked[s].requests).map(s => `<button data-s="${s}">${esc(L[s])}</button>`).join('');
+$('aPick').onclick = e => { const b = e.target.closest('button'); if (b) { aSel = b.dataset.s; drawAsked(); } }; drawAsked();
+
+// ---------- 2. trade-offs ----------
+let tSel = 'all';
+function drawTrade() { const T = D.trade[tSel], nm = tSel === 'all' ? 'All setups' : L[tSel];
+  $('tHead').textContent = `${nm}: ${T.n} of ${T.measured} measured suggestions gave something up (${pct(T.n, T.measured)}). How often each score was involved`;
+  const ks = [...new Set([...Object.keys(T.lost), ...Object.keys(T.gained)])].sort((a, b) => (T.lost[b] || 0) - (T.lost[a] || 0) || (T.gained[b] || 0) - (T.gained[a] || 0));
+  const mx = Math.max(1, ...ks.map(k => Math.max(T.lost[k] || 0, T.gained[k] || 0)));
+  bars($('tBars'), ks.map(k => ({ label: k, vals: [{ n: T.lost[k] || 0, cls: 'o', tip: `${k} was given up in ${T.lost[k] || 0} suggestions` }, { n: T.gained[k] || 0, tip: `${k} was gained in ${T.gained[k] || 0} suggestions that gave something else up` }], text: `${T.lost[k] || 0} / ${T.gained[k] || 0}` })), mx);
+  const pair = p => ({ label: `${p[0]} → ${p[1]}`, vals: [{ n: p[2], cls: p[0][0] === '(' ? 'g' : '', tip: `${p[2]} suggestions ${p[0][0] === '(' ? 'gave up ' + p[1] + ' with no score gained' : 'gained ' + p[0] + ' and gave up ' + p[1]}` }], text: p[2] });
+  const pm = Math.max(1, ...T.pairs.map(p => p[2]));
+  bars($('tTop'), T.pairs.slice(0, 12).map(pair), pm);
+  const low = [...T.pairs].reverse().slice(0, 12), lm = Math.max(1, ...low.map(p => p[2]));
+  bars($('tLow'), low.map(pair), Math.max(lm, 4));
+  const ones = T.pairs.filter(p => p[2] === 1).length; $('tLowNote').textContent = `${T.pairs.length} different pairs happened in this view; ${ones} of them exactly once. Grey bars: something was given up and no score improved.`;
+  const rows = [...new Set(T.pairs.map(p => p[0]))].sort((a, b) => (a[0] === '(') - (b[0] === '(') || a.localeCompare(b)), cols = [...new Set(T.pairs.map(p => p[1]))].sort((a, b) => (T.lost[b] || 0) - (T.lost[a] || 0));
+  const at = Object.fromEntries(T.pairs.map(p => [p[0] + '|' + p[1], p[2]]));
+  $('tMatrix').innerHTML = '<table><tr><th>gained ↓ / given up →</th>' + cols.map(c => `<th>${c}</th>`).join('') + '</tr>' + rows.map(r => `<tr><td class="name">${esc(r)}</td>` + cols.map(c => { const n = at[r + '|' + c]; if (!n) return '<td></td>'; const t = n / pm;
+    return `<td class="c" style="min-width:52px;background:${mix(PALE, BLUE, t)};color:${ink(t)}" data-tip="${esc(r)} → ${c}: ${n} suggestions">${n}</td>`; }).join('') + '</tr>').join('') + '</table>';
+  document.querySelectorAll('#tPick button').forEach(b => b.classList.toggle('on', b.dataset.s === tSel)); }
+$('tPick').innerHTML = ['all', ...O].map(s => `<button data-s="${s}">${s === 'all' ? 'All setups' : esc(L[s])}</button>`).join('');
+$('tPick').onclick = e => { const b = e.target.closest('button'); if (b) { tSel = b.dataset.s; drawTrade(); } }; drawTrade();
+
+// ---------- 3. papers ----------
+{ const U = D.uniq, mx = Math.max(...O.map(s => U[s].distinct));
+  $('uStack').innerHTML = '<table>' + O.map(s => { const u = U[s], seg = (n, col, what) => `<i style="width:${260 * n / mx}px;background:${col}" data-tip="${n} of ${u.distinct} papers ${what}"></i>`;
+    return `<tr><td class="name">${esc(L[s])}</td><td><div class="stack">${seg(u.in3, '#257de0', 'cited in all three sessions')}${seg(u.in2, '#8db8ee', 'cited in two sessions')}${seg(u.in1, '#f47230', 'cited in only one session')}</div></td><td class="num">${u.distinct} papers: ${u.in3} / ${u.in2} / ${u.in1} <small>(${pct(u.in3, u.distinct)} in all three)</small></td></tr>`; }).join('') + '</table>';
+  const cell = (runs, of, papers) => { const t = runs / of; return `<td class="c" style="background:${mix(PALE, BLUE, t)};color:${ink(t)}" data-tip="${runs} of ${of} runs cited at least one such paper (${papers} papers)">${runs}/${of} <small>${papers} papers</small></td>`; };
+  $('uTable').innerHTML = '<table><tr><th rowspan="2">Setup</th><th colspan="3">Unique in its own batch (of 40 runs)</th><th rowspan="2">Unique across the<br>three sessions (of 120)</th><th rowspan="2">Unique anywhere<br>(of 120)</th></tr><tr><th>session 1</th><th>session 2</th><th>session 3</th></tr>' +
+    O.map(s => { const u = U[s]; return `<tr><td class="name">${esc(L[s])}</td>` + ['1', '2', '3'].map(x => cell(u.sessions[x].runs, 40, u.sessions[x].papers)).join('') + cell(u.solo3_runs, 120, u.solo3_papers) + cell(u.solo_all_runs, 120, u.solo_all_papers) + '</tr>'; }).join('') + '</table>';
+  $('uList').innerHTML = O.map(s => { const u = U[s]; return `<details><summary>${esc(L[s])}: ${u.solo3_runs} runs, ${u.solo3_papers} papers</summary><ul>` + u.list.map(r => `<li><b>${esc(r[0])}</b>, session ${r[1]} <span class="num">(${esc(r[2])})</span><ul>` +
+    r[3].map(([i, any]) => { const p = D.papers[i]; return `<li>${esc(p.title)}${p.year ? ' (' + p.year + ')' : ''}${p.coll ? '<span class="tag">ours</span>' : ''}${any ? '<span class="tag">cited nowhere else</span>' : ''}</li>`; }).join('') + '</ul></li>').join('') + '</ul></details>'; }).join('');
+  const RES = O.map(s => !/without-research|only-routing|only-layers|no-tools/.test(s));       // setups that have the research tools
+  const tot = (i, j) => D.matrix[i][j].reduce((a, b) => a + b, 0), setupsOf = i => O.map((_, j) => tot(i, j) > 0);
+  const FILT = { all: ['All papers', () => true], one: ['Cited by only one setup', i => setupsOf(i).filter(Boolean).length === 1], every: ['Cited by every setup', i => setupsOf(i).every(Boolean)],
+    resOnly: ['Only by setups with research', i => setupsOf(i).every((v, j) => !v || RES[j])], memOnly: ['Only from memory', i => setupsOf(i).every((v, j) => !v || !RES[j])],
+    both: ['Both from the collection and from memory', i => setupsOf(i).some((v, j) => v && RES[j]) && setupsOf(i).some((v, j) => v && !RES[j])], missed: ['In our collection, never recalled from memory', i => D.papers[i].coll && setupsOf(i).every((v, j) => !v || RES[j])] };
+  let f = 'all';
+  const draw = () => { const q = $('mSearch').value.trim().toLowerCase(), idx = D.papers.map((_, i) => i).filter(i => FILT[f][1](i) && (!q || (D.papers[i].title || '').toLowerCase().includes(q)));
+    $('mCount').textContent = `${idx.length} of ${D.papers.length} papers`; const mxc = 12;
+    $('mTable').innerHTML = '<table><tr><th>Paper</th><th>Year</th><th>Times cited<br>by research</th>' + O.map((s, j) => `<th>${esc(L[s]).replace(' ', '<br>')}${RES[j] ? '' : '<br><small>memory</small>'}</th>`).join('') + '<th>Runs</th></tr>' +
+      idx.map(i => { const p = D.papers[i]; let all = 0; return `<tr><td style="white-space:normal;max-width:430px">${esc(p.title)}${p.coll ? '<span class="tag">ours</span>' : ''}</td><td class="num">${p.year ?? ''}</td><td class="num">${p.cited_by ?? ''}</td>` +
+        O.map((s, j) => { const v = D.matrix[i][j], n = v[0] + v[1] + v[2]; all += n; return `<td class="c" style="min-width:56px" data-tip="<b>${esc(L[s])}</b><br>${v.map((x, k) => `session ${k + 1}: ${x} runs`).join('<br>')}">` + (n ? `<span class="mini">${v.map(x => `<i style="background:${x ? mix(PALE, RES[j] ? BLUE : ORANGE, Math.min(1, .25 + x / mxc)) : '#eef0f3'}"></i>`).join('')}</span>` : '') + '</td>'; }).join('') + `<td class="num">${all}</td></tr>`; }).join('') + '</table>';
+    document.querySelectorAll('#mPick button').forEach(b => b.classList.toggle('on', b.dataset.f === f)); };
+  $('mPick').innerHTML = Object.entries(FILT).map(([k, v]) => `<button data-f="${k}">${v[0]}</button>`).join('');
+  $('mPick').onclick = e => { const b = e.target.closest('button'); if (b) { f = b.dataset.f; draw(); } }; $('mSearch').oninput = draw; draw();
+  window.__counts = Object.fromEntries(Object.keys(FILT).map(k => [k, D.papers.filter((_, i) => FILT[k][1](i)).length])); }
+window.__ready = true;
+</script></body></html>

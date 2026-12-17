@@ -1,0 +1,338 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "08:50",
+      "arrive": "09:10",
+      "extra_min": 6.6,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common",
+            "pt": [
+              42.3762,
+              -71.1222
+            ]
+          },
+          "match": "places",
+          "off_m": 42,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 542.5526981942421,
+          "at": "09:03",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.7,
+        "route": 20.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.6 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 08:50, arrive 09:10"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.243,
+          "b": 0.219,
+          "diff": -0.024,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.522,
+          "b": 0.457,
+          "diff": -0.065,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.317,
+          "b": 0.297,
+          "diff": -0.02,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.385,
+          "b": 0.442,
+          "diff": 0.057,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.612,
+          "b": 0.671,
+          "diff": 0.059,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.088,
+          "b": 0.135,
+          "diff": 0.047,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.05,
+          "diff": -0.02,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.818,
+          "b": 0.749,
+          "diff": -0.069,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.091,
+          "b": 0.085,
+          "diff": -0.006,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.192,
+          "b": 0.271,
+          "diff": 0.079,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.432,
+          "b": 0.41,
+          "diff": -0.022,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.263,
+          "b": 0.312,
+          "diff": 0.049,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.191,
+          "b": 0.29,
+          "diff": 0.099,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.317,
+          "b": 0.289,
+          "diff": -0.028,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "phys-07",
+        "phys-05",
+        "feat-20"
+      ]
+    },
+    {
+      "trip_seq": 3,
+      "route_id": "r6",
+      "depart": "23:00",
+      "arrive": "23:19",
+      "extra_min": 12.8,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank path",
+            "pt": [
+              42.3688,
+              -71.1222
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank path",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3688,
+          "lon": -71.1222,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1387.4,
+          "at": "23:07",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 6.4,
+        "route": 19.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+12.8 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 23:00, arrive 23:19"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank path: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 6.4,
+        "route": 19.2
+      },
+      "scores": {
+        "noise": {
+          "a": 0.368,
+          "b": 0.358,
+          "diff": -0.01,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.981,
+          "b": 0.797,
+          "diff": -0.184,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.543,
+          "b": 0.444,
+          "diff": -0.099,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.361,
+          "b": 0.127,
+          "diff": -0.234,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.444,
+          "b": 0.728,
+          "diff": 0.284,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.596,
+          "b": 0.703,
+          "diff": 0.107,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.157,
+          "b": 0.674,
+          "diff": 0.517,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.323,
+          "b": 0.192,
+          "diff": -0.131,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.011,
+          "diff": 0.001,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.557,
+          "b": 0.603,
+          "diff": 0.046,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.105,
+          "diff": -0.238,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.015,
+          "b": 0.029,
+          "diff": 0.014,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.24,
+          "b": 0.056,
+          "diff": -0.184,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.412,
+          "b": 0.067,
+          "diff": -0.345,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "phys-10",
+        "phys-18"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

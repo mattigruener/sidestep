@@ -1,0 +1,210 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:05",
+      "arrive": "18:35",
+      "extra_min": 4.0,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Tatte Bakery & Cafe, Harvard Square",
+            "pt": [
+              42.3733,
+              -71.1171
+            ]
+          },
+          "match": "places",
+          "off_m": 72,
+          "id": "p_eee8bb90bf",
+          "name": "Tatte Bakery & Cafe",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.372675,
+          "lon": -71.116863,
+          "hours": "Mo-Sa 07:00-20:00; Su 08:00-19:00",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 273,
+          "at_min": 1096.0,
+          "at": "18:16",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 25.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.0 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:05, arrive 18:35"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Tatte Bakery & Cafe is 273 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.168,
+          "diff": -0.047,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.343,
+          "b": 0.305,
+          "diff": -0.038,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.466,
+          "b": 0.359,
+          "diff": -0.107,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.31,
+          "b": 0.329,
+          "diff": 0.019,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.63,
+          "b": 0.668,
+          "diff": 0.038,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.109,
+          "b": 0.103,
+          "diff": -0.006,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.01,
+          "b": 0.004,
+          "diff": -0.006,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.747,
+          "b": 0.722,
+          "diff": -0.025,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.023,
+          "diff": 0.001,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.361,
+          "b": 0.31,
+          "diff": -0.051,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.228,
+          "b": 0.32,
+          "diff": 0.092,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.182,
+          "b": 0.254,
+          "diff": 0.072,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.13,
+          "b": 0.087,
+          "diff": -0.043,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.509,
+          "b": 0.362,
+          "diff": -0.147,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People felt happier and more connected on days with more social interactions, including brief ones.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley & Schroeder (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "Commuters expected to prefer solitude but reported a more positive experience when they connected with others.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r29",
+      "depart": "16:38",
+      "arrive": "17:13",
+      "extra_min": 8.1,
+      "stop_min": 7.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Main Library (449 Broadway)",
+            "pt": [
+              42.3728,
+              -71.1108
+            ]
+          },
+          "match": "osm",
+          "off_m": 79,
+          "id": null,
+          "name": "Blue Bikes - Cambridge Main Library at Broadway / Trowbridge St",
+          "category": null,
+          "subcategory": "amenity=bicycle_rental",
+          "lat": 42.37346,
+          "lon": -71.111157,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 7.0,
+          "dist_m": 151,
+          "at_min": 1016.045590871913,
+          "at": "16:56",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.8,
+        "route": 27.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.1 min incl. 7 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:38, arrive 17:13"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Blue Bikes - Cambridge Main Library at Broadway / Trowbridge St is 151 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.283,
+          "b": 0.378,
+          "diff": 0.095,
+          "stop_min": 7.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.401,
+          "b": 0.473,
+          "diff": 0.072,
+          "stop_min": 7.0
+        },
+        "frontage": {
+          "a": 0.366,
+          "b": 0.135,
+          "diff": -0.231,
+          "stop_min": 7.0
+        },
+        "green": {
+          "a": 0.316,
+          "b": 0.505,
+          "diff": 0.189,
+          "stop_min": 7.0
+        },
+        "safety": {
+          "a": 0.664,
+          "b": 0.812,
+          "diff": 0.148,
+          "stop_min": 7.0
+        },
+        "sun": {
+          "a": 0.032,
+          "b": 0.123,
+          "diff": 0.091,
+          "stop_min": 7.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 7.0
+        },
+        "people": {
+          "a": 0.612,
+          "b": 0.555,
+          "diff": -0.057,
+          "stop_min": 7.0
+        },
+        "birdsong": {
+          "a": 0.047,
+          "b": 0.074,
+          "diff": 0.027,
+          "stop_min": 7.0
+        },
+        "air": {
+          "a": 0.489,
+          "b": 0.601,
+          "diff": 0.112,
+          "stop_min": 7.0
+        },
+        "history": {
+          "a": 0.222,
+          "b": 0.148,
+          "diff": -0.074,
+          "stop_min": 7.0
+        },
+        "dogs": {
+          "a": 0.281,
+          "b": 0.352,
+          "diff": 0.071,
+          "stop_min": 7.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.082,
+          "diff": -0.069,
+          "stop_min": 7.0
+        },
+        "local": {
+          "a": 0.337,
+          "b": 0.081,
+          "diff": -0.256,
+          "stop_min": 7.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "gaps-time-04",
+        "gaps-time-05",
+        "envi-19",
+        "envi-21"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

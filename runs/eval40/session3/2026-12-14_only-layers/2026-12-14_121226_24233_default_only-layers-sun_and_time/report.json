@@ -1,0 +1,220 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:19",
+      "arrive": "18:43",
+      "extra_min": 2.6,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_0f9dd4ad5e",
+          "name": "Bench, Mary Conlan Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.378553,
+          "lon": -71.119905,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 70,
+          "at_min": 1117.8114822290293,
+          "at": "18:38",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.7,
+        "route": 21.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.6 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:19, arrive 18:43"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Mary Conlan Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.113,
+          "b": 0.155,
+          "diff": 0.042,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": {
+            "mean": 0.975,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "canopy": {
+          "a": 0.297,
+          "b": 0.346,
+          "diff": 0.049,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.403,
+          "b": 0.192,
+          "diff": -0.211,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.303,
+          "b": 0.389,
+          "diff": 0.086,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.565,
+          "b": 0.661,
+          "diff": 0.096,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.177,
+          "b": 0.159,
+          "diff": -0.018,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.043,
+          "diff": -0.027,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.806,
+          "b": 0.743,
+          "diff": -0.063,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.017,
+          "b": 0.025,
+          "diff": 0.008,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.233,
+          "b": 0.245,
+          "diff": 0.012,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.144,
+          "b": 0.19,
+          "diff": 0.046,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.151,
+          "b": 0.301,
+          "diff": 0.15,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.04,
+          "diff": -0.1,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.211,
+          "b": 0.058,
+          "diff": -0.153,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced self-reported rumination and related brain activity, while an urban walk did not.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Verduyn et al. (2015) Passive Facebook usage undermines affective well-being: Experimental and longitudinal evidence. Journal of Experimental Psychology: General",
+          "doi": "10.1037/xge0000057",
+          "finding": "Passively scrolling others' posts lowered mood, partly through envy.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/xge0000057",
+            "title": "Passive Facebook usage undermines affective well-being: Experimental and longitudinal evidence.",
+            "year": 2015,
+            "authors": "Verduyn, Lee, Park",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        },
+        {
+          "citation": "Vogel, Rose, Roberts & Eckles (2014) Social comparison, social media, and self-esteem. Psychology of Popular Media Culture",
+          "doi": "10.1037/ppm0000047",
+          "finding": "More exposure to upward social comparison on social media went with lower self-esteem.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/ppm0000047",
+            "title": "Social comparison, social media, and self-esteem.",
+            "year": 2014,
+            "authors": "Vogel, Rose, Roberts",
+            "journal": "Psychology of Popular Media Culture"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

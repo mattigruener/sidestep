@@ -1,0 +1,322 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r9",
+      "depart": "10:15",
+      "arrive": "10:37",
+      "extra_min": 6.9,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_7e9615aae3",
+          "name": "Bench, Alvin F. Thompson Memorial Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.364936,
+          "lon": -71.105506,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 4,
+          "at_min": 631.0105595380904,
+          "at": "10:31",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 14.7,
+        "route": 18.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.9 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 10:15, arrive 10:37"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Alvin F. Thompson Memorial Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.06,
+          "b": 0.375,
+          "diff": 0.315,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.487,
+          "b": 0.403,
+          "diff": -0.084,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.252,
+          "b": 0.164,
+          "diff": -0.088,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.434,
+          "b": 0.324,
+          "diff": -0.11,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.672,
+          "b": 0.8,
+          "diff": 0.128,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.387,
+          "b": 0.294,
+          "diff": -0.093,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.053,
+          "b": 0.053,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.638,
+          "b": 0.606,
+          "diff": -0.032,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.024,
+          "b": 0.058,
+          "diff": 0.034,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.265,
+          "b": 0.52,
+          "diff": 0.255,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.307,
+          "b": 0.224,
+          "diff": -0.083,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.128,
+          "b": 0.131,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.086,
+          "b": 0.039,
+          "diff": -0.047,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.304,
+          "b": 0.18,
+          "diff": -0.124,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Hartvigsen J. et al. (2018) What low back pain is and why we need to pay attention. The Lancet",
+          "doi": "10.1016/S0140-6736(18)30480-X",
+          "finding": "Staying active and walking is recommended for persistent low back pain, and rest and avoiding activity is not.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(18)30480-x",
+            "title": "What low back pain is and why we need to pay attention",
+            "year": 2018,
+            "authors": "Hartvigsen, Hancock, Kongsted",
+            "journal": "The Lancet"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 2,
+      "route_id": "r11",
+      "depart": "10:43",
+      "arrive": "11:04",
+      "extra_min": 0.9,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 20.3,
+        "route": 21.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 10:43, arrive 11:04"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.054,
+          "b": 0.425,
+          "diff": 0.371
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.33,
+          "b": 0.604,
+          "diff": 0.274
+        },
+        "frontage": {
+          "a": 0.398,
+          "b": 0.141,
+          "diff": -0.257
+        },
+        "green": {
+          "a": 0.298,
+          "b": 0.488,
+          "diff": 0.19
+        },
+        "safety": {
+          "a": 0.497,
+          "b": 0.823,
+          "diff": 0.326
+        },
+        "sun": {
+          "a": 0.208,
+          "b": 0.244,
+          "diff": 0.036
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.682,
+          "b": 0.55,
+          "diff": -0.132
+        },
+        "birdsong": {
+          "a": 0.016,
+          "b": 0.074,
+          "diff": 0.058
+        },
+        "air": {
+          "a": 0.287,
+          "b": 0.596,
+          "diff": 0.309
+        },
+        "history": {
+          "a": 0.166,
+          "b": 0.222,
+          "diff": 0.056
+        },
+        "dogs": {
+          "a": 0.09,
+          "b": 0.125,
+          "diff": 0.035
+        },
+        "culture": {
+          "a": 0.041,
+          "b": 0.202,
+          "diff": 0.161
+        },
+        "local": {
+          "a": 0.362,
+          "b": 0.114,
+          "diff": -0.248
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Hartvigsen J. et al. (2018) What low back pain is and why we need to pay attention. The Lancet",
+          "doi": "10.1016/S0140-6736(18)30480-X",
+          "finding": "Regular walking is advised for low back pain, so making the walk pleasant and low-stress helps it become a habit.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(18)30480-x",
+            "title": "What low back pain is and why we need to pay attention",
+            "year": 2018,
+            "authors": "Hartvigsen, Hancock, Kongsted",
+            "journal": "The Lancet"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

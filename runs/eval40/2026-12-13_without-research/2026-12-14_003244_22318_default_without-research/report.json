@@ -1,0 +1,370 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r9",
+      "depart": "16:35",
+      "arrive": "17:10",
+      "extra_min": 7.9,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_08af1bb059",
+          "name": "Royal Pastry Shop",
+          "category": "food",
+          "subcategory": "bakery",
+          "lat": 42.372094,
+          "lon": -71.089175,
+          "hours": "Mo-Th,Sa 08:00-18:00; Fr 08:00-18:30; Su 08:00-14:00",
+          "hours_source": "osm",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "at_min": 996.9,
+          "at": "16:37",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.8,
+        "route": 28.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.9 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:35, arrive 17:10"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.283,
+          "b": 0.234,
+          "diff": -0.049,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.401,
+          "b": 0.353,
+          "diff": -0.048,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.366,
+          "b": 0.465,
+          "diff": 0.099,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.316,
+          "b": 0.294,
+          "diff": -0.022,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.664,
+          "b": 0.639,
+          "diff": -0.025,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.032,
+          "b": 0.057,
+          "diff": 0.025,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.612,
+          "b": 0.622,
+          "diff": 0.01,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.047,
+          "b": 0.039,
+          "diff": -0.008,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.489,
+          "b": 0.457,
+          "diff": -0.032,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.222,
+          "b": 0.195,
+          "diff": -0.027,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.281,
+          "b": 0.27,
+          "diff": -0.011,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.125,
+          "diff": -0.026,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.337,
+          "b": 0.477,
+          "diff": 0.14,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "noise"
+      ],
+      "evidence": [
+        {
+          "citation": "Sonnentag, S. (2003) Recovery, work engagement, and proactive behavior: A new look at the interface between nonwork and work. Journal of Applied Psychology",
+          "doi": "10.1037/0021-9010.88.3.518",
+          "finding": "Time spent on recovery and enjoyable activities after work is linked to higher engagement and energy the next day.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0021-9010.88.3.518",
+            "title": "Recovery, work engagement, and proactive behavior: A new look at the interface between nonwork and work.",
+            "year": 2003,
+            "authors": "Sonnentag",
+            "journal": "Journal of Applied Psychology"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 3,
+      "route_id": "r12",
+      "depart": "17:30",
+      "arrive": "17:49",
+      "extra_min": 3.1,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_6e66e5f026",
+          "name": "Bench, New Riverside Neighborhood Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.364877,
+          "lon": -71.115569,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1051.8,
+          "at": "17:32",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 15.8,
+        "route": 15.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.1 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:30, arrive 17:49"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, New Riverside Neighborhood Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.129,
+          "b": 0.119,
+          "diff": -0.01,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.588,
+          "b": 0.631,
+          "diff": 0.043,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.171,
+          "b": 0.151,
+          "diff": -0.02,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.52,
+          "b": 0.549,
+          "diff": 0.029,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.61,
+          "b": 0.64,
+          "diff": 0.03,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.245,
+          "b": 0.247,
+          "diff": 0.002,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.549,
+          "b": 0.568,
+          "diff": 0.019,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.631,
+          "b": 0.617,
+          "diff": -0.014,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.024,
+          "b": 0.025,
+          "diff": 0.001,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.279,
+          "b": 0.263,
+          "diff": -0.016,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.18,
+          "b": 0.156,
+          "diff": -0.024,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.254,
+          "diff": 0.028,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.134,
+          "b": 0.112,
+          "diff": -0.022,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.095,
+          "b": 0.079,
+          "diff": -0.016,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "White, M.P. et al. (2019) Spending at least 120 minutes a week in nature is associated with good health and wellbeing. Scientific Reports",
+          "doi": "10.1038/s41598-019-44097-3",
+          "finding": "People who spent 120 minutes or more a week in nature were much more likely to report good health and wellbeing, and the minutes could be split into short visits.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1038/s41598-019-44097-3",
+            "title": "Spending at least 120 minutes a week in nature is associated with good health and wellbeing",
+            "year": 2019,
+            "authors": "White, Alcock, Grellier",
+            "journal": "Scientific Reports"
+          }
+        },
+        {
+          "citation": "Bratman, G.N. et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A walk in a natural setting reduced rumination compared with a walk in an urban setting.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

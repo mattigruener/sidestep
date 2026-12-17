@@ -1,0 +1,97 @@
+{
+  "pid": 47347,
+  "name": "Elizabeth Jackson",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.381621,
+    "lon": -71.112497,
+    "hood": "Baldwin"
+  },
+  "work": {
+    "lat": 42.371352,
+    "lon": -71.119418,
+    "hood": "Riverside"
+  },
+  "outcome": {
+    "id": "O16",
+    "area": "Psychological",
+    "outcome": "Rarely feels low, anxious or down",
+    "subgoal": "I want fewer days where I feel flat and heavy.",
+    "scenario": "Since the clocks went back, the user leaves home and returns in the dark, and has noticed their mood sinking most weekdays. They've heard that daylight and being outside help, but by the weekend they have little motivation to do anything about it.",
+    "fit": "Leaves at 6:45 and heads home at 4:45: in winter, both near dark",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:05 (trip 0)",
+    "work end 16:45 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "06:45",
+      "arrive": "07:05",
+      "minutes": 20.2,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.381621,
+        -71.112497
+      ],
+      "to_pt": [
+        42.371352,
+        -71.119418
+      ],
+      "km": 1.27,
+      "limits": {
+        "arrive_by": "07:05",
+        "next_depart": "16:45"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 20.2,
+          "metres": 1613
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "16:45",
+      "arrive": "17:05",
+      "minutes": 20.2,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.371352,
+        -71.119418
+      ],
+      "to_pt": [
+        42.381621,
+        -71.112497
+      ],
+      "km": 1.27,
+      "limits": {
+        "depart_not_before": "16:45"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 20.2,
+          "metres": 1613
+        }
+      ]
+    }
+  ]
+}

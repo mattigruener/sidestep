@@ -1,0 +1,328 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r6",
+      "depart": "19:30",
+      "arrive": "19:55",
+      "extra_min": 2.3,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 23.0,
+        "route": 25.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:30, arrive 19:55"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 21.0,
+        "route": 23.3
+      },
+      "scores": {
+        "noise": {
+          "a": 0.172,
+          "b": 0.491,
+          "diff": 0.319
+        },
+        "lighting": {
+          "a": 0.997,
+          "b": 0.977,
+          "diff": -0.02
+        },
+        "canopy": {
+          "a": 0.372,
+          "b": 0.543,
+          "diff": 0.171
+        },
+        "frontage": {
+          "a": 0.35,
+          "b": 0.177,
+          "diff": -0.173
+        },
+        "green": {
+          "a": 0.331,
+          "b": 0.412,
+          "diff": 0.081
+        },
+        "safety": {
+          "a": 0.595,
+          "b": 0.826,
+          "diff": 0.231
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.0,
+          "diff": -0.006
+        },
+        "people": {
+          "a": 0.503,
+          "b": 0.401,
+          "diff": -0.102
+        },
+        "birdsong": {
+          "a": 0.035,
+          "b": 0.08,
+          "diff": 0.045
+        },
+        "air": {
+          "a": 0.44,
+          "b": 0.637,
+          "diff": 0.197
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.26,
+          "diff": -0.083
+        },
+        "dogs": {
+          "a": 0.188,
+          "b": 0.219,
+          "diff": 0.031
+        },
+        "culture": {
+          "a": 0.111,
+          "b": 0.134,
+          "diff": 0.023
+        },
+        "local": {
+          "a": 0.388,
+          "b": 0.097,
+          "diff": -0.291
+        }
+      },
+      "cited_scores": [
+        "air",
+        "canopy",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Gatersleben & Uzzell (2007) Affective appraisals of the daily commute: Comparing perceptions of drivers, cyclists, walkers, and users of public transport. Environment and Behavior",
+          "doi": "10.1177/0013916506294032",
+          "finding": "Cyclists and walkers rated commutes as more relaxing and less stressful than other modes, and the setting of the route shaped how they felt.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0013916506294032",
+            "title": "Affective Appraisals of the Daily Commute",
+            "year": 2007,
+            "authors": "Gatersleben, Uzzell",
+            "journal": "Environment and Behavior"
+          }
+        },
+        {
+          "citation": "Basner et al. (2014) Auditory and non-auditory effects of noise on health. The Lancet",
+          "doi": "10.1016/S0140-6736(13)61613-X",
+          "finding": "Traffic noise raises stress and annoyance, so quieter streets are better for winding down.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(13)61613-x",
+            "title": "Auditory and non-auditory effects of noise on health",
+            "year": 2014,
+            "authors": "Basner, Babisch, Davis",
+            "journal": "The Lancet"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "07:27",
+      "arrive": "07:56",
+      "extra_min": 2.1,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.2,
+        "route": 29.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:27, arrive 07:56"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.274,
+          "b": 0.406,
+          "diff": 0.132
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.457,
+          "b": 0.582,
+          "diff": 0.125
+        },
+        "frontage": {
+          "a": 0.231,
+          "b": 0.145,
+          "diff": -0.086
+        },
+        "green": {
+          "a": 0.349,
+          "b": 0.447,
+          "diff": 0.098
+        },
+        "safety": {
+          "a": 0.636,
+          "b": 0.805,
+          "diff": 0.169
+        },
+        "sun": {
+          "a": 0.239,
+          "b": 0.248,
+          "diff": 0.009
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.533,
+          "b": 0.491,
+          "diff": -0.042
+        },
+        "birdsong": {
+          "a": 0.113,
+          "b": 0.164,
+          "diff": 0.051
+        },
+        "air": {
+          "a": 0.265,
+          "b": 0.481,
+          "diff": 0.216
+        },
+        "history": {
+          "a": 0.152,
+          "b": 0.219,
+          "diff": 0.067
+        },
+        "dogs": {
+          "a": 0.273,
+          "b": 0.31,
+          "diff": 0.037
+        },
+        "culture": {
+          "a": 0.127,
+          "b": 0.12,
+          "diff": -0.007
+        },
+        "local": {
+          "a": 0.267,
+          "b": 0.129,
+          "diff": -0.138
+        }
+      },
+      "cited_scores": [
+        "air",
+        "canopy",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, which is the loop of work worries, more than a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Sonnentag & Fritz (2007) The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work. Journal of Occupational Health Psychology",
+          "doi": "10.1037/1076-8998.12.3.204",
+          "finding": "Psychological detachment from work during non-work time supports wellbeing, and short breaks from work thoughts matter.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/1076-8998.12.3.204",
+            "title": "The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work.",
+            "year": 2007,
+            "authors": "Sonnentag, Fritz",
+            "journal": "Journal of Occupational Health Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

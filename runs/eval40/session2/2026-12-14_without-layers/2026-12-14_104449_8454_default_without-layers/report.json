@@ -1,0 +1,200 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "12:10",
+      "arrive": "12:22",
+      "extra_min": 3.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River edge (Magazine St / Memorial Drive riverside)",
+            "pt": [
+              42.3563,
+              -71.1105
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River edge (Magazine St / Memorial Drive riverside)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3563,
+          "lon": -71.1105,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 734.0,
+          "at": "12:14",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Riverside path toward Central Sq",
+            "pt": [
+              42.3568,
+              -71.103
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Riverside path toward Central Sq",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3568,
+          "lon": -71.103,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 738.9,
+          "at": "12:19",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 8.5,
+        "route": 12.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:10, arrive 12:22"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Charles River edge (Magazine St / Memorial Drive riverside): hours unknown; Riverside path toward Central Sq: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.357,
+          "b": 0.254,
+          "diff": -0.103,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.473,
+          "b": 0.391,
+          "diff": -0.082,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.079,
+          "b": 0.1,
+          "diff": 0.021,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.379,
+          "b": 0.312,
+          "diff": -0.067,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.857,
+          "b": 0.781,
+          "diff": -0.076,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.332,
+          "b": 0.468,
+          "diff": 0.136,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.132,
+          "diff": 0.132,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.451,
+          "b": 0.47,
+          "diff": 0.019,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.055,
+          "b": 0.043,
+          "diff": -0.012,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.686,
+          "b": 0.427,
+          "diff": -0.259,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.11,
+          "b": 0.089,
+          "diff": -0.021,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.145,
+          "b": 0.082,
+          "diff": -0.063,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.105,
+          "b": 0.053,
+          "diff": -0.052,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.038,
+          "b": 0.0,
+          "diff": -0.038,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-00",
+        "spir-06",
+        "spir-11",
+        "spir-09"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

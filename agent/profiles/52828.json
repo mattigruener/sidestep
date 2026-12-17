@@ -1,0 +1,97 @@
+{
+  "pid": 52828,
+  "name": "Nicholas Scott",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.365226,
+    "lon": -71.09588,
+    "hood": "The Port"
+  },
+  "work": {
+    "lat": 42.36559,
+    "lon": -71.077921,
+    "hood": "East Cambridge"
+  },
+  "outcome": {
+    "id": "O35",
+    "area": "Spiritual",
+    "outcome": "Notices and appreciates beauty around them",
+    "subgoal": "I want to notice the good things around me.",
+    "scenario": "The user walks to work with headphones in and eyes on their phone, and realises they couldn't describe a single building on the way. They'd like to be more present, but the commute feels like dead time to fill.",
+    "fit": "A daily walk long enough to fill with a phone",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:33 (trip 0)",
+    "work end 16:10 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:10",
+      "arrive": "07:33",
+      "minutes": 22.7,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.365226,
+        -71.09588
+      ],
+      "to_pt": [
+        42.36559,
+        -71.077921
+      ],
+      "km": 1.48,
+      "limits": {
+        "arrive_by": "07:33",
+        "next_depart": "16:10"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 22.7,
+          "metres": 1817
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "16:10",
+      "arrive": "16:33",
+      "minutes": 22.7,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.36559,
+        -71.077921
+      ],
+      "to_pt": [
+        42.365226,
+        -71.09588
+      ],
+      "km": 1.48,
+      "limits": {
+        "depart_not_before": "16:10"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 22.7,
+          "metres": 1817
+        }
+      ]
+    }
+  ]
+}

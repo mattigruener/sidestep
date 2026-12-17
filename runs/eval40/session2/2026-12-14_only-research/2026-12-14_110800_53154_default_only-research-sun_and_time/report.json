@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "05:35",
+      "arrive": "06:03",
+      "extra_min": 2.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Square",
+            "pt": [
+              42.3734,
+              -71.1189
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_9e9c2c6c63",
+          "name": "Harvard Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.3735,
+          "lon": -71.118981,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 11,
+          "at_min": 351.9,
+          "at": "05:52",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Central Square",
+            "pt": [
+              42.3655,
+              -71.1037
+            ]
+          },
+          "match": "osm",
+          "off_m": 25,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.365509,
+          "lon": -71.104001,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 19,
+          "at_min": 358.9846880673755,
+          "at": "05:59",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 25.5,
+        "route": 28.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 05:35, arrive 06:03"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Central Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 23.5,
+        "route": 26.4
+      },
+      "scores": {
+        "noise": {
+          "a": 0.325,
+          "b": 0.288,
+          "diff": -0.037,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.954,
+          "b": 0.978,
+          "diff": 0.024,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.506,
+          "b": 0.407,
+          "diff": -0.099,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.177,
+          "b": 0.346,
+          "diff": 0.169,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.429,
+          "b": 0.362,
+          "diff": -0.067,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.729,
+          "b": 0.6,
+          "diff": -0.129,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.063,
+          "diff": 0.063,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.354,
+          "b": 0.43,
+          "diff": 0.076,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.25,
+          "b": 0.188,
+          "diff": -0.062,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.577,
+          "b": 0.461,
+          "diff": -0.116,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.296,
+          "b": 0.265,
+          "diff": -0.031,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.277,
+          "b": 0.186,
+          "diff": -0.091,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.141,
+          "b": 0.106,
+          "diff": -0.035,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.107,
+          "b": 0.395,
+          "diff": 0.288,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "gaps-access-00",
+        "gaps-access-01",
+        "envi-18",
+        "envi-06"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.6,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

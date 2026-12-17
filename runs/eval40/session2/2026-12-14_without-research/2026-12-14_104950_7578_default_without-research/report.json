@@ -1,0 +1,360 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "07:15",
+      "arrive": "07:37",
+      "extra_min": 0.4,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 22.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:15, arrive 07:37"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.153,
+          "b": 0.461,
+          "diff": 0.308
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.56,
+          "diff": 0.132
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.145,
+          "diff": -0.079
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.397,
+          "diff": 0.016
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.767,
+          "diff": 0.061
+        },
+        "sun": {
+          "a": 0.183,
+          "b": 0.18,
+          "diff": -0.003
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.014,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.68,
+          "b": 0.526,
+          "diff": -0.154
+        },
+        "birdsong": {
+          "a": 0.057,
+          "b": 0.165,
+          "diff": 0.108
+        },
+        "air": {
+          "a": 0.29,
+          "b": 0.398,
+          "diff": 0.108
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.178,
+          "diff": 0.025
+        },
+        "dogs": {
+          "a": 0.234,
+          "b": 0.223,
+          "diff": -0.011
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.11,
+          "diff": -0.049
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.168,
+          "diff": -0.015
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Hunter, M.R., Gillespie, B.W., Chen, S.Y. (2019) Urban nature experiences reduce stress in the context of daily life based on salivary biomarkers. Frontiers in Psychology",
+          "doi": "10.3389/fpsyg.2019.00722",
+          "finding": "Brief, repeated nature experiences of around 20 minutes in daily life lowered salivary cortisol.",
+          "sweep": {
+            "paper": "10.3389/fpsyg.2019.00722",
+            "title": "Urban Nature Experiences Reduce Stress in the Context of Daily Life Based on Salivary Biomarkers",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.3389/fpsyg.2019.00722",
+            "title": "Urban Nature Experiences Reduce Stress in the Context of Daily Life Based on Salivary Biomarkers",
+            "year": 2019,
+            "authors": "Hunter, Gillespie, Chen",
+            "journal": "Frontiers in Psychology"
+          }
+        },
+        {
+          "citation": "Ulrich, R.S. et al. (1991) Stress recovery during exposure to natural and urban environments. Journal of Environmental Psychology",
+          "doi": "10.1016/S0272-4944(05)80184-7",
+          "finding": "People recovered from stress faster when exposed to natural settings than to urban ones.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0272-4944(05)80184-7",
+            "title": "Stress recovery during exposure to natural and urban environments",
+            "year": 1991,
+            "authors": "Ulrich, Simons, Losito",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r7",
+      "depart": "17:00",
+      "arrive": "17:29",
+      "extra_min": 7.4,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_d62e8cded9",
+          "name": "Bench, Charles River Basin",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.358886,
+          "lon": -71.086945,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 2,
+          "lock_min": 1.0,
+          "at_min": 1022.6,
+          "at": "17:03",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 23.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.4 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:29"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Charles River Basin: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.157,
+          "b": 0.354,
+          "diff": 0.197,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.494,
+          "diff": 0.066,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.117,
+          "diff": -0.107,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.405,
+          "diff": 0.024,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.706,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.147,
+          "diff": 0.02,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.228,
+          "diff": 0.214,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.679,
+          "b": 0.564,
+          "diff": -0.115,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.029,
+          "b": 0.062,
+          "diff": 0.033,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.354,
+          "b": 0.362,
+          "diff": 0.008,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.14,
+          "diff": -0.013,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.211,
+          "b": 0.164,
+          "diff": -0.047,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.068,
+          "diff": -0.091,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.127,
+          "diff": -0.056,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "noise",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Berman, M.G., Jonides, J., Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "A short time with nature improved attention and mood compared with an urban walk.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Ulrich, R.S. et al. (1991) Stress recovery during exposure to natural and urban environments. Journal of Environmental Psychology",
+          "doi": "10.1016/S0272-4944(05)80184-7",
+          "finding": "Natural settings sped up recovery from stress.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0272-4944(05)80184-7",
+            "title": "Stress recovery during exposure to natural and urban environments",
+            "year": 1991,
+            "authors": "Ulrich, Simons, Losito",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

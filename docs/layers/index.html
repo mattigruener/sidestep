@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data layers</title>
+<!-- Written by build_layout.py from data/out/scores/scores_meta.json: edit the script, not this file. -->
+<!-- layers-style:start, written by build_layout.py -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Shared look of the data-layer pages, written by build_layout.py: edit it there, not here.
+   Matches docs/guide and docs/outcomes/viewer.html: Inter, #fafafa ground, white cards, one blue. Light only. */
+:root{color-scheme:light;--bg:#fafafa;--panel:#fff;--fg:#111827;--ink:#111827;--body:#374151;--muted:#6b7280;--faint:#9ca3af;
+  --line:#e5e7eb;--band:#f3f4f6;--soft:#f3f4f6;--accent:#1d8bc0;--accent-ink:#0f6a96;--pale:#eef7fb;
+  --shadow:0 1px 2px rgba(17,24,39,.06);--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* top bar: breadcrumb and version stamp */
+.bar{position:sticky;top:0;z-index:5;background:var(--band);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:2px;
+  padding:8px clamp(12px,3vw,28px);font-size:13.5px;flex-wrap:wrap}
+.bar a{color:var(--muted);text-decoration:none;padding:3px 8px;border-radius:8px}.bar a:hover{background:#e7e9ec;color:var(--ink)}
+.bar .sep{color:var(--faint);padding:0 1px}.bar b{font-weight:600;padding:3px 8px}
+.bar .ver{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+main{max-width:1120px;margin:0 auto;padding:clamp(18px,3vw,32px) clamp(16px,3vw,28px) 72px}
+/* page header: meaning first, how to read the scale beside it */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px 32px;align-items:start}
+.eyebrow{margin:0 0 6px;font-size:13px;font-weight:500;color:var(--muted)}
+.eyebrow code{background:none;padding:0}
+h1{font-size:clamp(26px,3.2vw,34px);line-height:1.12;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+h1 small{font-size:15px;color:var(--muted);font-weight:400;letter-spacing:0}
+.lede{font-size:16.5px;line-height:1.6;color:var(--body);max-width:70ch;margin:0}
+.lede b{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:12.5px;color:var(--body)}
+.fact:first-child{background:var(--pale);border-color:#d3e9f4;color:var(--accent-ink);font-weight:500}
+.scale{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.scale h2{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 10px;letter-spacing:0}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;margin-bottom:6px}
+.ends span:last-child{text-align:right}.ends small{font-weight:500;color:var(--muted);font-size:12px}
+.ramp{height:12px;border-radius:4px}
+.ticks{position:relative;height:18px;margin-top:4px;font-size:12px;color:var(--muted)}
+.ticks span{position:absolute;top:0;white-space:nowrap;transform:translateX(-50%)}
+.ticks span.l{transform:none}.ticks span.r{transform:translateX(-100%)}
+.scale p{font-size:13.5px;line-height:1.5;margin:10px 0 0;color:var(--body)}
+.scale .when{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.when b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}
+  .scale{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 22px;align-items:start;padding:14px 16px}
+  .scale h2{grid-column:1/-1}.scale>p{grid-column:2;grid-row:2/4;margin:0}.scale>p.when{grid-row:4/6;align-self:end;border:0;padding:0;margin-top:8px}
+  .scale>.ends,.scale>.ramp,.scale>.ticks{grid-column:1}}
+@media(max-width:560px){.scale{display:block}.scale>p{margin:10px 0 0}.scale>p.when{border-top:1px solid var(--line);padding-top:10px}}
+/* common type */
+h2{font-size:20px;letter-spacing:-.01em;margin:40px 0 14px;font-weight:700;scroll-margin-top:64px}
+h3{font-size:15.5px;margin:26px 0 6px;color:var(--ink);font-weight:600}
+p{max-width:75ch}
+.muted{color:var(--muted)}
+.mono,code{font-family:var(--mono);font-size:.86em}
+code{background:var(--band);border-radius:5px;padding:1px 5px}
+pre code{background:none;padding:0}
+/* details tab */
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;font-size:13px}
+.toc a{color:var(--body);text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
+.toc a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:14px;margin:0 0 8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.cards .card{margin:0}
+.card h4{margin:0 0 3px;font-size:15.5px;font-weight:600;line-height:1.35}
+.card .who{font-size:12.5px;color:var(--muted);line-height:1.45}
+.card p{font-size:14px;margin:10px 0 0;color:var(--body)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:12px 0;box-shadow:var(--shadow)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;margin:12px 0}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--band);font-size:12.5px;color:var(--muted);font-weight:600}
+details.code{margin:10px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.code>summary{cursor:pointer;padding:9px 14px;color:var(--accent-ink);font-size:13.5px;font-weight:500}
+details.code>summary:hover{background:var(--pale)}
+details.code pre{margin:0;padding:12px 16px;overflow:auto;font:12.5px/1.55 var(--mono);background:#f9fafb;border-top:1px solid var(--line)}
+.caveat{background:#fdf6e7;border:1px solid #f1e0b5;border-left:4px solid #c98a12;border-radius:12px;padding:14px 18px;color:#3d3420;max-width:none}
+.caveat li{margin:4px 0}.caveat b{color:#5f4106}
+/* pipeline diagrams: drawn white-on-black, shown here as ink on a white card */
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;overflow-x:auto;box-shadow:var(--shadow)}
+.diagram svg{display:block;width:100%;height:auto;min-width:900px}
+.diagram svg>rect[fill="#000"]{fill:#fff}
+.diagram svg text{fill:#111827}
+.diagram svg .e,.diagram svg .h{fill:#6b7280}
+.diagram svg .box{fill:#fff;stroke:#4b5563}
+.diagram svg .ln,.diagram svg .bus{stroke:#4b5563}
+.diagram svg .dash,.diagram svg [stroke="#b5b5b5"]{stroke:#9ca3af}
+.diagram svg [fill="#fff"]{fill:#4b5563}
+.diagram svg a text{fill:#0f6a96}
+
+/* overview page */
+.intro h1{margin-bottom:8px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.stats div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 13px;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.stats b{font-size:21px;letter-spacing:-.02em;line-height:1.15}.stats span{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.group{margin-top:34px}
+.ghead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 4px}
+.ghead h2{margin:0}.ghead .cnt{font-size:13px;color:var(--muted);background:var(--band);border-radius:8px;padding:2px 9px}
+.gsub{color:var(--muted);font-size:14px;margin:0 0 14px}
+.periods{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0;list-style:none}
+.periods li{font-size:12.5px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:3px 9px;color:var(--body)}
+.periods li span{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.lcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow);
+  text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:9px;transition:border-color .15s,box-shadow .15s}
+.lcard:hover{border-color:var(--accent);box-shadow:0 6px 16px rgba(17,24,39,.07)}
+.lc-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.lc-top b{font-size:16.5px;letter-spacing:-.01em}
+.pill{font-size:12px;color:var(--muted);background:var(--band);border-radius:999px;padding:1px 8px;white-space:nowrap}
+.lc-id{font-size:12px;color:var(--muted);margin-top:-8px}
+.lc-what{margin:0;font-size:14px;color:var(--body)}
+.mini .ends{font-size:12.5px;font-weight:500;color:var(--muted);margin-bottom:4px}
+.mini .ramp{height:8px}
+.lcard dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0;font-size:13px}
+.lcard dt{color:var(--muted)}.lcard dd{margin:0;color:var(--body)}
+.lc-cav{margin:0;font-size:12.5px;line-height:1.5;color:var(--muted);border-top:1px solid var(--line);padding-top:9px}
+.lc-go{font-size:13px;font-weight:600;color:var(--accent-ink);margin-top:auto}
+</style>
+<!-- layers-style:end -->
+</head>
+<body>
+<!-- layers-bar:start -->
+<header class="bar"><nav aria-label="Breadcrumb"><a href="../agent-architecture.html">Agent architecture</a><span class="sep">/</span><b>Data layers</b></nav><span class="ver">restyle v1.1</span></header>
+<!-- layers-bar:end -->
+<main>
+<header class="intro">
+<p class="eyebrow">Data layers</p>
+<h1>15 road scores</h1>
+<p class="lede">Every walkable segment in Cambridge (sidewalks and paths, cut into pieces of about 50 m) has a score from 0 to 1 on each layer.
+The agent reads them to compare routes; the map shows them. Each page opens on a one-card summary with the maths; its second tab has the datasets, the diagram and the code.</p>
+<div class="stats"><div><b>15</b><span>scores</span></div><div><b>6</b><span>change by time of day</span></div><div><b>9</b><span>static</span></div><div><b>20,720</b><span>segments scored</span></div><div><b>0–1</b><span>on every score</span></div></div>
+<p class="muted" style="font-size:13.5px;margin:10px 0 0">Every score is informational: 1 is not "better", it only says what is more; the agent picks the direction per person. The colour bar on each card is the map's colour scale, 0 on the left, 1 on the right.</p>
+</header>
+
+<section class="group">
+<div class="ghead"><h2>Change by time of day</h2><span class="cnt">6 scores</span></div>
+<p class="gsub">Six values per segment, one for each weekday period:</p>
+<ul class="periods"><li>Early morning <span>5–7</span></li><li>Morning peak <span>7–10</span></li><li>Midday <span>10–16</span></li><li>Evening peak <span>16–19</span></li><li>Evening <span>19–22</span></li><li>Night <span>22–5</span></li></ul>
+<div class="grid">
+<a class="lcard" href="noise.html"><div class="lc-top"><b>Quietness</b><span class="pill">v0.2</span></div><div class="lc-id"><code>noise</code></div><p class="lc-what">How loud traffic and rail noise is at the sidewalk on a weekday.</p><div class="mini"><div class="ends"><span>Loud</span><span>Quiet</span></div><div class="ramp" style="background:linear-gradient(90deg,#b42318 0%,#f08c3a 25%,#a99f8b 50%,#5aa6d6 75%,#1d4e9e 100%)" role="img" aria-label="Map colours from Loud (0) to Quiet (1)"></div></div><dl><dt>Unit</dt><dd>dB(A), weekday Leq</dd><dt>1 means</dt><dd>quieter (1 = 45 dB or less)</dd><dt>Datasets</dt><dd>6</dd></dl><p class="lc-cav">Modelled from traffic counts (1998-2017) and sensor hour profiles, not measured. Roads outside Cambridge, construction and weekends are not included.</p><span class="lc-go">Open the page →</span></a>
+<a class="lcard" href="sun.html"><div class="lc-top"><b>Sun and shade</b><span class="pill">v0.2</span></div><div class="lc-id"><code>sun</code></div><p class="lc-what">How much direct sunlight reaches the segment on a clear day.</p><div class="mini"><div class="ends"><span>Shaded</span><span>Sunny</span></div><div class="ramp" style="background:linear-gradient(90deg,#3f4f6b 0%,#7f8fa8 25%,#c4b483 50%,#efc21a 75%,#f2a900 100%)" role="img" aria-label="Map colours from Shaded (0) to Sunny (1)"></div></div><dl><dt>Unit</dt><dd>% of direct sunlight reaching the segment</dd><dt>1 means</dt><dd>more direct sun</dd><dt>Datasets</dt><dd>2</dd></dl><p class="lc-cav">Shadows of buildings (opaque) and leaf-on trees (letting 25% through) on a clear 25 September; neither end is better (morning light vs shade in heat). Buildings outside Cambridge and clouds are not included.</p><span class="lc-go">Open the page →</span></a>
+<a class="lcard" href="people.html"><div class="lc-top"><b>People on the street</b><span class="pill">v0.1</span></div><div class="lc-id"><code>people</code></div><p class="lc-what">How many people walk past each hour on a weekday.</p><div class="mini"><div class="ends"><span>Empty</span><span>Busy</span></div><div class="ramp" style="background:linear-gradient(90deg,#d9d5cf 0%,#f6b26b 25%,#e8603c 50%,#a3215a 75%,#3d0a4f 100%)" role="img" aria-label="Map colours from Empty (0) to Busy (1)"></div></div><dl><dt>Unit</dt><dd>pedestrians per hour, weekday (modelled)</dd><dt>1 means</dt><dd>more people about</dd><dt>Datasets</dt><dd>12</dd></dl><p class="lc-cav">Modelled from where people live, work, eat, shop and catch transit, scaled to 19 intersection counts; typical to within a factor of about two at the sensors, rougher on side streets. Weekdays only; events, weather, term breaks and people from beyond the city line are not included.</p><span class="lc-go">Open the page →</span></a>
+<a class="lcard" href="birdsong.html"><div class="lc-top"><b>Birdsong</b><span class="pill">v0.1.1</span></div><div class="lc-id"><code>birdsong</code></div><p class="lc-what">How much songbird song you are likely to hear in spring and early summer.</p><div class="mini"><div class="ends"><span>Silent</span><span>Birdsong</span></div><div class="ramp" style="background:linear-gradient(90deg,#efe8e6 0%,#f5b9b0 25%,#e8737f 50%,#c03a5a 75%,#7a1838 100%)" role="img" aria-label="Map colours from Silent (0) to Birdsong (1)"></div></div><dl><dt>Unit</dt><dd>birdsong index, 0-100</dd><dt>1 means</dt><dd>more birdsong audible</dd><dt>Datasets</dt><dd>13</dd></dl><p class="lc-cav">Modelled from habitat within 75 m, masked by modelled traffic noise, times a fixed song-activity curve for May-June; eBird checklists nudge it by at most 15%. Much quieter in winter. Night is near 0 everywhere.</p><span class="lc-go">Open the page →</span></a>
+<a class="lcard" href="air.html"><div class="lc-top"><b>Air quality</b><span class="pill">v0.1</span></div><div class="lc-id"><code>air</code></div><p class="lc-what">How much NO2 nearby traffic, buses and diesel trains add to the air.</p><div class="mini"><div class="ends"><span>More traffic NO2</span><span>Less traffic NO2</span></div><div class="ramp" style="background:linear-gradient(90deg,#2f2f35 0%,#6f6a66 25%,#b3a993 50%,#7cc7b2 75%,#13977c 100%)" role="img" aria-label="Map colours from More traffic NO2 (0) to Less traffic NO2 (1)"></div></div><dl><dt>Unit</dt><dd>µg/m³ NO2 added by nearby traffic (rough), weekday</dd><dt>1 means</dt><dd>less traffic NO2</dd><dt>Datasets</dt><dd>8</dd></dl><p class="lc-cav">Modelled from traffic counts (1998-2017), bus and train timetables and a simple near-road spread; a relative guide to traffic fumes, not a measurement. No wind direction, weekends or construction; city-wide background not included.</p><span class="lc-go">Open the page →</span></a>
+<a class="lcard" href="dogs.html"><div class="lc-top"><b>Dogs</b><span class="pill">v0.1</span></div><div class="lc-id"><code>dogs</code></div><p class="lc-what">The chance of meeting at least one dog in 5 minutes of walking.</p><div class="mini"><div class="ends"><span>Few dogs</span><span>Many dogs</span></div><div class="ramp" style="background:linear-gradient(90deg,#f2efe9 0%,#e8cfa6 25%,#d9a35f 50%,#b9722f 75%,#7f4514 100%)" role="img" aria-label="Map colours from Few dogs (0) to Many dogs (1)"></div></div><dl><dt>Unit</dt><dd>expected dogs met in 5 min of walking</dd><dt>1 means</dt><dd>more dogs about</dd><dt>Datasets</dt><dd>5</dd></dl><p class="lc-cav">Modelled from licensed dogs per neighborhood (homes are masked), so streets within a neighborhood are weighted by guesses: parks x3, near a dog park x5, major roads x0.5. Assumes half of dogs are licensed and 2.5 km of walking per dog a day. Only 2 dog parks are mapped.</p><span class="lc-go">Open the page →</span></a>
+</div>
+</section>
+
+<section class="group">
+<div class="ghead"><h2>Static</h2><span class="cnt">9 scores</span></div>
+<p class="gsub">One value per segment, the same all day.</p>
+<div class="grid">
+<a class="lcard" href="lighting.html"><div class="lc-top"><b>Lighting at night</b><span class="pill">v0.2</span></div><div class="lc-id"><code>lighting</code></div><p class="lc-what">Whether the sidewalk is within reach of a street or park light after dark.</p><div class="mini"><div class="ends"><span>Dark</span><span>Well lit</span></div><div class="ramp" style="background:linear-gradient(90deg,#1b1f4b 0%,#4b3f8f 25%,#9a5a9e 50%,#e08a3c 75%,#c98a00 100%)" role="img" aria-label="Map colours from Dark (0) to Well lit (1)"></div></div><dl><dt>Unit</dt><dd>% of length within reach of a light</dd><dt>1 means</dt><dd>more of the path lit after dark</dd><dt>Datasets</dt><dd>3</dd></dl><p class="lc-cav">Coverage within an assumed reach per fixture type, not measured brightness. Shop windows, broken lamps and park closing hours are not included.</p><span class="lc-go">Open the page →</span></a>
+<a class="lcard" href="canopy.html"><div class="lc-top"><b>Tree canopy</b><span class="pill">v0.2</span></div><div class="lc-id"><code>canopy</code></div><p class="lc-what">How much of a 20 m band around the walk is under tree crowns (2024 canopy map).</p><div class="mini"><div class="ends"><span>Bare</span><span>Leafy</span></div><div class="ramp" style="background:linear-gradient(90deg,#c9b99a 0%,#a9bf78 25%,#6fa556 50%,#33803f 75%,#0f5128 100%)" role="img" aria-label="Map colours from Bare (0) to Leafy (1)"></div></div><dl><dt>Unit</dt><dd>% of a 20 m band under tree canopy</dd><dt>1 means</dt><dd>more tree canopy</dd><dt>Datasets</dt><dd>3</dd></dl><p class="lc-cav">Leaf-on canopy from 2024 aerial imagery, private trees included; in winter deciduous trees give little shade. Street-tree counts are shown as details but do not change the score.</p><span class="lc-go">Open the page →</span></a>
+<a class="lcard" href="frontage.html"><div class="lc-top"><b>Active frontage</b><span class="pill">v0.2</span></div><div class="lc-id"><code>frontage</code></div><p class="lc-what">What you walk past: shopfronts and restaurants, or homes, parking and blank walls.</p><div class="mini"><div class="ends"><span>Calm</span><span>Lively</span></div><div class="ramp" style="background:linear-gradient(90deg,#2f6f73 0%,#7fa7a3 25%,#a78bb4 50%,#a8459c 75%,#6a1b78 100%)" role="img" aria-label="Map colours from Calm (0) to Lively (1)"></div></div><dl><dt>Unit</dt><dd>% of the edge that is shopfront</dd><dt>1 means</dt><dd>more shopfronts and food places</dd><dt>Datasets</dt><dd>5</dd></dl><p class="lc-cav">Built from parcel land use and food permits, not a walk-by survey: non-food shops count only through land use, and whether places are open at a given hour is not included.</p><span class="lc-go">Open the page →</span></a>
+<a class="lcard" href="green.html"><div class="lc-top"><b>Green</b><span class="pill">v0.1</span></div><div class="lc-id"><code>green</code></div><p class="lc-what">Walking in green (parks, open space, leafy streets) rather than next to it.</p><div class="mini"><div class="ends"><span>Grey</span><span>Green</span></div><div class="ramp" style="background:linear-gradient(90deg,#d8d2a8 0%,#c2cf62 25%,#8fbf2f 50%,#3f9a3a 75%,#0b6b52 100%)" role="img" aria-label="Map colours from Grey (0) to Green (1)"></div></div><dl><dt>Unit</dt><dd>% of the land within 30 m that is green (size-weighted)</dd><dt>1 means</dt><dd>more green land and trees nearby</dd><dt>Datasets</dt><dd>10</dd></dl><p class="lc-cav">City park and open-space layers only: university lawns (Harvard Yard, MIT) and private yards count through tree canopy, not as green land. Use this or tree canopy for a green goal, not both.</p><span class="lc-go">Open the page →</span></a>
+<a class="lcard" href="safety.html"><div class="lc-top"><b>Traffic safety</b><span class="pill">v0.1</span></div><div class="lc-id"><code>safety</code></div><p class="lc-what">How exposed you are to motor traffic: the crash record and the type of street.</p><div class="mini"><div class="ends"><span>More crashes, busier traffic</span><span>Fewer crashes, calmer traffic</span></div><div class="ramp" style="background:linear-gradient(90deg,#7a2e0e 0%,#b5652a 25%,#b9b0a2 50%,#4f8a8b 75%,#0b4f4a 100%)" role="img" aria-label="Map colours from More crashes, busier traffic (0) to Fewer crashes, calmer traffic (1)"></div></div><dl><dt>Unit</dt><dd>pedestrian and bicycle crashes per km of street per year nearby</dd><dt>1 means</dt><dd>fewer recorded crashes and calmer traffic</dd><dt>Datasets</dt><dd>6</dd></dl><p class="lc-cav">Crash counts follow exposure: busy places have more people and more crashes, so a high count is not a per-walker risk. About traffic only, not personal safety or crime.</p><span class="lc-go">Open the page →</span></a>
+<a class="lcard" href="water.html"><div class="lc-top"><b>Water</b><span class="pill">v0.1</span></div><div class="lc-id"><code>water</code></div><p class="lc-what">How close the river or a pond is, and whether you can see it.</p><div class="mini"><div class="ends"><span>No water</span><span>Waterside</span></div><div class="ramp" style="background:linear-gradient(90deg,#e3eef0 0%,#9fdbe0 25%,#45b5c4 50%,#1a7f9e 75%,#0b4870 100%)" role="img" aria-label="Map colours from No water (0) to Waterside (1)"></div></div><dl><dt>Unit</dt><dd>m to the nearest water</dd><dt>1 means</dt><dd>closer to water, in view</dd><dt>Datasets</dt><dd>4</dd></dl><p class="lc-cav">Distance and building-blocked sight lines only: trees, walls, fences and embankments are not modelled, so a sidewalk across a parkway from the river can count as in view.</p><span class="lc-go">Open the page →</span></a>
+<a class="lcard" href="history.html"><div class="lc-top"><b>History</b><span class="pill">v0.1</span></div><div class="lc-id"><code>history</code></div><p class="lc-what">Named historic sites beside the sidewalk, and the share of old buildings.</p><div class="mini"><div class="ends"><span>Newer</span><span>Historic</span></div><div class="ramp" style="background:linear-gradient(90deg,#e8e2d6 0%,#d6c3a0 25%,#bf9a64 50%,#9a6b35 75%,#6b4218 100%)" role="img" aria-label="Map colours from Newer (0) to Historic (1)"></div></div><dl><dt>Unit</dt><dd>historic sites within 30 m (designated count 2)</dd><dt>1 means</dt><dd>more historic sites and old buildings</dd><dt>Datasets</dt><dd>3</dd></dl><p class="lc-cav">The state survey favours famous and designated buildings; many old buildings were never surveyed. Old is not always charming: the old-building share is a mild signal, named sites a stronger one.</p><span class="lc-go">Open the page →</span></a>
+<a class="lcard" href="culture.html"><div class="lc-top"><b>Culture</b><span class="pill">v0.1</span></div><div class="lc-id"><code>culture</code></div><p class="lc-what">Public art, libraries, venues and other cultural places you pass.</p><div class="mini"><div class="ends"><span>None</span><span>Rich</span></div><div class="ramp" style="background:linear-gradient(90deg,#ece9f2 0%,#c9bfdf 25%,#9f8cc6 50%,#7457a8 75%,#4a2c7f 100%)" role="img" aria-label="Map colours from None (0) to Rich (1)"></div></div><dl><dt>Unit</dt><dd>cultural places within 40 m (venues count 2)</dd><dt>1 means</dt><dd>more cultural places nearby</dd><dt>Datasets</dt><dd>3</dd></dl><p class="lc-cav">Counts what is mapped: OSM and the city&#x27;s public art and libraries. Community and cultural meaning (heritage trails, ethnic grocers, festivals) is only partly captured; historic sites are in &#x27;history&#x27;.</p><span class="lc-go">Open the page →</span></a>
+<a class="lcard" href="local.html"><div class="lc-top"><b>Local businesses</b><span class="pill">v0.2</span></div><div class="lc-id"><code>local</code></div><p class="lc-what">Independent, locally owned shops, cafés and restaurants you pass.</p><div class="mini"><div class="ends"><span>None</span><span>Many</span></div><div class="ramp" style="background:linear-gradient(90deg,#eef2ea 0%,#cfe0b8 25%,#a6c77f 50%,#6f9f4a 75%,#3d6b22 100%)" role="img" aria-label="Map colours from None (0) to Many (1)"></div></div><dl><dt>Unit</dt><dd>independent businesses within 40 m (known local count 2 more)</dd><dt>1 means</dt><dd>more independent businesses nearby</dd><dt>Datasets</dt><dd>3</dd></dl><p class="lc-cav">&#x27;Independent&#x27; in OSM means only &#x27;no chain brand found&#x27;; known-local lists cover only businesses that chose to be listed. No opening hours here: use places for that.</p><span class="lc-go">Open the page →</span></a>
+</div>
+</section>
+
+<p class="muted" style="margin-top:36px;font-size:13.5px">Generated from <code>data/out/scores/scores_meta.json</code> by <code>docs/layers/build_layout.py</code>. Build scripts in <code>scores/</code>.</p>
+</main>
+</body>
+</html>

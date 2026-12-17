@@ -1,0 +1,187 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r13",
+      "depart": "17:25",
+      "arrive": "17:58",
+      "extra_min": 4.7,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park (Norfolk St / Broadway)",
+            "pt": [
+              42.3688,
+              -71.0975
+            ]
+          },
+          "match": "places",
+          "off_m": 139,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 4.0,
+          "dist_m": 18,
+          "at_min": 1058.3557249672835,
+          "at": "17:38",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 28.4,
+        "route": 29.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.7 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:25, arrive 17:58"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.409,
+          "b": 0.388,
+          "diff": -0.021,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.442,
+          "b": 0.461,
+          "diff": 0.019,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.192,
+          "b": 0.184,
+          "diff": -0.008,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.397,
+          "b": 0.424,
+          "diff": 0.027,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.796,
+          "b": 0.783,
+          "diff": -0.013,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.068,
+          "b": 0.082,
+          "diff": 0.014,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.566,
+          "b": 0.57,
+          "diff": 0.004,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.067,
+          "b": 0.065,
+          "diff": -0.002,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.594,
+          "b": 0.568,
+          "diff": -0.026,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.381,
+          "b": 0.345,
+          "diff": -0.036,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.242,
+          "b": 0.253,
+          "diff": 0.011,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.186,
+          "diff": 0.035,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.215,
+          "b": 0.192,
+          "diff": -0.023,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Hartvigsen J. et al. (2018) What low back pain is and why we need to pay attention. The Lancet",
+          "doi": "10.1016/S0140-6736(18)30480-X",
+          "finding": "Staying active and walking are recommended first-line self-management for low back pain, and rest or inactivity is discouraged.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(18)30480-x",
+            "title": "What low back pain is and why we need to pay attention",
+            "year": 2018,
+            "authors": "Hartvigsen, Hancock, Kongsted",
+            "journal": "The Lancet"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

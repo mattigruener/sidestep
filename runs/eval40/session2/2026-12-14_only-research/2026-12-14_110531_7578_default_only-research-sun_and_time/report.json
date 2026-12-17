@@ -1,0 +1,388 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "17:00",
+      "arrive": "17:27",
+      "extra_min": 4.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path / Memorial Drive",
+            "pt": [
+              42.3633,
+              -71.107
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path / Memorial Drive",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3633,
+          "lon": -71.107,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1032.1000000000001,
+          "at": "17:12",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Cambridge Common",
+            "pt": [
+              42.3775,
+              -71.121
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1041.527359624281,
+          "at": "17:22",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 26.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:27"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Charles River path / Memorial Drive: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "5 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.157,
+          "b": 0.305,
+          "diff": 0.148,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.463,
+          "diff": 0.035,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.178,
+          "diff": -0.046,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.377,
+          "diff": -0.004,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.759,
+          "diff": 0.053,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.13,
+          "diff": 0.003,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.066,
+          "diff": 0.052,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.679,
+          "b": 0.639,
+          "diff": -0.04,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.029,
+          "b": 0.05,
+          "diff": 0.021,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.354,
+          "b": 0.45,
+          "diff": 0.096,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.27,
+          "diff": 0.117,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.211,
+          "b": 0.215,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.074,
+          "diff": -0.085,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.097,
+          "diff": -0.086,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-00",
+        "spir-04",
+        "feat-03",
+        "spir-09",
+        "spir-08"
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:14",
+      "arrive": "07:41",
+      "extra_min": 4.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common",
+            "pt": [
+              42.3775,
+              -71.121
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 439.4331921368928,
+          "at": "07:19",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Charles River path / Memorial Drive",
+            "pt": [
+              42.3633,
+              -71.107
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path / Memorial Drive",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3633,
+          "lon": -71.107,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 450.7,
+          "at": "07:31",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 26.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:14, arrive 07:41"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Charles River path / Memorial Drive: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.153,
+          "b": 0.304,
+          "diff": 0.151,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.463,
+          "diff": 0.035,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.178,
+          "diff": -0.046,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.377,
+          "diff": -0.004,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.759,
+          "diff": 0.053,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.183,
+          "b": 0.224,
+          "diff": 0.041,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.066,
+          "diff": 0.052,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.68,
+          "b": 0.641,
+          "diff": -0.039,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.057,
+          "b": 0.099,
+          "diff": 0.042,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.29,
+          "b": 0.394,
+          "diff": 0.104,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.27,
+          "diff": 0.117,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.234,
+          "b": 0.238,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.074,
+          "diff": -0.085,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.097,
+          "diff": -0.086,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-00",
+        "spir-04",
+        "feat-03",
+        "spir-09"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

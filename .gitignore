@@ -1,0 +1,39 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# raw downloads and intermediate files the scripts build
+data/*
+!data/out/
+!data/raw/
+data/raw/*
+!data/raw/vector/
+data/raw/vector/*
+!data/raw/vector/city_boundary.geojson
+data/out/*
+!data/out/scores/
+!data/out/places/
+!data/out/eval40/
+data/out/eval40/*
+!data/out/eval40/map_eval40.html
+!data/out/synth/
+data/out/synth/*
+!data/out/synth/gtfs_20261104_cambridge.zip
+!data/out/synth/gtfs_patterns.json
+!data/out/synth/gtfs_stops.csv
+
+# new agent runs
+/runs/*
+!/runs/eval40/
+!/runs/practice15/
+/runs/**/trace.jsonl
+/runs/**/tool_calls.jsonl
+/runs/**/routes.json
+/runs/**/input.json
+/runs/**/*_dry/
+
+# LaTeX build files
+report/*.aux
+report/*.log

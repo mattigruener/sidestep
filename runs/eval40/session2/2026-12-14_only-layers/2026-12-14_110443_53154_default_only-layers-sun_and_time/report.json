@@ -1,0 +1,166 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "05:40",
+      "arrive": "06:08",
+      "extra_min": 2.1,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 25.5,
+        "route": 27.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 05:40, arrive 06:08"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 23.5,
+        "route": 25.6
+      },
+      "scores": {
+        "noise": {
+          "a": 0.325,
+          "b": 0.334,
+          "diff": 0.009
+        },
+        "lighting": {
+          "a": 0.954,
+          "b": 0.969,
+          "diff": 0.015
+        },
+        "canopy": {
+          "a": 0.506,
+          "b": 0.482,
+          "diff": -0.024
+        },
+        "frontage": {
+          "a": 0.177,
+          "b": 0.213,
+          "diff": 0.036
+        },
+        "green": {
+          "a": 0.429,
+          "b": 0.434,
+          "diff": 0.005
+        },
+        "safety": {
+          "a": 0.729,
+          "b": 0.668,
+          "diff": -0.061
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.068,
+          "diff": 0.068
+        },
+        "people": {
+          "a": 0.354,
+          "b": 0.404,
+          "diff": 0.05
+        },
+        "birdsong": {
+          "a": 0.25,
+          "b": 0.231,
+          "diff": -0.019
+        },
+        "air": {
+          "a": 0.577,
+          "b": 0.504,
+          "diff": -0.073
+        },
+        "history": {
+          "a": 0.296,
+          "b": 0.219,
+          "diff": -0.077
+        },
+        "dogs": {
+          "a": 0.277,
+          "b": 0.267,
+          "diff": -0.01
+        },
+        "culture": {
+          "a": 0.141,
+          "b": 0.111,
+          "diff": -0.03
+        },
+        "local": {
+          "a": 0.107,
+          "b": 0.215,
+          "diff": 0.108
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Painter, K. (1996) The influence of street lighting improvements on crime, fear and pedestrian street use, after dark. Landscape and Urban Planning, 35(2-3), 193-201",
+          "finding": "Better street lighting increased pedestrian use after dark and reduced people's fear of walking at night.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1016/0169-2046(96)00311-8",
+              "title": "The influence of street lighting improvements on crime, fear and pedestrian street use, after dark",
+              "year": 1996,
+              "authors": "Painter",
+              "journal": "Landscape and Urban Planning"
+            }
+          }
+        },
+        {
+          "citation": "Foster, S. & Giles-Corti, B. (2008) The built environment, neighborhood crime and constrained physical activity: an exploration of inconsistent findings. Preventive Medicine, 47(3), 241-251",
+          "finding": "Perceived danger and the built environment shape whether people feel safe being active outside after dark.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1016/j.ypmed.2008.03.017",
+              "title": "The built environment, neighborhood crime and constrained physical activity: An exploration of inconsistent findings",
+              "year": 2008,
+              "authors": "Foster, Giles-Corti",
+              "journal": "Preventive Medicine"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.6,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

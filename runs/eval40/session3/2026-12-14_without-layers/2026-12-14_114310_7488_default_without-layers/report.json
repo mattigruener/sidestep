@@ -1,0 +1,175 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "18:00",
+      "arrive": "18:33",
+      "extra_min": 9.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank at Memorial Drive (river view)",
+            "pt": [
+              42.3578,
+              -71.0865
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank at Memorial Drive (river view)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3578,
+          "lon": -71.0865,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1086.4,
+          "at": "18:06",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 24.0,
+        "route": 33.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:33"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank at Memorial Drive (river view): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.246,
+          "b": 0.216,
+          "diff": -0.03,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.383,
+          "b": 0.4,
+          "diff": 0.017,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.273,
+          "b": 0.228,
+          "diff": -0.045,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.328,
+          "b": 0.333,
+          "diff": 0.005,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.784,
+          "b": 0.779,
+          "diff": -0.005,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.18,
+          "diff": 0.038,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.015,
+          "b": 0.125,
+          "diff": 0.11,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.66,
+          "b": 0.662,
+          "diff": 0.002,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.028,
+          "b": 0.026,
+          "diff": -0.002,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.379,
+          "b": 0.334,
+          "diff": -0.045,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.168,
+          "b": 0.179,
+          "diff": 0.011,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.161,
+          "diff": -0.034,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.051,
+          "b": 0.042,
+          "diff": -0.009,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.284,
+          "b": 0.216,
+          "diff": -0.068,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-18",
+        "spir-00",
+        "spir-11"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

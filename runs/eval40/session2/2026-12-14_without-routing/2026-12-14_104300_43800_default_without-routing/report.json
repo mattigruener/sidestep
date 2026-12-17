@@ -1,0 +1,520 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "07:30",
+      "arrive": "08:56",
+      "extra_min": 40.4,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_4d778896d1",
+          "name": "Bench, Alewife Brook Reservation",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.39599,
+          "lon": -71.148511,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 452.9,
+          "at": "07:33",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 45.9,
+        "route": 86.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+40.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 08:56, after the fixed 08:26: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Alewife Brook Reservation: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.267,
+          "b": 0.153,
+          "diff": -0.114,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.383,
+          "b": 0.385,
+          "diff": 0.002,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.28,
+          "b": 0.312,
+          "diff": 0.032,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.354,
+          "b": 0.347,
+          "diff": -0.007,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.678,
+          "b": 0.659,
+          "diff": -0.019,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.236,
+          "b": 0.201,
+          "diff": -0.035,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.363,
+          "b": 0.101,
+          "diff": -0.262,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.685,
+          "b": 0.62,
+          "diff": -0.065,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.119,
+          "b": 0.071,
+          "diff": -0.048,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.32,
+          "b": 0.351,
+          "diff": 0.031,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.186,
+          "b": 0.268,
+          "diff": 0.082,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.432,
+          "b": 0.336,
+          "diff": -0.096,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.236,
+          "b": 0.136,
+          "diff": -0.1,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.335,
+          "b": 0.349,
+          "diff": 0.014,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        "psyc-16",
+        "spir-09",
+        "feat-04"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "15:00",
+      "arrive": "16:29",
+      "extra_min": 32.2,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_4d778896d1",
+          "name": "Bench, Alewife Brook Reservation",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.39599,
+          "lon": -71.148511,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 983.4,
+          "at": "16:23",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 57.1,
+        "route": 86.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+32.2 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 16:29, after the next trip leaves (16:12)"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Alewife Brook Reservation: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.277,
+          "b": 0.188,
+          "diff": -0.089,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.368,
+          "b": 0.396,
+          "diff": 0.028,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.314,
+          "b": 0.302,
+          "diff": -0.012,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.349,
+          "b": 0.369,
+          "diff": 0.02,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.69,
+          "b": 0.671,
+          "diff": -0.019,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.298,
+          "b": 0.314,
+          "diff": 0.016,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.363,
+          "b": 0.127,
+          "diff": -0.236,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.624,
+          "diff": -0.075,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.061,
+          "b": 0.045,
+          "diff": -0.016,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.39,
+          "b": 0.444,
+          "diff": 0.054,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.191,
+          "b": 0.258,
+          "diff": 0.067,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.352,
+          "b": 0.212,
+          "diff": -0.14,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.228,
+          "b": 0.146,
+          "diff": -0.082,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.365,
+          "b": 0.337,
+          "diff": -0.028,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        "spir-09",
+        "feat-03",
+        "feat-04",
+        "psyc-16"
+      ]
+    },
+    {
+      "trip_seq": 2,
+      "route_id": "r7",
+      "depart": "16:12",
+      "arrive": "17:00",
+      "extra_min": 40.1,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "id": "p_c22ad5dc98",
+          "name": "Bench, Wheeler Street Open Space",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.392333,
+          "lon": -71.144511,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 1002.6,
+          "at": "16:43",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 8.3,
+        "route": 46.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+40.1 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:12, arrive 17:00"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Wheeler Street Open Space: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.264,
+            "unknown_share": 0.0,
+            "stop_min": 2.0
+          },
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "no walking",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.362,
+            "unknown_share": 0.0,
+            "stop_min": 2.0
+          },
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.251,
+            "unknown_share": 0.0,
+            "stop_min": 2.0
+          },
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.337,
+            "unknown_share": 0.0,
+            "stop_min": 2.0
+          },
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.741,
+            "unknown_share": 0.0,
+            "stop_min": 2.0
+          },
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.221,
+            "unknown_share": 0.0,
+            "stop_min": 2.0
+          },
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.137,
+            "unknown_share": 0.0,
+            "stop_min": 2.0
+          },
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.544,
+            "unknown_share": 0.0,
+            "stop_min": 2.0
+          },
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.053,
+            "unknown_share": 0.0,
+            "stop_min": 2.0
+          },
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.426,
+            "unknown_share": 0.0,
+            "stop_min": 2.0
+          },
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.0,
+            "unknown_share": 0.0,
+            "stop_min": 2.0
+          },
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.272,
+            "unknown_share": 0.0,
+            "stop_min": 2.0
+          },
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.036,
+            "unknown_share": 0.0,
+            "stop_min": 2.0
+          },
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.11,
+            "unknown_share": 0.0,
+            "stop_min": 2.0
+          },
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "psyc-16",
+        "envi-10"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

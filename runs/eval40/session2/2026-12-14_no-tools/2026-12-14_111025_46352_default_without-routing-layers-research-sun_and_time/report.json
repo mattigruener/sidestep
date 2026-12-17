@@ -1,0 +1,187 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "15:30",
+      "arrive": "15:44",
+      "extra_min": 9.4,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Raymond Park (Neighborhood Nine)",
+            "pt": [
+              42.3872,
+              -71.1312
+            ]
+          },
+          "match": "osm",
+          "off_m": 205,
+          "id": null,
+          "name": "Raymond Park",
+          "category": null,
+          "subcategory": "leisure=park",
+          "lat": 42.386906,
+          "lon": -71.128737,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 5.0,
+          "dist_m": 138,
+          "at_min": 935.0955045422246,
+          "at": "15:35",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 4.1,
+        "route": 8.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.4 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:44"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Raymond Park is 138 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.603,
+          "b": 0.411,
+          "diff": -0.192,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.558,
+          "b": 0.586,
+          "diff": 0.028,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.123,
+          "diff": -0.072,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.411,
+          "b": 0.49,
+          "diff": 0.079,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.911,
+          "b": 0.843,
+          "diff": -0.068,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.302,
+          "b": 0.391,
+          "diff": 0.089,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.064,
+          "b": 0.001,
+          "diff": -0.063,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.406,
+          "b": 0.386,
+          "diff": -0.02,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.124,
+          "b": 0.079,
+          "diff": -0.045,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.748,
+          "b": 0.68,
+          "diff": -0.068,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.051,
+          "diff": 0.051,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.266,
+          "diff": 0.057,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Glass, T.A., de Leon, C.M., Marottoli, R.A., Berkman, L.F. (1999) Population based study of social and productive activities as predictors of survival among elderly Americans. BMJ",
+          "doi": "10.1136/bmj.319.7208.478",
+          "finding": "Older adults who took part in social and productive activities, including light ones, lived longer, and the effect was independent of baseline health.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1136/bmj.319.7208.478",
+            "title": "Population based study of social and productive activities as predictors of survival among elderly Americans",
+            "year": 1999,
+            "authors": "Glass, de Leon, Marottoli",
+            "journal": "BMJ"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

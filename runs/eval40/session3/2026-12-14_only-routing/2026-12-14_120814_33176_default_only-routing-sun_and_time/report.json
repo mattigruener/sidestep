@@ -1,0 +1,225 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "07:24",
+      "arrive": "07:42",
+      "extra_min": 1.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Station (Red Line)",
+            "pt": [
+              42.3654,
+              -71.1038
+            ]
+          },
+          "match": "places",
+          "off_m": 17,
+          "id": "p_5ea3d420ad",
+          "name": "Central Square Subway Station",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.365349,
+          "lon": -71.103602,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 5,
+          "at_min": 455.4,
+          "at": "07:35",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 17.3,
+        "route": 18.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+1.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:24, arrive 07:42"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Central Square Subway Station: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.295,
+          "b": 0.28,
+          "diff": -0.015,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.431,
+          "b": 0.435,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.373,
+          "b": 0.267,
+          "diff": -0.106,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.332,
+          "b": 0.34,
+          "diff": 0.008,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.593,
+          "b": 0.703,
+          "diff": 0.11,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.176,
+          "b": 0.125,
+          "diff": -0.051,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.023,
+          "b": 0.012,
+          "diff": -0.011,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.738,
+          "b": 0.676,
+          "diff": -0.062,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.116,
+          "b": 0.113,
+          "diff": -0.003,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.408,
+          "b": 0.395,
+          "diff": -0.013,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.158,
+          "b": 0.2,
+          "diff": 0.042,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.127,
+          "b": 0.252,
+          "diff": 0.125,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.117,
+          "b": 0.167,
+          "diff": 0.05,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.246,
+          "b": 0.194,
+          "diff": -0.052,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Oppezzo, M. & Schwartz, D. L. (2014) Give your ideas some legs: The positive effect of walking on creative thinking. Journal of Experimental Psychology: Learning, Memory, and Cognition",
+          "doi": "10.1037/a0036577",
+          "finding": "Walking increased creative idea generation compared with sitting, and the effect carried over to the time just after the walk.",
+          "sweep": {
+            "paper": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "year": 2014,
+            "authors": "Oppezzo, Schwartz",
+            "journal": "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+          }
+        },
+        {
+          "citation": "Ward, A. F., Duke, K., Gneezy, A. & Bos, M. W. (2017) Brain Drain: The Mere Presence of One's Smartphone Reduces Available Cognitive Capacity. Journal of the Association for Consumer Research",
+          "doi": "10.1086/691462",
+          "finding": "Having your smartphone nearby reduced available cognitive capacity, even when it was not being used.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 0.92,
+            "doi": "10.1086/691462",
+            "title": "Brain Drain: The Mere Presence of One’s Own Smartphone Reduces Available Cognitive Capacity",
+            "year": 2017,
+            "authors": "Ward, Duke, Gneezy",
+            "journal": "Journal of the Association for Consumer Research"
+          }
+        },
+        {
+          "citation": "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C. & Gross, J. J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, while an urban walk did not. This is a longer, greener walk than the one suggested here, so the effect may be smaller.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

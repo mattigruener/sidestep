@@ -1,0 +1,343 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "08:55",
+      "arrive": "09:14",
+      "extra_min": 5.2,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.7,
+        "route": 18.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 08:55, arrive 09:14"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.243,
+          "b": 0.122,
+          "diff": -0.121
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.522,
+          "b": 0.471,
+          "diff": -0.051
+        },
+        "frontage": {
+          "a": 0.317,
+          "b": 0.278,
+          "diff": -0.039
+        },
+        "green": {
+          "a": 0.385,
+          "b": 0.491,
+          "diff": 0.106
+        },
+        "safety": {
+          "a": 0.612,
+          "b": 0.604,
+          "diff": -0.008
+        },
+        "sun": {
+          "a": 0.088,
+          "b": 0.204,
+          "diff": 0.116
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.052,
+          "diff": -0.018
+        },
+        "people": {
+          "a": 0.818,
+          "b": 0.784,
+          "diff": -0.034
+        },
+        "birdsong": {
+          "a": 0.091,
+          "b": 0.067,
+          "diff": -0.024
+        },
+        "air": {
+          "a": 0.192,
+          "b": 0.143,
+          "diff": -0.049
+        },
+        "history": {
+          "a": 0.432,
+          "b": 0.448,
+          "diff": 0.016
+        },
+        "dogs": {
+          "a": 0.263,
+          "b": 0.351,
+          "diff": 0.088
+        },
+        "culture": {
+          "a": 0.191,
+          "b": 0.219,
+          "diff": 0.028
+        },
+        "local": {
+          "a": 0.317,
+          "b": 0.267,
+          "diff": -0.05
+        }
+      },
+      "cited_scores": [
+        "sun"
+      ],
+      "evidence": [
+        {
+          "citation": "Wright et al. (2013) Entrainment of the human circadian clock to the natural light-dark cycle. Current Biology",
+          "doi": "10.1016/j.cub.2013.06.039",
+          "finding": "Living with natural daylight moved participants' melatonin timing about 2 hours earlier, so they became sleepy earlier.",
+          "sweep": {
+            "paper": "10.1016/j.cub.2013.06.039",
+            "title": "Entrainment of the Human Circadian Clock to the Natural Light-Dark Cycle",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.cub.2013.06.039",
+            "title": "Entrainment of the Human Circadian Clock to the Natural Light-Dark Cycle",
+            "year": 2013,
+            "authors": "Wright, McHill, Birks",
+            "journal": "Current Biology"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 3,
+      "route_id": "r6",
+      "depart": "23:00",
+      "arrive": "23:12",
+      "extra_min": 5.7,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_37010421a9",
+          "name": "Bench, John F. Kennedy Memorial Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.371728,
+          "lon": -71.122497,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 3,
+          "at_min": 1382.1,
+          "at": "23:02",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 6.4,
+        "route": 7.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.7 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 23:00, arrive 23:12"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, John F. Kennedy Memorial Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 6.4,
+        "route": 7.1
+      },
+      "scores": {
+        "noise": {
+          "a": 0.368,
+          "b": 0.655,
+          "diff": 0.287,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": 0.981,
+          "b": 0.83,
+          "diff": -0.151,
+          "stop_min": 5.0
+        },
+        "canopy": {
+          "a": 0.543,
+          "b": 0.768,
+          "diff": 0.225,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.361,
+          "b": 0.291,
+          "diff": -0.07,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.444,
+          "b": 0.675,
+          "diff": 0.231,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.596,
+          "b": 0.85,
+          "diff": 0.254,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.157,
+          "b": 0.197,
+          "diff": 0.04,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.323,
+          "b": 0.277,
+          "diff": -0.046,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.011,
+          "diff": 0.001,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.557,
+          "b": 0.734,
+          "diff": 0.177,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.061,
+          "diff": -0.282,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.015,
+          "b": 0.032,
+          "diff": 0.017,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.24,
+          "b": 0.053,
+          "diff": -0.187,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.412,
+          "b": 0.101,
+          "diff": -0.311,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "lighting",
+        "noise"
+      ],
+      "evidence": [
+        {
+          "citation": "Chang, Aeschbach, Duffy & Czeisler (2015) Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS",
+          "doi": "10.1073/pnas.1418490112",
+          "finding": "Reading on a bright screen before bed delayed melatonin and made it take longer to fall asleep, compared with reading print.",
+          "sweep": {
+            "paper": "10.1073/pnas.1418490112",
+            "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1418490112",
+            "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+            "year": 2014,
+            "authors": "Chang, Aeschbach, Duffy",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Kredlow et al. (2015) The effects of physical activity on sleep: a meta-analytic review. Journal of Behavioral Medicine",
+          "doi": "10.1007/s10865-015-9617-6",
+          "finding": "Physical activity, including light activity, was linked to modest improvements in sleep onset and sleep quality.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1007/s10865-015-9617-6",
+            "title": "The effects of physical activity on sleep: a meta-analytic review",
+            "year": 2015,
+            "authors": "Kredlow, Capozzoli, Hearon",
+            "journal": "Journal of Behavioral Medicine"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

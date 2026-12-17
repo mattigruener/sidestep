@@ -1,0 +1,298 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "18:00",
+      "arrive": "18:28",
+      "extra_min": 9.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park",
+            "pt": [
+              42.3703,
+              -71.0766
+            ]
+          },
+          "match": "places",
+          "off_m": 38,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 6,
+          "at_min": 1098.5918568574853,
+          "at": "18:19",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 28.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:28"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.376,
+          "b": 0.185,
+          "diff": -0.191,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.252,
+          "diff": -0.144,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.246,
+          "diff": 0.085,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.29,
+          "diff": -0.018,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.751,
+          "diff": -0.062,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.066,
+          "b": 0.079,
+          "diff": 0.013,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.269,
+          "diff": 0.058,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.655,
+          "diff": -0.016,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.038,
+          "b": 0.022,
+          "diff": -0.016,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.507,
+          "b": 0.333,
+          "diff": -0.174,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.102,
+          "diff": 0.019,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.175,
+          "b": 0.23,
+          "diff": 0.055,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.101,
+          "diff": 0.096,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.116,
+          "diff": 0.041,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-19",
+        "psyc-14",
+        "feat-18",
+        "psyc-20"
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "06:55",
+      "arrive": "07:21",
+      "extra_min": 6.5,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 25.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.5 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 07:21, after the fixed 07:19: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.378,
+          "b": 0.394,
+          "diff": 0.016
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.277,
+          "diff": -0.119
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.256,
+          "diff": 0.095
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.312,
+          "diff": 0.004
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.764,
+          "diff": -0.049
+        },
+        "sun": {
+          "a": 0.174,
+          "b": 0.145,
+          "diff": -0.029
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.107,
+          "diff": -0.104
+        },
+        "people": {
+          "a": 0.658,
+          "b": 0.599,
+          "diff": -0.059
+        },
+        "birdsong": {
+          "a": 0.075,
+          "b": 0.122,
+          "diff": 0.047
+        },
+        "air": {
+          "a": 0.465,
+          "b": 0.518,
+          "diff": 0.053
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.087,
+          "diff": 0.004
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.223,
+          "diff": 0.028
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.045,
+          "diff": 0.04
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.18,
+          "diff": 0.105
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "psyc-14",
+        "feat-19"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

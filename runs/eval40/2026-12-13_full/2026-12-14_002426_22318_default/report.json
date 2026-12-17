@@ -1,0 +1,325 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r11",
+      "depart": "16:35",
+      "arrive": "17:11",
+      "extra_min": 9.0,
+      "stop_min": 9.0,
+      "places": [
+        {
+          "id": "p_64cdbe4500",
+          "name": "Valente Branch Library",
+          "category": "culture",
+          "subcategory": "library",
+          "lat": 42.372155,
+          "lon": -71.090247,
+          "hours": "Mo-We 10:00-20:00; Th,Fr 10:00-18:00; Sa 13:00-17:00",
+          "hours_source": "osm",
+          "stop_min": 9.0,
+          "dist_m": 0,
+          "at_min": 996.1,
+          "at": "16:36",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.8,
+        "route": 26.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.0 min incl. 9 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:35, arrive 17:11"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.283,
+          "b": 0.285,
+          "diff": 0.002,
+          "stop_min": 9.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.401,
+          "b": 0.36,
+          "diff": -0.041,
+          "stop_min": 9.0
+        },
+        "frontage": {
+          "a": 0.366,
+          "b": 0.339,
+          "diff": -0.027,
+          "stop_min": 9.0
+        },
+        "green": {
+          "a": 0.316,
+          "b": 0.293,
+          "diff": -0.023,
+          "stop_min": 9.0
+        },
+        "safety": {
+          "a": 0.664,
+          "b": 0.676,
+          "diff": 0.012,
+          "stop_min": 9.0
+        },
+        "sun": {
+          "a": 0.032,
+          "b": 0.045,
+          "diff": 0.013,
+          "stop_min": 9.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 9.0
+        },
+        "people": {
+          "a": 0.612,
+          "b": 0.611,
+          "diff": -0.001,
+          "stop_min": 9.0
+        },
+        "birdsong": {
+          "a": 0.047,
+          "b": 0.041,
+          "diff": -0.006,
+          "stop_min": 9.0
+        },
+        "air": {
+          "a": 0.489,
+          "b": 0.482,
+          "diff": -0.007,
+          "stop_min": 9.0
+        },
+        "history": {
+          "a": 0.222,
+          "b": 0.167,
+          "diff": -0.055,
+          "stop_min": 9.0
+        },
+        "dogs": {
+          "a": 0.281,
+          "b": 0.268,
+          "diff": -0.013,
+          "stop_min": 9.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.252,
+          "diff": 0.101,
+          "stop_min": 9.0
+        },
+        "local": {
+          "a": 0.337,
+          "b": 0.312,
+          "diff": -0.025,
+          "stop_min": 9.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "green"
+      ],
+      "evidence": [
+        "envi-19",
+        "gaps-time-04",
+        "gaps-time-05",
+        "envi-21"
+      ]
+    },
+    {
+      "trip_seq": 4,
+      "route_id": "r10",
+      "depart": "17:51",
+      "arrive": "18:09",
+      "extra_min": 3.8,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_4b35c1d43e",
+          "name": "The Eye of Buddha",
+          "category": "culture",
+          "subcategory": "artwork",
+          "lat": 42.367738,
+          "lon": -71.110545,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1084.5,
+          "at": "18:04",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r5",
+      "minutes": {
+        "baseline": 14.2,
+        "route": 15.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.8 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:51, arrive 18:09"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: The Eye of Buddha: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.228,
+          "b": 0.298,
+          "diff": 0.07,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.478,
+          "b": 0.57,
+          "diff": 0.092,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.284,
+          "b": 0.235,
+          "diff": -0.049,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.38,
+          "b": 0.426,
+          "diff": 0.046,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.606,
+          "b": 0.661,
+          "diff": 0.055,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.009,
+          "b": 0.02,
+          "diff": 0.011,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.705,
+          "b": 0.678,
+          "diff": -0.027,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.042,
+          "b": 0.06,
+          "diff": 0.018,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.418,
+          "b": 0.485,
+          "diff": 0.067,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.409,
+          "b": 0.358,
+          "diff": -0.051,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.137,
+          "b": 0.182,
+          "diff": 0.045,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.095,
+          "b": 0.29,
+          "diff": 0.195,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.338,
+          "b": 0.268,
+          "diff": -0.07,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "culture",
+        "green"
+      ],
+      "evidence": [
+        "envi-21",
+        "gaps-time-04"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

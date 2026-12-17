@@ -1,0 +1,149 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r18",
+      "depart": "07:41",
+      "arrive": "07:46",
+      "extra_min": 3.4,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 1.5,
+        "route": 4.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:41, arrive 07:46"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.158,
+          "b": 0.119,
+          "diff": -0.039
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.364,
+          "b": 0.427,
+          "diff": 0.063
+        },
+        "frontage": {
+          "a": 0.415,
+          "b": 0.374,
+          "diff": -0.041
+        },
+        "green": {
+          "a": 0.415,
+          "b": 0.494,
+          "diff": 0.079
+        },
+        "safety": {
+          "a": 0.656,
+          "b": 0.642,
+          "diff": -0.014
+        },
+        "sun": {
+          "a": 0.12,
+          "b": 0.17,
+          "diff": 0.05
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.555,
+          "b": 0.568,
+          "diff": 0.013
+        },
+        "birdsong": {
+          "a": 0.04,
+          "b": 0.049,
+          "diff": 0.009
+        },
+        "air": {
+          "a": 0.301,
+          "b": 0.289,
+          "diff": -0.012
+        },
+        "history": {
+          "a": 0.21,
+          "b": 0.155,
+          "diff": -0.055
+        },
+        "dogs": {
+          "a": 0.165,
+          "b": 0.303,
+          "diff": 0.138
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.068,
+          "diff": 0.068
+        },
+        "local": {
+          "a": 0.693,
+          "b": 0.451,
+          "diff": -0.242
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Musselwhite, C. & Haddad, H. (2010) Mobility, accessibility and quality of later life. Quality in Ageing and Older Adults",
+          "finding": "Older people who stop driving keep their independence and wellbeing better when they feel able to use alternatives such as buses confidently.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.5042/qiaoa.2010.0153",
+              "title": "Mobility, accessibility and quality of later life",
+              "year": 2010,
+              "authors": "Musselwhite, Haddad",
+              "journal": "Quality in Ageing and Older Adults"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

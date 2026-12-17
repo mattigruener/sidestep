@@ -1,0 +1,328 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "06:40",
+      "arrive": "07:04",
+      "extra_min": 3.6,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 416.23326151298625,
+          "at": "06:56",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 20.2,
+        "route": 23.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.6 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:40, arrive 07:04"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.636,
+          "b": 0.544,
+          "diff": -0.092,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.58,
+          "b": 0.459,
+          "diff": -0.121,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.246,
+          "diff": 0.022,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.402,
+          "b": 0.455,
+          "diff": 0.053,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.834,
+          "b": 0.737,
+          "diff": -0.097,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.0,
+          "diff": -0.002,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.565,
+          "b": 0.554,
+          "diff": -0.011,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.27,
+          "b": 0.25,
+          "diff": -0.02,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.755,
+          "b": 0.587,
+          "diff": -0.168,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.284,
+          "b": 0.353,
+          "diff": 0.069,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.213,
+          "b": 0.294,
+          "diff": 0.081,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.155,
+          "b": 0.156,
+          "diff": 0.001,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.134,
+          "b": 0.181,
+          "diff": 0.047,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "birdsong",
+        "green"
+      ],
+      "evidence": [
+        "feat-00",
+        "feat-11",
+        "psyc-13",
+        "psyc-21"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "16:45",
+      "arrive": "17:16",
+      "extra_min": 10.9,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_8fe75f2eb8",
+          "name": "Bench, Riverbend Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.369139,
+          "lon": -71.118008,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1010.8,
+          "at": "16:51",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 20.2,
+        "route": 28.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+10.9 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 17:16"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Riverbend Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "5 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.487,
+          "b": 0.265,
+          "diff": -0.222,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.58,
+          "b": 0.548,
+          "diff": -0.032,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.143,
+          "diff": -0.081,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.402,
+          "b": 0.523,
+          "diff": 0.121,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.834,
+          "b": 0.799,
+          "diff": -0.035,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.08,
+          "b": 0.198,
+          "diff": 0.118,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.27,
+          "diff": 0.268,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.624,
+          "diff": -0.068,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.071,
+          "b": 0.041,
+          "diff": -0.03,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.63,
+          "b": 0.464,
+          "diff": -0.166,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.284,
+          "b": 0.189,
+          "diff": -0.095,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.245,
+          "diff": 0.036,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.155,
+          "b": 0.31,
+          "diff": 0.155,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.134,
+          "b": 0.079,
+          "diff": -0.055,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "water"
+      ],
+      "evidence": [
+        "feat-06",
+        "psyc-06",
+        "psyc-07",
+        "psyc-21",
+        "feat-00"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

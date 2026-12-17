@@ -1,0 +1,87 @@
+{
+  "status": "submitted",
+  "pid": 8454,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "bike",
+      "via": [
+        [
+          42.3558,
+          -71.106
+        ],
+        [
+          42.36016,
+          -71.100256
+        ]
+      ],
+      "depart": "12:06",
+      "stops": [
+        {
+          "name": "Charles River path viewpoint on Memorial Drive",
+          "pt": [
+            42.3558,
+            -71.106
+          ],
+          "minutes": 3
+        }
+      ],
+      "change": "Leave about 9 minutes earlier (12:06). Ride down to the Charles River path on the Memorial Drive side, stop for 3 minutes to look across the water at the Boston skyline and notice one thing, then ride on to work.",
+      "why": "Julia feels her life has stalled and wants to believe things can get better. Short awe and nature-noticing moments were linked to more positive emotion, awe and in one study higher hope. The river gives a wide view and open sky in a few minutes, and the trip is in daylight. Extra time is about 6-8 minutes (a slightly longer ride, 3 minutes at the stop and 1 to lock up). Leaving at 12:06 still gets her to work by 12:24.",
+      "evidence": [
+        "spir-00",
+        "spir-11",
+        "spir-06"
+      ],
+      "when": "Trip to work, leave 12:06 pm (instead of 12:15)",
+      "caveats": "I could not route or time this here, and the point on the river path is approximate. The system will snap it to the nearest path. Extra minutes are my estimate. Bike streets and path conditions are not assessed, and this is not a claim that the route is safer for cycling. Lock the bike at the stop. The evidence is mostly from walkers, older adults or students, and some findings are weak. I left the 9 pm ride home alone because it is dark and I have no lighting data for the riverside. The bike stays with her for both trips as usual.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "12:20",
+      "extra_min": 5.0,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path viewpoint on Memorial Drive",
+            "pt": [
+              42.3558,
+              -71.106
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path viewpoint on Memorial Drive",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3558,
+          "lon": -71.106,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 731.7,
+          "at": "12:12",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Julia, try leaving for work at 12:06 instead of 12:15. Ride down to the Charles River path, stop for three minutes, and look at the open water and sky. Pick one thing to notice, like the light on the water or a bird, and maybe tell someone about it later. It's a small daily reminder that there is more out there than the stalled stretch you're in. You'll still be at work by 12:24. I left the ride home alone because it's dark at 9 pm.",
+  "considered": "Riverside route for the 9 pm ride home: dropped because it is dark and I have no lighting data. Longer detours to bridges or parks: not needed, since the river is close and the budget is short. The skyline-video evidence (spir-01) is weak, so I didn't use it.",
+  "stats": {
+    "steps": 3,
+    "tool_calls": 4,
+    "input_tokens": 20211,
+    "output_tokens": 2270,
+    "cost_usd": 0.0462,
+    "seconds": 21.4
+  },
+  "error": null
+}

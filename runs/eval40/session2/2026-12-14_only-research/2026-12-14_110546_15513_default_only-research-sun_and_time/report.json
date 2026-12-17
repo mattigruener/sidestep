@@ -1,0 +1,34 @@
+{
+  "suggestions": [],
+  "failed": [
+    {
+      "index": 0,
+      "trip_seq": 1,
+      "kind": "same_as_usual",
+      "reason": "r3 takes the same streets and rides as the usual route r2",
+      "suggestion": {
+        "trip_seq": 1,
+        "mode": "transit",
+        "via": [],
+        "depart": "15:00",
+        "stops": [],
+        "change": "Instead of the Red Line, take a bus from Kendall/MIT to Central. You ride above ground and can look out at the street and trees. Then walk home from Central as usual.",
+        "why": "Your worry builds on the way, and the tunnel ride is only 2 minutes, so it hardly breaks the loop. A bus is a few minutes longer. It gives you daylight, a window to look out of, and a clear start to the ride that you can use to switch off. The commute evidence says unpredictability and crowding drive commute stress and active travellers are happier with the trip. Nothing here is fixed after 15:00, so I estimate +4 to 8 minutes, inside your 10-minute budget. This is a modest change with thin evidence. The strongest evidence is for green, water and quiet places, but I could not build a walk to them that fits the 10 minutes.",
+        "evidence": [
+          "psyc-17",
+          "psyc-21"
+        ],
+        "when": "After work, 3:00 pm, going home",
+        "caveats": "I could not check bus routes, stops or times, so I cannot say which bus will serve this pair or how long the wait is. If no bus runs between Kendall/MIT and Central, keep the Red Line. The evidence for this change is weak and indirect. Crowding on buses is not in the data. A riverside walk would suit you better, but a full walk home is over your 10-minute budget."
+      }
+    }
+  ],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

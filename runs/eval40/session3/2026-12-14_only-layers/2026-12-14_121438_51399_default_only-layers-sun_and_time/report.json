@@ -1,0 +1,197 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:42",
+      "arrive": "17:11",
+      "extra_min": 1.1,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_ec4a6eb00b",
+          "name": "Bench, Harvard Square",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.374043,
+          "lon": -71.119065,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 3,
+          "at_min": 1013.1368163709521,
+          "at": "16:53",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 27.8,
+        "route": 23.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+1.1 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:42, arrive 17:11"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Harvard Square: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.175,
+          "b": 0.132,
+          "diff": -0.043,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.218,
+          "b": 0.376,
+          "diff": 0.158,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.633,
+          "b": 0.531,
+          "diff": -0.102,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.201,
+          "b": 0.285,
+          "diff": 0.084,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.498,
+          "b": 0.478,
+          "diff": -0.02,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.195,
+          "b": 0.133,
+          "diff": -0.062,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.934,
+          "b": 0.814,
+          "diff": -0.12,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.021,
+          "diff": 0.011,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.277,
+          "b": 0.266,
+          "diff": -0.011,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.372,
+          "b": 0.363,
+          "diff": -0.009,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.172,
+          "b": 0.226,
+          "diff": 0.054,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.372,
+          "b": 0.213,
+          "diff": -0.159,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.575,
+          "b": 0.52,
+          "diff": -0.055,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Gollwitzer, P. M. (1999) Implementation intentions: Strong effects of simple plans. American Psychologist, 54(7), 493-503",
+          "doi": "10.1037/0003-066X.54.7.493",
+          "finding": "Making a specific if-then plan (when and where I will do X) makes people much more likely to follow through on a goal.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.54.7.493",
+            "title": "Implementation intentions: Strong effects of simple plans.",
+            "year": 1999,
+            "authors": "Gollwitzer",
+            "journal": "American Psychologist"
+          }
+        },
+        {
+          "citation": "Oppezzo, M., & Schwartz, D. L. (2014) Give your ideas some legs: The positive effect of walking on creative thinking. Journal of Experimental Psychology: Learning, Memory, and Cognition, 40(4), 1142-1152",
+          "doi": "10.1037/a0036577",
+          "finding": "Walking increased creative idea generation compared with sitting.",
+          "sweep": {
+            "paper": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "year": 2014,
+            "authors": "Oppezzo, Schwartz",
+            "journal": "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

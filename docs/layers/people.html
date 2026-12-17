@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>People on the street · data layer</title>
+<!-- layers-style:start, written by build_layout.py -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Shared look of the data-layer pages, written by build_layout.py: edit it there, not here.
+   Matches docs/guide and docs/outcomes/viewer.html: Inter, #fafafa ground, white cards, one blue. Light only. */
+:root{color-scheme:light;--bg:#fafafa;--panel:#fff;--fg:#111827;--ink:#111827;--body:#374151;--muted:#6b7280;--faint:#9ca3af;
+  --line:#e5e7eb;--band:#f3f4f6;--soft:#f3f4f6;--accent:#1d8bc0;--accent-ink:#0f6a96;--pale:#eef7fb;
+  --shadow:0 1px 2px rgba(17,24,39,.06);--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink);text-underline-offset:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* top bar: breadcrumb and version stamp */
+.bar{position:sticky;top:0;z-index:5;background:var(--band);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:2px;
+  padding:8px clamp(12px,3vw,28px);font-size:13.5px;flex-wrap:wrap}
+.bar a{color:var(--muted);text-decoration:none;padding:3px 8px;border-radius:8px}.bar a:hover{background:#e7e9ec;color:var(--ink)}
+.bar .sep{color:var(--faint);padding:0 1px}.bar b{font-weight:600;padding:3px 8px}
+.bar .ver{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+main{max-width:1120px;margin:0 auto;padding:clamp(18px,3vw,32px) clamp(16px,3vw,28px) 72px}
+/* page header: meaning first, how to read the scale beside it */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px 32px;align-items:start}
+.eyebrow{margin:0 0 6px;font-size:13px;font-weight:500;color:var(--muted)}
+.eyebrow code{background:none;padding:0}
+h1{font-size:clamp(26px,3.2vw,34px);line-height:1.12;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+h1 small{font-size:15px;color:var(--muted);font-weight:400;letter-spacing:0}
+.lede{font-size:16.5px;line-height:1.6;color:var(--body);max-width:70ch;margin:0}
+.lede b{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:12.5px;color:var(--body)}
+.fact:first-child{background:var(--pale);border-color:#d3e9f4;color:var(--accent-ink);font-weight:500}
+.scale{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.scale h2{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 10px;letter-spacing:0}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;margin-bottom:6px}
+.ends span:last-child{text-align:right}.ends small{font-weight:500;color:var(--muted);font-size:12px}
+.ramp{height:12px;border-radius:4px}
+.ticks{position:relative;height:18px;margin-top:4px;font-size:12px;color:var(--muted)}
+.ticks span{position:absolute;top:0;white-space:nowrap;transform:translateX(-50%)}
+.ticks span.l{transform:none}.ticks span.r{transform:translateX(-100%)}
+.scale p{font-size:13.5px;line-height:1.5;margin:10px 0 0;color:var(--body)}
+.scale .when{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.when b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}
+  .scale{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 22px;align-items:start;padding:14px 16px}
+  .scale h2{grid-column:1/-1}.scale>p{grid-column:2;grid-row:2/4;margin:0}.scale>p.when{grid-row:4/6;align-self:end;border:0;padding:0;margin-top:8px}
+  .scale>.ends,.scale>.ramp,.scale>.ticks{grid-column:1}}
+@media(max-width:560px){.scale{display:block}.scale>p{margin:10px 0 0}.scale>p.when{border-top:1px solid var(--line);padding-top:10px}}
+/* common type */
+h2{font-size:20px;letter-spacing:-.01em;margin:40px 0 14px;font-weight:700;scroll-margin-top:64px}
+h3{font-size:15.5px;margin:26px 0 6px;color:var(--ink);font-weight:600}
+p{max-width:75ch}
+.muted{color:var(--muted)}
+.mono,code{font-family:var(--mono);font-size:.86em}
+code{background:var(--band);border-radius:5px;padding:1px 5px}
+pre code{background:none;padding:0}
+/* details tab */
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;font-size:13px}
+.toc a{color:var(--body);text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
+.toc a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:14px;margin:0 0 8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.cards .card{margin:0}
+.card h4{margin:0 0 3px;font-size:15.5px;font-weight:600;line-height:1.35}
+.card .who{font-size:12.5px;color:var(--muted);line-height:1.45}
+.card p{font-size:14px;margin:10px 0 0;color:var(--body)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:12px 0;box-shadow:var(--shadow)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;margin:12px 0}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--band);font-size:12.5px;color:var(--muted);font-weight:600}
+details.code{margin:10px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+details.code>summary{cursor:pointer;padding:9px 14px;color:var(--accent-ink);font-size:13.5px;font-weight:500}
+details.code>summary:hover{background:var(--pale)}
+details.code pre{margin:0;padding:12px 16px;overflow:auto;font:12.5px/1.55 var(--mono);background:#f9fafb;border-top:1px solid var(--line)}
+.caveat{background:#fdf6e7;border:1px solid #f1e0b5;border-left:4px solid #c98a12;border-radius:12px;padding:14px 18px;color:#3d3420;max-width:none}
+.caveat li{margin:4px 0}.caveat b{color:#5f4106}
+/* pipeline diagrams: drawn white-on-black, shown here as ink on a white card */
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;overflow-x:auto;box-shadow:var(--shadow)}
+.diagram svg{display:block;width:100%;height:auto;min-width:900px}
+.diagram svg>rect[fill="#000"]{fill:#fff}
+.diagram svg text{fill:#111827}
+.diagram svg .e,.diagram svg .h{fill:#6b7280}
+.diagram svg .box{fill:#fff;stroke:#4b5563}
+.diagram svg .ln,.diagram svg .bus{stroke:#4b5563}
+.diagram svg .dash,.diagram svg [stroke="#b5b5b5"]{stroke:#9ca3af}
+.diagram svg [fill="#fff"]{fill:#4b5563}
+.diagram svg a text{fill:#0f6a96}
+</style>
+<!-- layers-style:end -->
+</head>
+<body>
+<!-- layers-bar:start -->
+<header class="bar"><nav aria-label="Breadcrumb"><a href="../agent-architecture.html">Agent architecture</a><span class="sep">/</span><a href="index.html">Data layers</a><span class="sep">/</span><b>People on the street</b></nav><span class="ver">restyle v1.1</span></header>
+<!-- layers-bar:end -->
+<main>
+<header class="hero"><div class="hero-main">
+<p class="eyebrow">Data layer · score id <code>people</code> · version 0.1</p>
+<h1>People on the street</h1>
+<p class="lede">How busy the sidewalk is: the expected number of people walking past each segment per hour on a weekday, for six times of day. 1 = 500 or more an hour (the sidewalks at the Harvard, Central and Kendall T stops at the peaks), 0.5 = about 22 an hour (a typical street in the daytime), 0 = one person an hour or fewer (a back street at 3 am). It is a model built from where people live, work, eat, shop and catch transit, scaled to the city's pedestrian counts.</p>
+<div class="facts"><span class="fact">changes by time of day (6 periods, weekday)</span><span class="fact">1 = more people about</span><span class="fact">unit: people per hour</span><span class="fact">13 datasets</span></div>
+</div>
+<!-- layers-scale:start -->
+<aside class="scale" aria-label="How to read the score"><h2>How to read the score</h2><div class="ends"><span><small>0 ·</small> Empty</span><span>Busy <small>· 1</small></span></div><div class="ramp" style="background:linear-gradient(90deg,#d9d5cf 0%,#f6b26b 25%,#e8603c 50%,#a3215a 75%,#3d0a4f 100%)" role="img" aria-label="Map colours from Empty (0) to Busy (1)"></div><div class="ticks" aria-hidden="true"><span class="l" style="left:0%">1/h</span><span style="left:37%">10</span><span style="left:74%">100</span><span class="r" style="left:100%">500+/h</span></div><p>Log scale: 0 = 1 person an hour or fewer, 0.5 = about 22, 1 = 500 or more. Trip ends at homes, jobs, campuses, food places, shops, transit stops and parks, spread with distance, calibrated on 19 Miovision intersection counts</p><p class="when"><b>Six values a day</b>, one per weekday period: early morning 5–7 · morning peak 7–10 · midday 10–16 · evening peak 16–19 · evening 19–22 · night 22–5.</p></aside>
+<!-- layers-scale:end -->
+</header>
+<!-- summary:start, written by build_summaries.py -->
+<style>
+/* Summary tab, written by build_summaries.py (the rest of the page look is in build_layout.py) */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:30px 0 0}
+.tabs button{font:inherit;font-size:14.5px;font-weight:600;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;margin-bottom:-1px;cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--accent)}
+.sum{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px 28px 20px;margin:20px 0;box-shadow:var(--shadow)}
+.sum .k{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .idea{font-size:17px;line-height:1.55;margin:0 0 18px;max-width:72ch;color:var(--ink)}
+.sum .step{display:grid;grid-template-columns:28px minmax(0,5fr) minmax(0,8fr);gap:8px 22px;padding:20px 0;border-top:1px solid var(--line)}
+.sum .num{width:28px;height:28px;border-radius:50%;background:var(--pale);color:var(--accent-ink);font-weight:700;font-size:13px;display:grid;place-items:center}
+.sum .step h3{margin:2px 0 4px;font-size:15.5px;color:var(--ink)}
+.sum .step p{margin:0;color:var(--body);font-size:14.5px}
+.sum .f{overflow-x:auto;overflow-y:hidden;background:#f9fafb;border:1px solid #eef0f2;border-radius:10px;padding:12px 16px}
+.sum math{font-size:1.1em;font-family:"STIX Two Math","Cambria Math","Latin Modern Math",math}.sum math[display=block]{font-size:1.2em;text-align:left;margin:4px 0;width:max-content}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sum .cases mtd{padding:.2em .9em .2em .2em}
+.sum .where{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.sum .nums{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:1px solid var(--line);padding-top:20px}
+.sum .nums>div{background:#f9fafb;border-radius:12px;padding:14px 16px}
+.sum .nums h3{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.sum .nums table{font-size:13.5px;background:none;border:0;border-radius:0;margin:0}.sum .nums td{padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
+.sum .nums tr:last-child td{border-bottom:0}.sum .nums td:first-child{width:42%;color:var(--muted)}
+.sum .foot{font-size:12.5px;color:var(--muted);margin:16px 0 0;max-width:none}
+@media(max-width:820px){.sum .step{grid-template-columns:28px minmax(0,1fr)}.sum .step>div:last-child{grid-column:2}.sum .nums{grid-template-columns:minmax(0,1fr)}.sum{padding:18px 16px}}
+</style>
+<div class="tabs" role="tablist" aria-label="Page view"><button role="tab" id="tab-summary" aria-controls="summary" aria-selected="true">Summary</button><button role="tab" id="tab-details" aria-controls="details" aria-selected="false">Details and code</button></div>
+<section id="summary" role="tabpanel" aria-labelledby="tab-summary">
+<div class="sum">
+<p class="k">How the score is worked out</p>
+<p class="idea">Homes, jobs, shops, schools, transit stops and parks each send out walkers. Walkers thin out with distance. The result is then scaled to match the city's pedestrian counts.</p>
+<div class="step"><div class="num" aria-hidden="true">1</div><div><h3><span class="sr">1. </span>How many walks each place makes</h3><p>Arrivals plus departures on foot per weekday, spread over the hours.</p></div><div><div class="f"><math display="block"><mrow><msub><mi>g</mi><mi>j</mi></msub><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mi>G</mi><mi>j</mi></msub><mspace width="0.17em"/><msub><mi>π</mi><mi>j</mi></msub><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></math></div><p class="where"><math><mrow><msub><mi>G</mi><mi>j</mi></msub></mrow></math> per day: resident 1.5; job 1.5; college or school floor 0.05 per m²; food place 300; shop 100; park 40 per ha (cemetery 10); transit 50, 30, 25 or 3 per departure (subway, commuter rail, light rail, bus). <math><mrow><msub><mi>π</mi><mi>j</mi></msub><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></math> share in hour <math><mrow><mi>h</mi></mrow></math>.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">2</div><div><h3><span class="sr">2. </span>Walkers passing the segment</h3><p>Walkers fan out in all directions, and fewer keep going the further it is.</p></div><div><div class="f"><math display="block"><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mo>=</mo><mi>c</mi><munder><mo movablelimits="false">∑</mo><mrow><msub><mi>d</mi><mi>j</mi></msub><mo>≤</mo><mn>900</mn></mrow></munder><msub><mi>g</mi><mi>j</mi></msub><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mspace width="0.17em"/><mfrac><mrow><mn>20</mn><mspace width="0.17em"/><msup><mi>e</mi><mrow><mo>−</mo><msub><mi>d</mi><mi>j</mi></msub><mo>/</mo><mn>300</mn></mrow></msup></mrow><mrow><mn>2</mn><mi>π</mi><mspace width="0.17em"/><mo lspace="0.17em" rspace="0" movablelimits="false">max</mo><mo stretchy="false">(</mo><msub><mi>d</mi><mi>j</mi></msub><mo>,</mo><mn>15</mn><mo stretchy="false">)</mo></mrow></mfrac></mrow></math></div><p class="where"><math><mrow><msub><mi>d</mi><mi>j</mi></msub></mrow></math> distance in m; 20 m is the width of town each sidewalk serves; <math><mrow><mi>c</mi></mrow></math> = 1.5 beside an arterial, 0.8 local street, 1 path.</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">3</div><div><h3><span class="sr">3. </span>Scale to the counts</h3><p>Fit two numbers so the model matches 19 intersection counters.</p></div><div><div class="f"><math display="block"><mrow><msub><mi>f</mi><mrow><mtext>day</mtext></mrow></msub><mo>=</mo><munder><mo movablelimits="false">∑</mo><mi>h</mi></munder><mi>f</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mo>,</mo><mspace width="1em"/><msub><mi>N</mi><mrow><mtext>day</mtext></mrow></msub><mo>=</mo><msup><mi>e</mi><mi>a</mi></msup><msubsup><mi>f</mi><mrow><mtext>day</mtext></mrow><mrow><mspace width="0.17em"/><mi>b</mi></mrow></msubsup></mrow></math><math display="block"><mrow><mi>N</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mi>N</mi><mrow><mtext>day</mtext></mrow></msub><mspace width="0.17em"/><mfrac><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow><mrow><msub><mi>f</mi><mrow><mtext>day</mtext></mrow></msub></mrow></mfrac><mo>+</mo><mi>R</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></math></div><p class="where"><math><mrow><mi>a</mi></mrow></math> = −0.14, <math><mrow><mi>b</mi></mrow></math> = 1.07. <math><mrow><mi>R</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></math> applies only to paths in or beside a park: walkers going round, from the Fresh Pond counters, scaled by <math><mrow><msqrt><mrow><mtext>trips&#160;from&#160;homes&#160;and&#160;jobs&#160;within&#160;1&#160;km</mtext></mrow></msqrt></mrow></math> relative to Fresh Pond (0.25 to 3 times).</p></div></div>
+<div class="step"><div class="num" aria-hidden="true">4</div><div><h3><span class="sr">4. </span>Score</h3><p>Average over the period's hours, on a log scale from 1 to 500 people an hour.</p></div><div><div class="f"><math display="block"><mrow><msub><mi>N</mi><mi>p</mi></msub><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mo stretchy="false">|</mo><mi>p</mi><mo stretchy="false">|</mo></mrow></mfrac><munder><mo movablelimits="false">∑</mo><mrow><mi>h</mi><mo>∈</mo><mi>p</mi></mrow></munder><mi>N</mi><mo stretchy="false">(</mo><mi>h</mi><mo stretchy="false">)</mo></mrow></math><math display="block"><mrow><msub><mi>v</mi><mi>p</mi></msub><mo>=</mo><msubsup><mrow><mo stretchy="true">[</mo><mrow><mfrac><mrow><msub><mo lspace="0" rspace="0.17em" movablelimits="false">log</mo><mrow><mn>10</mn></mrow></msub><msub><mi>N</mi><mi>p</mi></msub></mrow><mrow><msub><mo lspace="0" rspace="0.17em" movablelimits="false">log</mo><mrow><mn>10</mn></mrow></msub><mn>500</mn></mrow></mfrac></mrow><mo stretchy="true">]</mo></mrow><mn>0</mn><mn>1</mn></msubsup></mrow></math></div></div></div>
+<div class="nums"><div><h3>Numbers we chose</h3><table><tr><td>Score ends</td><td>1 person an hour = 0, 500 = 1</td></tr><tr><td>Walks per place</td><td>all the values of G in step 1</td></tr><tr><td>Decay length</td><td>300 m</td></tr><tr><td>Street type</td><td>arterial 1.5, local 0.8 (every sensor is on an arterial, so counts can't set this)</td></tr><tr><td>Sidewalk share of a crossing count</td><td>half</td></tr><tr><td>People per home</td><td>2.0</td></tr></table></div><div><h3>What comes from data</h3><table><tr><td>a and b</td><td>19 Miovision counters since January 2024; R² 0.75, typically off by × 1.7</td></tr><tr><td>Hours</td><td>national travel survey (NHTS 2022), timetable, Fresh Pond counters</td></tr><tr><td>Homes, jobs, floor area</td><td>city land use and buildings, census jobs (LODES 2024)</td></tr></table></div></div>
+<p class="foot"><math><mrow><msubsup><mrow><mo stretchy="true">[</mo><mrow><mi>x</mi></mrow><mo stretchy="true">]</mo></mrow><mn>0</mn><mn>1</mn></msubsup></mrow></math> means x limited to between 0 and 1. Checked: redoing the last step from the stored values gives the published score on all 20,720 segments (largest difference 0.01, from rounding). The earlier steps were copied from the code, not recomputed.</p>
+</div>
+</section>
+<!-- summary:end -->
+<section id="details" role="tabpanel" aria-labelledby="tab-details">
+<!-- layers-toc:start -->
+<nav class="toc" aria-label="On this tab"><a href="#d-how-it-is-made">How it is made</a><a href="#d-datasets">Datasets</a><a href="#d-the-model-step-by-step">The model, step by step</a><a href="#d-what-it-can-t-tell-you">What it can't tell you</a></nav>
+<!-- layers-toc:end -->
+<p>This layer is <b>informational</b>, like every layer: neither end is better in itself. Company, "eyes on the street" and the buzz of a square suit one walker; space and calm suit another, such as someone who finds crowds stressful. The agent decides per person and per time of day which end to seek.</p>
+
+<h2 id="d-how-it-is-made">How it is made</h2>
+<div class="diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1982 1670" role="img" aria-label="How the people-on-the-street layer is made">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#fff"/>
+    </marker>
+    <style>
+      text { font-family: 'Neue Haas Grotesk Display Pro', 'Neue Haas Grotesk Text Pro', 'Neue Haas Grotesk', 'Helvetica Neue', sans-serif; fill: #fff; }
+      .t { font-size: 22px; font-weight: 500; text-anchor: middle; dominant-baseline: middle; }
+      .s { font-size: 22px; font-weight: 500; dominant-baseline: middle; }
+      .d { font-size: 17px; font-weight: 300; text-anchor: middle; dominant-baseline: middle; }
+      .dl { font-size: 17px; font-weight: 300; dominant-baseline: middle; }
+      .e { font-size: 15px; font-weight: 400; fill: #b5b5b5; dominant-baseline: middle; }
+      .h { font-size: 15px; font-weight: 500; fill: #b5b5b5; letter-spacing: 1.5px; dominant-baseline: middle; }
+      .box { fill: #000; stroke: #fff; stroke-width: 1.6; }
+      .ln { fill: none; stroke: #fff; stroke-width: 1.6; }
+      .bus { fill: none; stroke: #fff; stroke-width: 1.2; }
+      .dash { fill: none; stroke: #b5b5b5; stroke-width: 1.2; stroke-dasharray: 5 5; }
+      a text { text-decoration: underline; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#000"/>
+  <text class="h" x="510" y="50">STEPS</text>
+  <text class="h" x="40" y="316">DATASETS</text>
+  <text class="e" x="152" y="316">●  used in that step</text>
+  <path class="bus" d="M602.0,1088.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M810.0,1288.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1018.0,1388.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1226.0,1588.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M1434.0,1288.0 V278" marker-end="url(#a)"/>
+  <path class="bus" d="M440,388.0 H602.0"/>
+  <circle cx="602.0" cy="388.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,488.0 H602.0"/>
+  <circle cx="602.0" cy="488.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,588.0 H602.0"/>
+  <circle cx="602.0" cy="588.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,688.0 H602.0"/>
+  <circle cx="602.0" cy="688.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,788.0 H602.0"/>
+  <circle cx="602.0" cy="788.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,888.0 H602.0"/>
+  <circle cx="602.0" cy="888.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,988.0 H810.0"/>
+  <circle cx="602.0" cy="988.0" r="5" fill="#fff"/>
+  <circle cx="810.0" cy="988.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,1088.0 H1434.0"/>
+  <circle cx="602.0" cy="1088.0" r="5" fill="#fff"/>
+  <circle cx="1434.0" cy="1088.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,1188.0 H810.0"/>
+  <circle cx="810.0" cy="1188.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,1288.0 H1434.0"/>
+  <circle cx="810.0" cy="1288.0" r="5" fill="#fff"/>
+  <circle cx="1434.0" cy="1288.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,1388.0 H1226.0"/>
+  <circle cx="1018.0" cy="1388.0" r="5" fill="#fff"/>
+  <circle cx="1226.0" cy="1388.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,1488.0 H1226.0"/>
+  <circle cx="1226.0" cy="1488.0" r="5" fill="#fff"/>
+  <path class="bus" d="M440,1588.0 H1226.0"/>
+  <circle cx="1226.0" cy="1588.0" r="5" fill="#fff"/>
+  <path class="ln" d="M694,132 H716" marker-end="url(#a)"/>
+  <path class="ln" d="M902,132 H924" marker-end="url(#a)"/>
+  <path class="ln" d="M1110,132 H1132" marker-end="url(#a)"/>
+  <path class="ln" d="M1318,132 H1340" marker-end="url(#a)"/>
+  <path class="ln" d="M1526,132 H1548" marker-end="url(#a)"/>
+  <path class="ln" d="M1734,132 H1756" marker-end="url(#a)"/>
+  <g id="step0">
+  <rect class="box" x="510" y="80" width="184" height="196"/>
+  <text class="e" x="521" y="98">1</text>
+  <text class="t" x="602.0" y="132">Generators</text>
+  <text class="d" x="602.0" y="177">Homes, jobs, campuses,</text>
+  <text class="d" x="602.0" y="201">food, shops, transit</text>
+  <text class="d" x="602.0" y="225">stops and parks</text>
+  <text class="e" x="602.0" y="256" text-anchor="middle">16,684 points</text>
+  </g>
+  <g id="step1">
+  <rect class="box" x="718" y="80" width="184" height="196"/>
+  <text class="e" x="729" y="98">2</text>
+  <text class="t" x="810.0" y="132">Hours</text>
+  <text class="d" x="810.0" y="177">Each kind of place</text>
+  <text class="d" x="810.0" y="201">gets its own</text>
+  <text class="d" x="810.0" y="225">hour-by-hour profile</text>
+  </g>
+  <g id="step2">
+  <rect class="box" x="926" y="80" width="184" height="196"/>
+  <text class="e" x="937" y="98">3</text>
+  <text class="t" x="1018.0" y="132">Spread</text>
+  <text class="d" x="1018.0" y="177">Walkers fan out;</text>
+  <text class="d" x="1018.0" y="201">fewer the further</text>
+  <text class="d" x="1018.0" y="225">(300 m decay)</text>
+  </g>
+  <g id="step3">
+  <rect class="box" x="1134" y="80" width="184" height="196"/>
+  <text class="e" x="1145" y="98">4</text>
+  <text class="t" x="1226.0" y="132">Calibrate</text>
+  <text class="d" x="1226.0" y="177">Scale to the</text>
+  <text class="d" x="1226.0" y="201">counted crossings</text>
+  <text class="d" x="1226.0" y="225">at intersections</text>
+  <text class="e" x="1226.0" y="256" text-anchor="middle">19 intersections</text>
+  </g>
+  <g id="step4">
+  <rect class="box" x="1342" y="80" width="184" height="196"/>
+  <text class="e" x="1353" y="98">5</text>
+  <text class="t" x="1434.0" y="132">Park paths</text>
+  <text class="d" x="1434.0" y="177">Add walkers and</text>
+  <text class="d" x="1434.0" y="201">runners going round</text>
+  <text class="d" x="1434.0" y="225">the parks</text>
+  <text class="e" x="1434.0" y="256" text-anchor="middle">457 segments</text>
+  </g>
+  <g id="step5">
+  <rect class="box" x="1550" y="80" width="184" height="196"/>
+  <text class="e" x="1561" y="98">6</text>
+  <text class="t" x="1642.0" y="132">Score</text>
+  <text class="d" x="1642.0" y="177">People per hour on</text>
+  <text class="d" x="1642.0" y="201">a log scale: 1 → 0,</text>
+  <text class="d" x="1642.0" y="225">500 or more → 1</text>
+  </g>
+  <g id="step6">
+  <rect class="box" x="1758" y="80" width="184" height="196" stroke-width="3"/>
+  <text class="t" x="1850.0" y="132">People</text>
+  <text class="d" x="1850.0" y="177">on the street:</text>
+  <text class="d" x="1850.0" y="201">busy or calm,</text>
+  <text class="d" x="1850.0" y="225">6 times of day</text>
+  </g>
+  <g id="ds0">
+  <rect class="box" x="40" y="346" width="400" height="84"/>
+  <text class="s" x="56" y="368">Land use</text>
+  <text class="e" x="424" y="369" text-anchor="end">Cambridge CDD, FY2027</text>
+  <text class="dl" x="56" y="395">Housing units per parcel; campus,</text>
+  <text class="dl" x="56" y="416">school and retail parcels</text>
+  </g>
+  <g id="ds1">
+  <rect class="box" x="40" y="446" width="400" height="84"/>
+  <text class="s" x="56" y="468">Buildings</text>
+  <text class="e" x="424" y="469" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="495">Footprints and heights: floor area</text>
+  <text class="dl" x="56" y="516">of campus buildings and dorms</text>
+  </g>
+  <g id="ds2">
+  <rect class="box" x="40" y="546" width="400" height="84"/>
+  <text class="s" x="56" y="568">LODES 2024</text>
+  <text class="e" x="424" y="569" text-anchor="end">US Census</text>
+  <text class="dl" x="56" y="595">Jobs per census block, where</text>
+  <text class="dl" x="56" y="616">people work</text>
+  </g>
+  <g id="ds3">
+  <rect class="box" x="40" y="646" width="400" height="84"/>
+  <text class="s" x="56" y="668">Census 2020 blocks</text>
+  <text class="e" x="424" y="669" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="695">Block outlines, to put each block&#x27;s</text>
+  <text class="dl" x="56" y="716">jobs on the map</text>
+  </g>
+  <g id="ds4">
+  <rect class="box" x="40" y="746" width="400" height="84"/>
+  <text class="s" x="56" y="768">Food permits</text>
+  <text class="e" x="424" y="769" text-anchor="end">Cambridge ISD</text>
+  <text class="dl" x="56" y="795">Cafés, restaurants, bakeries and</text>
+  <text class="dl" x="56" y="816">grocers with a permit since 2025</text>
+  </g>
+  <g id="ds5">
+  <rect class="box" x="40" y="846" width="400" height="84"/>
+  <text class="s" x="56" y="868">Business directory</text>
+  <text class="e" x="424" y="869" text-anchor="end">Cambridge CDD</text>
+  <text class="dl" x="56" y="895">Brick-and-mortar local businesses,</text>
+  <text class="dl" x="56" y="916">as shops</text>
+  </g>
+  <g id="ds6">
+  <rect class="box" x="40" y="946" width="400" height="84"/>
+  <text class="s" x="56" y="968">MBTA GTFS</text>
+  <text class="e" x="424" y="969" text-anchor="end">MBTA, Wed 4 Nov 2026</text>
+  <text class="dl" x="56" y="995">Departures per hour at every</text>
+  <text class="dl" x="56" y="1016">station and stop</text>
+  </g>
+  <g id="ds7">
+  <rect class="box" x="40" y="1046" width="400" height="84"/>
+  <text class="s" x="56" y="1068">Open space</text>
+  <text class="e" x="424" y="1069" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="1095">Parks and reservations; which</text>
+  <text class="dl" x="56" y="1116">segments are park paths</text>
+  </g>
+  <g id="ds8">
+  <rect class="box" x="40" y="1146" width="400" height="84"/>
+  <text class="s" x="56" y="1168">NHTS 2022</text>
+  <text class="e" x="424" y="1169" text-anchor="end">US DOT</text>
+  <text class="dl" x="56" y="1195">Travel diaries: when people arrive</text>
+  <text class="dl" x="56" y="1216">and leave, by activity</text>
+  </g>
+  <g id="ds9">
+  <rect class="box" x="40" y="1246" width="400" height="84"/>
+  <text class="s" x="56" y="1268">Fresh Pond counters</text>
+  <text class="e" x="424" y="1269" text-anchor="end">Cambridge Water Dept.</text>
+  <text class="dl" x="56" y="1295">People per hour on the perimeter</text>
+  <text class="dl" x="56" y="1316">road, 2011–2024</text>
+  </g>
+  <g id="ds10">
+  <rect class="box" x="40" y="1346" width="400" height="84"/>
+  <text class="s" x="56" y="1368">Street centerlines</text>
+  <text class="e" x="424" y="1369" text-anchor="end">City of Cambridge GIS</text>
+  <text class="dl" x="56" y="1395">Is the street beside a sidewalk</text>
+  <text class="dl" x="56" y="1416">an arterial or a local street?</text>
+  </g>
+  <g id="ds11">
+  <rect class="box" x="40" y="1446" width="400" height="84"/>
+  <text class="s" x="56" y="1468">Miovision pedestrians</text>
+  <text class="e" x="424" y="1469" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="1495">People crossing per day at 20</text>
+  <text class="dl" x="56" y="1516">signalised intersections</text>
+  </g>
+  <g id="ds12">
+  <rect class="box" x="40" y="1546" width="400" height="84"/>
+  <text class="s" x="56" y="1568">Intersections list</text>
+  <text class="e" x="424" y="1569" text-anchor="end">City of Cambridge</text>
+  <text class="dl" x="56" y="1595">Where each counted intersection</text>
+  <text class="dl" x="56" y="1616">is on the map</text>
+  </g>
+</svg>
+</div>
+<p class="muted">Every place people walk to or from becomes a point with a number of trips a day (step 1), spread over the hours (2) and out along the nearby sidewalks (3). The whole map is then scaled so it matches the counts at 19 intersections (4), walkers circling the parks are added (5), and people per hour become a 0–1 score (6).</p>
+
+<h2 id="d-datasets">Datasets</h2>
+
+<div class="cards">
+<div class="card"><h4>Land Use (FY2027)</h4><div class="who">Cambridge Community Development Dept. · city · PDDL 1.0 · <span class="mono">land_use</span></div>
+<p>Use of every parcel. Homes: residential units × 2.0 people (58,610 units); dorms, group quarters and grad-student housing from their floor area. College and school parcels mark campus buildings; shop, bank, supermarket and similar parcels count as shops.</p></div>
+
+<div class="card"><h4>Buildings (footprints with heights)</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">buildings</span></div>
+<p>Footprint × floors (height ÷ 3.5 m) gives floor area: how many students and staff a campus building holds, and how many beds a dorm has (35 m² a bed).</p></div>
+
+<div class="card"><h4>LEHD LODES 2024 (workplace area characteristics)</h4><div class="who">U.S. Census Bureau · federal · public domain · <span class="mono">lehd_lodes</span></div>
+<p>Jobs per census block: 161,796 jobs in Cambridge. LODES files all of Harvard's and MIT's education jobs (38,236) under one block each, so those are dropped and the campus floor area stands in for them.</p></div>
+
+<div class="card"><h4>Census 2020 blocks</h4><div class="who">U.S. Census Bureau, from City of Cambridge GIS · city · <span class="mono">census_blocks_2020</span></div>
+<p>The block outlines, so each block's jobs can be placed on the map.</p></div>
+
+<div class="card"><h4>Food Establishment Permits</h4><div class="who">Cambridge Inspectional Services · city · PDDL 1.0 · <span class="mono">food_establishments</span></div>
+<p>Cafés, restaurants, bakeries and grocers with a permit issued since January 2025: 861 places, each worth 300 walking trips a day. The same list as the frontage layer.</p></div>
+
+<div class="card"><h4>Cambridge Business Diversity Directory</h4><div class="who">Cambridge Community Development Dept. · city · PDDL 1.0 · <span class="mono">business_diversity_directory</span></div>
+<p>Brick-and-mortar local businesses (restaurants left out, as they are in the permits). With the retail parcels from land use, 313 shops, each worth 100 trips a day.</p></div>
+
+<div class="card"><h4>MBTA GTFS schedule feed</h4><div class="who">Massachusetts Bay Transportation Authority · state · MBTA Developer License · <span class="mono">mbta_gtfs</span></div>
+<p>Departures per hour at every station and stop within 900 m of the city on an ordinary Wednesday (4 Nov 2026): 1,024 stops, platforms grouped at their station. Riders per departure: Red Line 50, Green Line 25, commuter rail 30, bus 3. A stop's own departures also shape its hours, so a stop with no service at 2 am has no riders.</p></div>
+
+<div class="card"><h4>Open Space</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">open_space</span></div>
+<p>Parks and reservations as places people walk to (40 trips a day per hectare, cemeteries 10), and to find the 457 path segments in or beside a park.</p></div>
+
+<div class="card"><h4>NHTS 2022 (National Household Travel Survey)</h4><div class="who">U.S. Department of Transportation · federal · <span class="mono">nhts_2022</span></div>
+<p>A national travel-diary survey. 22,444 weekday trips (weighted) give the hours at which people arrive at and leave homes, work, school, meals, shops and transit.</p></div>
+
+<div class="card"><h4>Fresh Pond Reservation Usership</h4><div class="who">Cambridge Water Department · city · PDDL · <span class="mono">fresh_pond_usership</span></div>
+<p>Hourly counts of people on the Fresh Pond perimeter road, 2011–2024. Their weekday average (about 1,100 people a day, 70–90 an hour from 7 am to 6 pm, almost none after 9 pm) sets the hours of park use and the number of walkers and runners on park paths.</p></div>
+
+<div class="card"><h4>Street Centerlines</h4><div class="who">City of Cambridge GIS · city · PDDL 1.0 · <span class="mono">street_centerlines</span></div>
+<p>Whether the street beside a sidewalk is an arterial or a local street. Also used to place a counted intersection that is missing from the intersections list.</p></div>
+
+<div class="card"><h4>Miovision Daily Pedestrian Counts</h4><div class="who">Cambridge Traffic, Parking &amp; Transportation · city · PDDL 1.0 · <span class="mono">miovision_daily_pedestrians</span></div>
+<p>The ground truth. Cameras at 20 signalised intersections count people crossing every day. The median weekday since January 2024 is used (days under a quarter of the median dropped as camera outages, at least 60 days needed); 19 intersections qualify.</p></div>
+
+<div class="card"><h4>Master Intersections List</h4><div class="who">City of Cambridge · city · PDDL 1.0 · <span class="mono">intersections_master</span></div>
+<p>Where each counted intersection is on the map. (Read by the build script, though not listed among the layer's datasets in <code>scores_meta.json</code>.)</p></div>
+</div>
+
+<h2 id="d-the-model-step-by-step">The model, step by step</h2>
+<ol>
+<li><p><b>Generators.</b> Every place people walk to or from is a point with a number of walking trip ends a weekday (arrivals plus departures on foot, including the walk to transit):</p>
+<table>
+<tr><th>Kind</th><th>Trip ends a day</th><th>City total</th></tr>
+<tr><td>Homes</td><td>1.5 per resident</td><td>179,000</td></tr>
+<tr><td>Jobs</td><td>1.5 per job</td><td>185,000</td></tr>
+<tr><td>Campuses and schools</td><td>0.05 per m² of floor</td><td>197,000</td></tr>
+<tr><td>Food places</td><td>300 each</td><td>258,000</td></tr>
+<tr><td>Shops</td><td>100 each</td><td>31,000</td></tr>
+<tr><td>Transit stops</td><td>riders per departure (Red Line 50, Green Line 25, commuter rail 30, bus 3)</td><td>1.2 million, incl. stops just outside the city</td></tr>
+<tr><td>Parks</td><td>40 per hectare (cemeteries 10)</td><td>11,000</td></tr>
+</table>
+<p>These are rough rates for a dense, walking city. The calibration in step 4 tests the mix: its slope came out at 1.07, close to 1.</p>
+<details class="code"><summary>Code: the rates</summary><pre>PPH = 2.0              # people per housing unit (Cambridge 2020: 118k people, 54k households)
+M2_PER_BED = 35        # m2 of floor per resident in dorms and group quarters
+RATE = {"home": 1.5, "job": 1.5, "campus": 0.05, "food": 300, "shop": 100, "park": 40, "cemetery": 10}
+RIDERS = {0: 25, 1: 50, 2: 30, 3: 3}   # on + off per departure, by GTFS route_type: light rail, subway, commuter rail, bus</pre></details></li>
+<li><p><b>Hours.</b> Each kind of place gets its own hour profile from NHTS: homes and jobs peak morning and evening, campuses are half school and half work, food has lunch and dinner peaks, shops late morning to afternoon. A stop's profile blends its own departures with NHTS transit trips. Parks follow the Fresh Pond counters.</p></li>
+<li><p><b>Spread.</b> People leave a place in all directions, and fewer keep going the further it is. A generator adds to a segment <code>trip ends × exp(−d / 300 m) × 20 m / (2π·d)</code>, with d at least 15 m and at most 900 m. Sidewalks on arterials get <b>×1.5</b> and on local streets <b>×0.8</b>: people walk along main streets more than distance alone says. That weight is a prior, not fitted, because all the counters are on arterials.</p>
+<details class="code"><summary>Code: spreading generators onto segments</summary><pre>def spread(mxy, G_xy, M, lam, seg_w):
+    """Flow on each segment: sum of generator columns x exp(-d / lam) x WIDTH / (2 pi d), d >= D0."""
+    gtree = cKDTree(G_xy)
+    flow = np.zeros((len(mxy), M.shape[1]))
+    reach = 3 * lam
+    for a in range(0, len(mxy), 2000):
+        n = min(2000, len(mxy) - a)
+        D = cKDTree(mxy[a:a + n]).sparse_distance_matrix(gtree, reach, output_type="coo_matrix")
+        d = np.maximum(D.data, D0)
+        W = coo_matrix((np.exp(-d / lam) * WIDTH / (2 * np.pi * d), (D.row, D.col)), shape=(n, len(G_xy))).tocsr()
+        flow[a:a + n] = W @ M
+    return flow * seg_w[:, None]</pre></details></li>
+<li><p><b>Calibrate.</b> Half of an intersection's daily crossings is taken as the flow on an adjacent sidewalk (each person crosses about once, and an intersection has eight sidewalk ends). For the 19 intersections, the model value is the mean of the segments within 40 m, and two numbers are fitted: <code>log(count) = a + b·log(model)</code>, <b>a = −0.14, b = 1.07</b>. Every segment's day total is then rescaled the same way and split over the hours by its own mix of places. The decay length of 300 m was the best of 150–450 m tried on the counts.</p></li>
+<li><p><b>Park paths.</b> Walkers and runners going round a park rather than to somewhere are added on the 457 path segments in or within 15 m of a park: the Fresh Pond counters' level and hours, scaled by the square root of the residents and jobs within 1 km relative to Fresh Pond (limited to 0.25–3×).</p></li>
+<li><p><b>Score.</b> <code>v = log10(people per hour) / log10(500)</code>, clipped to 0–1. A log scale, because going from 2 to 20 people an hour is felt as much as going from 50 to 500. Each segment also keeps its people per weekday and the kind of place that adds most people to it (home, job, campus, food, shop, transit or park), so the agent can explain why a street is busy.</p>
+<details class="code"><summary>Code: the score</summary><pre>P0, P1 = 1, 500        # v = 0 at 1 person an hour or fewer, 1 at 500 or more (log scale)
+
+raw = np.column_stack([per_hour[:, period_hours(p)].mean(1) for p in PERIODS])
+v = np.clip(np.log10(np.maximum(raw, 1e-9) / P0) / np.log10(P1 / P0), 0, 1)
+top = np.array(TYPES)[bytype.argmax(1)]</pre></details></li>
+</ol>
+
+<h3>How well it fits</h3>
+<p>Against the 19 counted intersections: R² 0.75 on log counts, typical error ×1.7 (×1.8 when each intersection is left out of the fit in turn), rank correlation 0.81. Central Square (Mass Ave at Prospect St, 12,200 crossings a day) comes out right. The model is too high on First St in East Cambridge (×2.7–3.0) and too low in Kendall (×0.4–0.5), where the lab and office towers hold more people than LODES puts in them.</p>
+<table>
+<tr><th>Period</th><th>Median people per hour</th><th>Busiest 10% from</th><th>Segments with 22+ an hour</th></tr>
+<tr><td>Early morning 5–7</td><td>11</td><td>46</td><td>26%</td></tr>
+<tr><td>Morning peak 7–10</td><td>26</td><td>116</td><td>55%</td></tr>
+<tr><td>Midday 10–16</td><td>26</td><td>99</td><td>54%</td></tr>
+<tr><td>Evening peak 16–19</td><td>29</td><td>106</td><td>59%</td></tr>
+<tr><td>Evening 19–22</td><td>10</td><td>35</td><td>24%</td></tr>
+<tr><td>Night 22–5</td><td>1.6</td><td>5.8</td><td>1%</td></tr>
+</table>
+<p class="muted">From <code>data/out/scores/people_report.json</code>, all 20,720 segments.</p>
+
+<h2 id="d-what-it-can-t-tell-you">What it can't tell you</h2>
+<div class="caveat">
+<p><b>Only 19 count points, all on arterials.</b> Local streets and park paths have no count at all: their level rests on the trip rates and the ×0.8 prior. Fresh Pond matches its counters, but only because those counters set the park-path level.</p>
+<p><b>People from beyond the city line are missing</b>, except at transit stops: Somerville near Porter, Union and Davis, Boston across the river. Edges of the city read too quiet.</p>
+<p><b>Big buildings are single points</b>, so the streets right around Cambridgeside and the Kendall towers are off.</p>
+<p><b>Weekdays in term time only.</b> No weekends, summer, university breaks, weather or events (Head of the Charles, Commencement, street fairs). Hour profiles are national, not local. Every Red Line station gets the same riders per departure. Distances are straight lines, ignoring the river, rail lines and fenced campuses.</p>
+</div>
+
+<p class="muted" style="margin-top:40px">Built by <code>scores/build_people.py</code> · output <code>data/out/scores/people.json</code></p>
+</section><!-- details:end -->
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button')),ids=['summary','details'];
+  function show(id,focus){ids.forEach(function(x,i){var on=x===id;document.getElementById(x).hidden=!on;
+    tabs[i].setAttribute('aria-selected',on);tabs[i].tabIndex=on?0:-1;if(on&&focus)tabs[i].focus()})}
+  function fromHash(){var h=location.hash.slice(1),el=h&&document.getElementById(h);
+    show(h==='tab=details'||el&&document.getElementById('details').contains(el)?'details':'summary');
+    if(el)el.scrollIntoView()}
+  tabs.forEach(function(b,i){b.onclick=function(){show(ids[i]);history.replaceState(null,'','#tab='+ids[i])};
+    b.onkeydown=function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){show(ids[1-i],true);history.replaceState(null,'','#tab='+ids[1-i])}}});
+  window.addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>
+</main>
+</body>
+</html>

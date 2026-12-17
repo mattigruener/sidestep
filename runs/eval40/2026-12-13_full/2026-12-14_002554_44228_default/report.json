@@ -1,0 +1,342 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "06:56",
+      "arrive": "07:18",
+      "extra_min": 3.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_fc6d0d50e7",
+          "name": "Loughrey Walkway",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.365019,
+          "lon": -71.086484,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 421.82149643979835,
+          "at": "07:02",
+          "open": true
+        },
+        {
+          "id": "p_00b9f5e530",
+          "name": "Kendall Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.362691,
+          "lon": -71.085905,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 429.5,
+          "at": "07:10",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 22.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:56, arrive 07:18"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.378,
+          "b": 0.306,
+          "diff": -0.072,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.435,
+          "diff": 0.039,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.285,
+          "diff": 0.124,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.375,
+          "diff": 0.067,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.763,
+          "diff": -0.05,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.174,
+          "b": 0.182,
+          "diff": 0.008,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.127,
+          "diff": -0.084,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.658,
+          "b": 0.728,
+          "diff": 0.07,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.075,
+          "b": 0.074,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.465,
+          "b": 0.38,
+          "diff": -0.085,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.101,
+          "diff": 0.018,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.166,
+          "diff": -0.029,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.143,
+          "diff": 0.138,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.16,
+          "diff": 0.085,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "people"
+      ],
+      "evidence": [
+        "feat-19",
+        "psyc-14",
+        "psyc-20"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r7",
+      "depart": "18:00",
+      "arrive": "18:27",
+      "extra_min": 8.0,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_6f9ee1f65e",
+          "name": "Tatte Bakery & Cafe",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.364936,
+          "lon": -71.082691,
+          "hours": "Mo-Sa 07:00-20:00; Su 08:00-19:00",
+          "hours_source": "osm",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1094.8,
+          "at": "18:15",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 24.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.0 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:27"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.376,
+          "b": 0.292,
+          "diff": -0.084,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.31,
+          "diff": -0.086,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.275,
+          "diff": 0.114,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.275,
+          "diff": -0.033,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.772,
+          "diff": -0.041,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.066,
+          "b": 0.113,
+          "diff": 0.047,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.148,
+          "diff": -0.063,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.672,
+          "diff": 0.001,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.038,
+          "b": 0.029,
+          "diff": -0.009,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.507,
+          "b": 0.439,
+          "diff": -0.068,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.124,
+          "diff": 0.041,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.175,
+          "b": 0.178,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.065,
+          "diff": 0.06,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.26,
+          "diff": 0.185,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "culture",
+        "local"
+      ],
+      "evidence": [
+        "feat-19",
+        "psyc-14",
+        "psyc-20"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

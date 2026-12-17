@@ -1,0 +1,176 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "15:30",
+      "arrive": "15:47",
+      "extra_min": 12.7,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Danehy Park east edge (path and benches)",
+            "pt": [
+              42.3881,
+              -71.1368
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Danehy Park east edge (path and benches)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3881,
+          "lon": -71.1368,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 936.8,
+          "at": "15:37",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 4.1,
+        "route": 14.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+12.7 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:47"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Danehy Park east edge (path and benches): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.603,
+          "b": 0.772,
+          "diff": 0.169,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.558,
+          "b": 0.661,
+          "diff": 0.103,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.09,
+          "diff": -0.105,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.411,
+          "b": 0.846,
+          "diff": 0.435,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.911,
+          "b": 0.952,
+          "diff": 0.041,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.302,
+          "b": 0.341,
+          "diff": 0.039,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.064,
+          "b": 0.159,
+          "diff": 0.095,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.406,
+          "b": 0.345,
+          "diff": -0.061,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.124,
+          "b": 0.215,
+          "diff": 0.091,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.748,
+          "b": 0.889,
+          "diff": 0.141,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.336,
+          "diff": 0.127,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "soci-17",
+        "gaps-time-03",
+        "soci-13",
+        "soci-09"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

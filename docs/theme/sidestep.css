@@ -1,0 +1,22 @@
+/* Sidestep theme: one look across the team's pages (Inter, soft greys, white cards, the guide's blue).
+   Linked at the end of each page's <head> by docs/theme/apply_theme.py, so it overrides the page's own
+   colours and type without touching its layout. Remove the link to get the original page back. */
+:root{
+  --bg:#fafafa;--card:#fff;--panel:#fff;--ink:#111827;--fg:#111827;
+  --mute:#6b7280;--muted:#6b7280;--line:#e5e7eb;--soft:#f3f4f6;--chip:#f3f4f6;
+  --accent:#1d8bc0;--acc:#1d8bc0;
+  --display:"Inter",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif;
+}
+html,body{font-family:"Inter",system-ui,-apple-system,sans-serif!important;background:var(--bg)!important;color:var(--ink)}
+body{-webkit-font-smoothing:antialiased}
+h1{font-weight:700!important;letter-spacing:-.02em;line-height:1.12}
+h2{font-weight:700;letter-spacing:-.012em}
+h3{font-weight:600;letter-spacing:-.005em}
+a{color:var(--accent)}
+table{border-color:var(--line)!important;border-radius:12px;border-collapse:separate!important;border-spacing:0;overflow:hidden;background:#fff}
+th{background:#f3f4f6!important;color:var(--mute)!important;font-weight:600!important;font-size:12.5px!important;letter-spacing:.01em}
+th,td{border-color:var(--line)!important}
+.card,.panel,section.card,div.card{border-radius:14px!important;border-color:var(--line)!important;box-shadow:0 1px 2px rgba(17,24,39,.05)}
+button,select,input{font-family:inherit}
+code,pre,kbd{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+::selection{background:#d6ecf7}

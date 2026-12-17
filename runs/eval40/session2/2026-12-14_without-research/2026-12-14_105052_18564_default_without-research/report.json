@@ -1,0 +1,374 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "07:00",
+      "arrive": "07:34",
+      "extra_min": 7.8,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_3f689c47ae",
+          "name": "Blue Bottle",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.363478,
+          "lon": -71.08762,
+          "hours": "Mo-Su 07:00-18:00",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 446.1,
+          "at": "07:26",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 29.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.8 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:00, arrive 07:34"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.182,
+          "b": 0.213,
+          "diff": 0.031,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.307,
+          "diff": 0.044,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.228,
+          "diff": 0.066,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.271,
+          "diff": 0.021,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.681,
+          "diff": -0.011,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.185,
+          "b": 0.159,
+          "diff": -0.026,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.72,
+          "b": 0.756,
+          "diff": 0.036,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.026,
+          "b": 0.028,
+          "diff": 0.002,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.394,
+          "b": 0.376,
+          "diff": -0.018,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.019,
+          "diff": -0.006,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.214,
+          "b": 0.172,
+          "diff": -0.042,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.05,
+          "diff": -0.008,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.165,
+          "diff": 0.116,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "frontage",
+        "local"
+      ],
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M., & Dunn, E. W. (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People felt happier and more connected on days with more brief interactions with weaker ties, such as baristas.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "16:10",
+      "arrive": "16:46",
+      "extra_min": 9.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_11e20467e0",
+          "name": "Bench, Charles River Basin",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.358766,
+          "lon": -71.087283,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 0.0,
+          "dist_m": 16,
+          "at_min": 978.2,
+          "at": "16:18",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 35.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:46"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Charles River Basin: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.187,
+          "b": 0.128,
+          "diff": -0.059,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.389,
+          "diff": 0.126,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.144,
+          "diff": -0.018,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.294,
+          "diff": 0.044,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.623,
+          "diff": -0.069,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.211,
+          "b": 0.188,
+          "diff": -0.023,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.199,
+          "diff": 0.199,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.695,
+          "diff": -0.004,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.014,
+          "b": 0.013,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.454,
+          "b": 0.33,
+          "diff": -0.124,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.062,
+          "diff": 0.037,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.192,
+          "b": 0.13,
+          "diff": -0.062,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.102,
+          "diff": 0.044,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.042,
+          "diff": -0.007,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C., & Gross, J. J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination and its brain correlates, compared with a walk in a busy urban area.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "White, M. P., et al. (2019) Spending at least 120 minutes a week in nature is associated with good health and wellbeing. Scientific Reports",
+          "doi": "10.1038/s41598-019-44097-3",
+          "finding": "People with at least 120 minutes a week in nature reported higher wellbeing.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1038/s41598-019-44097-3",
+            "title": "Spending at least 120 minutes a week in nature is associated with good health and wellbeing",
+            "year": 2019,
+            "authors": "White, Alcock, Grellier",
+            "journal": "Scientific Reports"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset=utf-8><title>Cambridge synthetic weekdays: 300 people</title>
+<link rel=stylesheet href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>html,body{height:100%;margin:0;font:13px system-ui,sans-serif}#m{position:absolute;inset:0}
+#panel{position:absolute;top:10px;right:10px;z-index:1000;width:340px;max-height:calc(100% - 40px);overflow:auto;background:#fff;border-radius:8px;box-shadow:0 2px 8px #0003;padding:12px 14px}
+#panel h3{margin:0 0 4px;font-size:15px}.muted{color:#666}.trip{padding:5px 0;border-top:1px solid #eee}.t{font-variant-numeric:tabular-nums;color:#444}
+.lg span{display:inline-block;width:18px;height:0;border-top:3px solid;vertical-align:middle;margin:0 4px 0 8px}</style></head>
+<body><div id=m></div><div id=panel></div><script>
+const PEOPLE=__PEOPLE__, CITY=__CITY__;
+const m=L.map('m',{preferCanvas:false});
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',{attribution:'Tiles &copy; Esri',maxZoom:16}).addTo(m);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{opacity:.35,maxZoom:19}).addTo(m);
+const city=L.geoJSON({type:'FeatureCollection',features:CITY.map(g=>({type:'Feature',geometry:g}))},{style:{color:'#555',weight:1.5,fill:false,dashArray:'4 4'}}).addTo(m);
+m.fitBounds(city.getBounds());
+const panel=document.getElementById('panel');
+const intro=`<h3>300 synthetic Cambridge weekdays</h3><div class=muted>Each dot is a person's home. Click one to see their day.</div>
+<div class="lg muted" style="margin-top:8px"><span style="border-color:#374151;border-top-style:dashed"></span>walk<span style="border-color:#16a34a"></span>bike<span style="border-color:#ea580c"></span>car<span style="border-color:#DA291C"></span>transit (line colour)</div>`;
+panel.innerHTML=intro;
+const route=L.layerGroup().addTo(m), dots=L.layerGroup().addTo(m);
+const sty={walk:{color:'#374151',weight:3,dashArray:'4 5'},bike:{color:'#16a34a',weight:4},car:{color:'#ea580c',weight:4}};
+let selected=null;
+function show(pid){
+  const p=PEOPLE[pid]; route.clearLayers();
+  if(selected) selected.setStyle({radius:4,fillColor:'#2563eb'});
+  selected=marks[pid]; selected.setStyle({radius:7,fillColor:'#111'}); selected.bringToFront();
+  const b=L.latLngBounds([p.home,p.work]);
+  for(const [mode,name,color,pts] of p.segs){
+    const l=L.polyline(pts,sty[mode]||{color:color&&color!=='#nan'?color:'#00b4ff',weight:6}).bindTooltip(mode+(name?' '+name:''),{sticky:true}).addTo(route);
+    b.extend(l.getBounds());}
+  L.circleMarker(p.work,{radius:8,color:'#fff',weight:2,fillColor:'#9333ea',fillOpacity:1}).bindTooltip('work').addTo(route);
+  for(const [a,c,purpose,t] of p.stops) L.circleMarker([a,c],{radius:7,color:'#111',weight:1,fillColor:'#facc15',fillOpacity:1}).bindTooltip(purpose+' · '+t).addTo(route);
+  panel.innerHTML=intro+`<hr><h3>Person ${pid}</h3><div class=muted>${p.info}</div>`+
+    p.trips.map(([d,a,f,t,s,km])=>`<div class=trip><span class=t>${d}–${a}</span> ${f} → <b>${t}</b><br><span class=muted>${s} · ${km} km</span></div>`).join('')+
+    `<div class=muted style="margin-top:8px">● home &nbsp;<span style="color:#9333ea">●</span> work &nbsp;<span style="color:#ca8a04">●</span> other stop</div>`;
+  m.fitBounds(b.pad(0.25),{maxZoom:16});
+}
+const marks={};
+for(const [pid,p] of Object.entries(PEOPLE)){
+  marks[pid]=L.circleMarker(p.home,{radius:4,color:'#fff',weight:1,fillColor:'#2563eb',fillOpacity:.9}).on('click',e=>{L.DomEvent.stopPropagation(e);show(pid)}).bindTooltip('person '+pid).addTo(dots);}
+m.on('click',()=>{route.clearLayers();if(selected)selected.setStyle({radius:4,fillColor:'#2563eb'});selected=null;panel.innerHTML=intro;});
+</script></body></html>

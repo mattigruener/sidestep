@@ -1,0 +1,335 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r8",
+      "depart": "07:28",
+      "arrive": "07:56",
+      "extra_min": 0.8,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.2,
+        "route": 28.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.8 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:28, arrive 07:56"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.274,
+          "b": 0.373,
+          "diff": 0.099
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.457,
+          "b": 0.541,
+          "diff": 0.084
+        },
+        "frontage": {
+          "a": 0.231,
+          "b": 0.13,
+          "diff": -0.101
+        },
+        "green": {
+          "a": 0.349,
+          "b": 0.405,
+          "diff": 0.056
+        },
+        "safety": {
+          "a": 0.636,
+          "b": 0.755,
+          "diff": 0.119
+        },
+        "sun": {
+          "a": 0.239,
+          "b": 0.24,
+          "diff": 0.001
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0
+        },
+        "people": {
+          "a": 0.533,
+          "b": 0.481,
+          "diff": -0.052
+        },
+        "birdsong": {
+          "a": 0.113,
+          "b": 0.149,
+          "diff": 0.036
+        },
+        "air": {
+          "a": 0.265,
+          "b": 0.341,
+          "diff": 0.076
+        },
+        "history": {
+          "a": 0.152,
+          "b": 0.149,
+          "diff": -0.003
+        },
+        "dogs": {
+          "a": 0.273,
+          "b": 0.323,
+          "diff": 0.05
+        },
+        "culture": {
+          "a": 0.127,
+          "b": 0.125,
+          "diff": -0.002
+        },
+        "local": {
+          "a": 0.267,
+          "b": 0.138,
+          "diff": -0.129
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C., Gross, J. J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, compared with a walk along a busy urban road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Jachimowicz, J. M., Cunningham, J. L., Staats, B. R., Gino, F., Menges, J. I. (2021) Between home and work: Commuting as an opportunity for role transitions. Organization Science",
+          "doi": "10.1287/orsc.2020.1370",
+          "finding": "Commutes can work as a buffer between roles, and people who use them to transition do better at work and at home.",
+          "sweep": {
+            "paper": "10.1287/orsc.2020.1370",
+            "title": "Between Home and Work: Commuting as an Opportunity for Role Transitions",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1287/orsc.2020.1370",
+            "title": "Between Home and Work: Commuting as an Opportunity for Role Transitions",
+            "year": 2021,
+            "authors": "Jachimowicz, Cunningham, Staats",
+            "journal": "Organization Science"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 2,
+      "route_id": "r5",
+      "depart": "19:30",
+      "arrive": "19:54",
+      "extra_min": 1.4,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 23.0,
+        "route": 24.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+1.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:30, arrive 19:54"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 21.0,
+        "route": 22.4
+      },
+      "scores": {
+        "noise": {
+          "a": 0.172,
+          "b": 0.377,
+          "diff": 0.205
+        },
+        "lighting": {
+          "a": 0.997,
+          "b": 0.983,
+          "diff": -0.014
+        },
+        "canopy": {
+          "a": 0.372,
+          "b": 0.579,
+          "diff": 0.207
+        },
+        "frontage": {
+          "a": 0.35,
+          "b": 0.151,
+          "diff": -0.199
+        },
+        "green": {
+          "a": 0.331,
+          "b": 0.481,
+          "diff": 0.15
+        },
+        "safety": {
+          "a": 0.595,
+          "b": 0.779,
+          "diff": 0.184
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.0,
+          "diff": -0.006
+        },
+        "people": {
+          "a": 0.503,
+          "b": 0.423,
+          "diff": -0.08
+        },
+        "birdsong": {
+          "a": 0.035,
+          "b": 0.07,
+          "diff": 0.035
+        },
+        "air": {
+          "a": 0.44,
+          "b": 0.565,
+          "diff": 0.125
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.297,
+          "diff": -0.046
+        },
+        "dogs": {
+          "a": 0.188,
+          "b": 0.253,
+          "diff": 0.065
+        },
+        "culture": {
+          "a": 0.111,
+          "b": 0.153,
+          "diff": 0.042
+        },
+        "local": {
+          "a": 0.388,
+          "b": 0.123,
+          "diff": -0.265
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "lighting",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Sonnentag, S., Fritz, C. (2007) The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work. Journal of Occupational Health Psychology",
+          "doi": "10.1037/1076-8998.12.3.204",
+          "finding": "Psychological detachment and relaxation after work are linked to better well-being, and the study sets out how to measure them.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/1076-8998.12.3.204",
+            "title": "The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work.",
+            "year": 2007,
+            "authors": "Sonnentag, Fritz",
+            "journal": "Journal of Occupational Health Psychology"
+          }
+        },
+        {
+          "citation": "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C., Gross, J. J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "Time in nature reduced rumination.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

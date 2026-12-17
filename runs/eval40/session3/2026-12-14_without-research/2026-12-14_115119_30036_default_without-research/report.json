@@ -1,0 +1,311 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "06:46",
+      "arrive": "07:25",
+      "extra_min": 2.9,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 35.9,
+        "route": 38.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:46, arrive 07:25"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.175,
+          "b": 0.312,
+          "diff": 0.137
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.497,
+          "b": 0.524,
+          "diff": 0.027
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.171,
+          "diff": -0.024
+        },
+        "green": {
+          "a": 0.401,
+          "b": 0.434,
+          "diff": 0.033
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.79,
+          "diff": 0.067
+        },
+        "sun": {
+          "a": 0.153,
+          "b": 0.157,
+          "diff": 0.004
+        },
+        "water": {
+          "a": 0.012,
+          "b": 0.007,
+          "diff": -0.005
+        },
+        "people": {
+          "a": 0.675,
+          "b": 0.586,
+          "diff": -0.089
+        },
+        "birdsong": {
+          "a": 0.056,
+          "b": 0.088,
+          "diff": 0.032
+        },
+        "air": {
+          "a": 0.347,
+          "b": 0.459,
+          "diff": 0.112
+        },
+        "history": {
+          "a": 0.125,
+          "b": 0.126,
+          "diff": 0.001
+        },
+        "dogs": {
+          "a": 0.249,
+          "b": 0.268,
+          "diff": 0.019
+        },
+        "culture": {
+          "a": 0.148,
+          "b": 0.072,
+          "diff": -0.076
+        },
+        "local": {
+          "a": 0.141,
+          "b": 0.072,
+          "diff": -0.069
+        }
+      },
+      "cited_scores": [
+        "air",
+        "canopy",
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination and related brain activity compared with a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Basner et al. (2014) Auditory and non-auditory effects of noise on health. The Lancet",
+          "doi": "10.1016/S0140-6736(13)61613-X",
+          "finding": "Environmental noise causes annoyance and stress reactions, which is why a quieter route can feel better.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(13)61613-x",
+            "title": "Auditory and non-auditory effects of noise on health",
+            "year": 2014,
+            "authors": "Basner, Babisch, Davis",
+            "journal": "The Lancet"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "15:50",
+      "arrive": "16:28",
+      "extra_min": 2.4,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 35.9,
+        "route": 38.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:50, arrive 16:28"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.177,
+          "b": 0.329,
+          "diff": 0.152
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.497,
+          "b": 0.499,
+          "diff": 0.002
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.179,
+          "diff": -0.016
+        },
+        "green": {
+          "a": 0.401,
+          "b": 0.367,
+          "diff": -0.034
+        },
+        "safety": {
+          "a": 0.723,
+          "b": 0.794,
+          "diff": 0.071
+        },
+        "sun": {
+          "a": 0.04,
+          "b": 0.045,
+          "diff": 0.005
+        },
+        "water": {
+          "a": 0.012,
+          "b": 0.011,
+          "diff": -0.001
+        },
+        "people": {
+          "a": 0.694,
+          "b": 0.667,
+          "diff": -0.027
+        },
+        "birdsong": {
+          "a": 0.028,
+          "b": 0.041,
+          "diff": 0.013
+        },
+        "air": {
+          "a": 0.407,
+          "b": 0.497,
+          "diff": 0.09
+        },
+        "history": {
+          "a": 0.125,
+          "b": 0.109,
+          "diff": -0.016
+        },
+        "dogs": {
+          "a": 0.223,
+          "b": 0.227,
+          "diff": 0.004
+        },
+        "culture": {
+          "a": 0.148,
+          "b": 0.08,
+          "diff": -0.068
+        },
+        "local": {
+          "a": 0.141,
+          "b": 0.088,
+          "diff": -0.053
+        }
+      },
+      "cited_scores": [
+        "noise",
+        "safety",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Ulrich, Simons, Losito, Fiorito, Miles, Zelson (1991) Stress recovery during exposure to natural and urban environments. Journal of Environmental Psychology",
+          "doi": "10.1016/S0272-4944(05)80184-7",
+          "finding": "Recovery from stress was faster and more complete after exposure to natural scenes than to urban scenes.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0272-4944(05)80184-7",
+            "title": "Stress recovery during exposure to natural and urban environments",
+            "year": 1991,
+            "authors": "Ulrich, Simons, Losito",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

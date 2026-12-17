@@ -1,0 +1,135 @@
+{
+  "status": "submitted",
+  "pid": 18564,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r13",
+      "depart": "16:10",
+      "stops": [
+        {
+          "name": "Charles River path along Memorial Drive",
+          "pt": [
+            42.3572,
+            -71.0965
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave work at 16:10 and walk home by the Charles River path along Memorial Drive, then cut back into Cambridgeport, instead of going straight through the streets.",
+      "why": "Your days feel like commute, bench, commute, dinner, sleep. You walk both ways already, so a bit of river and trees on the way home is a small treat that needs no planning when you're tired. The route is 35.4 min instead of 26.4, so 9.0 extra minutes, inside your 10. You're home about 16:45, still in good daylight (sunset 18:37). Short walks near water and green raised mood in studies, and a different route from the usual one is linked to better days. I chose higher water and green as better for you.",
+      "evidence": [
+        "feat-06",
+        "psyc-07",
+        "feat-05",
+        "feat-00",
+        "psyc-21",
+        "psyc-14"
+      ],
+      "when": "After work, leaving 16:10",
+      "caveats": "I can't see the exact path, so check that the river path is pleasant and open when you walk it. Studies are mostly short-term and from other places (Barcelona beach, UK). Wet weather would make it less appealing, and the direct route is still there.",
+      "index": 0,
+      "arrive": "16:45",
+      "extra_min": 9.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path along Memorial Drive",
+            "pt": [
+              42.3572,
+              -71.0965
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path along Memorial Drive",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3572,
+          "lon": -71.0965,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 986.9,
+          "at": "16:27",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2"
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r14",
+      "depart": "07:01",
+      "stops": [
+        {
+          "name": "Charles River path along Memorial Drive",
+          "pt": [
+            42.3572,
+            -71.0965
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave 9 minutes earlier, at 07:01, and walk to work along the river path on Memorial Drive.",
+      "why": "Starting the day by the water with trees and birds gives you something to look forward to before the bench. The route is 35.4 min, so 9.0 extra minutes, and you still arrive at 07:36 for the start of work. The morning is already light (sunrise 06:35). Seeing trees and hearing birds went with better mood for hours.",
+      "evidence": [
+        "feat-06",
+        "psyc-07",
+        "feat-11",
+        "psyc-13",
+        "feat-05"
+      ],
+      "when": "Morning commute, leaving 07:01",
+      "caveats": "It costs you 9 minutes of morning time, which is a real trade-off. There is little margin if you stop along the way. Bird and mood findings come from observational studies and the route's greenery is modelled, not checked on the ground.",
+      "index": 1,
+      "arrive": "07:36",
+      "extra_min": 9.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path along Memorial Drive",
+            "pt": [
+              42.3572,
+              -71.0965
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path along Memorial Drive",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3572,
+          "lon": -71.0965,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 439.5,
+          "at": "07:20",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Try walking along the Charles River path on Memorial Drive for both of your commutes. Going in, leave at 07:01 and you'll still arrive at 07:36. Going home, leave at 16:10 and you'll be back around 16:45. Each walk takes about 9 minutes longer than your usual one. You get open water, trees and birdsong without planning anything, and you pass different streets from the usual ones. If the morning is too tight, just do the way home.",
+  "considered": "I tried other waypoints: Mass Ave near MIT (only +1 to +5 min, with little clear green or water gain), a point at 42.3568,-71.0935 (+11 min), a longer loop (+18 min), and a point at 42.3598,-71.0921 (+12 min). The last three were over budget. For the morning I started 9 minutes earlier so the route still gets there by 07:36. I didn't add a cafe stop because I couldn't confirm a place or its opening hours.",
+  "stats": {
+    "steps": 7,
+    "tool_calls": 16,
+    "input_tokens": 94594,
+    "output_tokens": 6947,
+    "cost_usd": 0.108,
+    "seconds": 62.8
+  },
+  "error": null
+}

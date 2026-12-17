@@ -1,0 +1,119 @@
+{
+  "status": "submitted",
+  "pid": 33470,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.3708,
+          -71.1148
+        ],
+        [
+          42.3744,
+          -71.117
+        ]
+      ],
+      "depart": "08:50",
+      "stops": [
+        {
+          "name": "Weeks Footbridge, Charles River bank",
+          "pt": [
+            42.3708,
+            -71.1148
+          ],
+          "minutes": 2
+        },
+        {
+          "name": "Harvard Yard",
+          "pt": [
+            42.3744,
+            -71.117
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave at 08:50 instead of 09:00. Walk to the river by the Weeks Footbridge and stand in the sun for a couple of minutes. Then cut north through Harvard Yard to work.",
+      "why": "You want to fall asleep faster, and the best-supported lever here is morning daylight outdoors. Studies link more daytime outdoor light with fewer insomnia symptoms (about 3–6% lower odds per extra hour) and shorter time to fall asleep. Commute light is where most people get it. The river bank and the Yard are open and tree-lined, so you get more direct morning sun and some greenery. This leaves your evenings alone. The route is only about 130 m longer than the usual one, plus a 2-minute pause, so about 4–5 extra minutes, within your 10. Leaving at 08:50 keeps the 09:14 start safe.",
+      "evidence": [
+        "feat-20",
+        "phys-05",
+        "phys-07",
+        "phys-10"
+      ],
+      "when": "Morning walk to work, leaving 08:50 (sunrise is 06:35, so it is full daylight)",
+      "caveats": "The evidence is observational and about total hours of outdoor time, so this short dose is small. I could not route or time it, so the extra minutes are my estimate. The coordinates are approximate. The pause is optional and you can skip it if you are running late. On a cloudy day the benefit is smaller.",
+      "index": 0,
+      "route_id": "r5",
+      "arrive": "09:14",
+      "extra_min": 9.8,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Weeks Footbridge, Charles River bank",
+            "pt": [
+              42.3708,
+              -71.1148
+            ]
+          },
+          "match": "osm",
+          "off_m": 323,
+          "id": null,
+          "name": "Weeks Footbridge",
+          "category": null,
+          "subcategory": "highway=footway",
+          "lat": 42.368863,
+          "lon": -71.117728,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 92,
+          "at_min": 534.1356457979398,
+          "at": "08:54",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Harvard Yard",
+            "pt": [
+              42.3744,
+              -71.117
+            ]
+          },
+          "match": "osm",
+          "off_m": 0,
+          "id": null,
+          "name": "Harvard Yard",
+          "category": null,
+          "subcategory": "tourism=yes",
+          "lat": 42.3744,
+          "lon": -71.117,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 3,
+          "at_min": 543.6954196565841,
+          "at": "09:06",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Here is one small change for your morning walk. Leave at 08:50 and swing down to the river by the Weeks Footbridge. Take a minute or two of morning sun, then cut up through Harvard Yard to work. It adds about 5 minutes. Morning light is one of the better-supported ways to fall asleep more easily at night. I haven't touched your evenings, because that time is yours.",
+  "considered": "I considered a calmer, quieter walk home at 23:00. The evidence on noise is about bedrooms, not walks home, and it was dropped, and an extra evening detour eats into your own time. The short evening walks to the activity and the meal are in the dark or at the wrong time of day for the daylight evidence. Cambridge Common and a longer riverside loop would risk going past the 10-minute budget. Only the morning trip has a real light benefit.",
+  "stats": {
+    "steps": 3,
+    "tool_calls": 4,
+    "input_tokens": 21872,
+    "output_tokens": 2784,
+    "cost_usd": 0.0446,
+    "seconds": 27.5
+  },
+  "error": null
+}

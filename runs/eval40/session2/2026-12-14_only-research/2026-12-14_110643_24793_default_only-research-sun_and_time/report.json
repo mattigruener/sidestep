@@ -1,0 +1,217 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 6,
+      "route_id": "r8",
+      "depart": "18:05",
+      "arrive": "18:31",
+      "extra_min": 17.0,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Porter Square Books & Cafe",
+            "pt": [
+              42.3886,
+              -71.1226
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Porter Square Books & Cafe",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3886,
+          "lon": -71.1226,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1094.3,
+          "at": "18:14",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r7",
+      "minutes": {
+        "baseline": 9.3,
+        "route": 23.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+17.0 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:05, arrive 18:31"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Porter Square Books & Cafe: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.343,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "no walking",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.409,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.152,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.336,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.802,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.145,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.0,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.576,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.063,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.482,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.221,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.274,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.116,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.188,
+            "unknown_share": 0.0,
+            "stop_min": 3.0
+          },
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:10",
+      "arrive": "16:54",
+      "extra_min": 18.1,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Killian Court lawn (MIT)",
+            "pt": [
+              42.3599,
+              -71.0925
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Killian Court lawn (MIT)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3599,
+          "lon": -71.0925,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "at_min": 979.6,
+          "at": "16:20",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 40.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+18.1 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:54"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Killian Court lawn (MIT): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.187,
+          "b": 0.453,
+          "diff": 0.266,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.309,
+          "diff": 0.046,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.134,
+          "diff": -0.028,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.24,
+          "diff": -0.01,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.811,
+          "diff": 0.119,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.211,
+          "b": 0.166,
+          "diff": -0.045,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.706,
+          "diff": 0.007,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.014,
+          "b": 0.029,
+          "diff": 0.015,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.454,
+          "b": 0.563,
+          "diff": 0.109,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.036,
+          "diff": 0.011,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.192,
+          "b": 0.122,
+          "diff": -0.07,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.087,
+          "diff": 0.029,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.036,
+          "diff": -0.013,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "McMahan, E. A., & Estes, D. (2015) The effect of contact with natural environments on positive and negative affect: A meta-analysis. The Journal of Positive Psychology",
+          "doi": "10.1080/17439760.2014.994224",
+          "finding": "Contact with natural settings is linked to higher positive affect and, to a lesser degree, lower negative affect.",
+          "sweep": {
+            "paper": "10.1080/17439760.2014.994224",
+            "title": "The effect of contact with natural environments on positive and negative affect: A meta-analysis",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1080/17439760.2014.994224",
+            "title": "The effect of contact with natural environments on positive and negative affect: A meta-analysis",
+            "year": 2015,
+            "authors": "McMahan, Estes",
+            "journal": "The Journal of Positive Psychology"
+          }
+        },
+        {
+          "citation": "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C., & Gross, J. J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination more than a walk in an urban setting.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

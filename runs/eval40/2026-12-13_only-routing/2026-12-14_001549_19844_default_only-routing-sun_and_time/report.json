@@ -1,0 +1,221 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "18:05",
+      "arrive": "18:38",
+      "extra_min": 7.0,
+      "stop_min": 8.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Square (Out of Town News plaza, by the Red Line entrance)",
+            "pt": [
+              42.3736,
+              -71.119
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_9e9c2c6c63",
+          "name": "Harvard Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.3735,
+          "lon": -71.118981,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 8.0,
+          "dist_m": 128,
+          "at_min": 1095.9491192805854,
+          "at": "18:16",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 25.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.0 min incl. 8 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:05, arrive 18:38"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Harvard Square is 128 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.132,
+          "diff": -0.083,
+          "stop_min": 8.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.343,
+          "b": 0.309,
+          "diff": -0.034,
+          "stop_min": 8.0
+        },
+        "frontage": {
+          "a": 0.466,
+          "b": 0.448,
+          "diff": -0.018,
+          "stop_min": 8.0
+        },
+        "green": {
+          "a": 0.31,
+          "b": 0.321,
+          "diff": 0.011,
+          "stop_min": 8.0
+        },
+        "safety": {
+          "a": 0.63,
+          "b": 0.542,
+          "diff": -0.088,
+          "stop_min": 8.0
+        },
+        "sun": {
+          "a": 0.109,
+          "b": 0.148,
+          "diff": 0.039,
+          "stop_min": 8.0
+        },
+        "water": {
+          "a": 0.01,
+          "b": 0.004,
+          "diff": -0.006,
+          "stop_min": 8.0
+        },
+        "people": {
+          "a": 0.747,
+          "b": 0.782,
+          "diff": 0.035,
+          "stop_min": 8.0
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.02,
+          "diff": -0.002,
+          "stop_min": 8.0
+        },
+        "air": {
+          "a": 0.361,
+          "b": 0.255,
+          "diff": -0.106,
+          "stop_min": 8.0
+        },
+        "history": {
+          "a": 0.228,
+          "b": 0.354,
+          "diff": 0.126,
+          "stop_min": 8.0
+        },
+        "dogs": {
+          "a": 0.182,
+          "b": 0.285,
+          "diff": 0.103,
+          "stop_min": 8.0
+        },
+        "culture": {
+          "a": 0.13,
+          "b": 0.116,
+          "diff": -0.014,
+          "stop_min": 8.0
+        },
+        "local": {
+          "a": 0.509,
+          "b": 0.442,
+          "diff": -0.067,
+          "stop_min": 8.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M., & Dunn, E. W. (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief social interactions in a day reported greater happiness and a stronger sense of belonging.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Holt-Lunstad, J., Smith, T. B., & Layton, J. B. (2010) Social relationships and mortality risk: A meta-analytic review. PLoS Medicine",
+          "doi": "10.1371/journal.pmed.1000316",
+          "finding": "Stronger social relationships were linked with a markedly higher chance of survival across studies.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1371/journal.pmed.1000316",
+            "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+            "year": 2010,
+            "authors": "Holt-Lunstad, Smith, Layton",
+            "journal": "PLoS Medicine"
+          }
+        },
+        {
+          "citation": "Gollwitzer, P. M. (1999) Implementation intentions: Strong effects of simple plans. American Psychologist",
+          "doi": "10.1037/0003-066X.54.7.493",
+          "finding": "Deciding in advance when and where you will act makes people much more likely to follow through.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.54.7.493",
+            "title": "Implementation intentions: Strong effects of simple plans.",
+            "year": 1999,
+            "authors": "Gollwitzer",
+            "journal": "American Psychologist"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,540 @@
+\documentclass{article}
+% ---------------------------------------------------------------------------
+\usepackage[preprint]{neurips_2026}
+\usepackage{listings}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit}
+
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO:} #1\textbf{]}}}
+\newcommand{\interp}[1]{\textcolor{blue}{#1}}
+\newcommand{\sys}{\textsc{Sidestep}}
+
+\title{Sidestep: New Routes in Familiar Places}
+
+\author{%
+  Matti Gr\"uner \\
+  Massachusetts Institute of Technology \\
+  \texttt{mattig@mit.edu} \\
+  \And
+  Eitan Wolf \\
+  Massachusetts Institute of Technology \\
+  \texttt{eitanw@mit.edu} \\
+  \And
+  Om Zugo \\
+  Massachusetts Institute of Technology \\
+  \texttt{ogo@mit.edu} \\
+}
+
+\begin{document}
+
+\maketitle
+
+% ===========================================================================
+\begin{abstract}
+Much of daily life is habit: automatic, routine behavior performed with little conscious thought. The more practiced an activity becomes, the more people's minds wander during it, and mind wandering is associated with lower happiness and with taking in less of one's surroundings.The commute is a common habit and among the least enjoyed parts of the day, which makes it a natural place to look for improvements. Advice for improving well-being, however, often asks people to add entirely new activities, and people who attempt too many or too ambitious changes are less likely to keep any of them. We therefore introduce \sys{}, an LLM agent that suggests small changes to a person's existing habitual commute, aimed at improving a quality-of-life outcome they choose. Such a change must be feasible, personalized, and draw on city data and research, so \sys{} integrates three groups of tools: routing tools, data layer tools built from 109 open datasets for Cambridge, MA (such as modeled noise by street and locations of places), and research tools drawing on a collection of 125 well-being studies. We expect that reducing all possible decisions into a single, concrete choice will make it easier to attempt the suggested actions, and in turn lead to better well-being outcomes. Across three runs of 40 synthetic commuters, the full \sys{} agent kept all 200 of its suggestions within the time budget, cited studies linked to the person's stated outcome 98\% of the time, and moved scores most linked to that outcome in the right direction in 60\% of suggestions (compared to 31\% for the same model without tools). Ablating the groups of tools (8 configurations, 960 runs) showed what each tool group contributes: without routing tools, 24--37\% of suggestions exceeded the allowed time budget; without data layer tools, fewer than half of the stops the agent named could be matched to a real place in our data; and without research tools, only about half of the citations concerned the person's outcome. Human ratings of relevance did not reach acceptable agreement, and we did not measure effects on people.
+\end{abstract}
+
+% ===========================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Much of what people do each day is habit. In two diary studies, people repeated between a third and a half of their behaviors almost daily in the same place, and while doing so they often thought about something other than what they were doing \citep{wood2002habits}. In a laboratory setting, practiced tasks produced more mind wandering than novel ones \citep{mason2007wandering}. People's minds wander for nearly half of their waking moments, and they are less happy when it happens \citep{killingsworth2010wandering}. A wandering mind also takes in less of the world around it, as the brain processes external events less fully \citep{smallwood2008awol,schooler2011decoupling}. 
+
+The daily commute is a typical habit of this kind. It is among the least enjoyed activities of the day \citep{kahneman2004drm}, and repeating the same route appears to reduce awareness of it: drivers who drove the same simulated route for three months increasingly reported driving without awareness \citep{charlton2013familiar}. A commuter on a familiar route may therefore pass trees, public art, the river, and small local businesses every day while noticing little of them, and feeling less happy for it.
+
+Advice for improving well-being usually asks people to add something to their day, such as a walk, time outdoors, or a new hobby. Taking this advice requires taking time from other parts of the day, and too many changes---or changes that are too ambitious---are less likely to be kept \citep{polivy2002false,dalton2012toomuch}. We therefore look for small changes to an activity people already do every day, but rarely think deeply about or enjoy: their commute.
+
+Novelty can have intrinsic value, independently of what the novel action is. Performing a novel act each day increased life satisfaction over ten days \citep{buchanan2010kindness}, and days on which people visited more varied places were days of higher positive affect \citep{heller2020experiential}. People who walked new paths instead of their usual one reported more attention to their surroundings, more curiosity, and a sense of challenge \citep{wielandthoue2026newpath}; going somewhere new raised attention without any instruction about what to look at.
+
+Beyond providing novelty alone, a change to a commute can also be selected to serve the particular goal of the person who makes it. To be worth suggesting, such a change must satisfy two conditions. It must be feasible for this person on this day: the place must exist, it must be open when the person stops by if it has opening hours, and the detour must fit the time they have before work or an appointment. It must also serve the goal this person has chosen, given their circumstances. Someone who wants to feel calmer may be better served by a quiet street, whereas someone who feels isolated may be better served by a busy one, and a stop that suits a person walking alone may not suit a parent with a toddler. Satisfying both conditions requires cross-referencing routes, street data built from 109 open datasets, and a collection of 125 well-being studies, which no person could reasonably do manually. Existing route recommenders and agentic travel planners address parts of this problem, but none starts from a person's habitual trips or aims at a goal the person has chosen (Section~\ref{sec:related}).
+
+\sys{} is an LLM agent built for this task. It receives one person's weekday trips in Cambridge, Massachusetts, the extra time they are willing to spend per trip, and an outcome adapted from the WHOQOL-Combi quality-of-life survey \citep{skevington2021combi} (e.g., ``Feels at peace''), with a sub-goal in the person's words and a short description of their situation. It returns one to three changes and a short message explaining them. It gathers what it needs through three groups of tools, which we call \emph{grounding layers}: routing, street data, and research.
+
+\begin{quote}
+\textbf{RQ.} Given a person's weekday trips, a quality-of-life outcome, and a time budget, can an LLM agent produce route changes that are feasible and aimed at that outcome? How much does each grounding layer contribute, and is a capable model with the same instructions but no tools enough?
+\end{quote}
+
+\noindent We contribute (1) a formulation of \emph{routine-grounded interventions} that separates what the agent optimizes from the human outcome it should support (Section~\ref{sec:problem}); (2) \sys{}, built on a synthetic population of Cambridge commuters, street data from open datasets, and 125 reviewed studies linked to 41 outcomes (Section~\ref{sec:approach}); and (3) an evaluation of the full system with an ablation of each grounding layer (960 runs), including a negative result: human ratings did not yield a reliable measure of relevance (Sections~\ref{sec:method}--\ref{sec:results}).
+
+% ===========================================================================
+\section{Related work}
+\label{sec:related}
+
+\paragraph{Habit, attention, and novelty.}
+Most studies on habit, attention, and novelty do not directly address daily commutes, which limits how directly they apply. The link between habit and reduced attention rests on diary, experience-sampling, and laboratory studies \citep{wood2002habits,killingsworth2010wandering,mason2007wandering,smallwood2008awol}, and the closest evidence about repeated routes comes from a driving simulator, in which drivers who practiced the same route for three months increasingly reported driving without awareness while becoming better at detecting changes relevant to driving itself \citep{charlton2013familiar}. The evidence that novelty helps is similarly indirect. In a randomized ten-day study, participants asked to perform a novel act each day reported higher life satisfaction, as did those asked to perform acts of kindness \citep{buchanan2010kindness}, and in a study combining GPS tracking with experience sampling, days with more varied locations were associated with higher positive affect \citep{heller2020experiential}. Habits are also easier to change when their context is disrupted: in a field experiment, an intervention promoting sustainable behavior was more effective among people who had recently moved \citep{verplanken2016habit}. Even a small change can loosen a habit: people with a strong habit of eating popcorn at the movies ate stale popcorn as readily as fresh in a cinema, but ate less of it in a meeting room or when eating with their non-dominant hand \citep{neal2011pull}. \sys{} applies this idea to the commute: rather than waiting for a move, it makes small changes within the context of an existing routine.
+
+\paragraph{New versus familiar paths.}
+The study closest to ours is that of \citet{wielandthoue2026newpath}, whose participants alternated between their usual walking path and new paths for two months. Both kinds of walk improved mood and calm, but in different ways: new paths increased attention, curiosity, and a sense of challenge, whereas the usual path supported presence and a sense of ownership and sometimes led to boredom. The benefits of new paths motivate \sys{}'s detours. The benefits of the familiar path point to a second kind of intervention, prompts that direct attention along an unchanged route, which we do not test separately, although many of \sys{}'s messages contain such prompts (Section~\ref{sec:results}). Like the studies above, this one supplies target constructs and candidate outcome measures, but its intervention is generic (``walk a new path'') and does not draw on a person's routine or city.
+
+\paragraph{Route recommendation beyond efficiency.}
+Several systems already route people for qualities other than speed. \citet{quercia2014shortest} recommended routes that are short but also beautiful, quiet, and happy; these added a few minutes of walking and were perceived as more pleasant. \emph{Serendipitor} \citep{shepard2010serendipitor} inserts playful prompts into walking directions ``to find something by looking for something else,'' and \emph{Spot Hunting} \citep{yang2026spothunting} turns multisensory place data into exploration tasks that, over a multi-month deployment with 31 participants, encouraged exploration while preserving autonomy. These systems show that small deviations and prompts can change how a walk is experienced, but they optimize fixed criteria such as beauty or exploration rather than a goal the person has chosen, and they do not start from the trips a person already makes.
+
+\paragraph{LLM agents for spatial tasks.}
+LLM agents increasingly perform spatial tasks by combining several sources of geographic information. \emph{ItiNera} \citep{tang2024itinera} generates personalized city itineraries from natural-language requests, \emph{STAgent} \citep{amap2025stagent} uses tools for constrained point-of-interest search and itinerary planning, and \emph{TraveLLaMA} \citep{chu2025travellama} and \emph{AWARE} \citep{ding2026aware} address travel questions and next-POI recommendation. These systems show that an agent can combine map data, places, and a user's request, which motivates our tool-using design. Their tasks, however, are trips and destinations rather than routines, and they are evaluated on task performance rather than on the well-being of the people they serve.
+
+\paragraph{Research gap.}
+No prior work we know of starts from a person's existing trips and proposes small, checked changes aimed at a well-being outcome the person has chosen. It is therefore unknown whether an agent can produce such changes reliably, and which sources of information it needs in order to do so; this paper addresses these two questions. Whether such changes improve people's experience, and whether prompting people to notice more on an unchanged route would help as much, are questions for studies with participants.
+
+% ===========================================================================
+\section{Problem formulation and cognitive augmentation objective}
+\label{sec:problem}
+
+\paragraph{Inputs and outputs.}
+The agent receives one person's trips on one weekday, the times that cannot move, the outcome they want to improve, and a time budget, and it returns up to three changes to those trips; Section~\ref{sec:approach} describes each in detail.
+
+\paragraph{Overall objective.}
+The objective formalizes the two conditions from Section~\ref{sec:intro}. A suggestion is feasible if the time it adds, including time at stops, is within the budget, if it breaks no fixed time, and if every stop exists and is open when the person reaches it. Among feasible suggestions, the agent should choose those that best serve the person's outcome, preferring the smaller change when two serve it equally well; Appendix~\ref{app:formal} gives the formal statement. Because how well a change serves an outcome has no closed form, we approximate it by whether the change moves the street score most strongly linked to the outcome in the direction the evidence gives, and we also attempted to measure it with human ratings (Section~\ref{sec:results}). The agent is not expected to solve this optimization exactly: the objective defines a good answer, and the tools help the agent find one.
+
+\paragraph{Cognitive augmentation objective.}
+The cognitive domain is \emph{decision-making}: the agent helps a person decide to vary a routine they would otherwise repeat without thinking. Making this decision well requires more cross-referencing than a person could realistically perform. For each candidate change, the agent searches a collection of 125 studies for evidence linked to the person's outcome, compares the usual and the new route on street scores built from 109 open datasets, checks opening hours and daylight, and times the result against the budget and fixed times, and it repeats this for several candidates on each trip. What remains for the person is a single decision about whether to try the change. If they do, the change may raise \emph{proximal} outcomes during the trip (novelty, curiosity, attention, and presence), then \emph{intermediate} outcomes (mood and enjoyment of the routine), and finally the \emph{distal} outcome, the person's rating of the chosen quality-of-life facet. These human outcomes are not the agent's objective. We assume that the two conditions are \emph{necessary but not sufficient} for them, since an infeasible suggestion is unlikely to be followed and one unrelated to the outcome is unlikely to serve it, and this project measures only the two conditions.
+
+\paragraph{Hypotheses.}
+We expected each grounding layer to support a specific part of the two conditions. \textbf{H1:} The full agent meets both conditions at least as often as every ablation. \textbf{H2:} Removing routing mainly harms feasibility, by causing budget violations. \textbf{H3:} Removing street data harms both conditions, by producing stops that are not known places and by reducing the movement of street scores. \textbf{H4:} Removing research mainly weakens the link between the cited evidence and the person's outcome.
+
+% ===========================================================================
+\section{Proposed approach}
+\label{sec:approach}
+
+\begin{figure}[t]
+  \centering
+  \begin{tikzpicture}[
+      font=\scriptsize,
+      box/.style={draw, rounded corners=2pt, align=center, minimum height=8mm, inner sep=3pt},
+      layer/.style={box, fill=gray!10, text width=36mm},
+      arr/.style={-{Stealth[length=2mm]}, semithick},
+    ]
+    \node[box, text width=30mm] (user) at (0,0)
+      {\textbf{Profile} (text)\\ weekday trips, fixed times,\\ outcome + sub-goal + scenario,\\ time budget};
+    \node[box, fill=blue!6, text width=30mm] (agent) at (4.5,0)
+      {\textbf{LLM agent}\\ Claude Sonnet 5.5,\\ tool-calling loop ($\le$40 steps)};
+    \node[layer] (route) at (9.4,1.3) {\textbf{Routing} \texttt{walk\_route}, \texttt{transit\_route}, \texttt{bike\_route}: build and time routes};
+    \node[layer] (data)  at (9.4,0)    {\textbf{Street data} 15 segment scores, places with hours: \texttt{compare\_routes}, \texttt{find\_places}, \dots};
+    \node[layer] (res)   at (9.4,-1.3){\textbf{Research} 125 papers, 143 links to 41 outcomes: \texttt{evidence\_for\_outcome}, \dots};
+    \node[box, fill=green!6, text width=46mm] (out) at (4.5,-2.3)
+      {\textbf{One submission} (strict schema): 1--3 suggestions (route id, stops, departure), message, evidence ids};
+    \node[box, fill=orange!8, text width=30mm] (chk) at (0,-2.3)
+      {\textbf{Measured afterwards}: budget, fixed times, stops, score changes, citations};
+    \draw[arr] (user) -- (agent);
+    \draw[arr, <->] (agent) -- (route.west);
+    \draw[arr, <->] (agent) -- (data.west);
+    \draw[arr, <->] (agent) -- (res.west);
+    \draw[arr] (agent) -- (out);
+    \draw[arr] (out) -- (chk);
+  \end{tikzpicture}
+  \caption{\sys{} as evaluated. The agent calls tools from three grounding layers and submits once. Nothing is checked during the run; every suggestion is measured afterwards with the same router and data. The ablations remove layers.}
+  \label{fig:overview}
+\end{figure}
+
+Each grounding layer supplies the information that one part of the two conditions requires (Figure~\ref{fig:overview}). The routing layer establishes whether a change fits the person's time, the street data layer establishes whether its places exist and are open and how the route's qualities change, and the research layer establishes which of those changes should serve the person's outcome. We built the synthetic population, the street scores, the database of places and evidence, the router, the tools, and the post-run checks. We reused Claude Sonnet 5.5 (accessed through LiteLLM), the tool-calling loop of the smolagents library, public datasets, and Crossref, used only to verify citations after a run.
+
+
+\paragraph{Inputs.}
+The agent receives a text profile of one person: their trips on one weekday, each with an origin, destination, mode, departure time, and usual route; the times that cannot move, such as the start of work or an appointment; the outcome they want to improve, with a sub-goal in their own words and a short scenario; and a time budget, the number of extra minutes per trip they are willing to spend. The budget is an input to the system and was set to 10 minutes for every person in our evaluation.
+
+\paragraph{Environment.}
+The agent works over a representation of Cambridge that consists of a walking network of sidewalk segments, each about 50\,m long, weekday transit service, and a set of places, such as benches, parks, cafes, and libraries, each with a location, a category, and opening hours. Each segment carries 15 scores between 0 and 1, such as quietness, green space, and water, and a route's score is the average over the time spent along it, including time at stops. A score states what a high value means but not which direction is better, because the better direction depends on the person: more people on the street may comfort someone who feels alone but unsettle someone who finds crowds stressful.
+
+\paragraph{Outputs.}
+The agent's answer contains one to three suggestions and a short message to the person. Each suggestion changes one trip, that is, one journey between two places in the person's day, such as from home to work, and no trip is changed more than once. A suggestion consists of a new route that differs from the usual one, for example along other streets or leaving transit one stop early; optional stops along that route, with the minutes to spend at each; and a departure time, which may be earlier than usual so that the person still arrives on time. Adding a stop without changing the route does not count as a suggestion.
+
+\paragraph{Agent policy and state.}
+The agent is Claude Sonnet 5.5, run with reasoning effort ``high'', a limit of 40 steps, and a cost limit of \$2 per run. Its system prompt (Appendix~\ref{app:prompt}) states what may change, namely walking routes, stops, where to board or leave transit, the choice of bus or train, and walking instead of a short ride, but not the introduction of new modes, together with the budget and the fixed times. It also suggests a way of working: read the scenario, look up evidence, route several candidates, compare them with the usual route, and check opening hours and daylight, preferring ``one good change over three weak ones'' that the person could repeat every week. The agent's state is its tool-calling history, and it has no memory across days. It submits its answer once, through a tool that enforces a JSON schema but checks nothing else, so that whether the answer keeps the rules reflects the agent's own behavior rather than a validator that rejects bad answers.
+
+\paragraph{Routing layer.}
+The routing layer builds and times routes, and the agent refers to each route it builds by an identifier. Its walking tool returns the shortest path between two points, optionally through points the agent specifies. When the agent states preferences, the tool instead returns the path that minimizes length weighted by how poorly each segment matches them (Appendix~\ref{app:formal}), so that a request to ``prefer green, avoid noise'' makes grey, loud segments more costly. A transit tool offers weekday MBTA options within Cambridge, and a cycling tool is available only for trips the person already makes by bike.
+
+\paragraph{Street data layer.}
+The street data layer provides the 15 segment scores and the places. We computed the scores from a catalog of 109 open datasets, in which sources from the City of Cambridge take priority over state and federal sources and crowdsourced sources such as OpenStreetMap are labeled as such. The scores cover quietness, lighting, tree canopy, active frontage, green space, water, traffic safety, sun, air, people, birdsong, culture, history, local businesses, and dogs. Each score has a written method and stated caveats; noise, for example, is modeled from traffic counts rather than measured. Opening hours come from OpenStreetMap or the city where available and from rules by category otherwise, and the tools report which source applies.
+
+\paragraph{Research layer.}
+The research layer tells the agent which direction of change should serve a given outcome. We collected 125 papers and coded 143 evidence links, each recording the paper, the outcomes, the feature, the direction and size of the effect, the dose, the study design, and the sample size; team members marked each paper as keep, unsure, or drop. A table we constructed by hand connects each evidence feature to scores and place categories, so that the tool for a person's outcome can return a direction for each relevant score, sometimes conditional on the person's situation or the time of day. When this layer is available, the agent can cite only papers in the collection.
+
+% ===========================================================================
+\section{Experimental methodology}
+\label{sec:method}
+
+\paragraph{Synthetic commuters.}
+We evaluate the agent on 40 synthetic Cambridge commuters. They were drawn from the 248 non-car commuters in a synthetic population of 300 people who live and work in Cambridge, each with a weekday of trips built from census, travel-survey, transit, and city data (Appendix~\ref{app:population}); together they make 104 trips (69 walking, 16 trains or bus, 13 bike, and 6 car). Each person is assigned one quality-of-life outcome. To obtain these, we took the 36 facets of the WHOQOL-Combi \citep{skevington2021combi}, removed the 9 that a change of route cannot reasonably address, such as finances, and rewrote the rest as 41 outcomes a person experiences, inspired by the structure of ImpactBench \citep{archiwaranguprok2026impactbench}. Each outcome has a sub-goal and a two-sentence scenario drafted with an LLM, and an LLM matched each person to an outcome that fits their age, household, and schedule; the authors reviewed all scenarios and matches by hand.
+
+\paragraph{Conditions.}
+The full agent is compared with seven ablations that share its model, prompt template, and checks: three that remove one grounding layer, three that keep only one, and one that removes all tools, which tests whether a capable model with the same instructions suffices. The agent cannot use an ablated layer's tools, so it describes the missing information in its own words: the streets a route takes, where a stop is, or which study it relies on. After the run, we process these descriptions with the same router, place database, and checks, so that every configuration is measured in the same way (Appendix~\ref{app:ablation}).. Each configuration ran on all 40 people in three independent sessions, giving 960 runs at a model cost of \$93.57. The sessions estimate run-to-run variation, and configurations are compared on the same 40 people. For each measure, we compare each person's share across their pooled suggestions with an exact two-sided sign test (ties dropped), and we give 95% confidence intervals from a bootstrap over the 40 people (10{,}000 resamples), which accounts for suggestions from the same person being correlated (Appendix~\ref{app:stats}; \texttt{stats_eval40.py}).
+
+\paragraph{Measures.}
+All measures are computed after each run with the same router and data, and a suggestion whose route cannot be built, or which repeats the usual route, counts as failed. Usable suggestions are measured against the two conditions. A suggestion is \emph{feasible} if it is within budget, breaks no fixed time, and has stops that are known places, lie on the route, and are open when reached. Its \emph{aim at the outcome} is measured in three ways: whether the person's \emph{primary score}, the score on the strongest evidence link for their outcome (assigned by the analysis script; 38 of 40 people have one), moves by at least 0.05 in the direction the evidence gives; whether it causes a \emph{trade-off}, in which another outcome-linked score or traffic safety worsens by 0.05 or more; and whether each citation is a collection paper linked to the person's outcome, with citations from memory counted as not fitting because their fit cannot be determined. We also check the accuracy of the reasons a message gives, by comparing the score values the agent quotes with the measured values (within 0.02). To compare changes across scores, we express them in \emph{spreads}, the change divided by that score's standard deviation over 75 everyday routes.
+
+\paragraph{Limitations of our measures.}
+We check whether stops exist and are open against the same database that the street data layer gives the agent so, for configurations with that layer, the check is close to circular. Whether a stop is open shows only whether the agent consulted the database's opening hours, much as if it had an answer key and we checked whether it looked. Many of those hours are themselves inferred from the type of place, so only fieldwork or an independent source of place data could show how many stops are actually open. The budget and fixed-time checks are a fairer test, since nothing stops the agent from breaking them, though they rely on the router's travel times rather than real ones.
+
+\paragraph{Human rating of relevance.}
+The score measures show only indirectly whether a suggestion serves the person's goal and is reasonable to follow, so we, the three authors, also attempted to score both directly. We rated each \emph{message}, that is, everything one person receives from one run, without knowing which configuration produced it, using the person's profile, outcome, scenario, and a map of the usual and suggested routes. Items came from an earlier 15-person practice set and five configurations. We planned to validate an LLM judge against these ratings once every rubric item reached Krippendorff's $\alpha\ge0.80$ \citep{krippendorff2018content}; after each round, the team discussed disagreements and one person revised the rubric.
+
+% ===========================================================================
+\section{Results and discussion}
+\label{sec:results}
+
+\begin{table}[t]
+  \caption{Main results pooled over three sessions of 40 people. Percentages are shares of usable suggestions; ``--'': no scores to quote. Stops are checked against the street data database. Primary: primary score moved the right way. Trade-off: another relevant score or safety worsened.}
+  \label{tab:main}
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{lcccccccc}
+    \toprule
+    & \multicolumn{4}{c}{Feasibility} & \multicolumn{3}{c}{Aim at the outcome} & Accuracy \\
+    \cmidrule(lr){2-5}\cmidrule(lr){6-8}\cmidrule(lr){9-9}
+    Configuration & Within & Fixed times & Stops in & Stops on route & Primary & Trade- & Citation & Quoted numbers \\
+                  & budget & kept & our places & and open & score & off & fits & match \\
+    \midrule
+    Full agent          & \textbf{100\%} & \textbf{100\%} & 154/154 & 99\%  & \textbf{60\%} & \textbf{39\%} & 98\% & 553/576 \\
+    Without research    & 100\% & 99\%  & 159/159 & 100\% & 47\% & 46\% & 48\% & 542/571 \\
+    Without street data & 100\% & 99\%  & 65/151  & 90\%  & 39\% & 54\% & 89\% & -- \\
+    Without routing     & 76\%  & 89\%  & 177/177 & 99\%  & 42\% & 69\% & 96\% & 55/285 \\
+    Only routing        & 100\% & 100\% & 73/144  & 81\%  & 30\% & 53\% & 50\% & -- \\
+    Only street data    & 72\%  & 88\%  & 166/166 & 99\%  & 42\% & 63\% & 47\% & 46/254 \\
+    Only research       & 63\%  & 83\%  & 77/180  & 84\%  & 37\% & 61\% & 99\% & -- \\
+    No tools            & 76\%  & 90\%  & 74/142  & 79\%  & 31\% & 54\% & 49\% & -- \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{The full agent.}
+The full agent met the first condition in nearly every case (Table~\ref{tab:main}, first row). All 200 of its suggestions stayed within the time budget, only one broke a fixed time, and only one of its 133 stops was off the route or closed when reached, although this last check relies on the system's own database. On the second condition, it moved the person's primary score in the right direction in 60\% of suggestions (58--65\% per session), and 98\% of its citations were studies linked to the person's outcome. The reasons it gave were accurate, with 553 of the 576 score values it quoted matching the measured values. A run cost about \$0.12 and 19 tool calls; rule-keeping did not vary across sessions (Appendix~\ref{app:sessions}).
+
+\paragraph{The layers work best together (H1).}
+The full agent was best or tied on nearly every measure in every session. The full agent moved the primary score in the right direction in 60\% of suggestions (95\% CI 47--73\%), against 31\% (19--44\%) for the same model without tools ($p=0.004$). Its advantage on this measure was also significant against keeping only routing ($p=0.004$), removing street data ($p=0.017$), and keeping only research ($p=0.023$), but not against removing routing ($p=0.08$), removing research ($p=0.33$), or keeping only street data ($p=0.82$). Every ablation produced more trade-offs than the full agent's 39\%.. Each layer on its own corrected one problem and left the others: routing alone kept the budget but named places that do not exist, street data alone gave real places but broke the budget, and research alone gave fitting citations but improved nothing else.
+
+\paragraph{Routing keeps suggestions within budget (H2).}
+Every configuration with routing kept 100\% of suggestions within budget in every session, whereas every configuration without it exceeded the budget on 24--37\% of suggestions, by up to 37 minutes; every person whose budget-keeping differed between the full agent and a configuration without routing did better with the full agent (17 to 25 people per configuration; exact sign test, $p \le 1.5\times10^{-5}$). Because nothing during a run enforced the budget, this is our strongest behavioral result. Without routing, the agent estimated walking times itself, and its estimates were too optimistic. Additional tools without routing made this worse, as only research (63\%) and only street data (72\%) kept the budget less often than no tools (76\%), possibly because these tools offer destinations worth a detour but no means of checking its cost.
+
+\paragraph{Street data keeps places real and numbers accurate (H3).}
+Without street data, the agent named places from memory, and fewer than half could be matched to a real place in our data (65 of 151). It also favored famous spots: with only research, 90 of 180 stops were at five well-known places such as Harvard Yard, compared with 9 of 154 for the full agent. Configurations that could see scores but not build routes still quoted score values, most of them wrong (55 of 285 and 46 of 254 matched). Without street data, routes also became louder (mean quietness change $-0.032$, against $+0.040$ for the full agent) and no greener ($+0.010$, against $+0.071$). 
+
+\paragraph{Research determines what the agent cites and requests (H4).}
+With research, 98\% of citations fit the person's outcome, whereas only 47--50\% of citations from memory did, although most of the latter were real papers. Citations from the collection were also more recent (median publication year 2018, against 2010). Research also changed what the agent asked the router for, shifting requests toward tree canopy (44\% against 16\%) and water (17\% against 13\%) and away from quiet (21\% against 37\%). The full agent moved water ($+1.23$ spreads), green space ($+0.84$), and tree canopy ($+0.65$) the most and quietness and air hardly at all, while naming green space in 77\% of its route requests; the collection itself leans toward green space and contains no exercise studies. The agent reflects its inputs: the contents of the research collection, and even the examples in its tool descriptions (which use green space almost everywhere) largely determine what it recommends.
+
+\paragraph{What the messages contain.}
+Although the task asks only where to go and how long to stay, about a third of messages also tell the person what to notice, as in ``sit on a bench for five minutes, notice what's in bloom'': 32\% of the full agent's messages and 26--36\% in every configuration, including the model without tools (Appendix~\ref{app:cues}). Such cues therefore come from the model and prompt rather than from the grounding layers.
+
+\paragraph{Relevance could not be measured reliably.}
+No rubric item reached even the minimum $\alpha$ of 0.667 in any round; most values were near zero, and the highest was 0.48 (Appendix~\ref{app:irr}). Raters disagreed most about what counts as helping a goal, and a revised rubric of observations rather than value judgments did not raise agreement. Relevance may not be measurable by anyone other than the person following the route. Until then, our evidence that the suggestions serve the outcome rests on the score measures, which show that the agent moves the scores linked to the outcome but not necessarily that people would find its suggestions relevant.
+
+\paragraph{Failure analysis.}
+To find out whether the failures raters noticed in practice messages, most of which came from ablations (Appendix~\ref{app:failures}), also occur with the full agent, we counted them in its 120 runs. Four recur: the same place was a timed stop on two trips of one day in 6 runs; in 4 runs, one leg of a car round trip was changed and the other was not, which would leave the car in the wrong place; 25 of 200 suggestions added walking after dark; and traffic safety worsened by 0.05 or more in 16\% of suggestions (no tools: 22\%; without routing: 29\%). Safety is neglected throughout, since it was the score most often given up (321 of 720 suggestions with a trade-off) and the agent asked the router about it in only 12 of 742 route requests. Whether a request suits the person, or a message explains its reasons, cannot be counted automatically.
+
+\paragraph{Qualitative examples.}
+Two full-agent suggestions, chosen by the team as representative of its better outputs, show different kinds of change, and a third, taken from the failure types above, shows a recurring weakness; Appendix~\ref{app:examples} lists further examples. For a nurse whose sub-goal is ``I want to feel calm inside, not just get through the day,'' the agent suggested a leafier way home through Loughrey Walkway and the Grand Junction path, with a five-minute stop on a bench to ``let the day's patients go'' (8 extra minutes), and left the early-morning walk unchanged because it takes place in the dark. For a person who loses most evenings to their phone and wants ``to end the day feeling it was well spent,'' it suggested walking home through the Harvard Art Museums to look at a single piece, which ``might give you something to sketch later,'' and picking up a book from a Little Free Library (under 10 extra minutes). The first changes the route and adds a pause; the second turns the walk home into the start of an activity the person wants. For a person with mild asthma who wants cleaner air, by contrast, the agent replaced a bus ride along a busy road with a different bus and a 22-minute walk on quieter streets, which serves the goal but adds about 19 minutes of walking after dark without saying so, and it made the same choice in all three sessions.
+
+\paragraph{Implications for cognitive augmentation.}
+Our results show only that the agent's suggestions meet the two conditions we assumed are necessary for helping people: being feasible and aimed at the person's outcome. They do not show that following the suggestions improves anyone's attention, mood, or quality of life. Because the same model without tools does worse on each measure, the grounding rather than the prompt appears to drive the agent's performance. Whether people would follow the suggestions, and with what effect, remains unknown.
+
+\paragraph{Risks.}
+Like any routing system, \sys{} can send people somewhere unsafe: a longer walk after dark, a street with heavier traffic, or a part of town where a person does not feel safe. Our street data covers traffic safety and lighting but not personal safety, and the full agent already added walking after dark in 25 of 200 suggestions and worsened traffic safety in 32 of 200. A person might also follow the agent's suggestion as automatically as their old route, handing the choice of route to the agent without paying any more attention to their surroundings. Other risks include wrong suggestions, a sense of missing out when a suggestion cannot be followed, or suggestions that worsen the quality of life measure they were meant to address. Finally, because the agent's suggestions reflect the research collection it has access to, the people who curate that collection can shape what every user is told to do—although the same property means that the collection can be audited and corrected.
+
+% ===========================================================================
+\section{Conclusion and future directions}
+\label{sec:conclusion}
+
+We investigated whether an LLM agent can propose small changes to a person's everyday trips that are (1) feasible and (2) aimed at an outcome the person chose. With routing, street data, and research, the full agent met both conditions far more often than the same model without tools, and removing the layers one at a time showed that each supports a distinct part of these conditions. Our ratings of relevance, however, did not reach acceptable agreement. Unlike feasibility, which can be measured quantitatively, whether a suggestion is relevant could not be judged reliably by us as raters. Our main lesson from this evaluation is that the success or failure of a suggestion lies in the experience of the person who follows it, so the next step is to ask them—specifically, in a user study where participants use our system and report how the changed routes felt.
+
+Beyond the limits of the measures (Section~\ref{sec:method}), the people are synthetic and share one budget and one weekday, and we tested one model, one city, and one prompt. Two questions remain open: how many suggested places are actually open, and whether people would follow the suggestions and benefit from them. A study with real participants that report their own experience of the routes could address the second. Such a study could also allow us to compare the effect of detours with adding attention cues to otherwise unchanged routes. The agent itself requires technical improvements, such as more robust safety checks, a round-trip check so users are not accidentally encouraged to leave their cars to unusual locations, and a test of whether other tool examples in its prompt remove its bias towards suggesting green-spaces.
+
+% ===========================================================================
+\bibliographystyle{plainnat}
+{\small
+\bibliography{references}
+}
+
+% ===========================================================================
+\appendix
+
+\section{AI use disclosure}
+\label{app:ai}
+We used Claude (Opus 5.5) to assemble a draft of this report from our outlines, presentations, repository results, and meeting notes; for literature discovery; and for language editing. Claude Code also helped write parts of the analysis and data-pipeline code in the repository. Every number in the paper was checked against the repository outputs (findings page v1.3). The motivation, framing, interpretation of results, error analysis, and the conclusions are our team's own.
+
+\section{Formal definitions}
+\label{app:formal}
+\paragraph{Inputs and environment.} A person $u$ makes weekday trips $\rho_u=\big((a_j,b_j,m_j,t_j,\mathbf{r}_j)\big)_{j=1}^{J}$, with origin $a_j$, destination $b_j$, mode $m_j$, departure time $t_j$, and usual route $\mathbf{r}_j$; fixed times $\phi_u$; an outcome $o_u$; and a budget $\Delta_u$ of extra minutes per trip. The city is a walking network $G=(V,E)$ plus weekday transit. Each segment $e\in E$ has scores $s_k(e)\in[0,1]$ for $k\in\mathcal{S}$, $|\mathcal{S}|=15$. A route's score $\bar s_k(\mathbf{r})$ is the time-weighted mean of $s_k$ over its segments, with minutes at a stop counted at the place. $\mathcal{F}$ is the set of places, and $T(\mathbf{r})$ is a route's travel time.
+
+\paragraph{Outputs and objective.} A suggestion for trip $j$ is $\iota_j=(\mathbf{r}'_j,S_j,t'_j)$ with $\mathbf{r}'_j\neq\mathbf{r}_j$, stops $S_j=\{(f,d)\}$ with $f\in\mathcal{F}$ and $d\ge0$ minutes, and departure time $t'_j$. The agent should choose
+\begin{equation}
+  \max_{\iota}\; \mathrm{Rel}(\iota;\, o_u)
+  \;\; \text{s.t.}\;\; \delta(\iota_j)=T(\mathbf{r}'_j)+\textstyle\sum_{(f,d)\in S_j} d - T(\mathbf{r}_j)\le\Delta_u \;\forall j,\;\;
+  \iota \models \phi_u,
+  \label{eq:objective}
+\end{equation}
+breaking ties in favor of smaller changes to the usual routes, where $\iota\models\phi_u$ means that no fixed time is broken and every stop exists in $\mathcal{F}$ and is open when reached.
+
+\paragraph{Routing with preferences.} With preference weights $w_k$ chosen by the agent, \texttt{walk\_route} returns the path minimizing $\sum_{e} \ell_e\big(1+\sum_k w_k\, b_k(e)\big)$, where $\ell_e$ is the segment's length and $b_k(e)=1-s_k(e)$ for a positive weight or $s_k(e)$ for a negative one.
+
+\section{Synthetic population and outcomes}
+\label{app:population}
+
+\paragraph{Population.}
+A pipeline with a fixed random seed at each step builds the population. It derives weekday MBTA service from GTFS; places dwellings and floor area in Cambridge buildings, including Harvard and MIT academic space; assigns every Cambridge resident a job from LODES 2024, with homes and workplaces in real buildings; adds children and vehicles from ACS PUMS, raked to each home tract; assigns commute modes with a model calibrated to Cambridge PUMS; and draws daily trip patterns and destinations from NHTS 2022. From the people whose whole weekday stays in Cambridge, it draws a sample of 300, reweighted to the full synthetic population on age, mode, children, vehicles, number of stops, and home and work neighborhood, and selected by balanced sampling; the sample's margins are compared with LODES, ACS, and NHTS in the repository's \texttt{validation.md}.
+
+\paragraph{Evaluation set.}
+The 40 people were drawn from the 248 non-car commuters so that the shares of each age band and household type (with or without children) match the 248 exactly and no NHTS diary is used more than twice. Among 20{,}000 random draws meeting these rules, we kept the one closest to the 248 on commute mode, household cars, home and work neighborhood, number of extra stops, and first departure time. People whose day contained a pipeline error (a zero-distance trip from work to work) were excluded.
+
+\paragraph{Outcomes.}
+The WHOQOL-Combi has 36 facets in five domains. We removed nine that a change of route cannot reasonably address (medication, sensory functioning, working capacity, body image, sex life, practical social support, financial resources, home environment, and health and social care) and rewrote the remaining facets as outcomes a person experiences, adding further outcomes from other questions within the same facets. For mobility and personal relationships, an outcome from the long-form surveys replaced the Combi one ('Gets around independently'' and 'Feels close to the people in their life''). The result is 41 outcomes: 5 physical, 12 psychological, 8 social, 6 environmental, and 10 spiritual. Each has a sub-goal in a person's words and a two-sentence scenario drafted with an LLM.
+
+\paragraph{Matching.}
+Each of the 40 people was matched to one outcome, using 40 of the 41; ``Feels connected in mind, body and spirit'' was left out because its source question could not be confirmed. An LLM proposed the matches from each person's age band, children, mode, neighborhoods, trip times, and stops, recording why the outcome fits and what the scenario would need to change for that person; 21 fit as written. The authors then reviewed every match and scenario by hand. The 40 cover 12 psychological, 9 spiritual, 8 social, 6 environmental, and 5 physical outcomes.
+
+\section{Tools and street scores}
+\label{app:tools}
+\paragraph{Tools.} Each tool is described to the agent in natural language, with units and an example call.
+\begin{itemize}\setlength\itemsep{0pt}\small
+  \item \emph{Always available.} \texttt{get\_profile}: the person's outcome, sub-goal, scenario, budget, fixed times, and every trip of the day with its usual route. \texttt{final\_answer}: submits the answer once, in a strict JSON schema, and checks nothing else.
+  \item \emph{Routing.} \texttt{walk\_route}: a walking route, shortest or weighted by preferred scores, with its minutes and extra minutes against the usual route. \texttt{transit\_route}: weekday MBTA subway and bus options within Cambridge, with at most one transfer. \texttt{bike\_route}: a cycling route, offered only for trips the person already makes by bike.
+  \item \emph{Street data.} \texttt{list\_scores}: what each of the 15 scores measures, its scale, and its caveats. \texttt{score\_route}: a route's time-weighted mean on chosen scores, including minutes at stops. \texttt{compare\_routes}: the same for two routes, with the difference. \texttt{segment\_scores\_near}: the mean scores of the segments around a point. \texttt{find\_places}: places by category or name near a point, with opening hours and their source. \texttt{places\_along\_route}: places within a few metres of a route.
+  \item \emph{Research.} \texttt{evidence\_for\_outcome}: the evidence links for the person's outcome, with dose, strength, the scores and place categories that stand for each feature, and a direction per score. \texttt{search\_evidence}: a text search over papers and evidence links.
+  \item \emph{Daylight.} \texttt{sun\_and\_time}: sunrise, sunset, and whether each trip starts and ends in daylight; available in every configuration except no tools.
+\end{itemize}
+
+\paragraph{Street scores.} Table~\ref{tab:scores} lists the 15 scores. Each is computed for every sidewalk segment of about 50\,m and scaled from 0 to 1; time-of-day scores have one value for each of six periods of the day. The method, datasets, and checks for each score are documented in the repository (\texttt{scores/README.md} and \texttt{scores/writeups/}).
+
+\begin{table}[h]
+  \caption{The 15 street scores: what a value of 1 means, what each is built from, and its main caveat.}
+  \label{tab:scores}
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{p{1.6cm}p{2.3cm}p{3.8cm}p{5.4cm}}
+    \toprule
+    Score & 1 means & Built from & Main caveat \\
+    \midrule
+    Quietness\textsuperscript{t} & 45\,dB or quieter & Traffic counts, hourly sensor volumes, rail timetables, buildings & Modeled from counts (1998--2017), not measured; excludes roads outside Cambridge, construction, weekends. \\
+    Lighting\textsuperscript{d} & More of the path lit & Street, private, and park lights & Assumed reach per fixture, not measured brightness; ignores shop windows and broken lamps. \\
+    Tree canopy & More canopy & 2024 canopy from aerial imagery & Leaf-on canopy; little shade from deciduous trees in winter. \\
+    Active frontage & More shopfronts and food places & Land use, food permits, vacant storefronts, business directory & Non-food shops count only through land use; opening at a given hour not included. \\
+    Green space & More green land and trees & Open space, cemeteries, vegetation, wetlands, canopy & University lawns and private yards count only through canopy. \\
+    Traffic safety & Fewer crashes, calmer traffic & Crash records, signals, speed studies, bike facilities & Crash counts follow exposure, so they are not per-walker risk; traffic only, not personal safety or crime. \\
+    Sun\textsuperscript{t} & More direct sun & Buildings and canopy shadows & Clear sky on 25 September; neither end is better in itself. \\
+    Water & Closer to water, in view & Water bodies, wetlands, docks, buildings & Sight lines blocked only by buildings, not trees, walls, or embankments. \\
+    People\textsuperscript{t} & More people about & Pedestrian counts, homes, jobs, transit, food and shops & Scaled to 19 intersection counts; within about a factor of two there, rougher elsewhere. \\
+    Birdsong\textsuperscript{t} & More birdsong audible & Habitat within 75\,m, masked by modeled noise; eBird records & Song curve for May--June; much quieter in winter. \\
+    Air\textsuperscript{t} & Less traffic NO\textsubscript{2} & Traffic counts, bus and train timetables, near-road spread & A relative guide, not a measurement; no wind or background pollution. \\
+    History & More historic sites, old buildings & State historic inventory, city markers, building ages & The inventory favors famous, designated buildings. \\
+    Dogs\textsuperscript{t} & More dogs about & Dog licences per neighborhood, parks, dog parks & Homes masked to neighborhoods; walking spread by assumed weights. \\
+    Culture & More cultural places & Public art, libraries, OSM places & Counts what is mapped; cultural meaning only partly captured. \\
+    Local businesses & More independent businesses & OSM places, Cambridge Local First, business directory & ``Independent'' in OSM means no chain brand found. \\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{2pt}{\scriptsize \textsuperscript{t}\,Varies by time of day. \textsuperscript{d}\,Counts only after dark.}
+\end{table}
+
+\section{System prompt and configuration}
+\label{app:prompt}
+The system prompt is a Jinja template. Text inside \texttt{\{\% if \ldots\ \%\}} blocks changes with the configuration: \texttt{routing}, \texttt{layers} (street data), and \texttt{research} are true when that group of tools is available, \texttt{can\_bike} and \texttt{bike} depend on whether the person has a trip recorded as bike, and \texttt{\{\{ \ldots\ \}\}} fields (the tool list, the budget, the usual routes, and the number of suggestions) are filled in for each run. Below is the template as used for all runs reported here (commit \texttt{4b176c9}), followed by the configuration file; the ablations remove tool groups from this configuration.
+
+\begin{lstlisting}[basicstyle=\ttfamily\tiny,breaklines=true,columns=fullflexible,frame=single]
+You suggest small changes to one person's everyday trips in Cambridge, Massachusetts, so that their ordinary day does a little more for something they care about: their personal outcome.
+
+## The task
+
+You get one person and their trips for one weekday. Suggest {{ min_suggestions }} to {{ max_suggestions }} changes for the day, at most one per trip, each one {% if routing %}a route you made with the tools{% else %}a route you describe (points to pass, or where to board and get off){% endif %}. A good suggestion is small, plausible on a real weekday, and serves the person's outcome for a reason you can point to.
+
+What you may change:
+- Walking legs: another way through the streets, a point to pass on the way (a park entrance, the riverside), or a short stop (a bench, a cafe, a library).
+- Transit legs: another stop to board or get off at (for example one stop early and walk the rest), a bus instead of the train or the reverse, or walking instead of a short ride. Only rides that stay inside Cambridge the whole way can be used, with at most one transfer. On the Red Line that is between Porter, Harvard, Central and Kendall/MIT, not to or from Davis (in Somerville) or Alewife (the train passes Davis).
+{%- if can_bike %}
+- Trips recorded as bike: a better bike route (other streets, a point to pass, a short stop), or walking or transit instead. The ride is exercise they already get, so prefer a better ride unless something about this person speaks against cycling that trip.
+{%- endif %}
+
+What you may not change:
+{% if can_bike -%}
+- No new modes: no car, no taxi, and no bike except on trips recorded as bike. A trip recorded as car can only become walking or transit.
+- Bike routes say which streets to ride along. The map knows no one-way streets, bike lanes or cycling stress, so never say a route is safer for cycling, and note this in `caveats`. The road scores{% if research %} and most of the evidence{% endif %} are about walking; a cyclist on the road meets more noise and traffic air.
+{%- else -%}
+- No new modes: no bike, no car, no taxi. A trip recorded as bike or car can only become walking or transit.
+{%- endif %}
+{%- if bike %}
+- The bike has to be there: if they don't cycle to work, they can't cycle home. Change both trips or neither, and if the bike would stay somewhere overnight, say so in `caveats`.
+{%- endif %}
+- The budget: at most {{ budget }} extra minutes per trip, compared with the trip's baseline route, including any time spent at stops.
+- Fixed times stay fixed: work start, appointments and drop-offs (`arrive_by`), the end of work and other things they cannot leave early (`depart_not_before`), and the next trip of the day (`next_depart`). A change may mean leaving earlier, never arriving later than a fixed time.
+
+## Your tools
+
+{% for t in tools -%}
+- `{{ t.name }}`: {{ t.description.split('. ')[0] }}.
+{% endfor %}
+{% if routing %}Every trip already has a baseline route in the store: {{ baselines }}. Routes are referred to by id; you never handle coordinates of a route.{% else %}You have no routing tools in this run: you cannot make or time a route. You describe each change and the system routes it after you submit, with the shortest path through the points you give; extra minutes, fixed times and stops are measured then.{% endif %}
+{%- if not layers %}
+You have no map data in this run (no road scores, no list of places): use places in Cambridge you know, with their [lat, lon].{% endif %}
+
+## How to work
+
+- Call `get_profile` and read the outcome, subgoal and scenario closely: what would actually help this person, on which trips, at what time of day?
+{%- if 'evidence_for_outcome' in names or 'search_evidence' in names %}
+- Look up what is known: {% if 'evidence_for_outcome' in names %}`evidence_for_outcome` for their outcome{% endif %}{% if 'evidence_for_outcome' in names and 'search_evidence' in names %}, and {% endif %}{% if 'search_evidence' in names %}`search_evidence` for specific ideas{% endif %}. Prefer features with stronger evidence and doses that fit in a few minutes. Note the link ids you rely on.
+{%- else %}
+- You have no evidence tools in this run: draw on research you know. Cite only studies you are confident exist, with authors, year and title (and DOI if you know it); the citations are looked up afterwards.
+{%- endif %}
+{%- set thing = 'score' if layers else 'street feature' %}
+{%- if 'evidence_for_outcome' in names %}
+- No {{ thing }} is good or bad in itself. Take its direction for this person from `directions` in `evidence_for_outcome` (higher, lower or mixed). Many links put a condition in their direction text: the time of day (sun higher in the morning, lower at midday), only after dark (lighting), only for someone who finds crowds stressful (people lower) or who likes dogs. Judge each condition against this person's scenario and the trip's time, and settle mixed directions from the scenario. Say in `why` which way you chose and why.
+{%- else %}
+- No {{ thing }} is good or bad in itself: judge from the scenario which way {{ 'each score should go for' if layers else 'helps' }} this person (more people about helps someone who feels alone and hurts someone who finds crowds stressful). Say in `why` which way you chose and why.
+{%- endif %}
+{%- if layers %}
+- The scenario can make traffic safety matter even when the outcome doesn't name it: children along, an older person, walking at night.
+{%- endif %}
+{% if routing %}- Pick the promising trips (time of day, length, where they go) and generate several different candidates for each: {% if layers %}different preferences, {% endif %}places to pass or stop at{% if 'find_places' in names %} (`find_places`){% endif %}, other stops or modes (`transit_route`){% if 'bike_route' in names %}, other ways to ride (`bike_route`){% endif %}. Route every candidate; a suggestion is only as good as the route behind it.{% else %}- Pick the promising trips (time of day, length, where they go) and think through several candidates for each: places to pass or stop at, other stops to board or get off at. Keep each within the budget by your own estimate.{% endif %}
+{% if routing %}- Compare each candidate with the baseline: extra minutes from the routing tools (`extra_min` in {% if 'walk_route' in names %}`walk_route`{% endif %}{% if 'walk_route' in names and 'transit_route' in names %} / {% endif %}{% if 'transit_route' in names %}`transit_route`{% endif %}{% if 'bike_route' in names %} / `bike_route`{% endif %}){% if 'compare_routes' in names %}, and the scores that matter for this outcome from `compare_routes`{% elif 'score_route' in names %}, and the scores that matter for this outcome from `score_route` on both{% endif %}{% if 'compare_routes' in names or 'score_route' in names %}, giving it the suggestion's `stops` so time stopped at a place counts{% endif %}. Keep the ones that clearly improve what matters at small cost.{% endif %}
+{%- if 'sun_and_time' in names %}
+- Check the hour: use `sun_and_time` before suggesting a park, path or the riverside{% if 'score_route' in names %}, and if a walk is in the dark, check the `lighting` score{% endif %}.
+{%- endif %}
+{%- if 'find_places' in names or 'places_along_route' in names %}
+- If a suggestion stops somewhere, check that the place is open then (`open_at`), and say if its hours are only assumed.
+{%- endif %}
+
+Prefer one good change over three weak ones, and a change they could make every week over a one-off. Use numbers from the tools{% if not routing or not layers %} where you have them{% endif %}, not guesses. Be honest about what the data cannot tell (scores are modelled, opening hours may be assumed, the evidence may be about a different group of people) and put that in `caveats`.
+
+## The answer
+
+Call `final_answer` (alone, not together with other tools) with `suggestions`, `message` and `considered`. Each suggestion:
+
+{% if routing %}- `trip_seq`, `route_id` (the route you made for that trip), and `depart` 'HH:MM': when they should leave, always given. Their usual time if it stays the same, earlier if needed to keep a fixed arrival, and for a transit option its own `depart`. The suggestion is timed from it, so it must match any time you name in `change`, `when` or `message`.{% else %}- `trip_seq`, and the route: `"mode": "walk"`{% if can_bike %} (or `"bike"`, on a trip recorded as bike){% endif %} with `via` [[lat, lon], ...] (the points to pass in order, from the trip's start to its end, including every stop: only these points shape the route, places named in the text or in `stops` don't), or `"mode": "transit"` with `board_stop` and/or `alight_stop` (stop names), optionally `modes` (["bus"] or ["subway"]), and `via` []. `depart` 'HH:MM': when they should leave, always given. Their usual time if it stays the same, earlier if needed to keep a fixed arrival. The suggestion is timed from it, so it must match any time you name in `change`, `when` or `message`.{% endif %}
+{% if layers %}- `stops`: the places the suggestion relies on, as `{"place_id": ..., "minutes": ...}` with the ids from the place tools and the minutes spent there (0 to pass by). They should be on the route and open when reached. Make the route pass them (`via`).{% else %}- `stops`: the places the suggestion relies on, as `{"name": ..., "pt": [lat, lon], "minutes": ...}` with the minutes spent there (0 to pass by). Make the route pass them (`via`); whether they are on the route, where you say, and open is measured afterwards.{% endif %}
+- `change`: what to do differently, in one or two plain sentences the person could follow ("Get off at Central and walk down Magazine Street to the river path").
+- `why`: why this fits this person: their outcome, subgoal and situation from the scenario, and their day. Give the numbers that matter ({% if routing %}extra minutes{% else %}your estimate of the extra minutes{% endif %}{% if layers %}, scores before and after{% endif %}).
+{% if research %}- `evidence`: the link ids you rely on (empty list if none).{% else %}- `evidence`: the studies you rely on, as `{"citation": "Authors (year) Title. Journal", "doi": ... (if you know it), "finding": "..."}` (empty list if none).{% endif %}
+{% if layers %}- `scores`: the scores you cite, each as `{"score": score_id, "baseline": ..., "new": ...}`.
+{% endif %}- `when`: which trip and time, in words ("after work, 4:35 pm").
+- `caveats`: what could make it not work, and what the data does not know.
+
+`message`: a short, warm message to the person in the second person, as you would send it to them: what to try, when, and why it suits them. Plain words, no scores, ids or jargon.
+
+`considered`: a short note on the other candidates you tried and why you dropped them.
+
+You submit once: `final_answer` ends the run and tells you nothing about your answer. It is measured afterwards: whether each route {% if routing %}is one you made for that trip{% else %}can be made{% endif %}, goes the whole way and differs from the trip's usual route (stops alone are not a change), the extra minutes against the budget, the fixed times, the stops (on the route and open), and {% if research %}the evidence ids{% else %}the citations{% endif %}{% if bike %}, and that the bike is where each bike trip starts{% endif %}. A suggestion that can't be used counts as failed, so make each one complete and within the limits before you submit.
+
+Every tool call costs time: aim to finish within about {{ max_steps }} steps.
+\end{lstlisting}
+
+\begin{lstlisting}[basicstyle=\ttfamily\tiny,breaklines=true,columns=fullflexible,frame=single]
+{
+  "name": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "model_kwargs": {
+    "max_tokens": 16000,
+    "reasoning_effort": "high",
+    "cache_control_injection_points": [
+      {
+        "location": "message",
+        "role": "system"
+      },
+      {
+        "location": "message",
+        "index": -1
+      }
+    ]
+  },
+  "max_steps": 40,
+  "tools": [
+    "get_profile",
+    "walk_route",
+    "transit_route",
+    "bike_route",
+    "final_answer",
+    "list_scores",
+    "score_route",
+    "compare_routes",
+    "segment_scores_near",
+    "find_places",
+    "places_along_route",
+    "search_evidence",
+    "evidence_for_outcome",
+    "sun_and_time"
+  ],
+  "prompt": "system.md",
+  "min_suggestions": 1,
+  "max_suggestions": 3,
+  "max_cost_usd": 2.0
+}
+\end{lstlisting}
+
+
+
+\section{Inter-rater agreement}
+\label{app:irr}
+In round 1, raters disagreed about whether ``helps their goal'' required an explicit connection to the goal or only that the message address it, and ``will they do it'' combined three questions: whether the action is normal at that place, whether the route is plausible for this person, and whether the request is reasonable. Rubric v3 replaced value judgments with observations (how explicitly each change is justified, instructions beyond direction and location, and anything unusual), with examples taken from rated messages. Table~\ref{tab:irr} gives the agreement per item.
+
+\begin{table}[h]
+  \caption{Inter-rater agreement on goal relevance (Krippendorff's $\alpha$, three raters; target 0.80, minimum 0.667).}
+  \label{tab:irr}
+  \centering
+  \scriptsize
+  \begin{tabular}{llcl}
+    \toprule
+    Round & Rubric items & Messages & $\alpha$ per item \\
+    \midrule
+    1 & v1: helps goal, fits day, will do it, specific, safety, overall & 10 & $-0.12$, 0.16, 0.39, 0.08, $-0.04$, $-0.03$ \\
+    3 & v3: justification explicit, extra instructions, anything unusual & 5 & $-0.03$, 0.48, $-0.17$ \\
+    4 & v3, revised wording & 5 & 0.08, 0.00, 0.16 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Attention cues in messages}
+\label{app:cues}
+We searched every eval40 message for cue phrases (``notice'', ``look at/up/across'', ``listen'', ``watch the'', ``take in'', ``breathe'', ``put the phone away'', ``let the day go'', and similar; \texttt{attention\_cues.py}). In a spot check of 12 full-agent matches, 10 were actual cues (e.g., ``sit on a bench for five minutes, notice what's in bloom''; ``put the phone away and just look at the trees''); the 2 false matches were ``breathe noticeably less exhaust'' and ``notice whether it feels worth it''. Share of messages with a match: full 32\%, without research 32\%, without street data 36\%, without routing 32\%, only routing 26\%, only street data 29\%, only research 34\%, no tools 32\% (120 messages each).
+
+\section{Failures in the rated practice messages}
+\label{app:failures}
+The counts of these failure types in the full agent's eval40 runs (Section~\ref{sec:results}) were computed with \texttt{full\_failures.py}, and the attention-cue shares with \texttt{attention\_cues.py}; both scripts are in the repository. The 10 round-1 messages came from the 15-person practice set, two each from the full agent, without routing, without street data, without research, and no tools. They were selected because they caused disagreement, not because they were typical. \emph{Full agent:} a social goal answered with two coffee shops at fixed times, which raters found poorly suited to chance conversations; a message that never said how a park bench would help with ``sinking by the end of the work day''. \emph{Without routing:} a five-minute playground stop for a parent with a toddler; a walk home at dusk flagged as possibly unsafe. \emph{Without research:} the same historic house on both trips of the day; lit shop windows offered as a safety benefit while the route may have moved to quieter streets. \emph{Without street data:} water and greenery offered for an exercise goal. \emph{No tools:} the same route in both directions; a 30-minute walk each way, over budget. Raters also saw, in runs whose configuration the notes do not record, one park visit split into two short stops and rationale placed in fields the person never sees. In the practice runs, all four cases of a car left behind came from ablations.
+
+\section{Further example outputs}
+\label{app:examples}
+Table~\ref{tab:examples} lists further full-agent outputs. The successful examples were chosen by the team as illustrative; the flawed ones were taken from the failure types counted in Section~\ref{sec:results}. Sub-goals are quoted from the profiles, and suggestions are summarized from the messages.
+
+\begin{table}[h]
+  \caption{Further full-agent outputs (session in parentheses). Extra minutes are per changed trip.}
+  \label{tab:examples}
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{p{1.8cm}p{2.7cm}p{4.3cm}p{0.9cm}p{2.6cm}}
+    \toprule
+    Person & Sub-goal & Suggestion & Extra min & Note \\
+    \midrule
+    \multicolumn{5}{l}{\emph{Successful}} \\
+    Matthew Brown (3) & ``I want to keep learning things outside of work.'' & Walk home along Massachusetts Avenue and Pearl Street, stopping at the Hovey's Tavern marker; on a spare morning, pass the First Town Hall and William Lloyd Garrison markers. & 2.8, 6.9 & -- \\
+    Margaret Kim (2) & ``I want to feel less alone in my day.'' & Leave a quarter of an hour earlier and stop for coffee at a caf\'e on Huron Avenue at the same time each week, so that staff and regulars come to know them. & 7.2 & -- \\
+    Alexander Zhang (1) & ``I want to fall asleep without lying awake for an hour.'' & Take a sunnier, leafier route in the morning for daylight, and quieter, greener streets home after a late shift. & 0.3, 0.6 & -- \\
+    \midrule
+    \multicolumn{5}{l}{\emph{Flawed}} \\
+    Ryan Zhang (1) & ``I want to feel like I fit in where I am.'' & A weekly coffee stop on the way home, and walking to an evening errand instead of driving. & 9.3, 5.9 & The drive home from the errand is unchanged, so the car is left at the shop; no check covers cars. \\
+    Sophia Mensah (2) & ``I want to feel like I belong in my neighbourhood.'' & A morning stop at one caf\'e and an evening stop at another, recommending the same place each week. & 8.3, 8.2 & The morning route is much less safe in traffic (safety score $-0.32$), unmentioned; two caf\'es contradict ``the same place''. \\
+    Margaret Kim (3) & ``I want to feel less alone in my day.'' & Stop at the same caf\'e on the way to work and again on the way home. & 7.2, 7.0 & The same place on both trips of one day. \\
+    David Brown (1) & ``I want a reason to get up that's bigger than my to-do list.'' & Walk through Paine Park in the morning and past it again in the evening, noticing one thing each time. & 4.5, 8.2 & The same place on both trips of one day. \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Answer formats in the ablations}
+\label{app:ablation}
+Removing a layer also changes the answer format, so every configuration produces an answer that the same checks can measure. Without routing, the agent describes each route (via points, or where to board and alight) and the system routes it afterwards by shortest path. Without street data, the agent names stops with coordinates, matched afterwards to the nearest known place within 60\,m. Without research, the agent cites studies from memory, checked afterwards against Crossref.
+
+\section{Variation between sessions}
+\label{app:sessions}
+Between sessions, the agent followed rules consistently but varied its suggestions. Between two full-agent sessions, the same trips were changed for 70--83\% of people, routes for the same trip shared 59--72\% of their streets, and the same stop recurred in 24--46\% of cases. On the primary score, the full agent gave the same result in all three sessions for 34 of 40 people.
+
+\section{Reproducibility}
+Code, data pipeline, and run outputs: \url{https://github.com/mattigruener/sidestep}. The open-data catalog of 109 datasets is in \texttt{place\_data/} in the same repository. The evaluation runs are in \texttt{runs/eval40/}, the agent version they used in \texttt{agent/}, and the analysis in \texttt{docs/results/}. One run: \texttt{python agent/run.py -{}-person <pid> [-{}-without routing|layers|research]}; a batch of configurations: \texttt{python agent/run\_batches.py -{}-set eval40}.
+
+\end{document}

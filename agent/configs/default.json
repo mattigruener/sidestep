@@ -1,0 +1,39 @@
+{
+  "name": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "model_kwargs": {
+    "max_tokens": 16000,
+    "reasoning_effort": "high",
+    "cache_control_injection_points": [
+      {
+        "location": "message",
+        "role": "system"
+      },
+      {
+        "location": "message",
+        "index": -1
+      }
+    ]
+  },
+  "max_steps": 40,
+  "tools": [
+    "get_profile",
+    "walk_route",
+    "transit_route",
+    "bike_route",
+    "final_answer",
+    "list_scores",
+    "score_route",
+    "compare_routes",
+    "segment_scores_near",
+    "find_places",
+    "places_along_route",
+    "search_evidence",
+    "evidence_for_outcome",
+    "sun_and_time"
+  ],
+  "prompt": "system.md",
+  "min_suggestions": 1,
+  "max_suggestions": 3,
+  "max_cost_usd": 2.0
+}

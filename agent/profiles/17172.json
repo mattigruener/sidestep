@@ -1,0 +1,127 @@
+{
+  "pid": 17172,
+  "name": "Ashley Mensah",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "transit",
+  "home": {
+    "lat": 42.373043,
+    "lon": -71.091229,
+    "hood": "Wellington-Harrington"
+  },
+  "work": {
+    "lat": 42.371872,
+    "lon": -71.121142,
+    "hood": "West Cambridge"
+  },
+  "outcome": {
+    "id": "O27",
+    "area": "Environmental",
+    "outcome": "Spends their day in healthy, pleasant surroundings",
+    "subgoal": "I want to breathe cleaner air in my day.",
+    "scenario": "The user has mild asthma, lives and works near heavy traffic, and coughs more on days when the fumes are bad. They can't move home or job, but would like to spend less of their day breathing exhaust.",
+    "fit": "Lives near some of Cambridge's busiest roads and rides the bus along them",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 09:51 (trip 0)",
+    "work end 19:30 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "09:29",
+      "depart_planned": "09:20",
+      "arrive": "09:51",
+      "minutes": 22.0,
+      "mode": "transit",
+      "how": "walk > bus 69 > walk",
+      "from_pt": [
+        42.373043,
+        -71.091229
+      ],
+      "to_pt": [
+        42.371872,
+        -71.121142
+      ],
+      "km": 2.46,
+      "limits": {
+        "arrive_by": "09:51",
+        "next_depart": "19:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 2.9,
+          "metres": 229
+        },
+        {
+          "mode": "bus",
+          "route": "69",
+          "minutes": 13.0,
+          "metres": 2417,
+          "wait_min": 0.1,
+          "board": "Cambridge St @ Windsor St",
+          "alight": "Massachusetts Ave opp Holyoke St"
+        },
+        {
+          "mode": "walk",
+          "minutes": 6.0,
+          "metres": 480
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "19:40",
+      "depart_planned": "19:30",
+      "arrive": "20:07",
+      "minutes": 27.1,
+      "mode": "transit",
+      "how": "walk > bus 69 > walk",
+      "from_pt": [
+        42.371872,
+        -71.121142
+      ],
+      "to_pt": [
+        42.373043,
+        -71.091229
+      ],
+      "km": 2.46,
+      "limits": {
+        "depart_not_before": "19:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 6.0,
+          "metres": 480
+        },
+        {
+          "mode": "bus",
+          "route": "69",
+          "minutes": 9.0,
+          "metres": 2381,
+          "wait_min": 8.0,
+          "board": "Massachusetts Ave opp Holyoke St",
+          "alight": "Cambridge St @ Columbia St"
+        },
+        {
+          "mode": "walk",
+          "minutes": 4.1,
+          "metres": 324
+        }
+      ]
+    }
+  ]
+}

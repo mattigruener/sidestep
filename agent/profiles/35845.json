@@ -1,0 +1,97 @@
+{
+  "pid": 35845,
+  "name": "David Brown",
+  "age_band": "55_or_older",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.374235,
+    "lon": -71.09881,
+    "hood": "Wellington-Harrington"
+  },
+  "work": {
+    "lat": 42.369623,
+    "lon": -71.103506,
+    "hood": "Mid-Cambridge"
+  },
+  "outcome": {
+    "id": "O33",
+    "area": "Spiritual",
+    "outcome": "Feels their life has a purpose",
+    "subgoal": "I want a reason to get up that's bigger than my to-do list.",
+    "scenario": "Since their children left home, the user has felt adrift: the routines that gave their days a purpose are gone. They still work, but feel nothing is pulling them forward, and aren't sure what they would even want to commit to.",
+    "fit": "55+, no children at home",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:09 (trip 0)",
+    "work end 18:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:00",
+      "arrive": "07:09",
+      "minutes": 9.3,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.374235,
+        -71.09881
+      ],
+      "to_pt": [
+        42.369623,
+        -71.103506
+      ],
+      "km": 0.64,
+      "limits": {
+        "arrive_by": "07:09",
+        "next_depart": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 9.3,
+          "metres": 746
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:00",
+      "arrive": "18:09",
+      "minutes": 9.3,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.369623,
+        -71.103506
+      ],
+      "to_pt": [
+        42.374235,
+        -71.09881
+      ],
+      "km": 0.64,
+      "limits": {
+        "depart_not_before": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 9.3,
+          "metres": 746
+        }
+      ]
+    }
+  ]
+}

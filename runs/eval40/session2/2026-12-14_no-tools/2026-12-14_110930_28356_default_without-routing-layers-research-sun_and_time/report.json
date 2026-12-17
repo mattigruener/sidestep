@@ -1,0 +1,210 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "09:12",
+      "arrive": "09:30",
+      "extra_min": 11.4,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Yard (Tercentenary Theatre, under the elms)",
+            "pt": [
+              42.375,
+              -71.1165
+            ]
+          },
+          "match": "osm",
+          "off_m": 0,
+          "id": null,
+          "name": "Harvard Yard",
+          "category": null,
+          "subcategory": "tourism=yes",
+          "lat": 42.375,
+          "lon": -71.1165,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 7,
+          "at_min": 556.1756006750127,
+          "at": "09:16",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 6.8,
+        "route": 15.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+11.4 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 09:30, after the fixed 09:27: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Harvard Yard: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.817,
+          "b": 0.528,
+          "diff": -0.289,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.453,
+          "b": 0.547,
+          "diff": 0.094,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.13,
+          "b": 0.142,
+          "diff": 0.012,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.392,
+          "diff": 0.07,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.953,
+          "b": 0.848,
+          "diff": -0.105,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.062,
+          "b": 0.123,
+          "diff": 0.061,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.695,
+          "b": 0.733,
+          "diff": 0.038,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.165,
+          "b": 0.124,
+          "diff": -0.041,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.869,
+          "b": 0.533,
+          "diff": -0.336,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.035,
+          "b": 0.236,
+          "diff": 0.201,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.26,
+          "diff": 0.034,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.249,
+          "b": 0.289,
+          "diff": 0.04,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.037,
+          "diff": 0.037,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Berman, M. G., Jonides, J., & Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "A walk among trees improved attention and mood more than a walk along city streets.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C., & Gross, J. J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a green setting reduced rumination compared with an urban walk.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

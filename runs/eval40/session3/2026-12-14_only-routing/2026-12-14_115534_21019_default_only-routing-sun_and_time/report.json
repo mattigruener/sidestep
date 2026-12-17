@@ -1,0 +1,189 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r5",
+      "depart": "18:30",
+      "arrive": "19:06",
+      "extra_min": 8.1,
+      "stop_min": 8.0,
+      "places": [
+        {
+          "given": {
+            "name": "CambridgeSide (First St side)",
+            "pt": [
+              42.3707,
+              -71.0765
+            ]
+          },
+          "match": "osm",
+          "off_m": 175,
+          "id": null,
+          "name": "Cambridgeside",
+          "category": null,
+          "subcategory": "shop=mall",
+          "lat": 42.36913289244638,
+          "lon": -71.07670164986902,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 8.0,
+          "dist_m": 19,
+          "at_min": 1132.4465694257594,
+          "at": "18:52",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 27.4,
+        "route": 27.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.1 min incl. 8 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:30, arrive 19:06"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Cambridgeside: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 27.4,
+        "route": 27.5
+      },
+      "scores": {
+        "noise": {
+          "a": 0.262,
+          "b": 0.253,
+          "diff": -0.009,
+          "stop_min": 8.0
+        },
+        "lighting": {
+          "a": 0.958,
+          "b": 0.92,
+          "diff": -0.038,
+          "stop_min": 8.0
+        },
+        "canopy": {
+          "a": 0.34,
+          "b": 0.331,
+          "diff": -0.009,
+          "stop_min": 8.0
+        },
+        "frontage": {
+          "a": 0.23,
+          "b": 0.263,
+          "diff": 0.033,
+          "stop_min": 8.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.332,
+          "diff": 0.01,
+          "stop_min": 8.0
+        },
+        "safety": {
+          "a": 0.798,
+          "b": 0.804,
+          "diff": 0.006,
+          "stop_min": 8.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.094,
+          "diff": -0.033,
+          "stop_min": 8.0
+        },
+        "water": {
+          "a": 0.04,
+          "b": 0.14,
+          "diff": 0.1,
+          "stop_min": 8.0
+        },
+        "people": {
+          "a": 0.684,
+          "b": 0.672,
+          "diff": -0.012,
+          "stop_min": 8.0
+        },
+        "birdsong": {
+          "a": 0.032,
+          "b": 0.031,
+          "diff": -0.001,
+          "stop_min": 8.0
+        },
+        "air": {
+          "a": 0.44,
+          "b": 0.427,
+          "diff": -0.013,
+          "stop_min": 8.0
+        },
+        "history": {
+          "a": 0.149,
+          "b": 0.128,
+          "diff": -0.021,
+          "stop_min": 8.0
+        },
+        "dogs": {
+          "a": 0.231,
+          "b": 0.246,
+          "diff": 0.015,
+          "stop_min": 8.0
+        },
+        "culture": {
+          "a": 0.046,
+          "b": 0.087,
+          "diff": 0.041,
+          "stop_min": 8.0
+        },
+        "local": {
+          "a": 0.21,
+          "b": 0.226,
+          "diff": 0.016,
+          "stop_min": 8.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Giurge, L. M., Whillans, A. V., & West, C. (2020) Why time poverty matters for individuals, organisations and nations. Nature Human Behaviour",
+          "doi": "10.1038/s41562-020-0920-z",
+          "finding": "Chronic time pressure lowers wellbeing and productivity, and small changes that cut the time cost of necessary tasks can ease that pressure.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1038/s41562-020-0920-z",
+            "title": "Why time poverty matters for individuals, organisations and nations",
+            "year": 2020,
+            "authors": "Giurge, Whillans, West",
+            "journal": "Nature Human Behaviour"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.2,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

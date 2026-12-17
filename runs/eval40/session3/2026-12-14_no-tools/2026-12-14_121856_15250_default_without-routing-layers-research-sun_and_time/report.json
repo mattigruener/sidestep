@@ -1,0 +1,234 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:00",
+      "arrive": "16:28",
+      "extra_min": 12.1,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common",
+            "pt": [
+              42.3765,
+              -71.1212
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 4.0,
+          "dist_m": 24,
+          "at_min": 966.0776623582078,
+          "at": "16:06",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Longfellow House – Washington's Headquarters grounds (Brattle St)",
+            "pt": [
+              42.3772,
+              -71.127
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Longfellow House – Washington's Headquarters grounds (Brattle St)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3772,
+          "lon": -71.127,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 976.1999999999999,
+          "at": "16:20",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 15.6,
+        "route": 23.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+12.1 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:00, arrive 16:28"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Longfellow House – Washington's Headquarters grounds (Brattle St): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.41,
+          "b": 0.297,
+          "diff": -0.113,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.42,
+          "b": 0.468,
+          "diff": 0.048,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.206,
+          "b": 0.114,
+          "diff": -0.092,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.39,
+          "b": 0.457,
+          "diff": 0.067,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.827,
+          "b": 0.782,
+          "diff": -0.045,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.182,
+          "b": 0.175,
+          "diff": -0.007,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.026,
+          "b": 0.027,
+          "diff": 0.001,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.68,
+          "b": 0.623,
+          "diff": -0.057,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.066,
+          "b": 0.062,
+          "diff": -0.004,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.522,
+          "b": 0.493,
+          "diff": -0.029,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.327,
+          "b": 0.485,
+          "diff": 0.158,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.255,
+          "b": 0.341,
+          "diff": 0.086,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.252,
+          "b": 0.18,
+          "diff": -0.072,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.155,
+          "b": 0.006,
+          "diff": -0.149,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a green setting reduced rumination compared with a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "MacKerron & Mourato (2013) Happiness is greater in natural environments. Global Environmental Change",
+          "doi": "10.1016/j.gloenvcha.2013.03.010",
+          "finding": "People reported higher momentary happiness outdoors in green or natural places than in urban ones.",
+          "sweep": {
+            "paper": "10.1016/j.gloenvcha.2013.03.010",
+            "title": "Happiness is greater in natural environments",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.gloenvcha.2013.03.010",
+            "title": "Happiness is greater in natural environments",
+            "year": 2013,
+            "authors": "MacKerron, Mourato",
+            "journal": "Global Environmental Change"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

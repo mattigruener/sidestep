@@ -1,0 +1,411 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r11",
+      "depart": "06:37",
+      "arrive": "07:04",
+      "extra_min": 6.4,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common",
+            "pt": [
+              42.3762,
+              -71.1222
+            ]
+          },
+          "match": "places",
+          "off_m": 42,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 413.5448675105267,
+          "at": "06:54",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 20.2,
+        "route": 26.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 06:37, arrive 07:04"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.636,
+          "b": 0.488,
+          "diff": -0.148,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.58,
+          "b": 0.466,
+          "diff": -0.114,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.249,
+          "diff": 0.025,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.402,
+          "b": 0.405,
+          "diff": 0.003,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.834,
+          "b": 0.758,
+          "diff": -0.076,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": 0.121,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.0,
+          "diff": -0.002,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.565,
+          "b": 0.612,
+          "diff": 0.047,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.27,
+          "b": 0.221,
+          "diff": -0.049,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.755,
+          "b": 0.602,
+          "diff": -0.153,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.284,
+          "b": 0.34,
+          "diff": 0.056,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.213,
+          "b": 0.264,
+          "diff": 0.051,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.155,
+          "b": 0.181,
+          "diff": 0.026,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.134,
+          "b": 0.213,
+          "diff": 0.079,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Golden et al. (2005) A meta-analysis of randomized controlled trials of bright light for depression. American Journal of Psychiatry",
+          "doi": "10.1176/appi.ajp.162.4.656",
+          "finding": "Bright-light exposure reduced depressive symptoms in randomized trials.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_other_paper",
+            "doi_points_to": {
+              "doi": "10.1176/appi.ajp.162.4.656",
+              "title": "The Efficacy of Light Therapy in the Treatment of Mood Disorders: A Review and Meta-Analysis of the Evidence",
+              "year": 2005,
+              "authors": "Golden, Gaynes, Ekstrom",
+              "journal": "American Journal of Psychiatry"
+            },
+            "search": {
+              "verdict": "not_found",
+              "title_match": 0.56,
+              "closest": {
+                "doi": "10.1002/brb3.1876/v2/review1",
+                "title": "Review for \"Adjunctive bright light therapy for treating bipolar depression: A systematic review and meta‐analysis of randomized controlled trials\"",
+                "year": 2020,
+                "authors": "",
+                "journal": ""
+              }
+            }
+          }
+        },
+        {
+          "citation": "Bratman et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination, while an urban walk did not.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "16:45",
+      "arrive": "17:13",
+      "extra_min": 8.0,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Eliot Bridge / Charles River bank",
+            "pt": [
+              42.3703,
+              -71.1165
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Eliot Bridge / Charles River bank",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3703,
+          "lon": -71.1165,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "at_min": 1009.8,
+          "at": "16:50",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 20.2,
+        "route": 24.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.0 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 17:13"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Eliot Bridge / Charles River bank: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.487,
+          "b": 0.404,
+          "diff": -0.083,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.58,
+          "b": 0.475,
+          "diff": -0.105,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.197,
+          "diff": -0.027,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.402,
+          "b": 0.384,
+          "diff": -0.018,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.834,
+          "b": 0.838,
+          "diff": 0.004,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.08,
+          "b": 0.06,
+          "diff": -0.02,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.032,
+          "diff": 0.03,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.638,
+          "diff": -0.054,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.071,
+          "b": 0.056,
+          "diff": -0.015,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.63,
+          "b": 0.542,
+          "diff": -0.088,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.284,
+          "b": 0.263,
+          "diff": -0.021,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.207,
+          "diff": -0.002,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.155,
+          "b": 0.321,
+          "diff": 0.166,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.134,
+          "b": 0.087,
+          "diff": -0.047,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Kaplan (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Time in natural settings restores attention and reduces mental fatigue.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        },
+        {
+          "citation": "Bratman et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "Time in nature reduced rumination.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

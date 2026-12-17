@@ -1,0 +1,195 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r4",
+      "depart": "20:30",
+      "arrive": "20:57",
+      "extra_min": 8.6,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_e5d6419803",
+          "name": "Little free library on Ames Street",
+          "category": "culture",
+          "subcategory": "public_bookcase",
+          "lat": 42.362385,
+          "lon": -71.088431,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 1234.4,
+          "at": "20:34",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 18.5,
+        "route": 24.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.6 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 20:30, arrive 20:57"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Little free library on Ames Street: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 18.5,
+        "route": 24.1
+      },
+      "scores": {
+        "noise": {
+          "a": 0.425,
+          "b": 0.428,
+          "diff": 0.003,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": 0.945,
+          "b": 0.977,
+          "diff": 0.032,
+          "stop_min": 3.0
+        },
+        "canopy": {
+          "a": 0.416,
+          "b": 0.403,
+          "diff": -0.013,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.305,
+          "b": 0.241,
+          "diff": -0.064,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.364,
+          "b": 0.343,
+          "diff": -0.021,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.81,
+          "b": 0.832,
+          "diff": 0.022,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.0,
+          "diff": -0.006,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.462,
+          "b": 0.524,
+          "diff": 0.062,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.051,
+          "b": 0.05,
+          "diff": -0.001,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.58,
+          "b": 0.618,
+          "diff": 0.038,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.295,
+          "b": 0.231,
+          "diff": -0.064,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.15,
+          "b": 0.116,
+          "diff": -0.034,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.159,
+          "diff": 0.101,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.369,
+          "b": 0.211,
+          "diff": -0.158,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Park, D.C., Lodi-Smith, J., Drew, L., et al. (2014) The impact of sustained engagement on cognitive function in older adults: the Synapse Project. Psychological Science",
+          "doi": "10.1177/0956797613499592",
+          "finding": "Older adults who took up new, demanding activities (such as learning new skills) showed better memory function than those doing only social or low-demand activities.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0956797613499592",
+            "title": "The Impact of Sustained Engagement on Cognitive Function in Older Adults",
+            "year": 2013,
+            "authors": "Park, Lodi-Smith, Drew",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Hertzog, C., Kramer, A.F., Wilson, R.S., Lindenberger, U. (2008) Enrichment effects on adult cognitive development: can the functional capacity of older adults be preserved and enhanced? Psychological Science in the Public Interest",
+          "doi": "10.1111/j.1539-6053.2009.01034.x",
+          "finding": "Engaging in new, challenging activities in later life is associated with maintained cognitive function and continued capacity to learn.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1539-6053.2009.01034.x",
+            "title": "Enrichment Effects on Adult Cognitive Development",
+            "year": 2008,
+            "authors": "Hertzog, Kramer, Wilson",
+            "journal": "Psychological Science in the Public Interest"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

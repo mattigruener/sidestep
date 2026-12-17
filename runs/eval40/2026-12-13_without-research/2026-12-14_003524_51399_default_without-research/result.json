@@ -1,0 +1,87 @@
+{
+  "status": "submitted",
+  "pid": 51399,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "16:40",
+      "stops": [
+        {
+          "place_id": "p_118fa40d0d",
+          "minutes": 5
+        }
+      ],
+      "change": "Leave work at 16:40 and sit for 5 minutes on a bench in Kendall Square Rooftop Park, right outside work. Jot down one small next step for your contract situation, such as one person to email or one thing to find out. Then ride the Red Line to Harvard and take the 74 bus (not the 75) to Concord Ave @ Huron Ave.",
+      "why": "Your contract ends in four months and you keep putting decisions off. A five-minute pause to choose one small action, before the commute home, is a way to steer rather than react. The route costs about 1.9 minutes less than your usual trip, and the 5-minute stop brings the total to about 3 extra minutes, well inside your 10. The 74 route is also greener (0.31 vs 0.20), has more tree canopy (0.40 vs 0.22), has better air (0.37 vs 0.28) and is safer for traffic (0.67 vs 0.50). It has fewer people about (0.83 vs 0.93), which suits a quiet think. It is daylight (sunset 18:37).",
+      "evidence": [
+        {
+          "citation": "Gollwitzer, P. M. (1999) Implementation intentions: Strong effects of simple plans. American Psychologist",
+          "doi": "10.1037/0003-066X.54.7.493",
+          "finding": "Making a specific if-then plan for when and where to act makes people much more likely to follow through on a goal."
+        },
+        {
+          "citation": "Berman, M. G., Jonides, J., & Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Time in natural settings improved attention and working memory compared with urban street settings."
+        }
+      ],
+      "scores": {
+        "green": [
+          0.201,
+          0.313
+        ],
+        "canopy": [
+          0.218,
+          0.401
+        ],
+        "safety": [
+          0.498,
+          0.668
+        ],
+        "air": [
+          0.277,
+          0.367
+        ]
+      },
+      "when": "After work, leaving 16:40 (trip home)",
+      "caveats": "The bench hours are assumed (24/7 outdoor). The park is a private rooftop open dawn to dusk. If you sit 5 minutes you will miss the 16:45 train and take the next one, so bus connections and arrival will shift by a few minutes; the timetable I checked does not show that case. The scores are modelled. The studies are on general populations, not on people facing job uncertainty. It cannot say if the contract will be renewed; it only helps you take one action.",
+      "index": 0,
+      "arrive": "17:11",
+      "extra_min": 3.1,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_118fa40d0d",
+          "name": "Bench, Kendall Square Rooftop Park (UP - Urban Park)",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.362571,
+          "lon": -71.086885,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 10,
+          "at_min": 1000.8737947187368,
+          "at": "16:41",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "On your way home, try a short pause before heading to the train. Sit on a bench in the little rooftop park by your office for five minutes and write down one small step toward your next move, like one person to message or one thing to find out. Then take the Red Line and the 74 bus home, which is a bit leafier and calmer than the 75. It costs only a few extra minutes and gives you a regular moment to decide something, even while the contract is uncertain.",
+  "considered": "I looked at walking home from Harvard (about +3.7 min), bus 71/73 alternatives (+4 to +5 min, long final walks), and a stop in Harvard Square cafes or libraries (a longer walk or wait, and less quiet). The morning trip has almost no slack against the 07:27 start, so I left it alone. I chose the 74 bus with a bench pause because it is cheapest and repeatable weekly.",
+  "stats": {
+    "steps": 9,
+    "tool_calls": 17,
+    "input_tokens": 196550,
+    "output_tokens": 10634,
+    "cost_usd": 0.1854,
+    "seconds": 97.0
+  },
+  "error": null
+}

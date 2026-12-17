@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "16:30",
+      "arrive": "17:02",
+      "extra_min": 6.6,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank by Weeks Footbridge (Cambridge side)",
+            "pt": [
+              42.371,
+              -71.116
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank by Weeks Footbridge (Cambridge side)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.371,
+          "lon": -71.116,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "at_min": 1001.7,
+          "at": "16:42",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 25.8,
+        "route": 27.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.6 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:30, arrive 17:02"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank by Weeks Footbridge (Cambridge side): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.241,
+          "b": 0.208,
+          "diff": -0.033,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.529,
+          "b": 0.487,
+          "diff": -0.042,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.205,
+          "b": 0.214,
+          "diff": 0.009,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.432,
+          "b": 0.383,
+          "diff": -0.049,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.753,
+          "b": 0.737,
+          "diff": -0.016,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.055,
+          "b": 0.046,
+          "diff": -0.009,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.646,
+          "b": 0.66,
+          "diff": 0.014,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.048,
+          "b": 0.04,
+          "diff": -0.008,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.483,
+          "b": 0.431,
+          "diff": -0.052,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.29,
+          "b": 0.331,
+          "diff": 0.041,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.201,
+          "b": 0.182,
+          "diff": -0.019,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.336,
+          "b": 0.318,
+          "diff": -0.018,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.194,
+          "b": 0.177,
+          "diff": -0.017,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist",
+          "doi": "10.1037/0003-066X.55.1.68",
+          "finding": "Autonomy, the sense of choosing one's own actions, is a basic psychological need, and meeting it supports well-being.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.55.1.68",
+            "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being.",
+            "year": 2000,
+            "authors": "Ryan, Deci",
+            "journal": "American Psychologist"
+          }
+        },
+        {
+          "citation": "Bowler, D. E., Buyung-Ali, L. M., Knight, T. M., & Pullin, A. S. (2010). A systematic review of evidence for the added benefits to health of exposure to natural environments. BMC Public Health",
+          "doi": "10.1186/1471-2458-10-456",
+          "finding": "Short walks in natural settings improve mood and reduce stress compared with built settings.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1186/1471-2458-10-456",
+            "title": "A systematic review of evidence for the added benefits to health of exposure to natural environments",
+            "year": 2010,
+            "authors": "Bowler, Buyung-Ali, Knight",
+            "journal": "BMC Public Health"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

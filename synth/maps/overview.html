@@ -1,0 +1,100 @@
+<!doctype html><html><head><meta charset=utf-8><title>Cambridge 3D tiles</title>
+<link rel=stylesheet href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>html,body,#m{height:100%;margin:0}.lbl{font:bold 14px sans-serif;color:#222;text-shadow:0 0 3px #fff;text-align:center}
+.legend{background:#fff;padding:8px 10px;font:13px sans-serif;border-radius:6px;box-shadow:0 1px 4px #0004}.busno{background:#00b4ff;color:#fff;font:bold 11px/16px sans-serif;text-align:center;border-radius:8px;box-shadow:0 0 0 1.5px #fff}</style></head>
+<body><div id=m></div><script>
+const D=__D__;
+const m=L.map('m');
+m.fitBounds(L.latLngBounds(D.tiles.flatMap(t=>t.poly)));
+const esri=s=>`https://server.arcgisonline.com/ArcGIS/rest/services/${s}/MapServer/tile/{z}/{y}/{x}`;
+const streets=L.tileLayer(esri('World_Street_Map'),{attribution:'Tiles &copy; Esri',maxZoom:19}).addTo(m);
+const sat=L.tileLayer(esri('World_Imagery'),{attribution:'Tiles &copy; Esri',maxZoom:19});
+L.control.layers({'Streets':streets,'Satellite':sat}).addTo(m);
+const g=L.featureGroup().addTo(m);
+for(const t of D.tiles){
+  const main=false;
+  const p=L.polygon(t.poly,{color:main?'#d33':'#2563eb',weight:main?3:1.5,fillOpacity:main?0.25:0.08}).addTo(g);
+  p.bindPopup(`<b>Tile ${t.name}</b>${main?' (opened by the viewer)':''}<br>${t.b} buildings<br>${t.tr} trees<br>${t.ac} acres of city ground (of 574)`);
+  L.marker(p.getBounds().getCenter(),{icon:L.divIcon({className:'lbl',html:t.name,iconSize:[40,16]})}).addTo(m);
+}
+L.circle(D.inman,{radius:800,color:'#e67e22',weight:2,dashArray:'6 4',fill:false}).addTo(m).bindPopup('Trees and cars shown within 800 m of Inman');
+L.circleMarker(D.inman,{radius:5,color:'#e67e22',fillOpacity:1}).addTo(m).bindPopup('Inman Square focus');
+
+
+const T=__T__;
+m.createPane('transit');m.getPane('transit').style.zIndex=390;
+const sty={subway:{weight:5,opacity:.9},rail:{weight:3.5,opacity:.85,dashArray:'8 5'},bus:{weight:2.5,opacity:.85,color:'#00b4ff'},ferry:{weight:3,opacity:.8,dashArray:'2 5'}};
+const tl={};
+for(const r of T){(tl[r.k]??=L.layerGroup());
+  L.polyline(r.p,{pane:'transit',color:r.c,...sty[r.k]}).bindTooltip(r.n,{sticky:true}).addTo(tl[r.k]);}
+tl.bus.addTo(m);tl.subway.addTo(m);tl.rail.addTo(m);
+
+// bus number labels: placed along each bus line in screen space, re-laid out on zoom/pan, no overlaps
+const busLbl=L.layerGroup().addTo(tl.bus);
+function layoutBusLabels(){
+  busLbl.clearLayers();
+  if(!m.hasLayer(tl.bus))return;
+  const vb=m.getPixelBounds(), boxes=[], lastAt={};
+  const free=(x,y,w)=>boxes.every(b=>Math.abs(b[0]-x)>(b[2]+w)/2+4||Math.abs(b[1]-y)>20);
+  const STEP=220, SAME=420;
+  for(const r of T){ if(r.k!=='bus')continue;
+    const pts=r.p.map(q=>m.project(q));
+    let acc=STEP/2;
+    for(let i=1;i<pts.length;i++){
+      const a=pts[i-1],b=pts[i],d=a.distanceTo(b);
+      while(acc<=d){
+        const t=acc/d,x=a.x+(b.x-a.x)*t,y=a.y+(b.y-a.y)*t,w=8+7*r.s.length;
+        acc+=STEP;
+        if(x<vb.min.x+20||x>vb.max.x-20||y<vb.min.y+20||y>vb.max.y-20)continue;
+        if((lastAt[r.s]||[]).some(p=>Math.hypot(p[0]-x,p[1]-y)<SAME))continue;
+        if(!free(x,y,w))continue;
+        boxes.push([x,y,w]);(lastAt[r.s]??=[]).push([x,y]);
+        L.marker(m.unproject([x,y]),{interactive:false,icon:L.divIcon({className:'busno',html:r.s,iconSize:[w,16],iconAnchor:[w/2,8]})}).addTo(busLbl);
+      }
+      acc-=d;
+    }
+  }
+}
+m.on('zoomend moveend overlayadd overlayremove',layoutBusLabels);
+layoutBusLabels();
+L.control.layers(null,{'Subway & light rail':tl.subway,'Commuter rail':tl.rail,'Bus routes':tl.bus,'Ferry':tl.ferry},{collapsed:false,position:'bottomright'}).addTo(m);
+
+const P=__P__;
+const B=__B__;
+const cv=L.canvas({pane:'transit'}),AC=['#facc15','#0d9488','#be185d'];
+const LW=L.layerGroup(B.map(r=>L.polyline([[r[0],r[1]],[r[2],r[3]]],{renderer:cv,color:AC[r[4]],weight:1,opacity:.12,interactive:false})));
+const dots=(a,c)=>L.layerGroup(a.map(q=>L.circleMarker(q,{radius:2.5,stroke:false,fillColor:c,fillOpacity:.7})));
+const Q=__Q__;
+const S3=L.layerGroup();
+for(const r of Q){const tip=`age ${r[4]} · ${r[5]} km`;
+  L.polyline([[r[0],r[1]],[r[2],r[3]]],{color:'#111827',weight:1.6,opacity:.75}).bindTooltip(tip,{sticky:true}).addTo(S3);
+  L.circleMarker([r[0],r[1]],{radius:3.5,color:'#fff',weight:1,fillColor:'#16a34a',fillOpacity:1}).bindTooltip('home · '+tip).addTo(S3);
+  L.circleMarker([r[2],r[3]],{radius:3.5,color:'#fff',weight:1,fillColor:'#9333ea',fillOpacity:1}).bindTooltip('work · '+tip).addTo(S3);}
+
+const SY=__SY__;
+const SYL=L.layerGroup();
+const segSty={walk:{color:'#374151',weight:2,dashArray:'3 4',opacity:.8},bike:{color:'#16a34a',weight:3,opacity:.85},car:{color:'#ea580c',weight:3,opacity:.85}};
+const it=pid=>SY.itin[pid];
+for(const [pid,seq,mode,route,color,pts] of SY.segs){
+  const sty=segSty[mode]||{color:color&&color!=='#nan'?color:'#00b4ff',weight:4.5,opacity:.9};
+  L.polyline(pts,sty).bindTooltip(`person ${pid} · ${mode}${route?' '+route:''}`,{sticky:true}).bindPopup(()=>it(pid),{maxWidth:420}).addTo(SYL);}
+for(const [pid,a,b,c,d] of SY.anch){
+  L.circleMarker([a,b],{radius:4,color:'#fff',weight:1,fillColor:'#16a34a',fillOpacity:1}).bindTooltip(`home · person ${pid}`).bindPopup(()=>it(pid),{maxWidth:420}).addTo(SYL);
+  L.circleMarker([c,d],{radius:4,color:'#fff',weight:1,fillColor:'#9333ea',fillOpacity:1}).bindTooltip(`work · person ${pid}`).bindPopup(()=>it(pid),{maxWidth:420}).addTo(SYL);}
+for(const [pid,a,b,purpose,t] of SY.stops)
+  L.circleMarker([a,b],{radius:5,color:'#111',weight:1,fillColor:'#facc15',fillOpacity:1}).bindTooltip(`${purpose} at ${t} · person ${pid}`).bindPopup(()=>it(pid),{maxWidth:420}).addTo(SYL);
+SYL.addTo(m);
+const ov={
+ 'Homes of Cambridge residents (2,000)':dots(P.homes,'#16a34a'),
+ 'Jobs located in Cambridge (2,000)':dots(P.works,'#9333ea'),
+ 'All 18,522 who live & work in Cambridge: home→work, by age':LW,
+ 'Sample of 300 who live & work in Cambridge: home (green) → work (purple)':S3,
+ 'Synthetic weekdays, 300 people, routed (click for itinerary)':SYL,
+ 'Where residents work (outside Cambridge)':dots(P.resWork,'#f59e0b'),
+ 'Where Cambridge workers live (outside, MA only)':dots(P.wrkHome,'#ef4444')};
+L.control.layers(null,ov,{collapsed:false,position:'bottomleft'}).addTo(m);
+
+const lg=L.control({position:'topright'});lg.onAdd=()=>{const e=L.DomUtil.create('div','legend');e.innerHTML=
+'<b>Cambridge 3D tile grid</b><br>16 tiles, 5,000 ft (1.52 km) squares<br><span style="color:#2563eb">■</span> built tiles<br><span style="color:#e67e22">◌</span> 800 m tree/car radius around Inman<br>Click a tile for counts<br><br><b>LODES 2024 sample</b> (OnTheMap data)<br>dots = one sampled job, ±30 m in its census block<br>layers: bottom-left<br>live &amp; work lines: <span style="color:#ca8a04">■</span> ≤29 <span style="color:#0d9488">■</span> 30–54 <span style="color:#be185d">■</span> 55+<br><br><b>MBTA GTFS (27 Oct 2026)</b><br>most-used path per route &amp; direction<br>hover a line for its name; layers: bottom-right<br><br><b>Synthetic weekdays (300)</b><br><span style="color:#374151">┅</span> walk <span style="color:#16a34a">━</span> bike <span style="color:#ea580c">━</span> car, transit in line colours<br><span style="color:#16a34a">●</span> home <span style="color:#9333ea">●</span> work <span style="color:#ca8a04">●</span> other stop';return e};lg.addTo(m);
+</script></body></html>

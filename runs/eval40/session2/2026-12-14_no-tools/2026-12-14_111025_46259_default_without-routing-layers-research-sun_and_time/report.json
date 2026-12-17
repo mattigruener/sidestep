@@ -1,0 +1,193 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:45",
+      "arrive": "19:06",
+      "extra_min": 9.1,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Public Library, Central Square Branch (45 Pearl St)",
+            "pt": [
+              42.3637,
+              -71.1032
+            ]
+          },
+          "match": "places",
+          "off_m": 1292,
+          "id": "p_6e2ac9367b",
+          "name": "Cambridge Public Library",
+          "category": "culture",
+          "subcategory": "library",
+          "lat": 42.373986,
+          "lon": -71.110467,
+          "hours": "Mo-Th 09:00-21:00; Fr,Sa 09:00-17:00; Su 13:00-17:00",
+          "hours_source": "osm",
+          "stop_min": 3.0,
+          "dist_m": 1015,
+          "at_min": 1143.2,
+          "at": "19:03",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 18.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.1 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:45, arrive 19:06"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Cambridge Public Library is 1015 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.1,
+        "route": 18.2
+      },
+      "scores": {
+        "noise": {
+          "a": 0.42,
+          "b": 0.388,
+          "diff": -0.032,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": 0.975,
+          "b": 0.985,
+          "diff": 0.01,
+          "stop_min": 3.0
+        },
+        "canopy": {
+          "a": 0.437,
+          "b": 0.374,
+          "diff": -0.063,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.145,
+          "b": 0.284,
+          "diff": 0.139,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.396,
+          "diff": -0.003,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.77,
+          "b": 0.7,
+          "diff": -0.07,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.104,
+          "b": 0.055,
+          "diff": -0.049,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.57,
+          "b": 0.616,
+          "diff": 0.046,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.06,
+          "b": 0.055,
+          "diff": -0.005,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.57,
+          "b": 0.527,
+          "diff": -0.043,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.405,
+          "b": 0.455,
+          "diff": 0.05,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.166,
+          "b": 0.217,
+          "diff": 0.051,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.14,
+          "b": 0.279,
+          "diff": 0.139,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.214,
+          "b": 0.34,
+          "diff": 0.126,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: the surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief interactions with weak ties, such as acquaintances and familiar faces, reported greater belonging and well-being.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

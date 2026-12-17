@@ -1,0 +1,210 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "08:14",
+      "arrive": "09:00",
+      "extra_min": 24.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path at Memorial Drive",
+            "pt": [
+              42.3578,
+              -71.11
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path at Memorial Drive",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3578,
+          "lon": -71.11,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 501.1,
+          "at": "08:21",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.3,
+        "route": 46.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+24.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 09:00, after the fixed 08:44: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River path at Memorial Drive: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.267,
+          "b": 0.219,
+          "diff": -0.048,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.394,
+          "b": 0.328,
+          "diff": -0.066,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.272,
+          "b": 0.345,
+          "diff": 0.073,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.324,
+          "b": 0.289,
+          "diff": -0.035,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.756,
+          "b": 0.683,
+          "diff": -0.073,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.09,
+          "b": 0.206,
+          "diff": 0.116,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.006,
+          "diff": -0.008,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.598,
+          "b": 0.668,
+          "diff": 0.07,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.102,
+          "b": 0.067,
+          "diff": -0.035,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.402,
+          "b": 0.394,
+          "diff": -0.008,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.234,
+          "b": 0.321,
+          "diff": 0.087,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.309,
+          "b": 0.198,
+          "diff": -0.111,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.068,
+          "b": 0.205,
+          "diff": 0.137,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.27,
+          "b": 0.342,
+          "diff": 0.072,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting lowered self-reported rumination and subgenual prefrontal cortex activity, while an urban walk did not.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Berman, Jonides, Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Walking in nature, or even looking at nature scenes, improved attention and mood more than an urban walk.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

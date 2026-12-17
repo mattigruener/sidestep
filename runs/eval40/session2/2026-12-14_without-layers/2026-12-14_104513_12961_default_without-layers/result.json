@@ -1,0 +1,75 @@
+{
+  "status": "submitted",
+  "pid": 12961,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "12:30",
+      "stops": [
+        {
+          "name": "Cambridge Public Library (Main Branch), 449 Broadway",
+          "pt": [
+            42.3732,
+            -71.1109
+          ],
+          "minutes": 5
+        }
+      ],
+      "change": "Leave work at 12:30 and walk home via the Cambridge Public Library on Broadway. Go in for about 5 minutes and borrow a book or a sketchbook-friendly art book, then carry on home.",
+      "why": "You work mornings and your afternoons are free, but by evening you have no energy to start reading or drawing. This puts the start of that activity at 12:45, when you are fresh, and gives you something in hand for the afternoon. The route adds 3.1 min of walking plus a 5 min stop, about 8 min in total, within your 10 min budget. It is also a different street route from your usual one, and varied routes go with better mood. Short library and museum visits have been linked to lower stress and better wellbeing (weak evidence).",
+      "evidence": [
+        "gaps-time-05",
+        "envi-19",
+        "soci-17"
+      ],
+      "when": "After work, leaving at 12:30 pm",
+      "caveats": "The evidence is weak and indirect: small studies of museum visits, none on how people use their time. Library opening hours are assumed to cover lunchtime on a Wednesday, so check them. The 5 min stop is a guess and could run longer if you browse. Arrival home is about 13:13 rather than 13:05, and nothing is fixed after that.",
+      "index": 0,
+      "arrive": "13:13",
+      "extra_min": 8.1,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Public Library (Main Branch), 449 Broadway",
+            "pt": [
+              42.3732,
+              -71.1109
+            ]
+          },
+          "match": "places",
+          "off_m": 93,
+          "id": "p_20d2f1bfc2",
+          "name": "Cambridge Public Library",
+          "category": "culture",
+          "subcategory": "historic",
+          "lat": 42.374032,
+          "lon": -71.111044,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 59,
+          "at_min": 756.7321418810161,
+          "at": "12:37",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Since your afternoons are free, try starting the thing you'd love to do right after work. On your walk home at 12:30, pop into the Cambridge Public Library on Broadway for about five minutes. Pick up a book or an art book to draw from, then carry on home. It adds about 8 minutes in all, and it means reading or drawing is already within reach while you still have energy, instead of being left to the tired evening.",
+  "considered": "I tried a riverside/Memorial Drive detour on the way home, for the awe and water evidence. It added 10.4 min before any stop, so it was over budget and I dropped it. I did not change the morning walk because you arrive exactly at 10:20 and have no slack, and the evidence for it was thinner. I dropped the volunteering and helping-others ideas because they need ongoing roles rather than a detour.",
+  "stats": {
+    "steps": 4,
+    "tool_calls": 7,
+    "input_tokens": 33567,
+    "output_tokens": 2300,
+    "cost_usd": 0.0395,
+    "seconds": 22.0
+  },
+  "error": null
+}

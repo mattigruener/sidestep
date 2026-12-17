@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r5",
+      "depart": "17:25",
+      "arrive": "17:59",
+      "extra_min": 5.9,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Fort Washington Park",
+            "pt": [
+              42.3627,
+              -71.0985
+            ]
+          },
+          "match": "places",
+          "off_m": 809,
+          "id": "p_1e9ee96cba",
+          "name": "Fort Washington Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.356585,
+          "lon": -71.104241,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 402,
+          "at_min": 1071.4669559560123,
+          "at": "17:51",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 28.4,
+        "route": 31.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.9 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:25, arrive 17:59"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Fort Washington Park is 402 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.409,
+          "b": 0.385,
+          "diff": -0.024,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.442,
+          "b": 0.505,
+          "diff": 0.063,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.192,
+          "b": 0.133,
+          "diff": -0.059,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.397,
+          "b": 0.42,
+          "diff": 0.023,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.796,
+          "b": 0.834,
+          "diff": 0.038,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.068,
+          "b": 0.088,
+          "diff": 0.02,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.566,
+          "b": 0.555,
+          "diff": -0.011,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.067,
+          "b": 0.066,
+          "diff": -0.001,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.594,
+          "b": 0.583,
+          "diff": -0.011,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.381,
+          "b": 0.156,
+          "diff": -0.225,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.242,
+          "b": 0.293,
+          "diff": 0.051,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.195,
+          "diff": 0.044,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.215,
+          "b": 0.127,
+          "diff": -0.088,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Vanti C. et al. (2019) The effectiveness of walking versus exercise on pain and function in chronic low back pain: a systematic review and meta-analysis of randomized trials. Disability and Rehabilitation",
+          "doi": "10.1080/09638288.2017.1410730",
+          "finding": "Walking programmes reduced pain and improved function in chronic low back pain about as well as other exercise.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1080/09638288.2017.1410730",
+            "title": "The effectiveness of walking versus exercise on pain and function in chronic low back pain: a systematic review and meta-analysis of randomized trials",
+            "year": 2017,
+            "authors": "Vanti, Andreatta, Borghi",
+            "journal": "Disability and Rehabilitation"
+          }
+        },
+        {
+          "citation": "Hartvigsen J. et al. (2018) What low back pain is and why we need to pay attention. The Lancet",
+          "doi": "10.1016/S0140-6736(18)30480-X",
+          "finding": "Staying active and avoiding prolonged inactivity is recommended for managing low back pain.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(18)30480-x",
+            "title": "What low back pain is and why we need to pay attention",
+            "year": 2018,
+            "authors": "Hartvigsen, Hancock, Kongsted",
+            "journal": "The Lancet"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

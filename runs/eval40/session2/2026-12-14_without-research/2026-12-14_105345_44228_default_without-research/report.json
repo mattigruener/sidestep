@@ -1,0 +1,201 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "18:00",
+      "arrive": "18:26",
+      "extra_min": 6.8,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_8b82849e3d",
+          "name": "PRB Boulangerie",
+          "category": "food",
+          "subcategory": "bakery",
+          "lat": 42.364392,
+          "lon": -71.083318,
+          "hours": "Mo-Su 07:00-19:00",
+          "hours_source": "osm",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "at_min": 1089.8,
+          "at": "18:10",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 19.1,
+        "route": 19.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.8 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:26"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.376,
+          "b": 0.382,
+          "diff": 0.006,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.396,
+          "b": 0.328,
+          "diff": -0.068,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.161,
+          "b": 0.366,
+          "diff": 0.205,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.308,
+          "b": 0.273,
+          "diff": -0.035,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.813,
+          "b": 0.79,
+          "diff": -0.023,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.066,
+          "b": 0.066,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.211,
+          "b": 0.153,
+          "diff": -0.058,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.681,
+          "diff": 0.01,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.038,
+          "b": 0.032,
+          "diff": -0.006,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.507,
+          "b": 0.491,
+          "diff": -0.016,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.083,
+          "b": 0.096,
+          "diff": 0.013,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.175,
+          "b": 0.178,
+          "diff": 0.003,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.005,
+          "b": 0.025,
+          "diff": 0.02,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.075,
+          "b": 0.298,
+          "diff": 0.223,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Bandura, A. (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Confidence in one's abilities grows mainly through personal mastery experiences, meaning doing the thing and seeing it work.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0033-295x.84.2.191",
+            "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+            "year": 1977,
+            "authors": "Bandura",
+            "journal": "Psychological Review"
+          }
+        },
+        {
+          "citation": "Sandstrom, G. M., & Dunn, E. W. (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "Brief interactions with people such as baristas are linked to a stronger sense of belonging and better mood.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

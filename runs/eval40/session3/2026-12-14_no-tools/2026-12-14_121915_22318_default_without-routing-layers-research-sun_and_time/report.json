@@ -1,0 +1,384 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "16:35",
+      "arrive": "17:11",
+      "extra_min": 9.2,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park",
+            "pt": [
+              42.3693,
+              -71.099
+            ]
+          },
+          "match": "places",
+          "off_m": 89,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 6.0,
+          "dist_m": 16,
+          "at_min": 1010.6106962867793,
+          "at": "16:51",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.8,
+        "route": 30.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.2 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:35, arrive 17:11"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.283,
+          "b": 0.347,
+          "diff": 0.064,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.401,
+          "b": 0.531,
+          "diff": 0.13,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.366,
+          "b": 0.158,
+          "diff": -0.208,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.316,
+          "b": 0.496,
+          "diff": 0.18,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.664,
+          "b": 0.751,
+          "diff": 0.087,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.032,
+          "b": 0.094,
+          "diff": 0.062,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.612,
+          "b": 0.583,
+          "diff": -0.029,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.047,
+          "b": 0.061,
+          "diff": 0.014,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.489,
+          "b": 0.539,
+          "diff": 0.05,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.222,
+          "b": 0.176,
+          "diff": -0.046,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.281,
+          "b": 0.302,
+          "diff": 0.021,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.186,
+          "diff": 0.035,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.337,
+          "b": 0.087,
+          "diff": -0.25,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sonnentag, S. (2012) Psychological Detachment From Work During Leisure Time: The Benefits of Mentally Disengaging From Work. Current Directions in Psychological Science",
+          "doi": "10.1177/0963721411434979",
+          "finding": "Mentally switching off from work during non-work time is linked to better wellbeing and recovery.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0963721411434979",
+            "title": "Psychological Detachment From Work During Leisure Time",
+            "year": 2012,
+            "authors": "Sonnentag",
+            "journal": "Current Directions in Psychological Science"
+          }
+        },
+        {
+          "citation": "Bratman, G. N., et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A walk in a green setting reduced rumination more than a walk in an urban setting.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 4,
+      "route_id": "r9",
+      "depart": "17:51",
+      "arrive": "18:07",
+      "extra_min": 1.5,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River path at Memorial Drive",
+            "pt": [
+              42.3695,
+              -71.114
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path at Memorial Drive",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3695,
+          "lon": -71.114,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1080.9,
+          "at": "18:01",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r5",
+      "minutes": {
+        "baseline": 14.2,
+        "route": 15.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+1.5 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:51, arrive 18:07"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River path at Memorial Drive: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.228,
+          "b": 0.245,
+          "diff": 0.017,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.478,
+          "b": 0.493,
+          "diff": 0.015,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.284,
+          "b": 0.275,
+          "diff": -0.009,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.38,
+          "b": 0.381,
+          "diff": 0.001,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.606,
+          "b": 0.614,
+          "diff": 0.008,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.009,
+          "b": 0.008,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.705,
+          "b": 0.696,
+          "diff": -0.009,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.042,
+          "b": 0.045,
+          "diff": 0.003,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.418,
+          "b": 0.43,
+          "diff": 0.012,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.409,
+          "b": 0.408,
+          "diff": -0.001,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.137,
+          "b": 0.139,
+          "diff": 0.002,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.095,
+          "b": 0.104,
+          "diff": 0.009,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.338,
+          "b": 0.323,
+          "diff": -0.015,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, G. N., et al. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "Time in natural settings lowers rumination, which may help with the tension of caring and working.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

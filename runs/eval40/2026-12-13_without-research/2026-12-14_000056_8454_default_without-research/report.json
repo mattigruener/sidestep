@@ -1,0 +1,221 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "12:10",
+      "arrive": "12:27",
+      "extra_min": 8.1,
+      "stop_min": 8.0,
+      "places": [
+        {
+          "id": "p_431fb314a4",
+          "name": "Bench, Dana Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.36142,
+          "lon": -71.108288,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 4,
+          "lock_min": 1.0,
+          "at_min": 734.6008856868467,
+          "at": "12:15",
+          "open": true
+        },
+        {
+          "id": "p_3a531ec2f9",
+          "name": "Dana Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.361372,
+          "lon": -71.107736,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 3.0,
+          "dist_m": 10,
+          "lock_min": 1.0,
+          "at_min": 734.9169275089649,
+          "at": "12:19",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 8.5,
+        "route": 8.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.1 min incl. 8 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 12:27, after the fixed 12:24: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Bench, Dana Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.357,
+          "b": 0.413,
+          "diff": 0.056,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.473,
+          "b": 0.764,
+          "diff": 0.291,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.079,
+          "b": 0.079,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.379,
+          "b": 0.627,
+          "diff": 0.248,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.857,
+          "b": 0.845,
+          "diff": -0.012,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.332,
+          "b": 0.267,
+          "diff": -0.065,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.451,
+          "b": 0.478,
+          "diff": 0.027,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.055,
+          "b": 0.1,
+          "diff": 0.045,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.686,
+          "b": 0.769,
+          "diff": 0.083,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.11,
+          "b": 0.162,
+          "diff": 0.052,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.145,
+          "b": 0.224,
+          "diff": 0.079,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.105,
+          "b": 0.486,
+          "diff": 0.381,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.038,
+          "b": 0.034,
+          "diff": -0.004,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. PNAS",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting lowered rumination, unlike a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "McMahan & Estes (2015) The effect of contact with natural environments on positive and negative affect: A meta-analysis. Journal of Positive Psychology",
+          "doi": "10.1080/17439760.2014.994224",
+          "finding": "Contact with nature is linked to more positive affect and less negative affect.",
+          "sweep": {
+            "paper": "10.1080/17439760.2014.994224",
+            "title": "The effect of contact with natural environments on positive and negative affect: A meta-analysis",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1080/17439760.2014.994224",
+            "title": "The effect of contact with natural environments on positive and negative affect: A meta-analysis",
+            "year": 2015,
+            "authors": "McMahan, Estes",
+            "journal": "The Journal of Positive Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r13",
+      "depart": "07:38",
+      "arrive": "08:08",
+      "extra_min": 2.8,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge City Hall / Historical Commission, Mass Ave",
+            "pt": [
+              42.3669,
+              -71.1054
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Cambridge City Hall / Historical Commission, Mass Ave",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3669,
+          "lon": -71.1054,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 463.1,
+          "at": "07:43",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 27.7,
+        "route": 28.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.8 min incl. 2 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:38, arrive 08:08"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Cambridge City Hall / Historical Commission, Mass Ave: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.378,
+          "b": 0.17,
+          "diff": -0.208,
+          "stop_min": 2.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.355,
+          "b": 0.354,
+          "diff": -0.001,
+          "stop_min": 2.0
+        },
+        "frontage": {
+          "a": 0.241,
+          "b": 0.347,
+          "diff": 0.106,
+          "stop_min": 2.0
+        },
+        "green": {
+          "a": 0.373,
+          "b": 0.322,
+          "diff": -0.051,
+          "stop_min": 2.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.67,
+          "diff": -0.105,
+          "stop_min": 2.0
+        },
+        "sun": {
+          "a": 0.156,
+          "b": 0.109,
+          "diff": -0.047,
+          "stop_min": 2.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 2.0
+        },
+        "people": {
+          "a": 0.593,
+          "b": 0.598,
+          "diff": 0.005,
+          "stop_min": 2.0
+        },
+        "birdsong": {
+          "a": 0.122,
+          "b": 0.061,
+          "diff": -0.061,
+          "stop_min": 2.0
+        },
+        "air": {
+          "a": 0.46,
+          "b": 0.313,
+          "diff": -0.147,
+          "stop_min": 2.0
+        },
+        "history": {
+          "a": 0.253,
+          "b": 0.295,
+          "diff": 0.042,
+          "stop_min": 2.0
+        },
+        "dogs": {
+          "a": 0.319,
+          "b": 0.276,
+          "diff": -0.043,
+          "stop_min": 2.0
+        },
+        "culture": {
+          "a": 0.184,
+          "b": 0.103,
+          "diff": -0.081,
+          "stop_min": 2.0
+        },
+        "local": {
+          "a": 0.18,
+          "b": 0.362,
+          "diff": 0.182,
+          "stop_min": 2.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "envi-20",
+        "gaps-time-02",
+        "psyc-14"
+      ]
+    },
+    {
+      "trip_seq": 2,
+      "route_id": "r5",
+      "depart": "21:00",
+      "arrive": "21:16",
+      "extra_min": 3.3,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Central Square (Mass Ave & Prospect St)",
+            "pt": [
+              42.3654,
+              -71.1038
+            ]
+          },
+          "match": "osm",
+          "off_m": 21,
+          "id": null,
+          "name": "Central Square",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.365509,
+          "lon": -71.104001,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 10,
+          "at_min": 1268.1514100786262,
+          "at": "21:08",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 12.7,
+        "route": 13.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.3 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 21:00, arrive 21:16"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Central Square: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 12.7,
+        "route": 13.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.156,
+          "b": 0.14,
+          "diff": -0.016,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": 0.907,
+          "b": 0.928,
+          "diff": 0.021,
+          "stop_min": 3.0
+        },
+        "canopy": {
+          "a": 0.238,
+          "b": 0.192,
+          "diff": -0.046,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.563,
+          "b": 0.601,
+          "diff": 0.038,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.21,
+          "b": 0.188,
+          "diff": -0.022,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.438,
+          "b": 0.442,
+          "diff": 0.004,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.726,
+          "diff": 0.034,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.013,
+          "b": 0.011,
+          "diff": -0.002,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.291,
+          "b": 0.262,
+          "diff": -0.029,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.495,
+          "b": 0.508,
+          "diff": 0.013,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.195,
+          "b": 0.19,
+          "diff": -0.005,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.25,
+          "b": 0.199,
+          "diff": -0.051,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.733,
+          "b": 0.787,
+          "diff": 0.054,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "envi-21",
+        "envi-19",
+        "gaps-time-02"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

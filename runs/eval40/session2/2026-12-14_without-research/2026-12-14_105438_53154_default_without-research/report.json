@@ -1,0 +1,157 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "05:41",
+      "arrive": "06:09",
+      "extra_min": 2.3,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 25.5,
+        "route": 27.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 05:41, arrive 06:09"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 23.5,
+        "route": 25.8
+      },
+      "scores": {
+        "noise": {
+          "a": 0.325,
+          "b": 0.351,
+          "diff": 0.026
+        },
+        "lighting": {
+          "a": 0.954,
+          "b": 0.993,
+          "diff": 0.039
+        },
+        "canopy": {
+          "a": 0.506,
+          "b": 0.483,
+          "diff": -0.023
+        },
+        "frontage": {
+          "a": 0.177,
+          "b": 0.184,
+          "diff": 0.007
+        },
+        "green": {
+          "a": 0.429,
+          "b": 0.418,
+          "diff": -0.011
+        },
+        "safety": {
+          "a": 0.729,
+          "b": 0.749,
+          "diff": 0.02
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.036,
+          "diff": 0.036
+        },
+        "people": {
+          "a": 0.354,
+          "b": 0.391,
+          "diff": 0.037
+        },
+        "birdsong": {
+          "a": 0.25,
+          "b": 0.252,
+          "diff": 0.002
+        },
+        "air": {
+          "a": 0.577,
+          "b": 0.58,
+          "diff": 0.003
+        },
+        "history": {
+          "a": 0.296,
+          "b": 0.165,
+          "diff": -0.131
+        },
+        "dogs": {
+          "a": 0.277,
+          "b": 0.293,
+          "diff": 0.016
+        },
+        "culture": {
+          "a": 0.141,
+          "b": 0.096,
+          "diff": -0.045
+        },
+        "local": {
+          "a": 0.107,
+          "b": 0.118,
+          "diff": 0.011
+        }
+      },
+      "cited_scores": [
+        "lighting",
+        "people",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Welsh, B. C. & Farrington, D. P. (2008) Effects of improved street lighting on crime. Campbell Systematic Reviews",
+          "doi": "10.4073/csr.2008.13",
+          "finding": "Improved street lighting was associated with reduced crime in the areas studied, supporting lighting as a lever for safer public spaces.",
+          "sweep": {
+            "paper": "10.4073/csr.2008.13",
+            "title": "Effects of Improved Street Lighting on Crime",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.4073/csr.2008.13",
+            "title": "Effects of Improved Street Lighting on Crime",
+            "year": 2008,
+            "authors": "Welsh, Farrington",
+            "journal": "Campbell Systematic Reviews: Better Evidence for a Better World"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.6,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

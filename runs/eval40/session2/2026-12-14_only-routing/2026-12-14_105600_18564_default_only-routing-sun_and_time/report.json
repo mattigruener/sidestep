@@ -1,0 +1,210 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r9",
+      "depart": "16:10",
+      "arrive": "16:43",
+      "extra_min": 6.7,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Killian Court (MIT Great Dome lawn)",
+            "pt": [
+              42.3601,
+              -71.0942
+            ]
+          },
+          "match": "osm",
+          "off_m": 165,
+          "id": null,
+          "name": "Killian Court",
+          "category": null,
+          "subcategory": "",
+          "lat": 42.359307,
+          "lon": -71.092506,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 5.0,
+          "dist_m": 165,
+          "at_min": 980.7,
+          "at": "16:21",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 28.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.7 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:43"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Killian Court is 165 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.187,
+          "b": 0.181,
+          "diff": -0.006,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.263,
+          "b": 0.298,
+          "diff": 0.035,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.162,
+          "b": 0.159,
+          "diff": -0.003,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.25,
+          "b": 0.239,
+          "diff": -0.011,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.692,
+          "b": 0.697,
+          "diff": 0.005,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.211,
+          "b": 0.233,
+          "diff": 0.022,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.047,
+          "diff": 0.047,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.715,
+          "diff": 0.016,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.014,
+          "b": 0.017,
+          "diff": 0.003,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.454,
+          "b": 0.406,
+          "diff": -0.048,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.025,
+          "b": 0.044,
+          "diff": 0.019,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.192,
+          "b": 0.135,
+          "diff": -0.057,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.058,
+          "b": 0.079,
+          "diff": 0.021,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.049,
+          "b": 0.03,
+          "diff": -0.019,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Bratman, G. N., Hamilton, J. P., Hahn, K. S., Daily, G. C., Gross, J. J. (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination and its neural correlates compared with a walk along a busy road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        },
+        {
+          "citation": "Berman, M. G., Jonides, J., Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Walking in or viewing nature improved attention and mood-related restoration compared with an urban setting.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

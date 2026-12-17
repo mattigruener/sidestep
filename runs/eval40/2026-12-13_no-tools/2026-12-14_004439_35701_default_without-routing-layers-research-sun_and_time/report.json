@@ -1,0 +1,390 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "09:28",
+      "arrive": "10:09",
+      "extra_min": 8.0,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Formaggio Kitchen, Huron Village",
+            "pt": [
+              42.3779,
+              -71.1395
+            ]
+          },
+          "match": "places",
+          "off_m": 612,
+          "id": "p_3969b52c11",
+          "name": "Formaggio Kitchen Inc.",
+          "category": "local",
+          "subcategory": "independent",
+          "lat": 42.381396,
+          "lon": -71.133763,
+          "hours": "Mo-Sa 10:00-18:00; Su 12:00-17:00",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 612,
+          "at_min": 592.4,
+          "at": "09:52",
+          "open": false
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 33.1,
+        "route": 36.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.0 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:28, arrive 10:09"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Formaggio Kitchen Inc. is 612 m from the route; Formaggio Kitchen Inc. is closed at 09:52 (Mo-Sa 10:00-18:00; Su 12:00-17:00)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.257,
+          "b": 0.207,
+          "diff": -0.05,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.736,
+          "b": 0.665,
+          "diff": -0.071,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.088,
+          "b": 0.099,
+          "diff": 0.011,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.602,
+          "b": 0.577,
+          "diff": -0.025,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.765,
+          "b": 0.731,
+          "diff": -0.034,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.174,
+          "b": 0.247,
+          "diff": 0.073,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.188,
+          "b": 0.174,
+          "diff": -0.014,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.404,
+          "b": 0.4,
+          "diff": -0.004,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.169,
+          "b": 0.122,
+          "diff": -0.047,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.43,
+          "b": 0.369,
+          "diff": -0.061,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.18,
+          "b": 0.101,
+          "diff": -0.079,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.32,
+          "b": 0.295,
+          "diff": -0.025,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.005,
+          "b": 0.054,
+          "diff": 0.049,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M., & Dunn, E. W. (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People felt happier and more connected on days with more brief interactions with acquaintances and familiar faces.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley, N., & Schroeder, J. (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "People expected brief talk with strangers to be unpleasant, but it made them feel more positive than being alone.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 2,
+      "route_id": "r5",
+      "depart": "20:30",
+      "arrive": "21:22",
+      "extra_min": 13.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Porter Square",
+            "pt": [
+              42.3884,
+              -71.1191
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_21ac17db62",
+          "name": "Porter Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.388243,
+          "lon": -71.119175,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 2,
+          "at_min": 1237.5644698139893,
+          "at": "20:38",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 39.0,
+        "route": 52.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+13.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 20:30, arrive 21:22"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 39.0,
+        "route": 52.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.28,
+          "b": 0.437,
+          "diff": 0.157,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.957,
+          "b": 0.923,
+          "diff": -0.034,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.632,
+          "b": 0.504,
+          "diff": -0.128,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.108,
+          "b": 0.209,
+          "diff": 0.101,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.551,
+          "b": 0.502,
+          "diff": -0.049,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.772,
+          "b": 0.798,
+          "diff": 0.026,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.089,
+          "b": 0.093,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.328,
+          "b": 0.387,
+          "diff": 0.059,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.093,
+          "b": 0.103,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.593,
+          "b": 0.575,
+          "diff": -0.018,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.126,
+          "b": 0.088,
+          "diff": -0.038,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.275,
+          "b": 0.306,
+          "diff": 0.031,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.094,
+          "b": 0.086,
+          "diff": -0.008,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.047,
+          "b": 0.224,
+          "diff": 0.177,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Epley, N., & Schroeder, J. (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "Connecting with others, even briefly, lifts mood more than people expect.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

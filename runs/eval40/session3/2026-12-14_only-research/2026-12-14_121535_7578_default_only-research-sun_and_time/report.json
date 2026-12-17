@@ -1,0 +1,364 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "07:15",
+      "arrive": "07:40",
+      "extra_min": 3.4,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common",
+            "pt": [
+              42.3768,
+              -71.1213
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 440.44429807466815,
+          "at": "07:20",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Charles River path at Weeks Footbridge",
+            "pt": [
+              42.3708,
+              -71.114
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River path at Weeks Footbridge",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3708,
+          "lon": -71.114,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 446.1,
+          "at": "07:26",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 25.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:15, arrive 07:40"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Charles River path at Weeks Footbridge: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.153,
+          "b": 0.189,
+          "diff": 0.036,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.439,
+          "diff": 0.011,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.269,
+          "diff": 0.045,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.359,
+          "diff": -0.022,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.641,
+          "diff": -0.065,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.183,
+          "b": 0.244,
+          "diff": 0.061,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.068,
+          "diff": 0.054,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.68,
+          "b": 0.684,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.057,
+          "b": 0.075,
+          "diff": 0.018,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.29,
+          "b": 0.267,
+          "diff": -0.023,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.29,
+          "diff": 0.137,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.234,
+          "b": 0.248,
+          "diff": 0.014,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.12,
+          "diff": -0.039,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.234,
+          "diff": 0.051,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-00",
+        "spir-04",
+        "feat-03",
+        "spir-08"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "17:00",
+      "arrive": "17:29",
+      "extra_min": 7.4,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank at Weeks Footbridge",
+            "pt": [
+              42.3708,
+              -71.114
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank at Weeks Footbridge",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3708,
+          "lon": -71.114,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 1036.2,
+          "at": "17:16",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 25.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.4 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:29"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Charles River bank at Weeks Footbridge: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.157,
+          "b": 0.189,
+          "diff": 0.032,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.401,
+          "diff": -0.027,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.323,
+          "diff": 0.099,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.331,
+          "diff": -0.05,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.648,
+          "diff": -0.058,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.077,
+          "diff": -0.05,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.06,
+          "diff": 0.046,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.679,
+          "b": 0.695,
+          "diff": 0.016,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.029,
+          "b": 0.036,
+          "diff": 0.007,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.354,
+          "b": 0.329,
+          "diff": -0.025,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.318,
+          "diff": 0.165,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.211,
+          "b": 0.221,
+          "diff": 0.01,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.105,
+          "diff": -0.054,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.327,
+          "diff": 0.144,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-06",
+        "spir-00",
+        "spir-04",
+        "feat-03"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

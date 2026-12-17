@@ -1,0 +1,169 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r10",
+      "depart": "16:33",
+      "arrive": "17:05",
+      "extra_min": 4.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_257d65da60",
+          "name": "Lowell School Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.375266,
+          "lon": -71.13357,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 34,
+          "at_min": 1014.985468256681,
+          "at": "16:55",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 27.8,
+        "route": 32.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+4.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:33, arrive 17:05"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.175,
+          "b": 0.355,
+          "diff": 0.18,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.218,
+          "b": 0.621,
+          "diff": 0.403,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.633,
+          "b": 0.229,
+          "diff": -0.404,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.201,
+          "b": 0.452,
+          "diff": 0.251,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.498,
+          "b": 0.75,
+          "diff": 0.252,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.195,
+          "b": 0.14,
+          "diff": -0.055,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.011,
+          "diff": 0.011,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.934,
+          "b": 0.511,
+          "diff": -0.423,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.087,
+          "diff": 0.077,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.277,
+          "b": 0.579,
+          "diff": 0.302,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.372,
+          "b": 0.322,
+          "diff": -0.05,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.172,
+          "b": 0.235,
+          "diff": 0.063,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.372,
+          "b": 0.109,
+          "diff": -0.263,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.575,
+          "b": 0.209,
+          "diff": -0.366,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        "feat-19",
+        "psyc-20",
+        "gaps-psych-00"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

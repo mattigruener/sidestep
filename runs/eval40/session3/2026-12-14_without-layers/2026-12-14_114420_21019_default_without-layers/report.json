@@ -1,0 +1,176 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r9",
+      "depart": "18:30",
+      "arrive": "19:06",
+      "extra_min": 8.8,
+      "stop_min": 8.0,
+      "places": [
+        {
+          "given": {
+            "name": "CambridgeSide (shops and grocery, near home)",
+            "pt": [
+              42.3699,
+              -71.0766
+            ]
+          },
+          "match": "osm",
+          "off_m": 86,
+          "id": null,
+          "name": "Cambridgeside",
+          "category": null,
+          "subcategory": "shop=mall",
+          "lat": 42.36913252015051,
+          "lon": -71.07669875659828,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 8.0,
+          "dist_m": 19,
+          "at_min": 1132.397029324468,
+          "at": "18:52",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 27.4,
+        "route": 28.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 8 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:30, arrive 19:06"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Cambridgeside: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 27.4,
+        "route": 28.2
+      },
+      "scores": {
+        "noise": {
+          "a": 0.262,
+          "b": 0.262,
+          "diff": 0.0,
+          "stop_min": 8.0
+        },
+        "lighting": {
+          "a": 0.958,
+          "b": 0.922,
+          "diff": -0.036,
+          "stop_min": 8.0
+        },
+        "canopy": {
+          "a": 0.34,
+          "b": 0.327,
+          "diff": -0.013,
+          "stop_min": 8.0
+        },
+        "frontage": {
+          "a": 0.23,
+          "b": 0.256,
+          "diff": 0.026,
+          "stop_min": 8.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.338,
+          "diff": 0.016,
+          "stop_min": 8.0
+        },
+        "safety": {
+          "a": 0.798,
+          "b": 0.805,
+          "diff": 0.007,
+          "stop_min": 8.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.096,
+          "diff": -0.031,
+          "stop_min": 8.0
+        },
+        "water": {
+          "a": 0.04,
+          "b": 0.151,
+          "diff": 0.111,
+          "stop_min": 8.0
+        },
+        "people": {
+          "a": 0.684,
+          "b": 0.667,
+          "diff": -0.017,
+          "stop_min": 8.0
+        },
+        "birdsong": {
+          "a": 0.032,
+          "b": 0.032,
+          "diff": 0.0,
+          "stop_min": 8.0
+        },
+        "air": {
+          "a": 0.44,
+          "b": 0.43,
+          "diff": -0.01,
+          "stop_min": 8.0
+        },
+        "history": {
+          "a": 0.149,
+          "b": 0.125,
+          "diff": -0.024,
+          "stop_min": 8.0
+        },
+        "dogs": {
+          "a": 0.231,
+          "b": 0.247,
+          "diff": 0.016,
+          "stop_min": 8.0
+        },
+        "culture": {
+          "a": 0.046,
+          "b": 0.085,
+          "diff": 0.039,
+          "stop_min": 8.0
+        },
+        "local": {
+          "a": 0.21,
+          "b": 0.224,
+          "diff": 0.014,
+          "stop_min": 8.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "psyc-17",
+        "phys-01"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.2,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "16:35",
+      "arrive": "16:52",
+      "extra_min": 5.2,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common (north path, near the benches by the Soldiers Monument)",
+            "pt": [
+              42.3785,
+              -71.1228
+            ]
+          },
+          "match": "places",
+          "off_m": 133,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 4.0,
+          "dist_m": 3,
+          "at_min": 997.0905169705748,
+          "at": "16:37",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 13.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.2 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:35, arrive 16:52"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.275,
+          "b": 0.342,
+          "diff": 0.067,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.454,
+          "b": 0.509,
+          "diff": 0.055,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.081,
+          "b": 0.088,
+          "diff": 0.007,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.446,
+          "b": 0.452,
+          "diff": 0.006,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.791,
+          "b": 0.815,
+          "diff": 0.024,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.155,
+          "b": 0.166,
+          "diff": 0.011,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.594,
+          "b": 0.606,
+          "diff": 0.012,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.053,
+          "b": 0.072,
+          "diff": 0.019,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.433,
+          "b": 0.435,
+          "diff": 0.002,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.318,
+          "b": 0.393,
+          "diff": 0.075,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.346,
+          "b": 0.327,
+          "diff": -0.019,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.259,
+          "b": 0.204,
+          "diff": -0.055,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.025,
+          "b": 0.02,
+          "diff": -0.005,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief interactions with acquaintances and strangers on a given day felt a greater sense of belonging and happiness.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley & Schroeder (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "People expect talking to strangers to be unpleasant but enjoy it more than they predict.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 5,
+      "route_id": "r9",
+      "depart": "17:48",
+      "arrive": "18:04",
+      "extra_min": 7.2,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r6",
+      "minutes": {
+        "baseline": 9.2,
+        "route": 16.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:48, arrive 18:04"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.266,
+            "unknown_share": 0.0
+          }
+        },
+        "lighting": {
+          "a": "no walking",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.488,
+            "unknown_share": 0.0
+          }
+        },
+        "frontage": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.261,
+            "unknown_share": 0.0
+          }
+        },
+        "green": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.371,
+            "unknown_share": 0.0
+          }
+        },
+        "safety": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.757,
+            "unknown_share": 0.0
+          }
+        },
+        "sun": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.15,
+            "unknown_share": 0.0
+          }
+        },
+        "water": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.0,
+            "unknown_share": 0.0
+          }
+        },
+        "people": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.627,
+            "unknown_share": 0.0
+          }
+        },
+        "birdsong": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.052,
+            "unknown_share": 0.0
+          }
+        },
+        "air": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.482,
+            "unknown_share": 0.0
+          }
+        },
+        "history": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.358,
+            "unknown_share": 0.0
+          }
+        },
+        "dogs": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.266,
+            "unknown_share": 0.0
+          }
+        },
+        "culture": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.247,
+            "unknown_share": 0.0
+          }
+        },
+        "local": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.296,
+            "unknown_share": 0.0
+          }
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "Brief everyday interactions with weak ties are linked to a stronger sense of belonging.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "15:30",
+      "arrive": "15:47",
+      "extra_min": 13.3,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_cb156f0867",
+          "name": "McMath Park Community Garden",
+          "category": "garden",
+          "subcategory": "community",
+          "lat": 42.389917,
+          "lon": -71.127322,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 939.1,
+          "at": "15:39",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 4.1,
+        "route": 14.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+13.3 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:47"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.603,
+          "b": 0.528,
+          "diff": -0.075,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.558,
+          "b": 0.64,
+          "diff": 0.082,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.195,
+          "b": 0.081,
+          "diff": -0.114,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.411,
+          "b": 0.509,
+          "diff": 0.098,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.911,
+          "b": 0.939,
+          "diff": 0.028,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.302,
+          "b": 0.389,
+          "diff": 0.087,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.064,
+          "b": 0.014,
+          "diff": -0.05,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.406,
+          "b": 0.342,
+          "diff": -0.064,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.124,
+          "b": 0.107,
+          "diff": -0.017,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.748,
+          "b": 0.686,
+          "diff": -0.062,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.0,
+          "b": 0.034,
+          "diff": 0.034,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.467,
+          "diff": 0.258,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.0,
+          "b": 0.283,
+          "diff": 0.283,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "green"
+      ],
+      "evidence": [
+        "soci-09",
+        "soci-17"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

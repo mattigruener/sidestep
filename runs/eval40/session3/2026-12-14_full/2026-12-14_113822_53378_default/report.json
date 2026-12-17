@@ -1,0 +1,169 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r7",
+      "depart": "09:33",
+      "arrive": "09:58",
+      "extra_min": 6.4,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_ab5d362a87",
+          "name": "Broad Canal Boardwalk",
+          "category": "waterfront",
+          "subcategory": "dock",
+          "lat": 42.362754,
+          "lon": -71.080882,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 590.1,
+          "at": "09:50",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 18.9,
+        "route": 22.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.4 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:33, arrive 09:58"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.343,
+          "b": 0.451,
+          "diff": 0.108,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.41,
+          "b": 0.338,
+          "diff": -0.072,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.327,
+          "b": 0.29,
+          "diff": -0.037,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.36,
+          "b": 0.323,
+          "diff": -0.037,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.794,
+          "b": 0.847,
+          "diff": 0.053,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.142,
+          "b": 0.176,
+          "diff": 0.034,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.273,
+          "diff": 0.267,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.59,
+          "b": 0.656,
+          "diff": 0.066,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.089,
+          "b": 0.085,
+          "diff": -0.004,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.441,
+          "b": 0.448,
+          "diff": 0.007,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.286,
+          "b": 0.209,
+          "diff": -0.077,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.312,
+          "diff": 0.083,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.071,
+          "b": 0.097,
+          "diff": 0.026,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.344,
+          "b": 0.289,
+          "diff": -0.055,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "safety",
+        "water"
+      ],
+      "evidence": [
+        "psyc-15",
+        "feat-19"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

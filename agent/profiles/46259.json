@@ -1,0 +1,97 @@
+{
+  "pid": 46259,
+  "name": "Sophia Mensah",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.371608,
+    "lon": -71.098552,
+    "hood": "The Port"
+  },
+  "work": {
+    "lat": 42.364517,
+    "lon": -71.101661,
+    "hood": "The Port"
+  },
+  "outcome": {
+    "id": "O20",
+    "area": "Social",
+    "outcome": "Feels part of their community",
+    "subgoal": "I want to feel like I belong in my neighbourhood.",
+    "scenario": "The user moved to Cambridgeport for a new job eight months ago and, apart from colleagues, still doesn't really know anyone nearby. They would like to feel at home there but find it awkward to turn up alone to groups or events where everyone else seems to know each other.",
+    "fit": "Young, no car, lives and works in the same neighbourhood",
+    "edits": "Cambridgeport → The Port"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:12 (trip 0)",
+    "work end 18:45 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "08:00",
+      "arrive": "08:12",
+      "minutes": 12.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.371608,
+        -71.098552
+      ],
+      "to_pt": [
+        42.364517,
+        -71.101661
+      ],
+      "km": 0.82,
+      "limits": {
+        "arrive_by": "08:12",
+        "next_depart": "18:45"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 12.1,
+          "metres": 969
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:45",
+      "arrive": "18:57",
+      "minutes": 12.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.364517,
+        -71.101661
+      ],
+      "to_pt": [
+        42.371608,
+        -71.098552
+      ],
+      "km": 0.82,
+      "limits": {
+        "depart_not_before": "18:45"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 12.1,
+          "metres": 969
+        }
+      ]
+    }
+  ]
+}

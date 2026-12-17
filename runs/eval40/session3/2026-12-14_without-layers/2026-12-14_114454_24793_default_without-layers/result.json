@@ -1,0 +1,130 @@
+{
+  "status": "submitted",
+  "pid": 24793,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 5,
+      "route_id": "r19",
+      "depart": "17:47",
+      "stops": [
+        {
+          "name": "Evening shop near Porter Square (your usual destination)",
+          "pt": [
+            42.388902,
+            -71.118901
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Walk to the evening shop instead of driving, leaving at 17:47. Make it a regular: same time, same counter, and a hello or a short chat with the same staff.",
+      "why": "You want to fit in, but you tend to keep to yourself. Walking puts you among neighbours, and a short friendly exchange with the same shop staff builds familiar faces. Studies find brief friendly exchanges raise belonging, and more acquaintance contacts go with more belonging. It costs about 5.7 extra minutes over the car baseline, and you arrive at 18:02, before the 18:05 departure.",
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03"
+      ],
+      "when": "Trip 5, evening shop run, leave 17:47",
+      "caveats": "The evidence comes from field experiments and diary studies, not mature students specifically. I cannot confirm the staff or the shop's hours. Leaving at 17:47 leaves only about 1 minute after you get home at 17:46.",
+      "index": 0,
+      "arrive": "18:02",
+      "extra_min": 5.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Evening shop near Porter Square (your usual destination)",
+            "pt": [
+              42.388902,
+              -71.118901
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Evening shop near Porter Square (your usual destination)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.388902,
+          "lon": -71.118901,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1081.9,
+          "at": "18:02",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r6"
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r13",
+      "depart": "16:35",
+      "stops": [
+        {
+          "name": "Local shop/cafe at your usual 17:29 stop",
+          "pt": [
+            42.384155,
+            -71.119461
+          ],
+          "minutes": 2
+        }
+      ],
+      "change": "Walk home via the small shop at 42.3842, -71.1195 and spend about 2 minutes there: a coffee or pastry, a smile and a word with whoever serves you.",
+      "why": "A brief friendly exchange at a local place raised belonging more than an efficient transaction. Going at the same time on workdays turns staff into familiar faces, a low-risk way to feel less out of step. The route adds 7.5 min walking plus a 2 min stop, about 9.5 in total, within the 10 min budget, and you are home by about 16:57 before the 17:15 departure.",
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03"
+      ],
+      "when": "Trip 1, after work, leave 16:35",
+      "caveats": "I cannot verify what this place sells or its hours, so check it is open. The stop time is tight, so skip it if you are running late.",
+      "index": 1,
+      "arrive": "16:57",
+      "extra_min": 9.5,
+      "stop_min": 2.0,
+      "places": [
+        {
+          "given": {
+            "name": "Local shop/cafe at your usual 17:29 stop",
+            "pt": [
+              42.384155,
+              -71.119461
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Local shop/cafe at your usual 17:29 stop",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.384155,
+          "lon": -71.119461,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 2.0,
+          "dist_m": 0,
+          "at_min": 1004.7,
+          "at": "16:45",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Two small changes to try. After work, walk home past the little shop you already visit at about 17:29. Stop for two minutes and chat with whoever is behind the counter. In the evening, walk to the Porter Square shop instead of driving, leaving at 17:47. Seeing the same faces at the same time each week is an easy, low-pressure way to start feeling like a regular, and a short friendly word with the staff helps people feel they belong.",
+  "considered": "Plain detours through quiet streets (r11, r17) added minutes without any social contact. A longer loop for the evening shop and return (r14, r15) went over the 10 minute budget. Walking the return from the evening shop (r10) is fine but adds little for belonging, so I left it out. I could not name specific cafes because I have no map data.",
+  "stats": {
+    "steps": 9,
+    "tool_calls": 17,
+    "input_tokens": 116496,
+    "output_tokens": 15812,
+    "cost_usd": 0.1948,
+    "seconds": 134.2
+  },
+  "error": null
+}

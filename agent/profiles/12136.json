@@ -1,0 +1,101 @@
+{
+  "pid": 12136,
+  "name": "Andrew Goldberg",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "bike",
+  "home": {
+    "lat": 42.381558,
+    "lon": -71.124263,
+    "hood": "Neighborhood Nine"
+  },
+  "work": {
+    "lat": 42.374964,
+    "lon": -71.109186,
+    "hood": "Mid-Cambridge"
+  },
+  "outcome": {
+    "id": "O39",
+    "area": "Spiritual",
+    "outcome": "Feels optimistic about what's ahead",
+    "subgoal": "I want to look forward to things again.",
+    "scenario": "In their first winter in Boston after moving from California, the user sees the dark, cold months stretching ahead and has started dreading each week. They'd like things to look forward to, but feel the season simply has to be endured.",
+    "fit": "Young; fits someone new to the city",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:40 (trip 0)",
+    "work end 15:30 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:30",
+      "arrive": "07:40",
+      "minutes": 10.5,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.381558,
+        -71.124263
+      ],
+      "to_pt": [
+        42.374964,
+        -71.109186
+      ],
+      "km": 1.44,
+      "limits": {
+        "arrive_by": "07:40",
+        "next_depart": "15:30"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 8.5,
+          "metres": 1987,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "15:30",
+      "arrive": "15:40",
+      "minutes": 10.5,
+      "mode": "bike",
+      "how": "bike",
+      "from_pt": [
+        42.374964,
+        -71.109186
+      ],
+      "to_pt": [
+        42.381558,
+        -71.124263
+      ],
+      "km": 1.44,
+      "limits": {
+        "depart_not_before": "15:30"
+      },
+      "legs": [
+        {
+          "mode": "bike",
+          "minutes": 8.5,
+          "metres": 1987,
+          "unlock_park_min": 2.0
+        }
+      ],
+      "note": "recorded as a bike trip"
+    }
+  ]
+}

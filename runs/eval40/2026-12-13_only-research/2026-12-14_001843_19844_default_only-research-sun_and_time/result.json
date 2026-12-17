@@ -1,0 +1,82 @@
+{
+  "status": "submitted",
+  "pid": 19844,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "mode": "transit",
+      "via": [],
+      "board_stop": "Harvard",
+      "alight_stop": "Kendall/MIT",
+      "modes": [
+        "subway"
+      ],
+      "depart": "18:05",
+      "stops": [
+        {
+          "name": "Harvard Book Store",
+          "pt": [
+            42.3733,
+            -71.1176
+          ],
+          "minutes": 4
+        }
+      ],
+      "change": "Skip the 96 bus. Walk down Mass Ave to Harvard Square, pop into Harvard Book Store for a few minutes (or meet a friend there), then take the Red Line to Kendall/MIT as usual.",
+      "why": "You want to see friends, not just text them, but weeknight plans fail because they feel like another task. This turns your usual commute into a built-in meeting spot: a lively, independent place already on your way home. A friend who is nearby can meet you for a quick browse or a coffee, and if no one is free, a friendly chat with the staff still helps (brief friendly contact raised belonging; more acquaintance chats go with happier days). Walking instead of the bus adds about 4 min, the bookshop detour and 4-min stop about 5 more, so roughly 9 min extra, inside your 10-min budget. It is still light (sunset 18:37). Work ends at 18:00, so nothing fixed is touched.",
+      "evidence": [
+        "feat-16",
+        "soci-03",
+        "soci-00"
+      ],
+      "when": "Trip home after work, leaving 18:04 on a weekday, e.g. this Wednesday",
+      "caveats": "Extra time is my estimate, since I cannot time the route; if the walk runs slow, skip the browse. The bookshop's evening hours and exact location are from memory, not checked. The 4-minute stop is only a starter: a longer catch-up with a friend would go beyond the 10-minute budget and be your choice. The evidence is about brief friendly contact, not about friendships directly, and the studies are not about commuters like you in particular.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "18:34",
+      "extra_min": 3.0,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Book Store",
+            "pt": [
+              42.3733,
+              -71.1176
+            ]
+          },
+          "match": "places",
+          "off_m": 132,
+          "id": "p_53ed1945f7",
+          "name": "Harvard Book Store",
+          "category": "culture",
+          "subcategory": "bookshop",
+          "lat": 42.372541,
+          "lon": -71.116363,
+          "hours": "Mo-Sa 09:00-22:00; Su 10:00-21:00",
+          "hours_source": "osm",
+          "stop_min": 4.0,
+          "dist_m": 311,
+          "at_min": 1096.0,
+          "at": "18:16",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Kayla, here's a small idea for the way home. Instead of the 96 bus, walk down Mass Ave to Harvard Square after work and stop at Harvard Book Store for a few minutes. Then take the Red Line to Kendall as usual. It costs about 9 extra minutes. Better still, ask a friend who lives nearby to meet you there on a regular weeknight. They don't have to plan a whole evening, and it fits into a commute you're already making. If nobody's free, a friendly chat with the staff still helps you feel more connected. It should still be light out when you walk.",
+  "considered": "Morning trip 0: you must arrive by 07:26 and a cafe stop would use most of your slack, and I couldn't check opening hours near Kendall, so I dropped it. Alighting at Central or Porter instead: the walk home from Central is too long (about 20 min), and walking to Porter adds time with no social payoff. Walking the whole way home is about 42 min, far over budget. Park or quiet-street detours: they fit the outcome less well than a social stop, and the green evidence is about long-term residence rather than a short dose.",
+  "stats": {
+    "steps": 3,
+    "tool_calls": 4,
+    "input_tokens": 22733,
+    "output_tokens": 4254,
+    "cost_usd": 0.0616,
+    "seconds": 40.1
+  },
+  "error": null
+}

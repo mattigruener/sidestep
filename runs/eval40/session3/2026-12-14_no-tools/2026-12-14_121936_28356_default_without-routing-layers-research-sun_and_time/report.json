@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "09:10",
+      "arrive": "09:28",
+      "extra_min": 10.9,
+      "stop_min": 1.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Yard (tree-lined lawns by Memorial Church)",
+            "pt": [
+              42.3745,
+              -71.117
+            ]
+          },
+          "match": "osm",
+          "off_m": 0,
+          "id": null,
+          "name": "Harvard Yard",
+          "category": null,
+          "subcategory": "tourism=yes",
+          "lat": 42.3745,
+          "lon": -71.117,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 1.0,
+          "dist_m": 21,
+          "at_min": 558.1448765410184,
+          "at": "09:18",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 6.8,
+        "route": 16.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+10.9 min incl. 1 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 09:28, after the fixed 09:27: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Harvard Yard: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.817,
+          "b": 0.603,
+          "diff": -0.214,
+          "stop_min": 1.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.453,
+          "b": 0.566,
+          "diff": 0.113,
+          "stop_min": 1.0
+        },
+        "frontage": {
+          "a": 0.13,
+          "b": 0.154,
+          "diff": 0.024,
+          "stop_min": 1.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.41,
+          "diff": 0.088,
+          "stop_min": 1.0
+        },
+        "safety": {
+          "a": 0.953,
+          "b": 0.89,
+          "diff": -0.063,
+          "stop_min": 1.0
+        },
+        "sun": {
+          "a": 0.062,
+          "b": 0.103,
+          "diff": 0.041,
+          "stop_min": 1.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 1.0
+        },
+        "people": {
+          "a": 0.695,
+          "b": 0.727,
+          "diff": 0.032,
+          "stop_min": 1.0
+        },
+        "birdsong": {
+          "a": 0.165,
+          "b": 0.15,
+          "diff": -0.015,
+          "stop_min": 1.0
+        },
+        "air": {
+          "a": 0.869,
+          "b": 0.572,
+          "diff": -0.297,
+          "stop_min": 1.0
+        },
+        "history": {
+          "a": 0.035,
+          "b": 0.202,
+          "diff": 0.167,
+          "stop_min": 1.0
+        },
+        "dogs": {
+          "a": 0.226,
+          "b": 0.255,
+          "diff": 0.029,
+          "stop_min": 1.0
+        },
+        "culture": {
+          "a": 0.249,
+          "b": 0.278,
+          "diff": 0.029,
+          "stop_min": 1.0
+        },
+        "local": {
+          "a": 0.0,
+          "b": 0.018,
+          "diff": 0.018,
+          "stop_min": 1.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Berman, Jonides & Kaplan (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "A short walk among trees improved attention and mood more than a walk along city streets.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        },
+        {
+          "citation": "Kaplan (1995) The restorative benefits of nature: Toward an integrative framework. Journal of Environmental Psychology",
+          "doi": "10.1016/0272-4944(95)90001-2",
+          "finding": "Natural settings help people recover from mental fatigue.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/0272-4944(95)90001-2",
+            "title": "The restorative benefits of nature: Toward an integrative framework",
+            "year": 1995,
+            "authors": "Kaplan",
+            "journal": "Journal of Environmental Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

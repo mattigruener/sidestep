@@ -1,0 +1,260 @@
+{
+  "pid": 24120,
+  "name": "Paul Lopez",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "2+",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.373747,
+    "lon": -71.105983,
+    "hood": "Mid-Cambridge"
+  },
+  "work": {
+    "lat": 42.362807,
+    "lon": -71.087471,
+    "hood": "Area 2/MIT"
+  },
+  "outcome": {
+    "id": "O40",
+    "area": "Spiritual",
+    "outcome": "Feels connected in mind, body and spirit",
+    "subgoal": "I want to feel my body during the day, not only at the gym at nine.",
+    "scenario": "The user spends the day thinking hard at a desk near MIT, eats lunch and dinner out near work, and drives to a 9 pm gym class to 'get the body part done'. They'd like movement to be woven into the day instead of a separate appointment.",
+    "fit": "Lunch and dinner out near work, then a short drive to an evening exercise class",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:31 (trip 0)",
+    "meal out 12:35 (trip 1)",
+    "work end 12:30 (trip 1)",
+    "work start 13:05 (trip 2)",
+    "end of the meal 13:00 (trip 2)",
+    "meal out 18:14 (trip 3)",
+    "work end 18:05 (trip 3)",
+    "end of the meal 19:05 (trip 4)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "08:00",
+      "arrive": "08:31",
+      "minutes": 31.3,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.373747,
+        -71.105983
+      ],
+      "to_pt": [
+        42.362807,
+        -71.087471
+      ],
+      "km": 1.94,
+      "limits": {
+        "arrive_by": "08:31",
+        "next_depart": "12:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 31.3,
+          "metres": 2502
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "a meal",
+      "purpose": "meal",
+      "depart": "12:30",
+      "arrive": "12:35",
+      "minutes": 5.3,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.362807,
+        -71.087471
+      ],
+      "to_pt": [
+        42.361022,
+        -71.085506
+      ],
+      "km": 0.26,
+      "limits": {
+        "arrive_by": "12:35",
+        "depart_not_before": "12:30",
+        "next_depart": "13:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 5.3,
+          "metres": 420
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "a meal out",
+      "to": "work",
+      "purpose": "work",
+      "depart": "13:00",
+      "arrive": "13:05",
+      "minutes": 5.3,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.361022,
+        -71.085506
+      ],
+      "to_pt": [
+        42.362807,
+        -71.087471
+      ],
+      "km": 0.26,
+      "limits": {
+        "arrive_by": "13:05",
+        "depart_not_before": "13:00",
+        "next_depart": "18:05"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 5.3,
+          "metres": 421
+        }
+      ]
+    },
+    {
+      "seq": 3,
+      "from": "work",
+      "to": "a meal",
+      "purpose": "meal",
+      "depart": "18:05",
+      "arrive": "18:14",
+      "minutes": 8.5,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.362807,
+        -71.087471
+      ],
+      "to_pt": [
+        42.364494,
+        -71.091096
+      ],
+      "km": 0.35,
+      "limits": {
+        "arrive_by": "18:14",
+        "depart_not_before": "18:05",
+        "next_depart": "19:05"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 8.5,
+          "metres": 679
+        }
+      ]
+    },
+    {
+      "seq": 4,
+      "from": "a meal out",
+      "to": "home",
+      "purpose": "home",
+      "depart": "19:05",
+      "arrive": "19:29",
+      "minutes": 23.9,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.364494,
+        -71.091096
+      ],
+      "to_pt": [
+        42.373747,
+        -71.105983
+      ],
+      "km": 1.59,
+      "limits": {
+        "depart_not_before": "19:05",
+        "next_depart": "21:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 23.9,
+          "metres": 1911
+        }
+      ]
+    },
+    {
+      "seq": 5,
+      "from": "home",
+      "to": "exercise",
+      "purpose": "exercise",
+      "depart": "21:00",
+      "arrive": "21:11",
+      "minutes": 10.9,
+      "mode": "car",
+      "how": "car",
+      "from_pt": [
+        42.373747,
+        -71.105983
+      ],
+      "to_pt": [
+        42.373579,
+        -71.122822
+      ],
+      "km": 1.39,
+      "limits": {
+        "next_depart": "21:30"
+      },
+      "legs": [
+        {
+          "mode": "car",
+          "minutes": 7.9,
+          "metres": 2111
+        }
+      ],
+      "note": "recorded as a car trip; the agent may suggest walking or transit instead, but not a different bike or car route"
+    },
+    {
+      "seq": 6,
+      "from": "exercise",
+      "to": "home",
+      "purpose": "home",
+      "depart": "21:30",
+      "arrive": "21:41",
+      "minutes": 10.9,
+      "mode": "car",
+      "how": "car",
+      "from_pt": [
+        42.373579,
+        -71.122822
+      ],
+      "to_pt": [
+        42.373747,
+        -71.105983
+      ],
+      "km": 1.39,
+      "limits": {},
+      "legs": [
+        {
+          "mode": "car",
+          "minutes": 5.6,
+          "metres": 1975
+        }
+      ],
+      "note": "recorded as a car trip; the agent may suggest walking or transit instead, but not a different bike or car route"
+    }
+  ]
+}

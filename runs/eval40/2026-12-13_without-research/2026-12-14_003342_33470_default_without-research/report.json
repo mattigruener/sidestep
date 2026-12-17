@@ -1,0 +1,332 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r7",
+      "depart": "23:00",
+      "arrive": "23:13",
+      "extra_min": 6.3,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_f895169523",
+          "name": "Bench, Charles River Basin",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.369911,
+          "lon": -71.121369,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "at_min": 1386.1,
+          "at": "23:06",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 6.4,
+        "route": 6.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.3 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 23:00, arrive 23:13"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Charles River Basin: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 6.4,
+        "route": 6.7
+      },
+      "scores": {
+        "noise": {
+          "a": 0.368,
+          "b": 0.437,
+          "diff": 0.069,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": 0.981,
+          "b": 0.862,
+          "diff": -0.119,
+          "stop_min": 6.0
+        },
+        "canopy": {
+          "a": 0.543,
+          "b": 0.671,
+          "diff": 0.128,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.361,
+          "b": 0.244,
+          "diff": -0.117,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.444,
+          "b": 0.499,
+          "diff": 0.055,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.596,
+          "b": 0.628,
+          "diff": 0.032,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.157,
+          "b": 0.322,
+          "diff": 0.165,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.323,
+          "b": 0.265,
+          "diff": -0.058,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.01,
+          "b": 0.011,
+          "diff": 0.001,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.557,
+          "b": 0.597,
+          "diff": 0.04,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.21,
+          "diff": -0.133,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.015,
+          "b": 0.013,
+          "diff": -0.002,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.24,
+          "b": 0.205,
+          "diff": -0.035,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.412,
+          "b": 0.201,
+          "diff": -0.211,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "lighting",
+        "noise",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Chang, Aeschbach, Duffy, Czeisler (2015) Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS",
+          "doi": "10.1073/pnas.1418490112",
+          "finding": "Reading on a light-emitting screen before bed delayed sleep onset and the circadian clock compared with reading print, so replacing evening screen time with a dark, calm activity can help sleep.",
+          "sweep": {
+            "paper": "10.1073/pnas.1418490112",
+            "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1418490112",
+            "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+            "year": 2014,
+            "authors": "Chang, Aeschbach, Duffy",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r6",
+      "depart": "09:00",
+      "arrive": "09:14",
+      "extra_min": 0.3,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 13.7,
+        "route": 14.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 09:00, arrive 09:14"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.243,
+          "b": 0.365,
+          "diff": 0.122
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.522,
+          "b": 0.619,
+          "diff": 0.097
+        },
+        "frontage": {
+          "a": 0.317,
+          "b": 0.274,
+          "diff": -0.043
+        },
+        "green": {
+          "a": 0.385,
+          "b": 0.478,
+          "diff": 0.093
+        },
+        "safety": {
+          "a": 0.612,
+          "b": 0.773,
+          "diff": 0.161
+        },
+        "sun": {
+          "a": 0.088,
+          "b": 0.151,
+          "diff": 0.063
+        },
+        "water": {
+          "a": 0.07,
+          "b": 0.185,
+          "diff": 0.115
+        },
+        "people": {
+          "a": 0.818,
+          "b": 0.759,
+          "diff": -0.059
+        },
+        "birdsong": {
+          "a": 0.091,
+          "b": 0.112,
+          "diff": 0.021
+        },
+        "air": {
+          "a": 0.192,
+          "b": 0.319,
+          "diff": 0.127
+        },
+        "history": {
+          "a": 0.432,
+          "b": 0.362,
+          "diff": -0.07
+        },
+        "dogs": {
+          "a": 0.263,
+          "b": 0.235,
+          "diff": -0.028
+        },
+        "culture": {
+          "a": 0.191,
+          "b": 0.034,
+          "diff": -0.157
+        },
+        "local": {
+          "a": 0.317,
+          "b": 0.182,
+          "diff": -0.135
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise",
+        "sun"
+      ],
+      "evidence": [
+        {
+          "citation": "Wright et al. (2013) Entrainment of the human circadian clock to the natural light-dark cycle. Current Biology",
+          "doi": "10.1016/j.cub.2013.06.039",
+          "finding": "Exposure to natural daylight shifted people's body clocks earlier and brought sleep timing forward compared with typical indoor light.",
+          "sweep": {
+            "paper": "10.1016/j.cub.2013.06.039",
+            "title": "Entrainment of the Human Circadian Clock to the Natural Light-Dark Cycle",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.cub.2013.06.039",
+            "title": "Entrainment of the Human Circadian Clock to the Natural Light-Dark Cycle",
+            "year": 2013,
+            "authors": "Wright, McHill, Birks",
+            "journal": "Current Biology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

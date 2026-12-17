@@ -1,0 +1,175 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r14",
+      "depart": "18:05",
+      "arrive": "18:36",
+      "extra_min": 5.0,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cafe near Harvard Square (Mass Ave, by Harvard station)",
+            "pt": [
+              42.3727,
+              -71.1177
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Cafe near Harvard Square (Mass Ave, by Harvard station)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3727,
+          "lon": -71.1177,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 6.0,
+          "dist_m": 237,
+          "at_min": 1096.0,
+          "at": "18:16",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 26.4,
+        "route": 25.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.0 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:05, arrive 18:36"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Cafe near Harvard Square (Mass Ave, by Harvard station) is 237 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.173,
+          "diff": -0.042,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.343,
+          "b": 0.27,
+          "diff": -0.073,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.466,
+          "b": 0.409,
+          "diff": -0.057,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.31,
+          "b": 0.298,
+          "diff": -0.012,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.63,
+          "b": 0.679,
+          "diff": 0.049,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.109,
+          "b": 0.099,
+          "diff": -0.01,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.01,
+          "b": 0.004,
+          "diff": -0.006,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.747,
+          "b": 0.73,
+          "diff": -0.017,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.022,
+          "b": 0.022,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.361,
+          "b": 0.305,
+          "diff": -0.056,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.228,
+          "b": 0.354,
+          "diff": 0.126,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.182,
+          "b": 0.245,
+          "diff": 0.063,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.13,
+          "b": 0.075,
+          "diff": -0.055,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.509,
+          "b": 0.353,
+          "diff": -0.156,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-16",
+        "soci-03",
+        "feat-17"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

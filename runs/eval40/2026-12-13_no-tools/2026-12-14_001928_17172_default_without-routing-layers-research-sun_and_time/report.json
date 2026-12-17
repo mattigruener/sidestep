@@ -1,0 +1,233 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "19:40",
+      "arrive": "20:22",
+      "extra_min": 15.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Harvard Yard",
+            "pt": [
+              42.3745,
+              -71.117
+            ]
+          },
+          "match": "osm",
+          "off_m": 0,
+          "id": null,
+          "name": "Harvard Yard",
+          "category": null,
+          "subcategory": "tourism=yes",
+          "lat": 42.3745,
+          "lon": -71.117,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 2,
+          "at_min": 1190.9443434463612,
+          "at": "19:51",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Sennott Park",
+            "pt": [
+              42.3714,
+              -71.099
+            ]
+          },
+          "match": "places",
+          "off_m": 299,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 305,
+          "at_min": 1210.8,
+          "at": "20:11",
+          "open": false
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 27.1,
+        "route": 42.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+15.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:40, arrive 20:22"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Sennott Park is 305 m from the route; Sennott Park is closed at 20:11 (Mo-Su dawn-dusk)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 10.1,
+        "route": 42.2
+      },
+      "scores": {
+        "noise": {
+          "a": 0.171,
+          "b": 0.232,
+          "diff": 0.061,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.994,
+          "b": 0.981,
+          "diff": -0.013,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.2,
+          "b": 0.384,
+          "diff": 0.184,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.611,
+          "b": 0.341,
+          "diff": -0.27,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.201,
+          "b": 0.331,
+          "diff": 0.13,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.429,
+          "b": 0.603,
+          "diff": 0.174,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.558,
+          "diff": -0.113,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.021,
+          "b": 0.036,
+          "diff": 0.015,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.329,
+          "b": 0.399,
+          "diff": 0.07,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.438,
+          "b": 0.26,
+          "diff": -0.178,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.169,
+          "b": 0.189,
+          "diff": 0.02,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.108,
+          "b": 0.17,
+          "diff": 0.062,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.672,
+          "b": 0.339,
+          "diff": -0.333,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Tainio et al. (2016) Can air pollution negate the health benefits of cycling and walking? Preventive Medicine",
+          "doi": "10.1016/j.ypmed.2016.02.002",
+          "finding": "In most urban settings the benefits of active travel outweigh the extra pollution inhaled, so walking is a reasonable choice even in traffic-polluted cities.",
+          "sweep": {
+            "paper": "10.1016/j.ypmed.2016.02.002",
+            "title": "Can air pollution negate the health benefits of cycling and walking?",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/j.ypmed.2016.02.002",
+            "title": "Can air pollution negate the health benefits of cycling and walking?",
+            "year": 2016,
+            "authors": "Tainio, de Nazelle, Götschi",
+            "journal": "Preventive Medicine"
+          }
+        },
+        {
+          "citation": "Zuurbier et al. (2010) Commuters' exposure to particulate matter air pollution is affected by mode of transport, fuel type, and route. Environmental Health Perspectives",
+          "finding": "Commuter exposure to particulate matter varied with mode and with the route chosen. Routes along busy roads gave higher exposure.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1289/ehp.0901622",
+              "title": "Commuters’ Exposure to Particulate Matter Air Pollution Is Affected by Mode of Transport, Fuel Type, and Route",
+              "year": 2010,
+              "authors": "Zuurbier, Hoek, Oldenwening",
+              "journal": "Environmental Health Perspectives"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

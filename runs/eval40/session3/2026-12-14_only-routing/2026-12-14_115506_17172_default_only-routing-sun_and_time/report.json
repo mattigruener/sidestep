@@ -1,0 +1,189 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r9",
+      "depart": "19:40",
+      "arrive": "20:17",
+      "extra_min": 9.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Oxford St / Kirkland St area (Harvard side streets)",
+            "pt": [
+              42.3739,
+              -71.1096
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Oxford St / Kirkland St area (Harvard side streets)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3739,
+          "lon": -71.1096,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 115,
+          "at_min": 1196.8895282982799,
+          "at": "19:57",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 27.1,
+        "route": 36.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:40, arrive 20:17"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Oxford St / Kirkland St area (Harvard side streets) is 115 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 10.1,
+        "route": 36.8
+      },
+      "scores": {
+        "noise": {
+          "a": 0.171,
+          "b": 0.204,
+          "diff": 0.033,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.994,
+          "b": 0.96,
+          "diff": -0.034,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.2,
+          "b": 0.385,
+          "diff": 0.185,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.611,
+          "b": 0.393,
+          "diff": -0.218,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.201,
+          "b": 0.305,
+          "diff": 0.104,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.429,
+          "b": 0.605,
+          "diff": 0.176,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.565,
+          "diff": -0.106,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.021,
+          "b": 0.031,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.329,
+          "b": 0.386,
+          "diff": 0.057,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.438,
+          "b": 0.26,
+          "diff": -0.178,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.169,
+          "b": 0.193,
+          "diff": 0.024,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.108,
+          "b": 0.189,
+          "diff": 0.081,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.672,
+          "b": 0.377,
+          "diff": -0.295,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Karner, Eisinger & Niemeier (2010) Near-roadway air quality: synthesizing the findings from real-world data. Environmental Science & Technology 44(14)",
+          "doi": "10.1021/es100008x",
+          "finding": "Traffic-related pollutant concentrations fall steeply with distance from major roads, so routes away from the busiest roads cut exposure.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1021/es100008x",
+            "title": "Near-Roadway Air Quality: Synthesizing the Findings from Real-World Data",
+            "year": 2010,
+            "authors": "Karner, Eisinger, Niemeier",
+            "journal": "Environmental Science &amp; Technology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

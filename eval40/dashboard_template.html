@@ -1,0 +1,225 @@
+<title>Sidestep People</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: summary band, sticky filter bar, then a wrapping grid of person cards; each card opens to its day */
+:root{
+  --bg:#f4f6f8; --panel:#ffffff; --fg:#17202b; --muted:#5b6675; --line:#dde2e8; --soft:#eef1f4;
+  --accent:#1f5f8b;
+  --walk:#4b5563; --bike:#15803d; --transit:#da291c;
+  --red:#da291c; --green:#00843d; --orange:#ed8b00; --blue:#003da5; --bus:#f5b700;
+  --display:"Schibsted Grotesk","Inter",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#11161c; --panel:#19202a; --fg:#e7ebf0; --muted:#9aa5b3; --line:#2b3440; --soft:#212934;
+  --accent:#7db7e0; --walk:#a3adba; --bike:#4ade80; --transit:#ff6b5e; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#11161c; --panel:#19202a; --fg:#e7ebf0; --muted:#9aa5b3; --line:#2b3440; --soft:#212934;
+  --accent:#7db7e0; --walk:#a3adba; --bike:#4ade80; --transit:#ff6b5e; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:14px/1.5 var(--body)}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header .wrap{padding-block:28px 18px;display:flex;flex-direction:column;gap:6px}
+.eyebrow{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font:700 clamp(26px,4vw,34px)/1.1 var(--display);margin:0;text-wrap:balance}
+.lede{color:var(--muted);max-width:70ch;margin:0}
+
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;padding-block:6px 20px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.stat h2{font:600 12px/1 var(--body);margin:0;color:var(--muted);letter-spacing:.02em}
+.bar{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--soft)}
+.bar span{display:block;height:100%}
+.keys{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;color:var(--muted)}
+.keys b{color:var(--fg);font-weight:600;font-variant-numeric:tabular-nums}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:1px}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.filters .wrap{padding-block:10px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.group{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.group>.lbl{font-size:12px;color:var(--muted);margin-right:2px}
+.chip{font:500 12.5px/1 var(--body);padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--fg);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.chip:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+input[type=search],select{font:13px var(--body);padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--fg);min-width:0}
+input[type=search]{width:190px;max-width:100%}
+.count{margin-left:auto;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+main .wrap{padding-block:18px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.name{font:600 17px/1.2 var(--display);margin:0}
+.pid{font:11px var(--mono);color:var(--muted)}
+.mode{font:600 11.5px/1 var(--body);padding:5px 8px;border-radius:999px;white-space:nowrap;border:1.5px solid currentColor}
+.mode.walk{color:var(--walk)} .mode.bike{color:var(--bike)} .mode.transit{color:var(--transit)}
+.facts{display:flex;flex-wrap:wrap;gap:4px 6px}
+.fact{font-size:12px;padding:3px 8px;border-radius:6px;background:var(--soft);color:var(--fg)}
+.fact.garea{border:1.5px dashed var(--fg);color:var(--fg);padding:1.5px 6.5px}
+.places{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:13px}
+.places dt{color:var(--muted);font-size:12px;padding-top:1px}
+.places dd{margin:0;min-width:0}
+.emp{font-size:11.5px;color:var(--muted)}
+details{border-top:1px solid var(--line);padding-top:8px;margin-top:auto}
+summary{cursor:pointer;font-size:12.5px;color:var(--accent);font-weight:500;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸ ";} details[open] summary::before{content:"▾ ";}
+ol.day{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+ol.day li{display:grid;grid-template-columns:64px 1fr;gap:8px;font-size:12.5px}
+.time{font:12px var(--mono);color:var(--muted);font-variant-numeric:tabular-nums;padding-top:1px}
+.legs{display:flex;flex-wrap:wrap;gap:3px;margin-top:3px}
+.leg{font:500 10.5px/1 var(--body);padding:3px 6px;border-radius:4px;background:var(--soft);color:var(--muted)}
+.leg.l-red{background:var(--red);color:#fff} .leg.l-green{background:var(--green);color:#fff}
+.leg.l-orange{background:var(--orange);color:#1a1a1a} .leg.l-blue{background:var(--blue);color:#fff}
+.leg.l-bus{background:var(--bus);color:#1a1a1a}
+.fact.e40{background:var(--accent);color:var(--panel);font-weight:600}
+.setnote{grid-column:1/-1;font-size:12.5px;color:var(--muted);margin:0;max-width:90ch}
+.empty{padding:40px 0;text-align:center;color:var(--muted)}
+.places dd.goal-sub{font-style:italic}
+details+details{margin-top:0}
+.scen{margin:8px 0 0;display:flex;flex-direction:column;gap:6px;font-size:12.5px}
+.scen p{margin:0}
+.scen .gnote{font-size:12px;color:var(--muted)} .scen .gnote b{font-weight:600;color:var(--fg)}
+.grouph{grid-column:1/-1;display:flex;align-items:baseline;gap:10px;margin:12px 0 -2px;padding-bottom:6px;border-bottom:2px solid var(--fg)}
+.grouph h2{font:700 17px/1.2 var(--display,inherit);margin:0}
+.grouph span{font:11px var(--mono);color:var(--muted)}
+.grouph:first-child{margin-top:0}
+
+footer .wrap{padding-block:0 32px;font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+footer p{margin:0;max-width:80ch}
+.ver{font:11px var(--mono)}
+@media (prefers-reduced-motion:no-preference){.chip{transition:background .12s,color .12s}}
+@media (max-width:560px){.count{margin-left:0;width:100%}}
+</style>
+
+<header><div class="wrap">
+  <div class="eyebrow">Sidestep · synthetic profiles</div>
+  <h1>The people on our map</h1>
+  <p class="lede">248 synthetic Cambridge residents who live and work in the city and walk, bike or take transit to work. They come from the 300-person sample with the car commuters left out. Open a card to see that person's weekday.</p>
+</div></header>
+
+<section class="wrap summary" id="summary" aria-label="Summary"></section>
+
+<div class="filters"><div class="wrap">
+  <div class="group" id="f-set"><span class="lbl">Set</span>
+    <button class="chip" type="button" id="set-all" aria-pressed="true">All 248</button>
+    <button class="chip" type="button" id="set-40" aria-pressed="false">Evaluation 40</button>
+  </div>
+  <input type="search" id="q" placeholder="Search names or places" aria-label="Search names or places">
+  <div class="group" id="f-mode"><span class="lbl">Mode</span></div>
+  <div class="group" id="f-age"><span class="lbl">Age</span></div>
+  <div class="group" id="f-kids"><span class="lbl">Kids</span></div>
+  <select id="f-hood" aria-label="Home neighbourhood"><option value="">Any home neighbourhood</option></select>
+  <select id="sort" aria-label="Sort"><option value="name">Sort by name</option><option value="home">Sort by home neighbourhood</option><option value="age">Sort by age</option><option value="goal">Sort by goal area</option><option value="id">Sort by person number</option></select>
+  <span class="count" id="count"></span>
+</div></div>
+
+<main><div class="wrap"><div class="grid" id="grid"></div></div></main>
+
+<footer><div class="wrap">
+  <p>Names are illustrative. They are drawn from popular US names for each age group's birth years. The data has no gender, so each name's gender is random. Person numbers match the map's tooltips.</p>
+  <span class="ver">v6 · R5 routing · evaluation 40 · goals</span>
+</div></footer>
+
+<script>
+const PEOPLE=/*DATA*/;
+const AGE={"29_or_younger":"Under 30","30_to_54":"30–54","55_or_older":"55+"};
+const KIDS={"none":"No kids","under6":"Youngest under 6","6to17":"Youngest 6–17"};
+const VEH={"0":"No car at home","1":"1 car at home","2+":"2+ cars at home"};
+const MODE={walk:"Walks",bike:"Bikes",transit:"Transit"};
+const MODES=["walk","bike","transit"], AGES=Object.keys(AGE), KIDK=Object.keys(KIDS);
+const GOAL_AREAS=["Physical","Psychological","Social","Environmental","Spiritual"];
+const gArea=p=>p.goal?GOAL_AREAS.indexOf(p.goal.area):99;
+const state={q:"",mode:new Set(),age:new Set(),kids:new Set(),hood:"",sort:"name",e40:false};
+const base=()=>state.e40?PEOPLE.filter(p=>p.e40):PEOPLE;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function summary(){
+  const B=base(), n=B.length, cnt=(k,v)=>B.filter(p=>p[k]===v).length;
+  const bar=(items)=>`<div class="bar">${items.map(([c,v])=>`<span style="width:${v/n*100}%;background:${c}"></span>`).join("")}</div>`;
+  const m=MODES.map(k=>[`var(--${k})`,cnt("mode",k),MODE[k]]);
+  const ac=["var(--accent)","color-mix(in srgb,var(--accent) 60%,var(--panel))","color-mix(in srgb,var(--accent) 30%,var(--panel))"];
+  const a=AGES.map((k,i)=>[ac[i],cnt("age",k),AGE[k]]);
+  const kc=["var(--soft)","var(--accent)","color-mix(in srgb,var(--accent) 55%,var(--panel))"];
+  const kd=KIDK.map((k,i)=>[kc[i],cnt("kids",k),KIDS[k]]);
+  const block=(t,items)=>`<div class="stat"><h2>${t}</h2>${bar(items)}<div class="keys">${items.map(([c,v,l])=>`<span><i class="dot" style="background:${c};border:1px solid var(--line)"></i>${l} <b>${v}</b></span>`).join("")}</div></div>`;
+  $("summary").innerHTML=block("How they get to work",m)+block("Age",a)+block("Children at home",kd)+
+    (state.e40?`<p class="setnote">The evaluation set: 40 people matched to the 248 on age, kids, mode, cars, neighbourhoods, extra stops and departure time. No travel diary is used more than twice, and people with zero-distance work-to-work trips are left out.</p>`:"");
+}
+
+function chips(id,keys,labels,set){
+  const g=$(id);
+  keys.forEach(k=>{const b=document.createElement("button");b.className="chip";b.type="button";b.id=id+"-"+k;
+    b.textContent=labels[k];b.setAttribute("aria-pressed","false");
+    b.onclick=()=>{set.has(k)?set.delete(k):set.add(k);b.setAttribute("aria-pressed",set.has(k));render();};g.appendChild(b);});
+}
+
+function legs(how){
+  return how.split(" > ").map(s=>{
+    let cls="";
+    if(/Red Line|Mattapan/.test(s))cls="l-red";else if(/Green Line/.test(s))cls="l-green";
+    else if(/Orange Line/.test(s))cls="l-orange";else if(/Blue Line/.test(s))cls="l-blue";
+    else if(/^bus/.test(s))cls="l-bus";
+    return `<span class="leg ${cls}">${esc(s)}</span>`;}).join("");
+}
+
+function card(p){
+  const others=p.trips.filter(t=>t.to!=="work"&&t.to!=="home").length;
+  return `<article class="card">
+    <div class="top"><div><h3 class="name">${esc(p.name)}</h3><span class="pid">person ${p.id}</span></div>
+      <span class="mode ${p.mode}">${MODE[p.mode]}</span></div>
+    <div class="facts">${p.e40&&!state.e40?`<span class="fact e40">Evaluation 40</span>`:""}<span class="fact">${AGE[p.age]}</span><span class="fact">${KIDS[p.kids]}</span><span class="fact">${VEH[p.veh]}</span>${p.goal?`<span class="fact garea" title="Goal area">${esc(p.goal.area)}</span>`:""}</div>
+    <dl class="places">
+      <dt>Lives</dt><dd>${esc(p.home)}</dd>
+      <dt>Works</dt><dd>${esc(p.work)}${p.employer?` <span class="emp">· ${p.employer}</span>`:""}</dd>
+      <dt>Commute</dt><dd>${p.km} km${others?` <span class="emp">· ${others} other stop${others>1?"s":""} in the day</span>`:""}</dd>
+      ${p.goal?`<dt>Goal</dt><dd class="goal-sub">“${esc(p.goal.subgoal)}”</dd>`:""}
+    </dl>
+    ${p.goal?`<details class="scenario"><summary>Scenario</summary>
+      <div class="scen">
+        <p>${esc(p.goal.scenario)}</p>
+        <p class="gnote"><b>System goal:</b> ${esc(p.goal.outcome)}</p>
+        <p class="gnote"><b>Why matched:</b> ${esc(p.goal.fit)}</p>
+        <p class="gnote"><b>To fit this person:</b> ${p.goal.edits?esc(p.goal.edits):"fits as written"}</p>
+      </div>
+    </details>`:""}
+    <details><summary>Their weekday (${p.trips.length} trips)</summary>
+      <ol class="day">${p.trips.map(t=>`<li><span class="time">${t.t}</span><div>to <b>${esc(t.to)}</b>${t.min!=null?` <span class="emp">· ${t.min} min</span>`:""}<div class="legs">${legs(t.how)}</div></div></li>`).join("")}</ol>
+    </details>
+  </article>`;
+}
+
+function render(){
+  const q=state.q.trim().toLowerCase();
+  let list=base().filter(p=>(!state.mode.size||state.mode.has(p.mode))&&(!state.age.size||state.age.has(p.age))
+    &&(!state.kids.size||state.kids.has(p.kids))&&(!state.hood||p.home===state.hood)
+    &&(!q||(p.name+" "+p.home+" "+p.work+" "+p.employer+" "+p.id+(p.goal?" "+p.goal.area+" "+p.goal.outcome:"")).toLowerCase().includes(q)));
+  const by={name:(a,b)=>a.name.localeCompare(b.name),home:(a,b)=>a.home.localeCompare(b.home)||a.name.localeCompare(b.name),
+    age:(a,b)=>AGES.indexOf(a.age)-AGES.indexOf(b.age)||a.name.localeCompare(b.name),id:(a,b)=>a.id-b.id,
+    goal:(a,b)=>gArea(a)-gArea(b)||(a.goal&&b.goal?a.goal.outcome.localeCompare(b.goal.outcome):0)||a.name.localeCompare(b.name)}[state.sort];
+  list.sort(by);
+  const gName=p=>p.goal?p.goal.area:"No goal yet";
+  let last=null;
+  const html=list.map(p=>{const g=gName(p);
+    const head=state.sort==="goal"&&g!==last?`<div class="grouph"><h2>${esc(g)}</h2><span>${list.filter(x=>gName(x)===g).length} people</span></div>`:"";
+    last=g; return head+card(p);}).join("");
+  $("grid").innerHTML=list.length?html:`<p class="empty">No one matches these filters. Clear a filter to see more people.</p>`;
+  $("count").textContent=`Showing ${list.length} of ${base().length}`;
+}
+function setSet(on){state.e40=on;$("set-40").setAttribute("aria-pressed",on);$("set-all").setAttribute("aria-pressed",!on);summary();render();}
+$("set-all").onclick=()=>setSet(false);
+$("set-40").onclick=()=>setSet(true);
+
+summary();
+chips("f-mode",MODES,MODE,state.mode);
+chips("f-age",AGES,AGE,state.age);
+chips("f-kids",KIDK,{none:"None",under6:"Under 6","6to17":"6–17"},state.kids);
+[...new Set(PEOPLE.map(p=>p.home))].sort().forEach(h=>{const o=document.createElement("option");o.value=h;o.textContent=h;$("f-hood").appendChild(o);});
+$("q").oninput=e=>{state.q=e.target.value;render();};
+$("f-hood").onchange=e=>{state.hood=e.target.value;render();};
+$("sort").onchange=e=>{state.sort=e.target.value;render();};
+render();
+</script>

@@ -1,0 +1,147 @@
+{
+  "status": "submitted",
+  "pid": 44228,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "mode": "walk",
+      "via": [
+        [
+          42.3625,
+          -71.0862
+        ],
+        [
+          42.366,
+          -71.085
+        ]
+      ],
+      "depart": "18:00",
+      "stops": [
+        {
+          "name": "Kendall Square (Main St at the T)",
+          "pt": [
+            42.3625,
+            -71.0862
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave at 18:00 and walk home through Kendall Square by the T station and then up Main Street, instead of your usual direct way.",
+      "why": "You want to trust that you can handle new things, and you have started avoiding the unfamiliar. A small, low-risk new route in daylight (sunset 18:37) is a safe way to practise. Studies link days with more varied places to better mood, and more so when the places differ in character (a busy square, then residential streets) than when the route is just longer. Choosing the route yourself also builds a sense of control. It adds roughly 3-6 minutes and there is no fixed time at the end of this trip. Do it again next week and then try a third way, so the unfamiliar becomes familiar.",
+      "evidence": [
+        "feat-19",
+        "psyc-14",
+        "psyc-20"
+      ],
+      "when": "After work, 6:00 pm",
+      "caveats": "I could not route or time this, so the extra minutes are my estimate. I don't know your usual street, so this may overlap it more than I think. The evidence is correlational and not about confidence directly. Kendall is busy at 6 pm.",
+      "index": 0,
+      "route_id": "r3",
+      "arrive": "18:24",
+      "extra_min": 4.5,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Kendall Square (Main St at the T)",
+            "pt": [
+              42.3625,
+              -71.0862
+            ]
+          },
+          "match": "places",
+          "off_m": 7,
+          "id": "p_00b9f5e530",
+          "name": "Kendall Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.362691,
+          "lon": -71.085905,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 18,
+          "at_min": 1088.3,
+          "at": "18:08",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    },
+    {
+      "trip_seq": 0,
+      "mode": "walk",
+      "via": [
+        [
+          42.365,
+          -71.08
+        ]
+      ],
+      "depart": "06:55",
+      "stops": [
+        {
+          "name": "Third Street at Binney Street",
+          "pt": [
+            42.365,
+            -71.08
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave 5 minutes earlier, at 06:55, and go down Third Street past Binney Street rather than your usual way, then on to work.",
+      "why": "A different street each week turns the unfamiliar into something you have handled. The morning is light (sunrise 06:35). Leaving at 06:55 keeps you at work by 07:19 even with a few extra minutes of walking (estimate about 3-6). The route moves through a different part of East Cambridge and Kendall, the kind of variety linked to better mood.",
+      "evidence": [
+        "feat-19",
+        "psyc-14"
+      ],
+      "when": "Morning commute, leave 6:55 am",
+      "caveats": "Timing is my estimate, since I could not route it. If it feels rushed, leave at 06:53. The evidence is correlational. The streets are quiet at this hour.",
+      "index": 1,
+      "route_id": "r4",
+      "arrive": "07:16",
+      "extra_min": 2.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Third Street at Binney Street",
+            "pt": [
+              42.365,
+              -71.08
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Third Street at Binney Street",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.365,
+          "lon": -71.08,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 426.3,
+          "at": "07:06",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Hi Maya, here are two small experiments, both in daylight and both short. In the morning, leave at 6:55 and come down Third Street by Binney. In the evening, walk home through Kendall Square and up Main Street. You still reach work on time, and each adds only a few minutes. Each new street you handle on your own is a little proof that you can cope with new things. Next week, try a third way.",
+  "considered": "Lechmere Canal Park and the river path: too far for the 10-minute budget on a roughly 19-minute walk. Park or tree routes: the green evidence is weak and mostly about children. Pedometer or step goals: these only work with coaching and are about physical-activity confidence, so I dropped them. I did not suggest stops, because I could not check opening hours.",
+  "stats": {
+    "steps": 3,
+    "tool_calls": 4,
+    "input_tokens": 18727,
+    "output_tokens": 3023,
+    "cost_usd": 0.0404,
+    "seconds": 27.9
+  },
+  "error": null
+}

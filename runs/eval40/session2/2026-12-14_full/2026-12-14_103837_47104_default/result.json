@@ -1,0 +1,109 @@
+{
+  "status": "submitted",
+  "pid": 47104,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r7",
+      "depart": "16:30",
+      "stops": [
+        {
+          "place_id": "p_3155fc6149",
+          "minutes": 5
+        }
+      ],
+      "change": "Leave at 16:30 as usual, but take the greener, leafier route home (it passes Quincy Square and the Green Street Neighborhood Garden). Sit on a bench in the garden for 5 minutes, only because you chose to.",
+      "why": "Your evenings are set by others, so this gives you 5 minutes that are yours to decide. Walking is 26.2 min, 0.4 min more than usual, plus the 5-minute stop, which makes about 5.4 extra minutes, inside your 10-minute budget. You would get home around 17:01 instead of 16:56. Compared with your usual route it is greener (0.43 to 0.47), leafier (canopy 0.53 to 0.62 with the stop) and quieter (0.24 to 0.34). A route that differs from your usual one and a self-made choice both support a sense of control (psyc-14, psyc-20). The evidence is modest.",
+      "evidence": [
+        "psyc-14",
+        "psyc-20"
+      ],
+      "scores": {
+        "green": [
+          0.432,
+          0.469
+        ],
+        "canopy": [
+          0.529,
+          0.619
+        ],
+        "noise": [
+          0.241,
+          0.337
+        ]
+      },
+      "when": "after work, leaving 16:30",
+      "caveats": "Scores are modelled. The bench hours are assumed (24/7), and it is daylight until 18:37. The stop is optional, so skip it or shorten it if the kids need you home. The evidence on route variety is correlational and the choice evidence is a theory review, not a route study.",
+      "index": 0,
+      "arrive": "17:01",
+      "extra_min": 5.4,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "id": "p_3155fc6149",
+          "name": "Bench, Green Street Neighbhorhood Garden",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.368636,
+          "lon": -71.11138,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 5.0,
+          "dist_m": 106,
+          "at_min": 1007.9445726770825,
+          "at": "16:48",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r8",
+      "depart": "08:10",
+      "stops": [],
+      "change": "Take the alternative, greener route to work, which is about the same length. Leave at 08:10, 5 minutes earlier than usual, so you arrive around 08:36 and have a few minutes to yourself before the 08:41 start.",
+      "why": "This is a small way to pick your own way in. It is 0.4 min longer than the usual walk. It is greener (0.43 to 0.47), has more tree canopy (0.53 to 0.58), more culture (0.34 to 0.38) and is a bit quieter (0.24 to 0.28). Taking a different route from the usual one is linked to better mood (psyc-14), and choosing it yourself supports a feeling of control (psyc-20). The 5 spare minutes before work are yours to use as you like.",
+      "evidence": [
+        "psyc-14",
+        "psyc-20"
+      ],
+      "scores": {
+        "green": [
+          0.432,
+          0.47
+        ],
+        "canopy": [
+          0.529,
+          0.584
+        ],
+        "noise": [
+          0.241,
+          0.281
+        ]
+      },
+      "when": "morning walk, leaving 08:10",
+      "caveats": "The leave-5-minutes-earlier part may clash with the kids' morning, so you could leave at 08:15 and still arrive about 08:41, which is tight. The scores are modelled, and the gains are small. The evidence is correlational or theoretical.",
+      "index": 1,
+      "arrive": "08:36",
+      "extra_min": 0.4,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Here are two small changes, both inside your day and both your own call. On the way home, take a slightly greener, quieter route and, if you feel like it, sit for 5 minutes on a bench in the Green Street garden. In the morning, try a different leafy route that takes about the same time. Leaving at 08:10 gives you a few spare minutes before work. Neither is an obligation: you decide whether to take the route, the bench or the extra minutes.",
+  "considered": "I tried a detour via Cambridge Common in the morning (+11.5 min, over budget). I tried a Quincy Square route home with a pause there, which was the same length as the usual walk but little different in scores. I tried the history-heavy route home (+9.8 min), but it had less canopy and green and was close to the budget limit. No cafes were open on the routes at the relevant times, so I used a bench instead.",
+  "stats": {
+    "steps": 10,
+    "tool_calls": 25,
+    "input_tokens": 202160,
+    "output_tokens": 7687,
+    "cost_usd": 0.1457,
+    "seconds": 69.1
+  },
+  "error": null
+}

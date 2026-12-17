@@ -1,0 +1,203 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:00",
+      "arrive": "18:18",
+      "extra_min": 9.1,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park (Broadway at Norfolk St)",
+            "pt": [
+              42.3697,
+              -71.0955
+            ]
+          },
+          "match": "places",
+          "off_m": 328,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 4.0,
+          "dist_m": 327,
+          "lock_min": 1.0,
+          "at_min": 1088.8493245062496,
+          "at": "18:09",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.2,
+        "route": 13.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.1 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:18"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Sennott Park is 327 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.386,
+          "b": 0.245,
+          "diff": -0.141,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.351,
+          "b": 0.45,
+          "diff": 0.099,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.221,
+          "b": 0.229,
+          "diff": 0.008,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.302,
+          "b": 0.433,
+          "diff": 0.131,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.808,
+          "b": 0.687,
+          "diff": -0.121,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.097,
+          "b": 0.071,
+          "diff": -0.026,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.025,
+          "b": 0.047,
+          "diff": 0.022,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.596,
+          "b": 0.654,
+          "diff": 0.058,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.046,
+          "b": 0.039,
+          "diff": -0.007,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.601,
+          "b": 0.416,
+          "diff": -0.185,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.211,
+          "b": 0.114,
+          "diff": -0.097,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.276,
+          "diff": 0.047,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.186,
+          "b": 0.173,
+          "diff": -0.013,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.164,
+          "b": 0.124,
+          "diff": -0.04,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Gollwitzer (1999) Implementation intentions: Strong effects of simple plans. American Psychologist",
+          "doi": "10.1037/0003-066X.54.7.493",
+          "finding": "Linking a goal to a specific cue and place (if-then plans) makes people much more likely to act on it, without a fixed commitment.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0003-066x.54.7.493",
+            "title": "Implementation intentions: Strong effects of simple plans.",
+            "year": 1999,
+            "authors": "Gollwitzer",
+            "journal": "American Psychologist"
+          }
+        },
+        {
+          "citation": "Holt-Lunstad, Smith & Layton (2010) Social relationships and mortality risk: a meta-analytic review. PLoS Medicine",
+          "doi": "10.1371/journal.pmed.1000316",
+          "finding": "Stronger social ties and community participation are linked to markedly better health outcomes.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1371/journal.pmed.1000316",
+            "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+            "year": 2010,
+            "authors": "Holt-Lunstad, Smith, Layton",
+            "journal": "PLoS Medicine"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

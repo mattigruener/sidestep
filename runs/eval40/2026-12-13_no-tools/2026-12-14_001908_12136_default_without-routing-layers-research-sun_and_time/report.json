@@ -1,0 +1,205 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "15:30",
+      "arrive": "15:46",
+      "extra_min": 5.4,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common",
+            "pt": [
+              42.3775,
+              -71.1215
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 4.0,
+          "dist_m": 12,
+          "lock_min": 1.0,
+          "at_min": 937.2568150331384,
+          "at": "15:37",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 10.5,
+        "route": 10.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.4 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:46"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.165,
+          "b": 0.183,
+          "diff": 0.018,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.484,
+          "b": 0.496,
+          "diff": 0.012,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.124,
+          "b": 0.118,
+          "diff": -0.006,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.445,
+          "b": 0.478,
+          "diff": 0.033,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.764,
+          "b": 0.758,
+          "diff": -0.006,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.494,
+          "b": 0.467,
+          "diff": -0.027,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.632,
+          "b": 0.649,
+          "diff": 0.017,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.039,
+          "b": 0.046,
+          "diff": 0.007,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.393,
+          "b": 0.377,
+          "diff": -0.016,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.27,
+          "b": 0.322,
+          "diff": 0.052,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.17,
+          "b": 0.19,
+          "diff": 0.02,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.238,
+          "b": 0.18,
+          "diff": -0.058,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.037,
+          "b": 0.027,
+          "diff": -0.01,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Nawijn, J., Marchand, M. A., Veenhoven, R., Vingerhoets, A. J. (2010) Vacationers happier, but most not happier after a holiday. Applied Research in Quality of Life",
+          "finding": "Much of the happiness gain from a planned break comes from anticipating it, so scheduled treats lift mood beforehand.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1007/s11482-009-9091-9",
+              "title": "Vacationers Happier, but Most not Happier After a Holiday",
+              "year": 2010,
+              "authors": "Nawijn, Marchand, Veenhoven",
+              "journal": "Applied Research in Quality of Life"
+            }
+          }
+        },
+        {
+          "citation": "Quoidbach, J., Berry, E. V., Hansenne, M., Mikolajczak, M. (2010) Positive emotion regulation and well-being: Comparing the impact of eight savoring and dampening strategies. Personality and Individual Differences",
+          "finding": "Savoring strategies such as anticipating and being present in pleasant moments are linked to higher happiness and optimism.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1016/j.paid.2010.03.048",
+              "title": "Positive emotion regulation and well-being: Comparing the impact of eight savoring and dampening strategies",
+              "year": 2010,
+              "authors": "Quoidbach, Berry, Hansenne",
+              "journal": "Personality and Individual Differences"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:00",
+      "arrive": "18:22",
+      "extra_min": 12.9,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park (Broadway at Norfolk St)",
+            "pt": [
+              42.371,
+              -71.0965
+            ]
+          },
+          "match": "places",
+          "off_m": 355,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 3.0,
+          "dist_m": 24,
+          "at_min": 1084.8635758295532,
+          "at": "18:05",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.3,
+        "route": 19.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+12.9 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:22"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.222,
+          "diff": 0.007,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.4,
+          "b": 0.363,
+          "diff": -0.037,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.313,
+          "b": 0.333,
+          "diff": 0.02,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.371,
+          "b": 0.375,
+          "diff": 0.004,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.623,
+          "diff": -0.152,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.016,
+          "b": 0.127,
+          "diff": 0.111,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.568,
+          "b": 0.609,
+          "diff": 0.041,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.037,
+          "b": 0.037,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.425,
+          "b": 0.408,
+          "diff": -0.017,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.399,
+          "b": 0.193,
+          "diff": -0.206,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.297,
+          "b": 0.289,
+          "diff": -0.008,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.059,
+          "b": 0.166,
+          "diff": 0.107,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.367,
+          "b": 0.336,
+          "diff": -0.031,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Steger, Frazier, Oishi & Kaler (2006) The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. Journal of Counseling Psychology",
+          "doi": "10.1037/0022-0167.53.1.80",
+          "finding": "Actively searching for meaning is a distinct part of a meaningful life, and reflecting on what matters is linked to a stronger sense of purpose.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/0022-0167.53.1.80",
+            "title": "The meaning in life questionnaire: Assessing the presence of and search for meaning in life.",
+            "year": 2006,
+            "authors": "Steger, Frazier, Oishi",
+            "journal": "Journal of Counseling Psychology"
+          }
+        },
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A walk in a green space reduced brooding rumination compared with a walk along a busy road, which leaves room for calmer reflection.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "18:00",
+      "arrive": "18:16",
+      "extra_min": 6.5,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_c832a7be87",
+          "name": "The Foundry",
+          "category": "social",
+          "subcategory": "community_centre",
+          "lat": 42.366615,
+          "lon": -71.082764,
+          "hours": "Mo-Tu,Th 10:00-20:00; We 14:00-20:00; Fr-Sa 09:00-22:00",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 1084.3,
+          "at": "18:04",
+          "open": true
+        },
+        {
+          "id": "p_aed55731d7",
+          "name": "Vellucci Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.372221,
+          "lon": -71.087919,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1089.0,
+          "at": "18:15",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.2,
+        "route": 9.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.5 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:16"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.386,
+          "b": 0.514,
+          "diff": 0.128,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.351,
+          "b": 0.239,
+          "diff": -0.112,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.221,
+          "b": 0.296,
+          "diff": 0.075,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.302,
+          "b": 0.28,
+          "diff": -0.022,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.808,
+          "b": 0.834,
+          "diff": 0.026,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.097,
+          "b": 0.053,
+          "diff": -0.044,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.025,
+          "b": 0.016,
+          "diff": -0.009,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.596,
+          "b": 0.634,
+          "diff": 0.038,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.046,
+          "b": 0.038,
+          "diff": -0.008,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.601,
+          "b": 0.61,
+          "diff": 0.009,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.211,
+          "b": 0.238,
+          "diff": 0.027,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.229,
+          "b": 0.211,
+          "diff": -0.018,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.186,
+          "b": 0.226,
+          "diff": 0.04,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.164,
+          "b": 0.331,
+          "diff": 0.167,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Granovetter, M. S. (1973) The Strength of Weak Ties. American Journal of Sociology",
+          "doi": "10.1086/225469",
+          "finding": "Weak ties, such as casual contact with people in the community, carry information and opportunities that close circles do not, which is the late-news problem he describes.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1086/225469",
+            "title": "The Strength of Weak Ties",
+            "year": 1973,
+            "authors": "Granovetter",
+            "journal": "American Journal of Sociology"
+          }
+        },
+        {
+          "citation": "Sampson, R. J., Raudenbush, S. W., Earls, F. (1997) Neighborhoods and Violent Crime: A Multilevel Study of Collective Efficacy. Science",
+          "doi": "10.1126/science.277.5328.918",
+          "finding": "Neighbourhood cohesion and shared engagement are linked to better local outcomes; they are built through everyday local contact.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1126/science.277.5328.918",
+            "title": "Neighborhoods and Violent Crime: A Multilevel Study of Collective Efficacy",
+            "year": 1997,
+            "authors": "Sampson, Raudenbush, Earls",
+            "journal": "Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

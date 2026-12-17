@@ -1,0 +1,97 @@
+{
+  "pid": 12961,
+  "name": "Kayla Murphy",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.372282,
+    "lon": -71.083095,
+    "hood": "East Cambridge"
+  },
+  "work": {
+    "lat": 42.37527,
+    "lon": -71.114659,
+    "hood": "Mid-Cambridge"
+  },
+  "outcome": {
+    "id": "O21",
+    "area": "Social",
+    "outcome": "Feels good about how they spend their time",
+    "subgoal": "I want to end the day feeling it was well spent.",
+    "scenario": "The user loses most evenings to their phone and TV, then goes to bed annoyed at themselves. There are things they say they'd love to do, like drawing and reading, but by the time they get home they have no energy to start.",
+    "fit": "Works mornings only; afternoons are open",
+    "edits": "Evenings → afternoons"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 10:20 (trip 0)",
+    "work end 12:30 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "09:45",
+      "arrive": "10:20",
+      "minutes": 34.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.372282,
+        -71.083095
+      ],
+      "to_pt": [
+        42.37527,
+        -71.114659
+      ],
+      "km": 2.62,
+      "limits": {
+        "arrive_by": "10:20",
+        "next_depart": "12:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 34.8,
+          "metres": 2787
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "12:30",
+      "arrive": "13:05",
+      "minutes": 34.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.37527,
+        -71.114659
+      ],
+      "to_pt": [
+        42.372282,
+        -71.083095
+      ],
+      "km": 2.62,
+      "limits": {
+        "depart_not_before": "12:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 34.8,
+          "metres": 2787
+        }
+      ]
+    }
+  ]
+}

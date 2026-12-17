@@ -1,0 +1,177 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r4",
+      "depart": "18:00",
+      "arrive": "18:19",
+      "extra_min": 9.4,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park",
+            "pt": [
+              42.3704,
+              -71.0965
+            ]
+          },
+          "match": "places",
+          "off_m": 305,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 24,
+          "at_min": 1084.865307527993,
+          "at": "18:05",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 9.3,
+        "route": 18.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.4 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:00, arrive 18:19"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "5 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.199,
+          "diff": -0.016,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.4,
+          "b": 0.334,
+          "diff": -0.066,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.313,
+          "b": 0.367,
+          "diff": 0.054,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.371,
+          "b": 0.331,
+          "diff": -0.04,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.775,
+          "b": 0.598,
+          "diff": -0.177,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.016,
+          "b": 0.121,
+          "diff": 0.105,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.568,
+          "b": 0.619,
+          "diff": 0.051,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.037,
+          "b": 0.032,
+          "diff": -0.005,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.425,
+          "b": 0.394,
+          "diff": -0.031,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.399,
+          "b": 0.206,
+          "diff": -0.193,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.297,
+          "b": 0.271,
+          "diff": -0.026,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.059,
+          "b": 0.115,
+          "diff": 0.056,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.367,
+          "b": 0.397,
+          "diff": 0.03,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-00",
+        "spir-04",
+        "spir-06",
+        "spir-11",
+        "spir-09"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

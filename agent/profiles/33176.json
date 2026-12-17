@@ -1,0 +1,201 @@
+{
+  "pid": 33176,
+  "name": "Chloe Young",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "transit",
+  "home": {
+    "lat": 42.368448,
+    "lon": -71.112696,
+    "hood": "Riverside"
+  },
+  "work": {
+    "lat": 42.36202,
+    "lon": -71.0821,
+    "hood": "Area 2/MIT"
+  },
+  "outcome": {
+    "id": "O08",
+    "area": "Psychological",
+    "outcome": "Can concentrate and think clearly",
+    "subgoal": "I want to get to work with a clear head.",
+    "scenario": "The user spends the bus ride to work answering messages and arrives already scattered, then struggles to settle into focused work until late morning. They are behind on a deadline this month and feel guilty about any minute not spent working.",
+    "fit": "Takes the bus to work near MIT",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:50 (trip 0)",
+    "work end 15:00 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:33",
+      "depart_planned": "07:30",
+      "arrive": "07:50",
+      "minutes": 17.3,
+      "mode": "transit",
+      "how": "walk > bus 1 > walk > subway Red Line > walk",
+      "from_pt": [
+        42.368448,
+        -71.112696
+      ],
+      "to_pt": [
+        42.36202,
+        -71.0821
+      ],
+      "km": 2.62,
+      "limits": {
+        "arrive_by": "07:50",
+        "next_depart": "15:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 4.1,
+          "metres": 330
+        },
+        {
+          "mode": "bus",
+          "route": "1",
+          "minutes": 3.0,
+          "metres": 756,
+          "wait_min": 0.9,
+          "board": "Massachusetts Ave @ Bay St",
+          "alight": "Massachusetts Ave @ Pearl St"
+        },
+        {
+          "mode": "walk",
+          "minutes": 1.0,
+          "metres": 76
+        },
+        {
+          "mode": "subway",
+          "route": "Red Line",
+          "minutes": 2.0,
+          "metres": 1585,
+          "wait_min": 2.0,
+          "board": "Central",
+          "alight": "Kendall/MIT"
+        },
+        {
+          "mode": "walk",
+          "minutes": 4.3,
+          "metres": 345
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "15:00",
+      "arrive": "15:19",
+      "minutes": 18.9,
+      "mode": "transit",
+      "how": "walk > subway Red Line > walk",
+      "from_pt": [
+        42.36202,
+        -71.0821
+      ],
+      "to_pt": [
+        42.368448,
+        -71.112696
+      ],
+      "km": 2.62,
+      "limits": {
+        "depart_not_before": "15:00",
+        "next_depart": "16:00"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 4.3,
+          "metres": 346
+        },
+        {
+          "mode": "subway",
+          "route": "Red Line",
+          "minutes": 2.0,
+          "metres": 1585,
+          "wait_min": 0.7,
+          "board": "Kendall/MIT",
+          "alight": "Central"
+        },
+        {
+          "mode": "walk",
+          "minutes": 11.9,
+          "metres": 953
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "home",
+      "to": "shopping",
+      "purpose": "shop",
+      "depart": "16:00",
+      "arrive": "16:10",
+      "minutes": 10.4,
+      "mode": "car",
+      "how": "car",
+      "from_pt": [
+        42.368448,
+        -71.112696
+      ],
+      "to_pt": [
+        42.357168,
+        -71.114293
+      ],
+      "km": 1.25,
+      "limits": {
+        "next_depart": "18:00"
+      },
+      "legs": [
+        {
+          "mode": "car",
+          "minutes": 4.8,
+          "metres": 1547
+        }
+      ],
+      "note": "recorded as a car trip; the agent may suggest walking or transit instead, but not a different bike or car route"
+    },
+    {
+      "seq": 3,
+      "from": "shopping",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:00",
+      "arrive": "18:10",
+      "minutes": 10.4,
+      "mode": "car",
+      "how": "car",
+      "from_pt": [
+        42.357168,
+        -71.114293
+      ],
+      "to_pt": [
+        42.368448,
+        -71.112696
+      ],
+      "km": 1.25,
+      "limits": {},
+      "legs": [
+        {
+          "mode": "car",
+          "minutes": 3.6,
+          "metres": 1625
+        }
+      ],
+      "note": "recorded as a car trip; the agent may suggest walking or transit instead, but not a different bike or car route"
+    }
+  ]
+}

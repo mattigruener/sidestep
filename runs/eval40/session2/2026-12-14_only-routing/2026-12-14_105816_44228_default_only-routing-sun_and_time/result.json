@@ -1,0 +1,82 @@
+{
+  "status": "submitted",
+  "pid": 44228,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "18:00",
+      "stops": [
+        {
+          "name": "Lechmere Canal Park",
+          "pt": [
+            42.3705,
+            -71.0766
+          ],
+          "minutes": 1
+        }
+      ],
+      "change": "Walk home via Lechmere Canal Park, the small green space by the canal, instead of the direct way. Pause a minute there and notice something you haven't before, such as a sign, a shop or an event.",
+      "why": "Maya wants to trust that she can handle new things, and she has started avoiding the unfamiliar. A low-stakes walk through a place she doesn't know, in daylight and on a short route near home, is a small step she can easily succeed at. Doing it again builds confidence. It adds 8.6 min walking plus a 1 min pause, 9.6 min in all, within her 10 min budget. She leaves at 18:00 as usual and arrives about 18:29, still about 8 min before sunset at 18:37. She can drop back to the usual route if she is tired.",
+      "evidence": [
+        {
+          "citation": "Bandura, A. (1977) Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "finding": "Self-efficacy grows mainly through successful mastery experiences, so small manageable challenges that go well build confidence for larger ones."
+        },
+        {
+          "citation": "Berman, M. G., Jonides, J., Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Short exposure to nature settings improved attention and cognitive performance, which may help with the mental load of unfamiliar situations."
+        }
+      ],
+      "when": "After work, leaving at 18:00 on a weekday",
+      "caveats": "The route is modelled and I can't check the park's surroundings or how it feels on the day. It is only a waypoint. The extra time is close to the budget, so skip the pause if you are running late. Sunset is 18:37, so this suits September evenings but later in autumn it will be dark.",
+      "index": 0,
+      "arrive": "18:29",
+      "extra_min": 9.6,
+      "stop_min": 1.0,
+      "places": [
+        {
+          "given": {
+            "name": "Lechmere Canal Park",
+            "pt": [
+              42.3705,
+              -71.0766
+            ]
+          },
+          "match": "places",
+          "off_m": 60,
+          "id": "p_cde25d4d28",
+          "name": "Lechmere Canal Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.369083,
+          "lon": -71.074671,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 1.0,
+          "dist_m": 6,
+          "at_min": 1097.9985514342675,
+          "at": "18:18",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Maya, try a slightly different walk home tonight. Leave work at 18:00 and go via Lechmere Canal Park, then pause a minute there and look around. It adds about 10 minutes, it's still daylight, and you're never far from home. Choosing a small unfamiliar place and finding it was fine is a good way to remind yourself that you can handle new things. If you're tired, take the usual way and try again another day.",
+  "considered": "I routed several walking variants. A pass via 42.366,-71.0806 added 2.5 min. A pass via 42.3668,-71.0775 added 2.9 min. A pass via 42.3632,-71.0868 added 4.0 min. I dropped these because I couldn't name a specific place worth visiting at those points. I also tried a morning variant via 42.3668,-71.0775. It would mean leaving about 06:56 to stay within the 07:19 start, and morning novelty could add stress before work. I chose the evening canal-park walk because it is a clear destination, it's in daylight, and it is within budget.",
+  "stats": {
+    "steps": 4,
+    "tool_calls": 8,
+    "input_tokens": 26341,
+    "output_tokens": 4181,
+    "cost_usd": 0.0503,
+    "seconds": 37.9
+  },
+  "error": null
+}

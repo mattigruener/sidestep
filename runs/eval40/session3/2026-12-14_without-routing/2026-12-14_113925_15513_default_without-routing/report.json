@@ -1,0 +1,172 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "08:17",
+      "arrive": "09:05",
+      "extra_min": 26.9,
+      "stop_min": 4.0,
+      "places": [
+        {
+          "id": "p_28d31e7192",
+          "name": "Bench, Hoyt Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.363352,
+          "lon": -71.112163,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 4.0,
+          "dist_m": 0,
+          "at_min": 506.0,
+          "at": "08:26",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.3,
+        "route": 44.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+26.9 min incl. 4 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": false,
+          "detail": "arrives 09:05, after the fixed 08:44: leave earlier (set `depart`, and for transit route it again from that time) or pick a shorter route"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Hoyt Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.267,
+          "b": 0.253,
+          "diff": -0.014,
+          "stop_min": 4.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.394,
+          "b": 0.428,
+          "diff": 0.034,
+          "stop_min": 4.0
+        },
+        "frontage": {
+          "a": 0.272,
+          "b": 0.343,
+          "diff": 0.071,
+          "stop_min": 4.0
+        },
+        "green": {
+          "a": 0.324,
+          "b": 0.372,
+          "diff": 0.048,
+          "stop_min": 4.0
+        },
+        "safety": {
+          "a": 0.756,
+          "b": 0.708,
+          "diff": -0.048,
+          "stop_min": 4.0
+        },
+        "sun": {
+          "a": 0.09,
+          "b": 0.214,
+          "diff": 0.124,
+          "stop_min": 4.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.005,
+          "diff": -0.009,
+          "stop_min": 4.0
+        },
+        "people": {
+          "a": 0.598,
+          "b": 0.657,
+          "diff": 0.059,
+          "stop_min": 4.0
+        },
+        "birdsong": {
+          "a": 0.102,
+          "b": 0.101,
+          "diff": -0.001,
+          "stop_min": 4.0
+        },
+        "air": {
+          "a": 0.402,
+          "b": 0.338,
+          "diff": -0.064,
+          "stop_min": 4.0
+        },
+        "history": {
+          "a": 0.234,
+          "b": 0.215,
+          "diff": -0.019,
+          "stop_min": 4.0
+        },
+        "dogs": {
+          "a": 0.309,
+          "b": 0.259,
+          "diff": -0.05,
+          "stop_min": 4.0
+        },
+        "culture": {
+          "a": 0.068,
+          "b": 0.126,
+          "diff": 0.058,
+          "stop_min": 4.0
+        },
+        "local": {
+          "a": 0.27,
+          "b": 0.322,
+          "diff": 0.052,
+          "stop_min": 4.0
+        }
+      },
+      "cited_scores": [
+        "birdsong",
+        "canopy",
+        "green",
+        "noise"
+      ],
+      "evidence": [
+        "psyc-21",
+        "psyc-09",
+        "feat-10",
+        "feat-03"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

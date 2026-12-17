@@ -1,0 +1,225 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "16:35",
+      "arrive": "16:53",
+      "extra_min": 6.3,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common (path and benches)",
+            "pt": [
+              42.3785,
+              -71.1222
+            ]
+          },
+          "match": "places",
+          "off_m": 115,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 3,
+          "at_min": 997.06537134171,
+          "at": "16:37",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 13.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.3 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:35, arrive 16:53"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.275,
+          "b": 0.324,
+          "diff": 0.049,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.454,
+          "b": 0.513,
+          "diff": 0.059,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.081,
+          "b": 0.087,
+          "diff": 0.006,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.446,
+          "b": 0.451,
+          "diff": 0.005,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.791,
+          "b": 0.811,
+          "diff": 0.02,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.155,
+          "b": 0.173,
+          "diff": 0.018,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.594,
+          "b": 0.61,
+          "diff": 0.016,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.053,
+          "b": 0.07,
+          "diff": 0.017,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.433,
+          "b": 0.427,
+          "diff": -0.006,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.318,
+          "b": 0.39,
+          "diff": 0.072,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.346,
+          "b": 0.334,
+          "diff": -0.012,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.259,
+          "b": 0.2,
+          "diff": -0.059,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.025,
+          "b": 0.02,
+          "diff": -0.005,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sandstrom & Dunn (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief, casual interactions with acquaintances and strangers felt a greater sense of belonging and happiness.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley & Schroeder (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "People expected connecting with others on commutes to be unpleasant, but it made the trip more enjoyable than staying alone.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        },
+        {
+          "citation": "Walton, Cohen, Cwir & Spencer (2012) Mere belonging: The power of social connections. Journal of Personality and Social Psychology",
+          "doi": "10.1037/a0025731",
+          "finding": "Small cues of connection with a group raise people's sense of belonging and motivation.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0025731",
+            "title": "Mere belonging: The power of social connections.",
+            "year": 2012,
+            "authors": "Walton, Cohen, Cwir",
+            "journal": "Journal of Personality and Social Psychology"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "pid": 51399,
+  "name": "Jonathan Rodriguez",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "2+",
+  "usual_mode": "transit",
+  "home": {
+    "lat": 42.38132,
+    "lon": -71.134458,
+    "hood": "West Cambridge"
+  },
+  "work": {
+    "lat": 42.363158,
+    "lon": -71.086823,
+    "hood": "Area 2/MIT"
+  },
+  "outcome": {
+    "id": "O11",
+    "area": "Psychological",
+    "outcome": "Feels in control of their future",
+    "subgoal": "I want to feel I'm steering my life, not just reacting to it.",
+    "scenario": "The user's contract at a biotech startup ends in four months and they don't know if it will be renewed. They want to plan ahead, but the uncertainty has them putting off every decision until they know more.",
+    "fit": "Works in the Kendall area, where startup contracts are common",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 07:27 (trip 0)",
+    "work end 16:30 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:02",
+      "depart_planned": "07:00",
+      "arrive": "07:27",
+      "minutes": 24.6,
+      "mode": "transit",
+      "how": "walk > bus 75 > walk > subway Red Line > walk",
+      "from_pt": [
+        42.38132,
+        -71.134458
+      ],
+      "to_pt": [
+        42.363158,
+        -71.086823
+      ],
+      "km": 4.4,
+      "limits": {
+        "arrive_by": "07:27",
+        "next_depart": "16:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 0.7,
+          "metres": 58
+        },
+        {
+          "mode": "bus",
+          "route": "75",
+          "minutes": 10.0,
+          "metres": 1909,
+          "wait_min": 0.3,
+          "board": "Huron Ave @ Appleton St",
+          "alight": "Harvard"
+        },
+        {
+          "mode": "walk",
+          "minutes": 1.9,
+          "metres": 149
+        },
+        {
+          "mode": "subway",
+          "route": "Red Line",
+          "minutes": 6.0,
+          "metres": 3254,
+          "wait_min": 3.1,
+          "board": "Harvard",
+          "alight": "Kendall/MIT"
+        },
+        {
+          "mode": "walk",
+          "minutes": 2.6,
+          "metres": 206
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "16:40",
+      "depart_planned": "16:30",
+      "arrive": "17:08",
+      "minutes": 27.8,
+      "mode": "transit",
+      "how": "walk > subway Red Line > walk > bus 75 > walk",
+      "from_pt": [
+        42.363158,
+        -71.086823
+      ],
+      "to_pt": [
+        42.38132,
+        -71.134458
+      ],
+      "km": 4.4,
+      "limits": {
+        "depart_not_before": "16:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 2.6,
+          "metres": 208
+        },
+        {
+          "mode": "subway",
+          "route": "Red Line",
+          "minutes": 7.0,
+          "metres": 3254,
+          "wait_min": 2.4,
+          "board": "Kendall/MIT",
+          "alight": "Harvard"
+        },
+        {
+          "mode": "walk",
+          "minutes": 2.8,
+          "metres": 226
+        },
+        {
+          "mode": "bus",
+          "route": "75",
+          "minutes": 7.0,
+          "metres": 2036,
+          "wait_min": 5.2,
+          "board": "Harvard",
+          "alight": "Huron Ave @ Appleton St"
+        },
+        {
+          "mode": "walk",
+          "minutes": 0.8,
+          "metres": 62
+        }
+      ]
+    }
+  ]
+}

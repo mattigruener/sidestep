@@ -1,0 +1,379 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r11",
+      "depart": "16:35",
+      "arrive": "16:52",
+      "extra_min": 5.2,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "given": {
+            "name": "Neighbourhood café on the way home (small, independent)",
+            "pt": [
+              42.3801,
+              -71.1207
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Neighbourhood café on the way home (small, independent)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3801,
+          "lon": -71.1207,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 999.9,
+          "at": "16:40",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 14.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.2 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:35, arrive 16:52"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Neighbourhood café on the way home (small, independent): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.275,
+          "b": 0.24,
+          "diff": -0.035,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.454,
+          "b": 0.432,
+          "diff": -0.022,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.081,
+          "b": 0.127,
+          "diff": 0.046,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.446,
+          "b": 0.401,
+          "diff": -0.045,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.791,
+          "b": 0.768,
+          "diff": -0.023,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.155,
+          "b": 0.137,
+          "diff": -0.018,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.594,
+          "b": 0.622,
+          "diff": 0.028,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.053,
+          "b": 0.039,
+          "diff": -0.014,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.433,
+          "b": 0.431,
+          "diff": -0.002,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.318,
+          "b": 0.133,
+          "diff": -0.185,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.346,
+          "b": 0.264,
+          "diff": -0.082,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.259,
+          "b": 0.164,
+          "diff": -0.095,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.025,
+          "b": 0.048,
+          "diff": 0.023,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-16",
+        "soci-04",
+        "soci-03"
+      ]
+    },
+    {
+      "trip_seq": 5,
+      "route_id": "r19",
+      "depart": "17:50",
+      "arrive": "18:05",
+      "extra_min": 5.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Small local shop near destination (passed on foot)",
+            "pt": [
+              42.3885,
+              -71.1194
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Small local shop near destination (passed on foot)",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3885,
+          "lon": -71.1194,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1083.8,
+          "at": "18:04",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r6",
+      "minutes": {
+        "baseline": 9.2,
+        "route": 14.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:50, arrive 18:05"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Small local shop near destination (passed on foot): hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.171,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "no walking",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.44,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.292,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.381,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.71,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.19,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.0,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.662,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.03,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.399,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.236,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.242,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.307,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.376,
+            "unknown_share": 0.0,
+            "stop_min": 0.0
+          },
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "soci-03",
+        "soci-00",
+        "feat-17"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

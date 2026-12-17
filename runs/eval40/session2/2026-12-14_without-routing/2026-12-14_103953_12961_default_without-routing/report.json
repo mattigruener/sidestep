@@ -1,0 +1,166 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "12:30",
+      "arrive": "13:18",
+      "extra_min": 13.0,
+      "stop_min": 7.0,
+      "places": [
+        {
+          "id": "p_64cdbe4500",
+          "name": "Valente Branch Library",
+          "category": "culture",
+          "subcategory": "library",
+          "lat": 42.372155,
+          "lon": -71.090247,
+          "hours": "Mo-We 10:00-20:00; Th,Fr 10:00-18:00; Sa 13:00-17:00",
+          "hours_source": "osm",
+          "stop_min": 7.0,
+          "dist_m": 0,
+          "at_min": 782.1,
+          "at": "13:02",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 34.8,
+        "route": 40.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+13.0 min incl. 7 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 12:30, arrive 13:18"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.093,
+          "b": 0.206,
+          "diff": 0.113,
+          "stop_min": 7.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.311,
+          "b": 0.323,
+          "diff": 0.012,
+          "stop_min": 7.0
+        },
+        "frontage": {
+          "a": 0.403,
+          "b": 0.338,
+          "diff": -0.065,
+          "stop_min": 7.0
+        },
+        "green": {
+          "a": 0.296,
+          "b": 0.337,
+          "diff": 0.041,
+          "stop_min": 7.0
+        },
+        "safety": {
+          "a": 0.609,
+          "b": 0.656,
+          "diff": 0.047,
+          "stop_min": 7.0
+        },
+        "sun": {
+          "a": 0.373,
+          "b": 0.301,
+          "diff": -0.072,
+          "stop_min": 7.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 7.0
+        },
+        "people": {
+          "a": 0.638,
+          "b": 0.613,
+          "diff": -0.025,
+          "stop_min": 7.0
+        },
+        "birdsong": {
+          "a": 0.018,
+          "b": 0.032,
+          "diff": 0.014,
+          "stop_min": 7.0
+        },
+        "air": {
+          "a": 0.351,
+          "b": 0.427,
+          "diff": 0.076,
+          "stop_min": 7.0
+        },
+        "history": {
+          "a": 0.144,
+          "b": 0.11,
+          "diff": -0.034,
+          "stop_min": 7.0
+        },
+        "dogs": {
+          "a": 0.138,
+          "b": 0.161,
+          "diff": 0.023,
+          "stop_min": 7.0
+        },
+        "culture": {
+          "a": 0.269,
+          "b": 0.26,
+          "diff": -0.009,
+          "stop_min": 7.0
+        },
+        "local": {
+          "a": 0.377,
+          "b": 0.313,
+          "diff": -0.064,
+          "stop_min": 7.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "envi-19",
+        "gaps-time-05",
+        "soci-17"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

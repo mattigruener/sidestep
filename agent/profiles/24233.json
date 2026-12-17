@@ -1,0 +1,141 @@
+{
+  "pid": 24233,
+  "name": "Sophia Costa",
+  "age_band": "29_or_younger",
+  "kids": "none",
+  "vehicles": "0",
+  "usual_mode": "transit",
+  "home": {
+    "lat": 42.379604,
+    "lon": -71.121139,
+    "hood": "Neighborhood Nine"
+  },
+  "work": {
+    "lat": 42.361982,
+    "lon": -71.08109,
+    "hood": "East Cambridge"
+  },
+  "outcome": {
+    "id": "O14",
+    "area": "Psychological",
+    "outcome": "Feels good about themselves",
+    "subgoal": "I want to like myself a bit more.",
+    "scenario": "The user, a recent graduate in their first job, spends the commute comparing themselves with friends' posts and comes away feeling behind. They know the comparison is unfair but can't seem to stop, and feel worse about themselves by the time they reach the office.",
+    "fit": "Young, early in a career, phone time on the Red Line",
+    "edits": ""
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 08:10 (trip 0)",
+    "work end 18:10 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "07:48",
+      "depart_planned": "07:45",
+      "arrive": "08:10",
+      "minutes": 21.6,
+      "mode": "transit",
+      "how": "walk > subway Red Line > walk",
+      "from_pt": [
+        42.379604,
+        -71.121139
+      ],
+      "to_pt": [
+        42.361982,
+        -71.08109
+      ],
+      "km": 3.83,
+      "limits": {
+        "arrive_by": "08:10",
+        "next_depart": "18:10"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 9.3,
+          "metres": 745
+        },
+        {
+          "mode": "subway",
+          "route": "Red Line",
+          "minutes": 6.0,
+          "metres": 3254,
+          "wait_min": 0.7,
+          "board": "Harvard",
+          "alight": "Kendall/MIT"
+        },
+        {
+          "mode": "walk",
+          "minutes": 5.6,
+          "metres": 451
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "18:15",
+      "depart_planned": "18:10",
+      "arrive": "18:37",
+      "minutes": 21.7,
+      "mode": "transit",
+      "how": "walk > subway Red Line > walk > bus 77 > walk",
+      "from_pt": [
+        42.361982,
+        -71.08109
+      ],
+      "to_pt": [
+        42.379604,
+        -71.121139
+      ],
+      "km": 3.83,
+      "limits": {
+        "depart_not_before": "18:10"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 5.6,
+          "metres": 452
+        },
+        {
+          "mode": "subway",
+          "route": "Red Line",
+          "minutes": 7.0,
+          "metres": 3254,
+          "wait_min": 0.4,
+          "board": "Kendall/MIT",
+          "alight": "Harvard"
+        },
+        {
+          "mode": "walk",
+          "minutes": 1.7,
+          "metres": 136
+        },
+        {
+          "mode": "bus",
+          "route": "77",
+          "minutes": 1.0,
+          "metres": 482,
+          "wait_min": 1.3,
+          "board": "Harvard",
+          "alight": "Massachusetts Ave opp Waterhouse St"
+        },
+        {
+          "mode": "walk",
+          "minutes": 4.7,
+          "metres": 374
+        }
+      ]
+    }
+  ]
+}

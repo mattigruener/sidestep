@@ -1,0 +1,338 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r10",
+      "depart": "07:05",
+      "arrive": "07:30",
+      "extra_min": 2.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Kendall Square",
+            "pt": [
+              42.3625,
+              -71.0862
+            ]
+          },
+          "match": "places",
+          "off_m": 7,
+          "id": "p_00b9f5e530",
+          "name": "Kendall Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.362691,
+          "lon": -71.085905,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 18,
+          "at_min": 437.5,
+          "at": "07:18",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 25.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:05, arrive 07:30"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.211,
+          "b": 0.28,
+          "diff": 0.069,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.432,
+          "diff": -0.048,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.298,
+          "diff": 0.109,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.373,
+          "diff": -0.026,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.728,
+          "diff": 0.002,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.165,
+          "b": 0.175,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.006,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.681,
+          "b": 0.738,
+          "diff": 0.057,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.058,
+          "b": 0.072,
+          "diff": 0.014,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.325,
+          "b": 0.375,
+          "diff": 0.05,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.027,
+          "diff": -0.043,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.236,
+          "b": 0.167,
+          "diff": -0.069,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.107,
+          "diff": 0.078,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.245,
+          "diff": 0.12,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-00",
+        "feat-18",
+        "spir-06",
+        "feat-25"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r9",
+      "depart": "16:10",
+      "arrive": "16:35",
+      "extra_min": 2.3,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Kendall Square",
+            "pt": [
+              42.3625,
+              -71.0862
+            ]
+          },
+          "match": "places",
+          "off_m": 7,
+          "id": "p_00b9f5e530",
+          "name": "Kendall Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.362691,
+          "lon": -71.085905,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 18,
+          "at_min": 982.5,
+          "at": "16:22",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 25.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+2.3 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:35"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.282,
+          "diff": 0.067,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.432,
+          "diff": -0.048,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.298,
+          "diff": 0.109,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.373,
+          "diff": -0.026,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.728,
+          "diff": 0.002,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.101,
+          "b": 0.123,
+          "diff": 0.022,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.006,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.696,
+          "b": 0.745,
+          "diff": 0.049,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.03,
+          "b": 0.035,
+          "diff": 0.005,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.387,
+          "b": 0.434,
+          "diff": 0.047,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.027,
+          "diff": -0.043,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.212,
+          "b": 0.149,
+          "diff": -0.063,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.107,
+          "diff": 0.078,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.245,
+          "diff": 0.12,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-06",
+        "spir-11",
+        "feat-18"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

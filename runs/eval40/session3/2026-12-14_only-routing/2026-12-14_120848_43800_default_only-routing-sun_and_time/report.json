@@ -1,0 +1,469 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r21",
+      "depart": "07:21",
+      "arrive": "08:07",
+      "extra_min": 0.0,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 45.9,
+        "route": 45.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:21, arrive 08:07"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.267,
+          "b": 0.225,
+          "diff": -0.042
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.383,
+          "b": 0.413,
+          "diff": 0.03
+        },
+        "frontage": {
+          "a": 0.28,
+          "b": 0.197,
+          "diff": -0.083
+        },
+        "green": {
+          "a": 0.354,
+          "b": 0.402,
+          "diff": 0.048
+        },
+        "safety": {
+          "a": 0.678,
+          "b": 0.764,
+          "diff": 0.086
+        },
+        "sun": {
+          "a": 0.236,
+          "b": 0.215,
+          "diff": -0.021
+        },
+        "water": {
+          "a": 0.363,
+          "b": 0.346,
+          "diff": -0.017
+        },
+        "people": {
+          "a": 0.685,
+          "b": 0.728,
+          "diff": 0.043
+        },
+        "birdsong": {
+          "a": 0.119,
+          "b": 0.12,
+          "diff": 0.001
+        },
+        "air": {
+          "a": 0.32,
+          "b": 0.353,
+          "diff": 0.033
+        },
+        "history": {
+          "a": 0.186,
+          "b": 0.059,
+          "diff": -0.127
+        },
+        "dogs": {
+          "a": 0.432,
+          "b": 0.389,
+          "diff": -0.043
+        },
+        "culture": {
+          "a": 0.236,
+          "b": 0.178,
+          "diff": -0.058
+        },
+        "local": {
+          "a": 0.335,
+          "b": 0.169,
+          "diff": -0.166
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Nolen-Hoeksema, Wisco & Lyubomirsky (2008) Rethinking Rumination. Perspectives on Psychological Science",
+          "doi": "10.1111/j.1745-6924.2008.00088.x",
+          "finding": "Repetitive abstract replaying of problems keeps low mood and indecision going. Concrete, structured action-focused thinking breaks the loop.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1745-6924.2008.00088.x",
+            "title": "Rethinking Rumination",
+            "year": 2008,
+            "authors": "Nolen-Hoeksema, Wisco, Lyubomirsky",
+            "journal": "Perspectives on Psychological Science"
+          }
+        },
+        {
+          "citation": "Oppezzo & Schwartz (2014) Give your ideas some legs: The positive effect of walking on creative thinking. Journal of Experimental Psychology: Learning, Memory, and Cognition",
+          "doi": "10.1037/a0036577",
+          "finding": "Walking raised creative idea generation compared with sitting.",
+          "sweep": {
+            "paper": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "year": 2014,
+            "authors": "Oppezzo, Schwartz",
+            "journal": "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r17",
+      "depart": "15:10",
+      "arrive": "16:07",
+      "extra_min": 0.0,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 57.1,
+        "route": 57.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:10, arrive 16:07"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.277,
+          "b": 0.229,
+          "diff": -0.048
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.368,
+          "b": 0.411,
+          "diff": 0.043
+        },
+        "frontage": {
+          "a": 0.314,
+          "b": 0.205,
+          "diff": -0.109
+        },
+        "green": {
+          "a": 0.349,
+          "b": 0.398,
+          "diff": 0.049
+        },
+        "safety": {
+          "a": 0.69,
+          "b": 0.764,
+          "diff": 0.074
+        },
+        "sun": {
+          "a": 0.298,
+          "b": 0.217,
+          "diff": -0.081
+        },
+        "water": {
+          "a": 0.363,
+          "b": 0.344,
+          "diff": -0.019
+        },
+        "people": {
+          "a": 0.699,
+          "b": 0.717,
+          "diff": 0.018
+        },
+        "birdsong": {
+          "a": 0.061,
+          "b": 0.061,
+          "diff": 0.0
+        },
+        "air": {
+          "a": 0.39,
+          "b": 0.42,
+          "diff": 0.03
+        },
+        "history": {
+          "a": 0.191,
+          "b": 0.06,
+          "diff": -0.131
+        },
+        "dogs": {
+          "a": 0.352,
+          "b": 0.33,
+          "diff": -0.022
+        },
+        "culture": {
+          "a": 0.228,
+          "b": 0.172,
+          "diff": -0.056
+        },
+        "local": {
+          "a": 0.365,
+          "b": 0.173,
+          "diff": -0.192
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Nolen-Hoeksema, Wisco & Lyubomirsky (2008) Rethinking Rumination. Perspectives on Psychological Science",
+          "doi": "10.1111/j.1745-6924.2008.00088.x",
+          "finding": "Structured, concrete thinking helps more than open-ended replaying.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1745-6924.2008.00088.x",
+            "title": "Rethinking Rumination",
+            "year": 2008,
+            "authors": "Nolen-Hoeksema, Wisco, Lyubomirsky",
+            "journal": "Perspectives on Psychological Science"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 2,
+      "route_id": "r6",
+      "depart": "16:12",
+      "arrive": "16:29",
+      "extra_min": 8.8,
+      "stop_min": 0.0,
+      "places": [],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 8.3,
+        "route": 17.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.8 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:12, arrive 16:29"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "0 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.26,
+            "unknown_share": 0.0
+          }
+        },
+        "lighting": {
+          "a": "no walking",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.484,
+            "unknown_share": 0.0
+          }
+        },
+        "frontage": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.121,
+            "unknown_share": 0.0
+          }
+        },
+        "green": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.459,
+            "unknown_share": 0.0
+          }
+        },
+        "safety": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.725,
+            "unknown_share": 0.0
+          }
+        },
+        "sun": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.226,
+            "unknown_share": 0.0
+          }
+        },
+        "water": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.384,
+            "unknown_share": 0.0
+          }
+        },
+        "people": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.623,
+            "unknown_share": 0.0
+          }
+        },
+        "birdsong": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.076,
+            "unknown_share": 0.0
+          }
+        },
+        "air": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.345,
+            "unknown_share": 0.0
+          }
+        },
+        "history": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.0,
+            "unknown_share": 0.0
+          }
+        },
+        "dogs": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.406,
+            "unknown_share": 0.0
+          }
+        },
+        "culture": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.156,
+            "unknown_share": 0.0
+          }
+        },
+        "local": {
+          "a": "no walking",
+          "b": {
+            "mean": 0.085,
+            "unknown_share": 0.0
+          }
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Oppezzo & Schwartz (2014) Give your ideas some legs: The positive effect of walking on creative thinking. Journal of Experimental Psychology: Learning, Memory, and Cognition",
+          "doi": "10.1037/a0036577",
+          "finding": "Walking boosted divergent creative thinking, which helps when generating options.",
+          "sweep": {
+            "paper": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0036577",
+            "title": "Give your ideas some legs: The positive effect of walking on creative thinking.",
+            "year": 2014,
+            "authors": "Oppezzo, Schwartz",
+            "journal": "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.9,
+    "sunrise": "06:36",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

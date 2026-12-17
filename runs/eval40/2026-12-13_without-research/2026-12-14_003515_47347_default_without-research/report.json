@@ -1,0 +1,206 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "16:45",
+      "arrive": "17:15",
+      "extra_min": 9.4,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_cd8eda72f8",
+          "name": "Bench, Riverbend Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.368823,
+          "lon": -71.117452,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 24,
+          "at_min": 1010.1,
+          "at": "16:50",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 20.2,
+        "route": 26.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+9.4 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:45, arrive 17:15"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Riverbend Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.487,
+          "b": 0.273,
+          "diff": -0.214,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.58,
+          "b": 0.516,
+          "diff": -0.064,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.151,
+          "diff": -0.073,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.402,
+          "b": 0.477,
+          "diff": 0.075,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.834,
+          "b": 0.791,
+          "diff": -0.043,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.08,
+          "b": 0.174,
+          "diff": 0.094,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.224,
+          "diff": 0.222,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.692,
+          "b": 0.631,
+          "diff": -0.061,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.071,
+          "b": 0.041,
+          "diff": -0.03,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.63,
+          "b": 0.468,
+          "diff": -0.162,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.284,
+          "b": 0.197,
+          "diff": -0.087,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.209,
+          "b": 0.23,
+          "diff": 0.021,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.155,
+          "b": 0.327,
+          "diff": 0.172,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.134,
+          "b": 0.083,
+          "diff": -0.051,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "green",
+        "noise",
+        "sun",
+        "water"
+      ],
+      "evidence": [
+        {
+          "citation": "Barton J, Pretty J (2010) What is the best dose of nature and green exercise for improving mental health? A multi-study analysis. Environmental Science & Technology",
+          "doi": "10.1021/es903183r",
+          "finding": "Even short bouts of green exercise (about 5 minutes) produced measurable improvements in mood and self-esteem.",
+          "sweep": {
+            "paper": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1021/es903183r",
+            "title": "What is the Best Dose of Nature and Green Exercise for Improving Mental Health? A Multi-Study Analysis",
+            "year": 2010,
+            "authors": "Barton, Pretty",
+            "journal": "Environmental Science &amp; Technology"
+          }
+        },
+        {
+          "citation": "Bratman GN, Hamilton JP, Hahn KS, Daily GC, Gross JJ (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in nature, but not in an urban setting, reduced rumination, a risk factor for low mood.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

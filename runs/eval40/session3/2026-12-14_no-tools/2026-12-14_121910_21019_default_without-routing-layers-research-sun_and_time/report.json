@@ -1,0 +1,190 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r5",
+      "depart": "18:30",
+      "arrive": "19:04",
+      "extra_min": 6.7,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "CambridgeSide (errand stop)",
+            "pt": [
+              42.3705,
+              -71.0767
+            ]
+          },
+          "match": "osm",
+          "off_m": 150,
+          "id": null,
+          "name": "Cambridgeside",
+          "category": null,
+          "subcategory": "shop=mall",
+          "lat": 42.36915495097661,
+          "lon": -71.0768730761611,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 5.0,
+          "dist_m": 19,
+          "at_min": 1134.1164925277963,
+          "at": "18:54",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 27.4,
+        "route": 29.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.7 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 18:30, arrive 19:04"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Cambridgeside: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 27.4,
+        "route": 23.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.262,
+          "b": 0.244,
+          "diff": -0.018,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": 0.958,
+          "b": 0.829,
+          "diff": -0.129,
+          "stop_min": 5.0
+        },
+        "canopy": {
+          "a": 0.34,
+          "b": 0.284,
+          "diff": -0.056,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.23,
+          "b": 0.304,
+          "diff": 0.074,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.322,
+          "b": 0.315,
+          "diff": -0.007,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.798,
+          "b": 0.774,
+          "diff": -0.024,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.096,
+          "diff": -0.031,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.04,
+          "b": 0.111,
+          "diff": 0.071,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.684,
+          "b": 0.694,
+          "diff": 0.01,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.032,
+          "b": 0.029,
+          "diff": -0.003,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.44,
+          "b": 0.419,
+          "diff": -0.021,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.149,
+          "b": 0.059,
+          "diff": -0.09,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.231,
+          "b": 0.209,
+          "diff": -0.022,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.046,
+          "b": 0.116,
+          "diff": 0.07,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.21,
+          "b": 0.227,
+          "diff": 0.017,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Strazdins, Griffin, Broom, Banwell, Korda, Dixon, Paolucci, Glover (2011) Time scarcity: another health inequality? Environment and Planning A",
+          "finding": "Time scarcity, especially among working parents, is linked to poorer well-being, which supports finding small pockets of slack in the day.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "found",
+            "title_match": 1.0,
+            "match": {
+              "doi": "10.1068/a4360",
+              "title": "Time Scarcity: Another Health Inequality?",
+              "year": 2011,
+              "authors": "Strazdins, Griffin, Broom",
+              "journal": "Environment and Planning A: Economy and Space"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.2,
+    "sunset_min": 1116.6,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

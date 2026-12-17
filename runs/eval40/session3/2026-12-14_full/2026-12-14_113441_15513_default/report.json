@@ -1,0 +1,173 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r30",
+      "depart": "08:13",
+      "arrive": "08:39",
+      "extra_min": 5.0,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "id": "p_b924410ea8",
+          "name": "Bench, Charles River Basin",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.359068,
+          "lon": -71.115157,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 6.0,
+          "dist_m": 12,
+          "at_min": 494.3792918671681,
+          "at": "08:14",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.3,
+        "route": 20.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.0 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 08:13, arrive 08:39"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Charles River Basin: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.267,
+          "b": 0.082,
+          "diff": -0.185,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.394,
+          "b": 0.421,
+          "diff": 0.027,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.272,
+          "b": 0.365,
+          "diff": 0.093,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.324,
+          "b": 0.373,
+          "diff": 0.049,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.756,
+          "b": 0.669,
+          "diff": -0.087,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.09,
+          "b": 0.078,
+          "diff": -0.012,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.546,
+          "diff": 0.532,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.598,
+          "b": 0.523,
+          "diff": -0.075,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.102,
+          "b": 0.035,
+          "diff": -0.067,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.402,
+          "b": 0.121,
+          "diff": -0.281,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.234,
+          "b": 0.069,
+          "diff": -0.165,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.309,
+          "b": 0.351,
+          "diff": 0.042,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.068,
+          "b": 0.049,
+          "diff": -0.019,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.27,
+          "b": 0.185,
+          "diff": -0.085,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "canopy",
+        "green",
+        "noise",
+        "water"
+      ],
+      "evidence": [
+        "psyc-07",
+        "psyc-08",
+        "psyc-09",
+        "psyc-21"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

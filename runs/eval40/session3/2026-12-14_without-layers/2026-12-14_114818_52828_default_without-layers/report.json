@@ -1,0 +1,386 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r5",
+      "depart": "07:00",
+      "arrive": "07:31",
+      "extra_min": 7.9,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "MIT edge / Main St near Ames St",
+            "pt": [
+              42.362,
+              -71.0875
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "MIT edge / Main St near Ames St",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.362,
+          "lon": -71.0875,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 435.0,
+          "at": "07:15",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Kendall Square, east end of Main St",
+            "pt": [
+              42.3623,
+              -71.0822
+            ]
+          },
+          "match": "places",
+          "off_m": 290,
+          "id": "p_00b9f5e530",
+          "name": "Kendall Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.362691,
+          "lon": -71.085905,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 12,
+          "at_min": 437.3254911608154,
+          "at": "07:17",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 30.6,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.9 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:00, arrive 07:31"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: MIT edge / Main St near Ames St: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.211,
+          "b": 0.29,
+          "diff": 0.079,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.301,
+          "diff": -0.179,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.26,
+          "diff": 0.071,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.29,
+          "diff": -0.109,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.743,
+          "diff": 0.017,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.165,
+          "b": 0.175,
+          "diff": 0.01,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.163,
+          "diff": 0.161,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.681,
+          "b": 0.77,
+          "diff": 0.089,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.058,
+          "b": 0.062,
+          "diff": 0.004,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.325,
+          "b": 0.316,
+          "diff": -0.009,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.059,
+          "diff": -0.011,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.236,
+          "b": 0.161,
+          "diff": -0.075,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.177,
+          "diff": 0.148,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.125,
+          "diff": 0.0,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-00",
+        "feat-18",
+        "feat-24",
+        "spir-03"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r10",
+      "depart": "16:10",
+      "arrive": "16:36",
+      "extra_min": 3.6,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Kendall Square (Main St near Ames St)",
+            "pt": [
+              42.3627,
+              -71.086
+            ]
+          },
+          "match": "places",
+          "off_m": 0,
+          "id": "p_00b9f5e530",
+          "name": "Kendall Square",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.362691,
+          "lon": -71.085905,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 8,
+          "at_min": 983.4000000000001,
+          "at": "16:23",
+          "open": true
+        },
+        {
+          "given": {
+            "name": "Main St, Kendall",
+            "pt": [
+              42.3622,
+              -71.0845
+            ]
+          },
+          "match": "osm",
+          "off_m": 1228,
+          "id": null,
+          "name": "907 Main",
+          "category": null,
+          "subcategory": "building=hotel",
+          "lat": 42.363643,
+          "lon": -71.099299,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 332,
+          "at_min": 996.3,
+          "at": "16:36",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 22.7,
+        "route": 26.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.6 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:10, arrive 16:36"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "907 Main is 332 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.215,
+          "b": 0.234,
+          "diff": 0.019,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.48,
+          "b": 0.343,
+          "diff": -0.137,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.189,
+          "b": 0.265,
+          "diff": 0.076,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.399,
+          "b": 0.34,
+          "diff": -0.059,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.726,
+          "b": 0.713,
+          "diff": -0.013,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.101,
+          "b": 0.098,
+          "diff": -0.003,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.002,
+          "b": 0.18,
+          "diff": 0.178,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.696,
+          "b": 0.758,
+          "diff": 0.062,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.03,
+          "b": 0.03,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.387,
+          "b": 0.328,
+          "diff": -0.059,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.07,
+          "b": 0.051,
+          "diff": -0.019,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.212,
+          "b": 0.161,
+          "diff": -0.051,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.029,
+          "b": 0.118,
+          "diff": 0.089,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.125,
+          "b": 0.126,
+          "diff": 0.001,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "feat-25",
+        "feat-24",
+        "spir-00"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

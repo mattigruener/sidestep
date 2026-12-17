@@ -1,0 +1,131 @@
+{
+  "pid": 35701,
+  "name": "Margaret Kim",
+  "age_band": "55_or_older",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.388506,
+    "lon": -71.148722,
+    "hood": "Cambridge Highlands"
+  },
+  "work": {
+    "lat": 42.374072,
+    "lon": -71.134026,
+    "hood": "West Cambridge"
+  },
+  "outcome": {
+    "id": "O25",
+    "area": "Social",
+    "outcome": "Feels a sense of companionship",
+    "subgoal": "I want to feel less alone in my day.",
+    "scenario": "The user lost their partner two years ago and lives alone in North Cambridge; apart from a part-time job, their days are mostly quiet. Friends check in, but they miss the easy, unplanned company of someone to share small moments with, and feel shy about reaching out.",
+    "fit": "55+, eats dinner out after work before heading home",
+    "edits": "North Cambridge → Cambridge Highlands; part-time job → full day"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 10:13 (trip 0)",
+    "meal out 17:58 (trip 1)",
+    "work end 17:30 (trip 1)",
+    "end of the meal 20:30 (trip 2)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "09:40",
+      "arrive": "10:13",
+      "minutes": 33.1,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.388506,
+        -71.148722
+      ],
+      "to_pt": [
+        42.374072,
+        -71.134026
+      ],
+      "km": 2.0,
+      "limits": {
+        "arrive_by": "10:13",
+        "next_depart": "17:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 33.1,
+          "metres": 2651
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "a meal",
+      "purpose": "meal",
+      "depart": "17:30",
+      "arrive": "17:58",
+      "minutes": 28.0,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.374072,
+        -71.134026
+      ],
+      "to_pt": [
+        42.384304,
+        -71.119884
+      ],
+      "km": 1.62,
+      "limits": {
+        "arrive_by": "17:58",
+        "depart_not_before": "17:30",
+        "next_depart": "20:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 28.0,
+          "metres": 2236
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "from": "a meal out",
+      "to": "home",
+      "purpose": "home",
+      "depart": "20:30",
+      "arrive": "21:09",
+      "minutes": 39.0,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.384304,
+        -71.119884
+      ],
+      "to_pt": [
+        42.388506,
+        -71.148722
+      ],
+      "km": 2.42,
+      "limits": {
+        "depart_not_before": "20:30"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 39.0,
+          "metres": 3123
+        }
+      ]
+    }
+  ]
+}

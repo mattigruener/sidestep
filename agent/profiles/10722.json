@@ -1,0 +1,97 @@
+{
+  "pid": 10722,
+  "name": "Monica O'Brien",
+  "age_band": "30_to_54",
+  "kids": "none",
+  "vehicles": "1",
+  "usual_mode": "walk",
+  "home": {
+    "lat": 42.368529,
+    "lon": -71.107731,
+    "hood": "Mid-Cambridge"
+  },
+  "work": {
+    "lat": 42.36202,
+    "lon": -71.0821,
+    "hood": "Area 2/MIT"
+  },
+  "outcome": {
+    "id": "O36",
+    "area": "Spiritual",
+    "outcome": "Feels at peace",
+    "subgoal": "I want to feel calm inside, not just get through the day.",
+    "scenario": "The user, a nurse, ends long shifts with their mind still racing through the day's patients, and carries that noise home to their family. They want to arrive home settled, but the trip is short and there seems to be no time to decompress.",
+    "fit": "5:45 am to 1:45 pm looks like a shift",
+    "edits": "\"The trip is short\" → a half-hour walk that doesn't settle them; family → partner"
+  },
+  "detour_budget_min": 10,
+  "fixed": [
+    "work start 06:17 (trip 0)",
+    "work end 13:45 (trip 1)"
+  ],
+  "date": "2030-09-25",
+  "weekday": "Wednesday",
+  "trips": [
+    {
+      "seq": 0,
+      "from": "home",
+      "to": "work",
+      "purpose": "work",
+      "depart": "05:45",
+      "arrive": "06:17",
+      "minutes": 31.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.368529,
+        -71.107731
+      ],
+      "to_pt": [
+        42.36202,
+        -71.0821
+      ],
+      "km": 2.23,
+      "limits": {
+        "arrive_by": "06:17",
+        "next_depart": "13:45"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 31.8,
+          "metres": 2540
+        }
+      ]
+    },
+    {
+      "seq": 1,
+      "from": "work",
+      "to": "home",
+      "purpose": "home",
+      "depart": "13:45",
+      "arrive": "14:17",
+      "minutes": 31.8,
+      "mode": "walk",
+      "how": "walk",
+      "from_pt": [
+        42.36202,
+        -71.0821
+      ],
+      "to_pt": [
+        42.368529,
+        -71.107731
+      ],
+      "km": 2.23,
+      "limits": {
+        "depart_not_before": "13:45"
+      },
+      "legs": [
+        {
+          "mode": "walk",
+          "minutes": 31.8,
+          "metres": 2540
+        }
+      ]
+    }
+  ]
+}

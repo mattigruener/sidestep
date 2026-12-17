@@ -1,0 +1,202 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r5",
+      "depart": "17:25",
+      "arrive": "17:59",
+      "extra_min": 5.5,
+      "stop_min": 5.0,
+      "places": [
+        {
+          "given": {
+            "name": "Sennott Park",
+            "pt": [
+              42.3668,
+              -71.0991
+            ]
+          },
+          "match": "places",
+          "off_m": 127,
+          "id": "p_df1c992c99",
+          "name": "Sennott Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.368444,
+          "lon": -71.100052,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 5.0,
+          "dist_m": 164,
+          "at_min": 1060.378116200026,
+          "at": "17:40",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 28.4,
+        "route": 28.9,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+5.5 min incl. 5 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:25, arrive 17:59"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Sennott Park is 164 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.409,
+          "b": 0.342,
+          "diff": -0.067,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.442,
+          "b": 0.513,
+          "diff": 0.071,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.192,
+          "b": 0.19,
+          "diff": -0.002,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.397,
+          "b": 0.449,
+          "diff": 0.052,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.796,
+          "b": 0.773,
+          "diff": -0.023,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.068,
+          "b": 0.08,
+          "diff": 0.012,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.566,
+          "b": 0.573,
+          "diff": 0.007,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.067,
+          "b": 0.061,
+          "diff": -0.006,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.594,
+          "b": 0.528,
+          "diff": -0.066,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.381,
+          "b": 0.342,
+          "diff": -0.039,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.242,
+          "b": 0.237,
+          "diff": -0.005,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.174,
+          "diff": 0.023,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.215,
+          "b": 0.204,
+          "diff": -0.011,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Hartvigsen J. et al. (2018) What low back pain is and why we need to pay attention. The Lancet",
+          "doi": "10.1016/S0140-6736(18)30480-X",
+          "finding": "Staying active and walking is recommended for low back pain, and rest or avoiding activity is discouraged.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s0140-6736(18)30480-x",
+            "title": "What low back pain is and why we need to pay attention",
+            "year": 2018,
+            "authors": "Hartvigsen, Hancock, Kongsted",
+            "journal": "The Lancet"
+          }
+        },
+        {
+          "citation": "Owen P.J. et al. (2020) Which specific modes of exercise training are most effective for treating low back pain? Network meta-analysis. British Journal of Sports Medicine",
+          "doi": "10.1136/bjsports-2019-100886",
+          "finding": "Regular exercise, including walking-based and general activity, reduces low back pain.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1136/bjsports-2019-100886",
+            "title": "Which specific modes of exercise training are most effective for treating low back pain? Network meta-analysis",
+            "year": 2019,
+            "authors": "Owen, Miller, Mundell",
+            "journal": "British Journal of Sports Medicine"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

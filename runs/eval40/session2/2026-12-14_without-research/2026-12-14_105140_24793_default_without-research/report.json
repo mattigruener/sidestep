@@ -1,0 +1,205 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r12",
+      "depart": "16:35",
+      "arrive": "16:55",
+      "extra_min": 8.3,
+      "stop_min": 7.0,
+      "places": [
+        {
+          "id": "p_bf5099d5fb",
+          "name": "Pavement Coffeehouse",
+          "category": "food",
+          "subcategory": "cafe",
+          "lat": 42.381842,
+          "lon": -71.119461,
+          "hours": "Mo-Su 07:00-18:00",
+          "hours_source": "osm",
+          "stop_min": 7.0,
+          "dist_m": 0,
+          "at_min": 1001.4,
+          "at": "16:41",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 12.1,
+        "route": 13.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+8.3 min incl. 7 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 16:35, arrive 16:55"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.275,
+          "b": 0.21,
+          "diff": -0.065,
+          "stop_min": 7.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.454,
+          "b": 0.384,
+          "diff": -0.07,
+          "stop_min": 7.0
+        },
+        "frontage": {
+          "a": 0.081,
+          "b": 0.409,
+          "diff": 0.328,
+          "stop_min": 7.0
+        },
+        "green": {
+          "a": 0.446,
+          "b": 0.355,
+          "diff": -0.091,
+          "stop_min": 7.0
+        },
+        "safety": {
+          "a": 0.791,
+          "b": 0.718,
+          "diff": -0.073,
+          "stop_min": 7.0
+        },
+        "sun": {
+          "a": 0.155,
+          "b": 0.098,
+          "diff": -0.057,
+          "stop_min": 7.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 7.0
+        },
+        "people": {
+          "a": 0.594,
+          "b": 0.658,
+          "diff": 0.064,
+          "stop_min": 7.0
+        },
+        "birdsong": {
+          "a": 0.053,
+          "b": 0.032,
+          "diff": -0.021,
+          "stop_min": 7.0
+        },
+        "air": {
+          "a": 0.433,
+          "b": 0.377,
+          "diff": -0.056,
+          "stop_min": 7.0
+        },
+        "history": {
+          "a": 0.318,
+          "b": 0.159,
+          "diff": -0.159,
+          "stop_min": 7.0
+        },
+        "dogs": {
+          "a": 0.346,
+          "b": 0.2,
+          "diff": -0.146,
+          "stop_min": 7.0
+        },
+        "culture": {
+          "a": 0.259,
+          "b": 0.055,
+          "diff": -0.204,
+          "stop_min": 7.0
+        },
+        "local": {
+          "a": 0.025,
+          "b": 0.363,
+          "diff": 0.338,
+          "stop_min": 7.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Sandstrom, G. M., & Dunn, E. W. (2014) Social interactions and well-being: The surprising power of weak ties. Personality and Social Psychology Bulletin",
+          "doi": "10.1177/0146167214529799",
+          "finding": "People who had more brief interactions with weak ties, such as baristas and acquaintances, felt a greater sense of belonging and happiness.",
+          "sweep": {
+            "paper": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1177/0146167214529799",
+            "title": "Social Interactions and Well-Being",
+            "year": 2014,
+            "authors": "Sandstrom, Dunn",
+            "journal": "Personality and Social Psychology Bulletin"
+          }
+        },
+        {
+          "citation": "Epley, N., & Schroeder, J. (2014) Mistakenly seeking solitude. Journal of Experimental Psychology: General",
+          "doi": "10.1037/a0037323",
+          "finding": "People expected talking to strangers to be unpleasant, but connecting with others made their commutes more positive than staying alone.",
+          "sweep": {
+            "paper": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0037323",
+            "title": "Mistakenly seeking solitude.",
+            "year": 2014,
+            "authors": "Epley, Schroeder",
+            "journal": "Journal of Experimental Psychology: General"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

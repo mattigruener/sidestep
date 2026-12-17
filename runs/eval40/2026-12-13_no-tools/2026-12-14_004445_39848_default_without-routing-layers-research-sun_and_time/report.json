@@ -1,0 +1,209 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 2,
+      "route_id": "r4",
+      "depart": "19:30",
+      "arrive": "19:59",
+      "extra_min": 6.2,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common",
+            "pt": [
+              42.3764,
+              -71.1224
+            ]
+          },
+          "match": "places",
+          "off_m": 42,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 3,
+          "lock_min": 1.0,
+          "at_min": 1183.2862881110173,
+          "at": "19:43",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r3",
+      "minutes": {
+        "baseline": 23.0,
+        "route": 23.2,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.2 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:30, arrive 19:59"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 21.0,
+        "route": 21.2
+      },
+      "scores": {
+        "noise": {
+          "a": 0.172,
+          "b": 0.196,
+          "diff": 0.024,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": 0.997,
+          "b": 0.989,
+          "diff": -0.008,
+          "stop_min": 5.0
+        },
+        "canopy": {
+          "a": 0.372,
+          "b": 0.399,
+          "diff": 0.027,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.35,
+          "b": 0.301,
+          "diff": -0.049,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.331,
+          "b": 0.372,
+          "diff": 0.041,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.595,
+          "b": 0.626,
+          "diff": 0.031,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.006,
+          "b": 0.005,
+          "diff": -0.001,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.503,
+          "b": 0.51,
+          "diff": 0.007,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.035,
+          "b": 0.044,
+          "diff": 0.009,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.44,
+          "b": 0.432,
+          "diff": -0.008,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.343,
+          "b": 0.36,
+          "diff": 0.017,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.188,
+          "b": 0.211,
+          "diff": 0.023,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.111,
+          "b": 0.102,
+          "diff": -0.009,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.388,
+          "b": 0.309,
+          "diff": -0.079,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Sonnentag & Fritz (2007) The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work. Journal of Occupational Health Psychology",
+          "doi": "10.1037/1076-8998.12.3.204",
+          "finding": "Psychological detachment from work and relaxation during non-work time are linked to lower strain and better well-being.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/1076-8998.12.3.204",
+            "title": "The Recovery Experience Questionnaire: Development and validation of a measure for assessing recuperation and unwinding from work.",
+            "year": 2007,
+            "authors": "Sonnentag, Fritz",
+            "journal": "Journal of Occupational Health Psychology"
+          }
+        },
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily & Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A short walk in a natural setting reduced rumination more than a walk along a busy urban road.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.5,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "15:30",
+      "arrive": "15:47",
+      "extra_min": 6.2,
+      "stop_min": 6.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common (bench by the paths near Garden St)",
+            "pt": [
+              42.3772,
+              -71.1227
+            ]
+          },
+          "match": "places",
+          "off_m": 22,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 5.0,
+          "dist_m": 25,
+          "lock_min": 1.0,
+          "at_min": 937.2,
+          "at": "15:37",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 10.5,
+        "route": 10.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.2 min incl. 6 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:47"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.165,
+          "b": 0.188,
+          "diff": 0.023,
+          "stop_min": 5.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.484,
+          "b": 0.463,
+          "diff": -0.021,
+          "stop_min": 5.0
+        },
+        "frontage": {
+          "a": 0.124,
+          "b": 0.125,
+          "diff": 0.001,
+          "stop_min": 5.0
+        },
+        "green": {
+          "a": 0.445,
+          "b": 0.467,
+          "diff": 0.022,
+          "stop_min": 5.0
+        },
+        "safety": {
+          "a": 0.764,
+          "b": 0.743,
+          "diff": -0.021,
+          "stop_min": 5.0
+        },
+        "sun": {
+          "a": 0.494,
+          "b": 0.483,
+          "diff": -0.011,
+          "stop_min": 5.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 5.0
+        },
+        "people": {
+          "a": 0.632,
+          "b": 0.659,
+          "diff": 0.027,
+          "stop_min": 5.0
+        },
+        "birdsong": {
+          "a": 0.039,
+          "b": 0.047,
+          "diff": 0.008,
+          "stop_min": 5.0
+        },
+        "air": {
+          "a": 0.393,
+          "b": 0.377,
+          "diff": -0.016,
+          "stop_min": 5.0
+        },
+        "history": {
+          "a": 0.27,
+          "b": 0.342,
+          "diff": 0.072,
+          "stop_min": 5.0
+        },
+        "dogs": {
+          "a": 0.17,
+          "b": 0.192,
+          "diff": 0.022,
+          "stop_min": 5.0
+        },
+        "culture": {
+          "a": 0.238,
+          "b": 0.173,
+          "diff": -0.065,
+          "stop_min": 5.0
+        },
+        "local": {
+          "a": 0.037,
+          "b": 0.031,
+          "diff": -0.006,
+          "stop_min": 5.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        {
+          "citation": "Nawijn, Marchand, Veenhoven, Vingerhoets (2010) Vacationers happier, but most not happier after a holiday. Applied Research in Quality of Life",
+          "doi": "10.1007/s11482-009-9091-9",
+          "finding": "Much of the happiness benefit of a holiday came from anticipating it, which suggests that planned things to look forward to lift mood beforehand.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1007/s11482-009-9091-9",
+            "title": "Vacationers Happier, but Most not Happier After a Holiday",
+            "year": 2010,
+            "authors": "Nawijn, Marchand, Veenhoven",
+            "journal": "Applied Research in Quality of Life"
+          }
+        },
+        {
+          "citation": "Bratman, Hamilton, Hahn, Daily, Gross (2015) Nature experience reduces rumination and subgenual prefrontal cortex activation. Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1510459112",
+          "finding": "A 90-minute walk in a natural setting reduced rumination compared with a walk along a busy road, so green space may help with brooding and dread.",
+          "sweep": {
+            "paper": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1073/pnas.1510459112",
+            "title": "Nature experience reduces rumination and subgenual prefrontal cortex activation",
+            "year": 2015,
+            "authors": "Bratman, Hamilton, Hahn",
+            "journal": "Proceedings of the National Academy of Sciences"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

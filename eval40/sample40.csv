@@ -1,0 +1,41 @@
+pid,age_band,kids,veh,mode,stops,depart,home_hood,work_hood,work_note,nhts_donor
+835,30_to_54,none,1,walk,1,7-9am,Riverside,Wellington-Harrington,,9000171598-1
+4561,30_to_54,none,1,walk,2,after 9am,Cambridgeport,Wellington-Harrington,,9000162824-1
+7488,30_to_54,none,2+,walk,0,7-9am,East Cambridge,Area 2/MIT,mit (spread),9000211068-2
+7578,30_to_54,under6,1,bike,0,7-9am,Neighborhood Nine,Area 2/MIT,mit (spread),9000106257-1
+8454,29_or_younger,6to17,2+,bike,0,after 9am,Cambridgeport,Cambridgeport,,9000018566-2
+10722,30_to_54,none,1,walk,0,before 7am,Mid-Cambridge,Area 2/MIT,,9000048453-1
+12136,29_or_younger,none,1,bike,0,7-9am,Neighborhood Nine,Mid-Cambridge,,9000213171-3
+12961,29_or_younger,none,0,walk,0,after 9am,East Cambridge,Mid-Cambridge,,9000217535-2
+15250,30_to_54,under6,1,walk,0,before 7am,West Cambridge,Baldwin,harvard (spread),9000211798-2
+15513,30_to_54,6to17,1,transit,0,7-9am,Cambridgeport,Area 2/MIT,,9000127390-1
+17172,30_to_54,none,0,transit,0,after 9am,Wellington-Harrington,West Cambridge,,9000105362-2
+17452,30_to_54,none,1,walk,0,7-9am,West Cambridge,Cambridge Highlands,,9000145748-2
+18564,29_or_younger,none,1,walk,0,7-9am,Cambridgeport,Area 2/MIT,,9000073545-1
+19844,29_or_younger,none,0,transit,0,7-9am,East Cambridge,Neighborhood Nine,,9000169892-3
+21019,30_to_54,under6,1,walk,2,7-9am,East Cambridge,The Port,,9000107013-2
+22318,30_to_54,none,0,walk,3+,7-9am,Riverside,Wellington-Harrington,,9000014603-1
+23327,30_to_54,none,1,transit,0,7-9am,North Cambridge,Mid-Cambridge,,9000211068-2
+24233,29_or_younger,none,0,transit,0,7-9am,Neighborhood Nine,East Cambridge,,9000048530-1
+24793,30_to_54,none,1,walk,3+,7-9am,Neighborhood Nine,Baldwin,harvard (spread),9000014603-1
+28356,30_to_54,none,1,walk,0,after 9am,Baldwin,Baldwin,harvard (spread),9000105362-2
+30036,30_to_54,none,1,walk,0,before 7am,Mid-Cambridge,East Cambridge,,9000170581-1
+32932,55_or_older,6to17,1,walk,0,7-9am,Baldwin,Baldwin,,9000117175-2
+33176,29_or_younger,none,0,transit,1,7-9am,Riverside,Area 2/MIT,,9000049193-2
+33470,29_or_younger,none,0,walk,2,after 9am,Riverside,Baldwin,harvard (spread),9000071955-1
+35701,55_or_older,none,1,walk,1,after 9am,Cambridge Highlands,West Cambridge,,9000088268-2
+35845,55_or_older,none,1,walk,0,7-9am,Wellington-Harrington,Mid-Cambridge,,9000019105-1
+36443,29_or_younger,none,0,walk,0,before 7am,East Cambridge,East Cambridge,,9000049193-3
+39848,30_to_54,6to17,2+,bike,1,7-9am,North Cambridge,Area 2/MIT,,9000214327-1
+40925,55_or_older,none,0,walk,0,7-9am,The Port,The Port,,9000213627-1
+41341,29_or_younger,none,2+,bike,0,7-9am,Wellington-Harrington,East Cambridge,,9000169892-3
+43800,29_or_younger,none,1,transit,1,7-9am,North Cambridge,The Port,,9000049193-2
+44228,29_or_younger,none,1,walk,0,7-9am,East Cambridge,Area 2/MIT,,9000019105-1
+46259,29_or_younger,none,0,walk,0,7-9am,The Port,The Port,,9000213627-1
+46352,55_or_older,none,2+,walk,0,7-9am,Neighborhood Nine,Neighborhood Nine,,9000213171-3
+47104,30_to_54,6to17,0,walk,0,7-9am,Riverside,Baldwin,harvard (spread),9000117175-1
+47347,29_or_younger,none,0,walk,0,before 7am,Baldwin,Riverside,harvard (spread),9000049193-3
+51399,30_to_54,none,2+,transit,0,7-9am,West Cambridge,Area 2/MIT,,9000145748-2
+52828,29_or_younger,none,0,walk,0,7-9am,The Port,East Cambridge,,9000073545-1
+53154,30_to_54,none,1,bike,0,before 7am,Strawberry Hill,Wellington-Harrington,,9000048453-1
+53378,55_or_older,none,2+,walk,1,after 9am,East Cambridge,Area 2/MIT,,9000088268-2

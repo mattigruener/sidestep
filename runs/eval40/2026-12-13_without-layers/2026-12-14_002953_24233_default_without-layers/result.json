@@ -1,0 +1,75 @@
+{
+  "status": "submitted",
+  "pid": 24233,
+  "config": "default",
+  "model": "anthropic/claude-sonnet-5-5",
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r8",
+      "depart": "18:10",
+      "stops": [
+        {
+          "name": "Cambridge Common (Massachusetts Ave edge)",
+          "pt": [
+            42.3765,
+            -71.1198
+          ],
+          "minutes": 0
+        }
+      ],
+      "change": "Leave at 18:10, ride the Red Line from Kendall/MIT to Harvard, then skip the 77 bus and walk the last 9 minutes home along the Cambridge Common side of Mass Ave. Look at the trees and sky, not your phone.",
+      "why": "You come away from the commute feeling behind, and the ride is when you scroll. This swaps the 1-minute bus hop for a 9-minute green walk in daylight, which comes to 0.4 min less door to door than now (21.3 vs 21.7 min). The evidence says short bouts of green exercise lift self-esteem and mood (d about 0.46 and 0.54), and the youngest people gained most. Trees and grass count as higher-is-better for this outcome. The walk gets you off the screen and puts you near the Common's greenery. You'd get home at about 18:31, before the 18:37 sunset.",
+      "evidence": [
+        "psyc-06",
+        "feat-05",
+        "feat-00"
+      ],
+      "when": "After work, leaving at 18:10 (the earliest you can leave)",
+      "caveats": "The router gives the shortest walk, so I could not confirm it runs through the Common itself, only along its edge. Dropping into the Common's paths adds about 3.5 min, still within budget, but I did not build that as a single route. The evidence is for green exercise generally, not about social-media comparison. Most studies are UK and short-term. Whether the walk stops the comparing is not shown. The Red Line ride is still there for phone time. Depart 18:10 only works if you can leave then. Otherwise the 18:15 train gives a similar result.",
+      "index": 0,
+      "arrive": "18:31",
+      "extra_min": -0.4,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Cambridge Common (Massachusetts Ave edge)",
+            "pt": [
+              42.3765,
+              -71.1198
+            ]
+          },
+          "match": "places",
+          "off_m": 2,
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1103.4981781540976,
+          "at": "18:23",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2"
+    }
+  ],
+  "failed_suggestions": [],
+  "message": "Try this on the way home: leave at 18:10, ride the Red Line to Harvard, and skip the little 77 bus. Walk the last 9 minutes home along the edge of Cambridge Common, with your phone in your pocket. It costs no extra time, and short stretches of green and fresh air are linked to feeling better about yourself. It gives you a few unscrolled minutes before you're home. It's still light then, so it should feel pleasant.",
+  "considered": "Morning trip: the Porter Square boarding (+8 min) and the bus-to-Harvard options (+4 to +6 min) add time but no known green or water. The full walk to work is 45 min (+23), far over budget. Riverside walk from work to Kendall (12.8 min) can't be joined to the train and Common walk as one route. A Porter alight on the way home (+7.5 min) has no known green along it. The 96 bus and 68 bus options were slower. I submitted only one trip because the morning options had no clear benefit for this outcome.",
+  "stats": {
+    "steps": 7,
+    "tool_calls": 17,
+    "input_tokens": 86392,
+    "output_tokens": 14458,
+    "cost_usd": 0.1816,
+    "seconds": 119.1
+  },
+  "error": null
+}

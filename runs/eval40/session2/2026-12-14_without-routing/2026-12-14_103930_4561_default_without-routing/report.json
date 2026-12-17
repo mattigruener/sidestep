@@ -1,0 +1,325 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "10:15",
+      "arrive": "10:36",
+      "extra_min": 6.4,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_c0a3555a6a",
+          "name": "Bench, McElroy Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.365213,
+          "lon": -71.106181,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 0,
+          "at_min": 629.4,
+          "at": "10:29",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 14.7,
+        "route": 18.1,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+6.4 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 10:15, arrive 10:36"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, McElroy Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "5 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.06,
+          "b": 0.126,
+          "diff": 0.066,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.487,
+          "b": 0.457,
+          "diff": -0.03,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.252,
+          "b": 0.206,
+          "diff": -0.046,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.434,
+          "b": 0.403,
+          "diff": -0.031,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.672,
+          "b": 0.676,
+          "diff": 0.004,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.387,
+          "b": 0.258,
+          "diff": -0.129,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.053,
+          "b": 0.038,
+          "diff": -0.015,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.638,
+          "b": 0.615,
+          "diff": -0.023,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.024,
+          "b": 0.035,
+          "diff": 0.011,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.265,
+          "b": 0.293,
+          "diff": 0.028,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.307,
+          "b": 0.253,
+          "diff": -0.054,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.128,
+          "b": 0.137,
+          "diff": 0.009,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.086,
+          "b": 0.051,
+          "diff": -0.035,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.304,
+          "b": 0.249,
+          "diff": -0.055,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "phys-12",
+        "phys-13",
+        "phys-14",
+        "feat-13",
+        "phys-15"
+      ]
+    },
+    {
+      "trip_seq": 3,
+      "route_id": "r6",
+      "depart": "17:25",
+      "arrive": "17:57",
+      "extra_min": 3.9,
+      "stop_min": 3.0,
+      "places": [
+        {
+          "id": "p_07a30771c4",
+          "name": "Bench, Sennott Park",
+          "category": "rest",
+          "subcategory": "bench",
+          "lat": 42.368012,
+          "lon": -71.099771,
+          "hours": "24/7",
+          "hours_source": "assumed",
+          "stop_min": 3.0,
+          "dist_m": 2,
+          "at_min": 1058.9,
+          "at": "17:39",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 28.4,
+        "route": 29.3,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.9 min incl. 3 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:25, arrive 17:57"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open (unsure: Bench, Sennott Park: hours assumed)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "4 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.409,
+          "b": 0.395,
+          "diff": -0.014,
+          "stop_min": 3.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.442,
+          "b": 0.46,
+          "diff": 0.018,
+          "stop_min": 3.0
+        },
+        "frontage": {
+          "a": 0.192,
+          "b": 0.184,
+          "diff": -0.008,
+          "stop_min": 3.0
+        },
+        "green": {
+          "a": 0.397,
+          "b": 0.412,
+          "diff": 0.015,
+          "stop_min": 3.0
+        },
+        "safety": {
+          "a": 0.796,
+          "b": 0.797,
+          "diff": 0.001,
+          "stop_min": 3.0
+        },
+        "sun": {
+          "a": 0.068,
+          "b": 0.067,
+          "diff": -0.001,
+          "stop_min": 3.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 3.0
+        },
+        "people": {
+          "a": 0.566,
+          "b": 0.577,
+          "diff": 0.011,
+          "stop_min": 3.0
+        },
+        "birdsong": {
+          "a": 0.067,
+          "b": 0.066,
+          "diff": -0.001,
+          "stop_min": 3.0
+        },
+        "air": {
+          "a": 0.594,
+          "b": 0.578,
+          "diff": -0.016,
+          "stop_min": 3.0
+        },
+        "history": {
+          "a": 0.381,
+          "b": 0.355,
+          "diff": -0.026,
+          "stop_min": 3.0
+        },
+        "dogs": {
+          "a": 0.242,
+          "b": 0.25,
+          "diff": 0.008,
+          "stop_min": 3.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.184,
+          "diff": 0.033,
+          "stop_min": 3.0
+        },
+        "local": {
+          "a": 0.215,
+          "b": 0.192,
+          "diff": -0.023,
+          "stop_min": 3.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        "phys-12",
+        "phys-14",
+        "phys-13",
+        "phys-15"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

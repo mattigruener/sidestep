@@ -1,0 +1,355 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r6",
+      "depart": "15:30",
+      "arrive": "15:48",
+      "extra_min": 7.0,
+      "stop_min": 7.0,
+      "places": [
+        {
+          "id": "p_f2f297342e",
+          "name": "Asaro Bakery & Cafe",
+          "category": "food",
+          "subcategory": "bakery",
+          "lat": 42.374945,
+          "lon": -71.109423,
+          "hours": "Mo-Su 07:00-16:00",
+          "hours_source": "osm",
+          "stop_min": 6.0,
+          "dist_m": 0,
+          "lock_min": 1.0,
+          "at_min": 932.1,
+          "at": "15:32",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 10.5,
+        "route": 10.5,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.0 min incl. 7 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 15:30, arrive 15:48"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.165,
+          "b": 0.134,
+          "diff": -0.031,
+          "stop_min": 6.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.484,
+          "b": 0.414,
+          "diff": -0.07,
+          "stop_min": 6.0
+        },
+        "frontage": {
+          "a": 0.124,
+          "b": 0.287,
+          "diff": 0.163,
+          "stop_min": 6.0
+        },
+        "green": {
+          "a": 0.445,
+          "b": 0.401,
+          "diff": -0.044,
+          "stop_min": 6.0
+        },
+        "safety": {
+          "a": 0.764,
+          "b": 0.767,
+          "diff": 0.003,
+          "stop_min": 6.0
+        },
+        "sun": {
+          "a": 0.494,
+          "b": 0.384,
+          "diff": -0.11,
+          "stop_min": 6.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 6.0
+        },
+        "people": {
+          "a": 0.632,
+          "b": 0.661,
+          "diff": 0.029,
+          "stop_min": 6.0
+        },
+        "birdsong": {
+          "a": 0.039,
+          "b": 0.028,
+          "diff": -0.011,
+          "stop_min": 6.0
+        },
+        "air": {
+          "a": 0.393,
+          "b": 0.38,
+          "diff": -0.013,
+          "stop_min": 6.0
+        },
+        "history": {
+          "a": 0.27,
+          "b": 0.189,
+          "diff": -0.081,
+          "stop_min": 6.0
+        },
+        "dogs": {
+          "a": 0.17,
+          "b": 0.154,
+          "diff": -0.016,
+          "stop_min": 6.0
+        },
+        "culture": {
+          "a": 0.238,
+          "b": 0.228,
+          "diff": -0.01,
+          "stop_min": 6.0
+        },
+        "local": {
+          "a": 0.037,
+          "b": 0.2,
+          "diff": 0.163,
+          "stop_min": 6.0
+        }
+      },
+      "cited_scores": [
+        "frontage",
+        "local",
+        "people"
+      ],
+      "evidence": [
+        {
+          "citation": "Quoidbach, J., Mikolajczak, M., & Gross, J. J. (2015) Positive interventions: An emotion regulation perspective. Psychological Bulletin, 141(3), 655-693",
+          "doi": "10.1037/a0038648",
+          "finding": "Deliberately anticipating and savouring small pleasant events is a well-supported way to raise positive emotion.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1037/a0038648",
+            "title": "Positive interventions: An emotion regulation perspective.",
+            "year": 2015,
+            "authors": "Quoidbach, Mikolajczak, Gross",
+            "journal": "Psychological Bulletin"
+          }
+        }
+      ]
+    },
+    {
+      "trip_seq": 0,
+      "route_id": "r3",
+      "depart": "07:28",
+      "arrive": "07:39",
+      "extra_min": 0.2,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_dfe5a10626",
+          "name": "Cambridge Common",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.376796,
+          "lon": -71.121072,
+          "hours": "24/7",
+          "hours_source": "osm",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 454.1,
+          "at": "07:34",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 10.5,
+        "route": 10.7,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+0.2 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:28, arrive 07:39"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "1 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.155,
+          "b": 0.155,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.484,
+          "b": 0.484,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.124,
+          "b": 0.124,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.445,
+          "b": 0.445,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.764,
+          "b": 0.764,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.278,
+          "b": 0.278,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.665,
+          "b": 0.665,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.074,
+          "b": 0.074,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.314,
+          "b": 0.314,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.27,
+          "b": 0.27,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.36,
+          "b": 0.36,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.238,
+          "b": 0.238,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.037,
+          "b": 0.037,
+          "diff": 0.0,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "canopy",
+        "green"
+      ],
+      "evidence": [
+        {
+          "citation": "Berman, M. G., Jonides, J., & Kaplan, S. (2008) The cognitive benefits of interacting with nature. Psychological Science, 19(12), 1207-1212",
+          "doi": "10.1111/j.1467-9280.2008.02225.x",
+          "finding": "Brief exposure to natural settings improved attention and mood-related functioning compared with urban settings.",
+          "sweep": {
+            "paper": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "by": "doi"
+          },
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1111/j.1467-9280.2008.02225.x",
+            "title": "The Cognitive Benefits of Interacting With Nature",
+            "year": 2008,
+            "authors": "Berman, Jonides, Kaplan",
+            "journal": "Psychological Science"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 0,
+      "route_id": "r4",
+      "depart": "07:15",
+      "arrive": "07:40",
+      "extra_min": 3.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Charles River bank, Harvard stretch",
+            "pt": [
+              42.3703,
+              -71.115
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank, Harvard stretch",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3703,
+          "lon": -71.115,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 446.5,
+          "at": "07:26",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Memorial Drive riverfront near MIT",
+            "pt": [
+              42.3571,
+              -71.093
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Memorial Drive riverfront near MIT",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3571,
+          "lon": -71.093,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 457.7,
+          "at": "07:38",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r1",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 25.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 07:15, arrive 07:40"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Charles River bank, Harvard stretch: hours unknown; Memorial Drive riverfront near MIT: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.153,
+          "b": 0.102,
+          "diff": -0.051,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.398,
+          "diff": -0.03,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.368,
+          "diff": 0.144,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.305,
+          "diff": -0.076,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.519,
+          "diff": -0.187,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.183,
+          "b": 0.218,
+          "diff": 0.035,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.083,
+          "diff": 0.069,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.68,
+          "b": 0.72,
+          "diff": 0.04,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.057,
+          "b": 0.044,
+          "diff": -0.013,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.29,
+          "b": 0.22,
+          "diff": -0.07,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.322,
+          "diff": 0.169,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.234,
+          "b": 0.176,
+          "diff": -0.058,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.157,
+          "diff": -0.002,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.392,
+          "diff": 0.209,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-00",
+        "spir-04",
+        "spir-08"
+      ]
+    },
+    {
+      "trip_seq": 1,
+      "route_id": "r5",
+      "depart": "17:00",
+      "arrive": "17:25",
+      "extra_min": 3.1,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Memorial Drive riverfront near MIT",
+            "pt": [
+              42.3571,
+              -71.093
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Memorial Drive riverfront near MIT",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3571,
+          "lon": -71.093,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1024.3,
+          "at": "17:04",
+          "open": null
+        },
+        {
+          "given": {
+            "name": "Charles River bank, Harvard stretch",
+            "pt": [
+              42.3703,
+              -71.115
+            ]
+          },
+          "match": "none",
+          "off_m": null,
+          "id": null,
+          "name": "Charles River bank, Harvard stretch",
+          "category": null,
+          "subcategory": null,
+          "lat": 42.3703,
+          "lon": -71.115,
+          "hours": null,
+          "hours_source": null,
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1035.5,
+          "at": "17:16",
+          "open": null
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 21.9,
+        "route": 25.0,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+3.1 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:00, arrive 17:25"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "2 places on the route and open (unsure: Memorial Drive riverfront near MIT: hours unknown; Charles River bank, Harvard stretch: hours unknown)"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.157,
+          "b": 0.107,
+          "diff": -0.05,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.428,
+          "b": 0.398,
+          "diff": -0.03,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.224,
+          "b": 0.368,
+          "diff": 0.144,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.381,
+          "b": 0.305,
+          "diff": -0.076,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.706,
+          "b": 0.519,
+          "diff": -0.187,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.127,
+          "b": 0.082,
+          "diff": -0.045,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.014,
+          "b": 0.083,
+          "diff": 0.069,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.679,
+          "b": 0.725,
+          "diff": 0.046,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.029,
+          "b": 0.022,
+          "diff": -0.007,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.354,
+          "b": 0.281,
+          "diff": -0.073,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.153,
+          "b": 0.322,
+          "diff": 0.169,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.211,
+          "b": 0.158,
+          "diff": -0.053,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.159,
+          "b": 0.157,
+          "diff": -0.002,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.183,
+          "b": 0.392,
+          "diff": 0.209,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "spir-00",
+        "spir-04",
+        "spir-09"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.8,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

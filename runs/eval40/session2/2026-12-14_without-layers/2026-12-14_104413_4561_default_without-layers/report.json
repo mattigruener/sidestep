@@ -1,0 +1,175 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 3,
+      "route_id": "r7",
+      "depart": "17:25",
+      "arrive": "18:00",
+      "extra_min": 7.0,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "given": {
+            "name": "Fort Washington Park (Waverly St side)",
+            "pt": [
+              42.359,
+              -71.099
+            ]
+          },
+          "match": "places",
+          "off_m": 469,
+          "id": "p_1e9ee96cba",
+          "name": "Fort Washington Park",
+          "category": "park",
+          "subcategory": "park",
+          "lat": 42.356585,
+          "lon": -71.104241,
+          "hours": "Mo-Su dawn-dusk",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 350,
+          "at_min": 1073.9882416774662,
+          "at": "17:54",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r4",
+      "minutes": {
+        "baseline": 28.4,
+        "route": 35.4,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": true,
+          "detail": "+7.0 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 17:25, arrive 18:00"
+        },
+        {
+          "check": "places",
+          "ok": false,
+          "detail": "Fort Washington Park is 350 m from the route"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "3 known evidence ids"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 0.0,
+        "route": 0.0
+      },
+      "scores": {
+        "noise": {
+          "a": 0.409,
+          "b": 0.331,
+          "diff": -0.078,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": "not applicable (daylight)",
+          "b": "not applicable (daylight)"
+        },
+        "canopy": {
+          "a": 0.442,
+          "b": 0.442,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.192,
+          "b": 0.124,
+          "diff": -0.068,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.397,
+          "b": 0.394,
+          "diff": -0.003,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.796,
+          "b": 0.753,
+          "diff": -0.043,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": 0.068,
+          "b": 0.095,
+          "diff": 0.027,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.566,
+          "b": 0.612,
+          "diff": 0.046,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.067,
+          "b": 0.056,
+          "diff": -0.011,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.594,
+          "b": 0.574,
+          "diff": -0.02,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.381,
+          "b": 0.076,
+          "diff": -0.305,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.242,
+          "b": 0.28,
+          "diff": 0.038,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.151,
+          "b": 0.073,
+          "diff": -0.078,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.215,
+          "b": 0.064,
+          "diff": -0.151,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [],
+      "evidence": [
+        "phys-12",
+        "phys-14",
+        "phys-13"
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.4,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}

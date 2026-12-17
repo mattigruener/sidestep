@@ -1,0 +1,199 @@
+{
+  "suggestions": [
+    {
+      "trip_seq": 1,
+      "route_id": "r3",
+      "depart": "19:40",
+      "arrive": "20:21",
+      "extra_min": 13.7,
+      "stop_min": 0.0,
+      "places": [
+        {
+          "id": "p_aa760880f8",
+          "name": "Vellucci Plaza",
+          "category": "park",
+          "subcategory": "plaza",
+          "lat": 42.374017,
+          "lon": -71.101137,
+          "hours": "24/7",
+          "hours_source": "rule",
+          "stop_min": 0.0,
+          "dist_m": 0,
+          "at_min": 1208.5,
+          "at": "20:08",
+          "open": true
+        }
+      ],
+      "baseline_route_id": "r2",
+      "minutes": {
+        "baseline": 27.1,
+        "route": 40.8,
+        "budget": 10
+      },
+      "checks": [
+        {
+          "check": "budget",
+          "ok": false,
+          "detail": "+13.7 min incl. 0 min of stops; budget 10"
+        },
+        {
+          "check": "fixed_times",
+          "ok": true,
+          "detail": "leave 19:40, arrive 20:21"
+        },
+        {
+          "check": "places",
+          "ok": true,
+          "detail": "1 places on the route and open"
+        },
+        {
+          "check": "evidence",
+          "ok": true,
+          "detail": "2 citations"
+        }
+      ],
+      "dark_walk_min": {
+        "baseline": 10.1,
+        "route": 40.8
+      },
+      "scores": {
+        "noise": {
+          "a": 0.171,
+          "b": 0.292,
+          "diff": 0.121,
+          "stop_min": 0.0
+        },
+        "lighting": {
+          "a": 0.994,
+          "b": 0.983,
+          "diff": -0.011,
+          "stop_min": 0.0
+        },
+        "canopy": {
+          "a": 0.2,
+          "b": 0.359,
+          "diff": 0.159,
+          "stop_min": 0.0
+        },
+        "frontage": {
+          "a": 0.611,
+          "b": 0.384,
+          "diff": -0.227,
+          "stop_min": 0.0
+        },
+        "green": {
+          "a": 0.201,
+          "b": 0.341,
+          "diff": 0.14,
+          "stop_min": 0.0
+        },
+        "safety": {
+          "a": 0.429,
+          "b": 0.64,
+          "diff": 0.211,
+          "stop_min": 0.0
+        },
+        "sun": {
+          "a": null,
+          "b": null,
+          "diff": null,
+          "stop_min": 0.0
+        },
+        "water": {
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "stop_min": 0.0
+        },
+        "people": {
+          "a": 0.671,
+          "b": 0.528,
+          "diff": -0.143,
+          "stop_min": 0.0
+        },
+        "birdsong": {
+          "a": 0.021,
+          "b": 0.041,
+          "diff": 0.02,
+          "stop_min": 0.0
+        },
+        "air": {
+          "a": 0.329,
+          "b": 0.473,
+          "diff": 0.144,
+          "stop_min": 0.0
+        },
+        "history": {
+          "a": 0.438,
+          "b": 0.27,
+          "diff": -0.168,
+          "stop_min": 0.0
+        },
+        "dogs": {
+          "a": 0.169,
+          "b": 0.229,
+          "diff": 0.06,
+          "stop_min": 0.0
+        },
+        "culture": {
+          "a": 0.108,
+          "b": 0.166,
+          "diff": 0.058,
+          "stop_min": 0.0
+        },
+        "local": {
+          "a": 0.672,
+          "b": 0.392,
+          "diff": -0.28,
+          "stop_min": 0.0
+        }
+      },
+      "cited_scores": [
+        "air",
+        "noise",
+        "safety"
+      ],
+      "evidence": [
+        {
+          "citation": "Cepeda M. et al. (2017) Levels of ambient air pollution according to mode of transport: a systematic review. The Lancet Public Health 2(1):e23-e34",
+          "doi": "10.1016/S2468-2667(16)30021-4",
+          "finding": "Pollutant levels were generally highest for people travelling by car and bus and lower for walking, with exposure depending on how near the traffic you are.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1016/s2468-2667(16)30021-4",
+            "title": "Levels of ambient air pollution according to mode of transport: a systematic review",
+            "year": 2017,
+            "authors": "Cepeda, Schoufour, Freak-Poli",
+            "journal": "The Lancet Public Health"
+          }
+        },
+        {
+          "citation": "Zuurbier M. et al. (2010) Commuters' exposure to particulate matter air pollution is affected by mode of transport, fuel type, and route. Environmental Health Perspectives 118(6):783-789",
+          "doi": "10.1289/ehp.0901622",
+          "finding": "Commuters' exposure differed by route as well as by mode, and routes away from the busiest roads gave lower exposure.",
+          "sweep": null,
+          "crossref": {
+            "verdict": "doi_ok",
+            "title_match": 1.0,
+            "doi": "10.1289/ehp.0901622",
+            "title": "Commuters’ Exposure to Particulate Matter Air Pollution Is Affected by Mode of Transport, Fuel Type, and Route",
+            "year": 2010,
+            "authors": "Zuurbier, Hoek, Oldenwening",
+            "journal": "Environmental Health Perspectives"
+          }
+        }
+      ]
+    }
+  ],
+  "failed": [],
+  "sun": {
+    "date": "2030-09-25",
+    "sunrise_min": 395.3,
+    "sunset_min": 1116.7,
+    "sunrise": "06:35",
+    "sunset": "18:37",
+    "utc_offset": -4
+  }
+}
