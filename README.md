@@ -6,9 +6,9 @@ pause by the river, a café where they might start to see familiar faces.
 
 By Matti Grüner, Eitan Wolf and Om Zugo, MIT (MAS.S60, fall 2026).
 
-[![Watch the Sidestep demo video (1 min 38 s)](media/sidestep-demo-thumbnail.jpg)](https://sidestep.life/)
+[![Watch the Sidestep demo video (1 min 38 s)](media/sidestep-demo-thumbnail.jpg)](https://mattigruener.github.io/sidestep/media/sidestep-demo.mp4)
 
-### [Report](report/sidestep.pdf) · [Presentation](report/final-presentation.pdf) · [Demo Video](https://sidestep.life/) · [User Study Signup](https://docs.google.com/forms/d/e/1FAIpQLScfbYk5HilOb_c48KoT1BLojRXbfjHZQZgsackn2aex9VzfsQ/viewform)
+### [Report](report/sidestep.pdf) · [Presentation](report/final-presentation.pdf) · [Demo Video](https://mattigruener.github.io/sidestep/media/sidestep-demo.mp4) · [User Study Signup](https://docs.google.com/forms/d/e/1FAIpQLScfbYk5HilOb_c48KoT1BLojRXbfjHZQZgsackn2aex9VzfsQ/viewform)
 
 [Open the interactive guide](https://mattigruener.github.io/sidestep/docs/guide/)
 
