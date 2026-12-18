@@ -6,9 +6,11 @@ pause by the river, a café where they might start to see familiar faces.
 
 By Matti Grüner, Eitan Wolf and Om Zugo, MIT (MAS.S60, fall 2026).
 
-### [Open the interactive guide](https://mattigruener.github.io/sidestep/docs/guide/)
+[![Watch the Sidestep demo video (1 min 38 s)](media/sidestep-demo-thumbnail.jpg)](https://sidestep.life/)
 
-[Report](report/sidestep.pdf) · [Presentation](report/final-presentation.pdf)
+### [Report](report/sidestep.pdf) · [Presentation](report/final-presentation.pdf) · [Demo Video](https://sidestep.life/) · [User Study Signup](https://docs.google.com/forms/d/e/1FAIpQLScfbYk5HilOb_c48KoT1BLojRXbfjHZQZgsackn2aex9VzfsQ/viewform)
+
+[Open the interactive guide](https://mattigruener.github.io/sidestep/docs/guide/)
 
 > **Everyone in this repository is synthetic.** Names, homes and daily trips are generated from census and travel-survey
 > statistics. They don't describe real people.

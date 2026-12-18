@@ -14,7 +14,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent.parent
-VERSION = "v2.3"
+VERSION = "v2.4"
 
 # (id, tab label, title, intro html, page path relative to the repo, how to build it if missing)
 TABS = [
@@ -106,6 +106,15 @@ START = """
     <text x="345" y="172" class="rl small">park</text><text x="345" y="292" class="rl small">river</text><text x="150" y="114" class="rl small">café</text>
     <text x="228" y="206" class="rl small blue">+6 min</text>
   </svg>
+</section>
+
+<section class="block film">
+  <h2>Watch the demo</h2>
+  <video controls playsinline preload="metadata" poster="../../media/sidestep-demo-poster.jpg">
+    <source src="../../media/sidestep-demo.mp4" type="video/mp4">
+    <a href="https://sidestep.life/">Watch the demo at sidestep.life</a>
+  </video>
+  <p class="filmnote">1 min 38 s · Also at <a href="https://sidestep.life/">sidestep.life</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLScfbYk5HilOb_c48KoT1BLojRXbfjHZQZgsackn2aex9VzfsQ/viewform">Sign up for the user study →</a></p>
 </section>
 
 <section class="block">
@@ -251,6 +260,8 @@ iframe{flex:1;width:100%;border:0;background:#fff}
 .prose{padding-bottom:48px}.prose h2{font-size:20px;margin:28px 0 8px}.prose h3{font-size:16px;margin:20px 0 6px}
 .prose li{margin:4px 0}.prose code{font-size:13px;background:var(--soft);padding:1px 4px;border-radius:4px}
 .note{color:var(--muted);font-size:13.5px;margin-top:14px}
+.film video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--line);background:#e9ecef}
+.filmnote{margin:10px 0 0;font-size:13.5px;color:var(--muted)}.filmnote a{color:var(--accent);text-decoration:none;font-weight:500}.filmnote a:hover{text-decoration:underline}
 @media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps::before{display:none}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.stats{grid-template-columns:repeat(3,auto)}.hero{grid-template-columns:1fr}.route{max-width:280px}.cards{grid-template-columns:1fr}.glossary dl{grid-template-columns:1fr}}
 #pane-assumptions .prose{padding-top:28px}
